@@ -64,15 +64,15 @@ class CostsTab extends StatelessWidget {
               margin: const EdgeInsets.only(bottom: 6),
               child: ExpansionTile(
                 dense: true,
-                title: Text('${r['motivo']}'),
+                title: Text('${r['reason']}'),
                 subtitle: Text('${'${r['t']}'.substring(5, 16).replaceFirst('T', ' ')} · ${r['ep']}'),
-                trailing: Text(dollars(r['custo'] as num, places: 4)),
+                trailing: Text(dollars((r['cost'] as num?) ?? 0, places: 4)),
                 childrenPadding: const EdgeInsets.fromLTRB(16, 0, 16, 12),
                 expandedCrossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  if (r['resposta'] != null)
+                  if (r['answer'] != null)
                     SelectableText(
-                      '${r['resposta']}',
+                      '${r['answer']}',
                       style: const TextStyle(fontFamily: 'monospace', fontSize: 12),
                     ),
                 ],

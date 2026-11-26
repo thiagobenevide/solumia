@@ -72,9 +72,8 @@ class _TracksScreenState extends State<TracksScreen> {
     await api.linkReading(l.id);
     await _load();
     if (mounted) {
-      ScaffoldMessenger.of(context).showSnackBar(
-        SnackBar(content: Text('“${l.title}” está em Leituras: anexe o PDF lá para ler e grifar.')),
-      );
+      ScaffoldMessenger.of(context)
+          .showSnackBar(SnackBar(content: Text('“${l.title}” está em Leituras: anexe o PDF lá para ler e grifar.')));
     }
   });
 
@@ -128,10 +127,14 @@ class _TracksScreenState extends State<TracksScreen> {
       child: ListView(
         padding: const EdgeInsets.all(16),
         children: [
-          _Header(track: t, tracks: _tracks ?? const [], onSwitch: (id) {
-            _track = _tracks!.firstWhere((x) => x.id == id);
-            _load();
-          }),
+          _Header(
+            track: t,
+            tracks: _tracks ?? const [],
+            onSwitch: (id) {
+              _track = _tracks!.firstWhere((x) => x.id == id);
+              _load();
+            },
+          ),
           const SizedBox(height: 12),
           SegmentedButton<bool>(
             segments: const [
@@ -211,47 +214,198 @@ class _TracksScreenState extends State<TracksScreen> {
   List<Widget> _books() {
     final shelf = _shelf;
     if (shelf == null) return const [Center(child: CircularProgressIndicator())];
-    return [
-      for (final l in shelf)
-        Card(
-          child: ListTile(
-            leading: Icon(l.type == 'doc' ? Icons.public : Icons.menu_book_outlined),
-            title: Text(l.title),
-            subtitle: Text(
-              [
-                l.author,
-                if (l.original != l.title) l.original,
-                l.edition,
-                '${l.hints} indicações na trilha',
-                if (l.reading != null) 'em Leituras: ${l.reading!.status}${l.reading!.fileId != null ? ' · PDF' : ''}',
-                if (l.url.isNotEmpty) l.url,
-              ].join(' · '),
+    return [_BookShelf(books: shelf, api: api, onOpen: _bookDetails)];
+  }
+
+  Future<void> _setOwned(TrackBook l, bool owned) => _retry(() async {
+    await api.markBook(l.id, owned);
+    await _load();
+  });
+
+  Future<void> _bookDetails(TrackBook l) => showDialog<void>(
+    context: context,
+    builder: (c) => AlertDialog(
+      title: Text(l.title),
+      content: Column(
+        mainAxisSize: MainAxisSize.min,
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Text(
+            [
+              l.author,
+              if (l.original != l.title) l.original,
+              l.edition,
+              '${l.hints} indicações na trilha',
+              if (l.reading != null) 'em Leituras: ${l.reading!.status}${l.reading!.fileId != null ? ' · PDF' : ''}',
+              if (l.url.isNotEmpty) l.url,
+            ].join('\n'),
+          ),
+          const SizedBox(height: 12),
+          SwitchListTile(
+            contentPadding: EdgeInsets.zero,
+            title: const Text('Tenho este livro'),
+            value: l.owned,
+            onChanged: (v) {
+              Navigator.pop(c);
+              _setOwned(l, v);
+            },
+          ),
+        ],
+      ),
+      actions: [
+        if (l.reading == null && l.type == 'livro')
+          TextButton.icon(
+            icon: const Icon(Icons.link),
+            label: const Text('Ligar às Leituras'),
+            onPressed: () {
+              Navigator.pop(c);
+              _link(l);
+            },
+          ),
+        TextButton(onPressed: () => Navigator.pop(c), child: const Text('Fechar')),
+      ],
+    ),
+  );
+}
+
+/// Books facing out on shelves: rows of covers over a plank; books not owned yet are faded.
+class _BookShelf extends StatelessWidget {
+  const _BookShelf({required this.books, required this.api, required this.onOpen});
+
+  final List<TrackBook> books;
+  final StudiesApi api;
+  final ValueChanged<TrackBook> onOpen;
+
+  static const double coverWidth = 128;
+  static const double gap = 20;
+
+  @override
+  Widget build(BuildContext context) => LayoutBuilder(
+    builder: (context, box) {
+      final perRow = ((box.maxWidth - gap) / (coverWidth + gap)).floor().clamp(1, 99);
+      final rows = <Widget>[];
+      for (var i = 0; i < books.length; i += perRow) {
+        final end = (i + perRow).clamp(0, books.length);
+        rows.add(_shelfRow(context, books.sublist(i, end)));
+      }
+      return Column(children: rows);
+    },
+  );
+
+  Widget _shelfRow(BuildContext context, List<TrackBook> row) {
+    final scheme = Theme.of(context).colorScheme;
+    final tiles = <Widget>[];
+    for (final b in row) {
+      tiles.add(
+        Padding(
+          padding: const EdgeInsets.symmetric(horizontal: gap / 2),
+          child: _BookTile(book: b, api: api, width: coverWidth, onTap: () => onOpen(b)),
+        ),
+      );
+    }
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 28),
+      child: Column(
+        children: [
+          Row(crossAxisAlignment: CrossAxisAlignment.end, children: tiles),
+          Container(
+            height: 14,
+            decoration: BoxDecoration(
+              color: scheme.surfaceContainerHighest,
+              borderRadius: BorderRadius.circular(3),
+              boxShadow: [
+                BoxShadow(color: Colors.black.withValues(alpha: 0.35), blurRadius: 8, offset: const Offset(0, 6)),
+              ],
             ),
-            isThreeLine: true,
-            trailing: Row(
-              mainAxisSize: MainAxisSize.min,
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+class _BookTile extends StatelessWidget {
+  const _BookTile({required this.book, required this.api, required this.width, required this.onTap});
+
+  final TrackBook book;
+  final StudiesApi api;
+  final double width;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final cover = book.type == 'livro'
+        ? Image.network(
+            api.coverUrl(book.id).toString(),
+            headers: api.headers,
+            fit: BoxFit.cover,
+            errorBuilder: (context, error, stack) => _PlainCover(book: book),
+          )
+        : _PlainCover(book: book);
+    return Tooltip(
+      message: '${book.title}\n${book.author}${book.owned ? '' : '\nAinda não tenho'}',
+      child: InkWell(
+        onTap: onTap,
+        child: SizedBox(
+          width: width,
+          child: Opacity(
+            opacity: book.owned ? 1 : 0.4,
+            child: Stack(
               children: [
-                if (l.reading == null && l.type == 'livro')
-                  IconButton(
-                    tooltip: 'Ligar às Leituras (para anexar o PDF e grifar)',
-                    icon: const Icon(Icons.link),
-                    onPressed: () => _link(l),
-                  ),
-                Tooltip(
-                  message: l.owned ? 'Na estante' : 'Ainda não tenho',
-                  child: Switch(
-                    value: l.owned,
-                    onChanged: (v) => _retry(() async {
-                      await api.markBook(l.id, v);
-                      await _load();
-                    }),
+                AspectRatio(
+                  aspectRatio: 2 / 3,
+                  child: Material(
+                    elevation: 6,
+                    clipBehavior: Clip.antiAlias,
+                    borderRadius: const BorderRadius.horizontal(left: Radius.circular(2), right: Radius.circular(5)),
+                    child: cover,
                   ),
                 ),
+                if (book.reading != null)
+                  const Positioned(right: 4, top: 4, child: Icon(Icons.bookmark, size: 20, color: Colors.amber)),
               ],
             ),
           ),
         ),
-    ];
+      ),
+    );
+  }
+}
+
+/// Fallback cover (no image found, or a web document): title and author on a tinted board.
+class _PlainCover extends StatelessWidget {
+  const _PlainCover({required this.book});
+
+  final TrackBook book;
+
+  @override
+  Widget build(BuildContext context) {
+    final scheme = Theme.of(context).colorScheme;
+    final text = Theme.of(context).textTheme;
+    return Container(
+      color: scheme.primaryContainer,
+      padding: const EdgeInsets.all(10),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Icon(book.type == 'doc' ? Icons.public : Icons.menu_book_outlined, color: scheme.onPrimaryContainer),
+          const SizedBox(height: 8),
+          Expanded(
+            child: Text(
+              book.title,
+              style: text.titleSmall?.copyWith(color: scheme.onPrimaryContainer),
+              overflow: TextOverflow.fade,
+            ),
+          ),
+          Text(
+            book.author,
+            maxLines: 2,
+            overflow: TextOverflow.ellipsis,
+            style: text.labelSmall?.copyWith(color: scheme.onPrimaryContainer),
+          ),
+        ],
+      ),
+    );
   }
 }
 

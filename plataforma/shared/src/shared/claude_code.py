@@ -17,6 +17,9 @@ from typing import Any
 
 # Rewrite goal -> instruction. The keys are part of the API contract with the app.
 # `feedback` applies the advisor's comments.
+# Without --model the CLI uses the account default (e.g. Fable, which needs usage credits).
+DEFAULT_MODEL = "opus"
+
 REWRITE_GOALS = {
     "orientador": (
         "Revise the excerpt so it can be handed to the advisor: clarity, cohesion between "
@@ -178,8 +181,7 @@ def _build_command(
     ]
     if tools:
         command.extend(["--allowedTools", tools])
-    if model:
-        command.extend(["--model", model])
+    command.extend(["--model", model or DEFAULT_MODEL])
     return command
 
 

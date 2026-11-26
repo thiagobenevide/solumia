@@ -533,6 +533,15 @@ class Mapper:
         task.add_done_callback(lambda _t: self.running.pop(project_id, None))
         return m
 
+    def cancel(self, project_id: str) -> dict[str, Any]:
+        """Stops the running mapping (or clears a state stuck in "rodando"). A Claude call already
+        sent to the worker finishes there, but its answer is discarded."""
+        m = self._save(project_id, estado="cancelado", etapa=None, erro=None, concluido=_now())
+        task = self.running.pop(project_id, None)
+        if task is not None:
+            task.cancel()
+        return m
+
     async def _claude(self, prompt: str, system: str, schema: dict[str, Any],
                       limit_s: float, ferramentas: str = "") -> dict[str, Any]:
         assert self.claude.executar_json is not None
@@ -553,6 +562,9 @@ class Mapper:
     async def _run(self, project_id: str, documento_id: str) -> None:
         try:
             await self._mapear(project_id, documento_id)
+        except asyncio.CancelledError:
+            logger.info("mapeamento do projeto %s cancelado", project_id)
+            raise
         except Exception as e:  # noqa: BLE001 — any failure becomes a readable state in the app
             logger.exception("mapeamento do projeto %s falhou", project_id)
             self._save(project_id, estado="erro", erro=str(e) or type(e).__name__,
@@ -904,6 +916,12 @@ def _project(m: Mapper, id_: str) -> dict[str, Any]:
 def state(id_: str, m: MapperDep) -> Any:
     _project(m, id_)
     return m.estado(id_)
+
+
+@router.delete("/{id_}/mapeamento")
+def cancel(id_: str, m: MapperDep) -> Any:
+    _project(m, id_)
+    return m.cancel(id_)
 
 
 @router.post("/{id_}/documento", status_code=202)

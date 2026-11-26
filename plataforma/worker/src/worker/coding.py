@@ -13,6 +13,7 @@ from datetime import UTC, datetime
 from pathlib import Path
 from typing import Any
 
+from shared.claude_code import DEFAULT_MODEL
 from worker.core.config import WorkerSettings
 
 logger = logging.getLogger("worker.coding")
@@ -205,8 +206,7 @@ class Code:
             ]
         if payload.get("claude_sessao"):
             command += ["--resume", str(payload["claude_sessao"])]
-        if payload.get("modelo"):
-            command += ["--model", str(payload["modelo"])]
+        command += ["--model", str(payload.get("modelo") or DEFAULT_MODEL)]
         try:
             process = await asyncio.create_subprocess_exec(
                 *command,
