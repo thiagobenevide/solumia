@@ -8,7 +8,10 @@ order."""
 import json
 import os
 import threading
+import time
 import unicodedata
+import urllib.parse
+import urllib.request
 from collections.abc import Callable
 from datetime import date
 from pathlib import Path
@@ -18,6 +21,11 @@ from studies.technology_catalog import BOOKS, FRONTS, TRACKS
 
 _BOOKS = {x["id"]: x for x in BOOKS}
 _TRACKS = {t["id"]: t for t in TRACKS}
+
+
+URL_SEARCH = "https://openlibrary.org/search.json?{query}"
+URL_COVER = "https://covers.openlibrary.org/b/id/{cover}-L.jpg"
+COVER_RETRY_S = 7 * 24 * 3600  # a book with no cover found is searched again after a week
 
 
 class ItemNonexistent(KeyError):
@@ -88,6 +96,29 @@ class Knowledge:
                     uses[ind["livro"]] = uses.get(ind["livro"], 0) + 1
         return [{**self._book(x["id"], state, readings), "indicacoes": uses.get(x["id"], 0)}
                 for x in BOOKS]
+
+    def cover(self, id_: str) -> Path:
+        """Book cover from Open Library, downloaded once and kept in `capas/`."""
+        book = _BOOKS.get(id_)
+        if book is None or book["tipo"] != "livro":
+            raise ItemNonexistent(id_)
+        folder = self.arquivo.parent / "capas"
+        path = folder / f"{id_}.jpg"
+        if path.exists():
+            return path
+        missing = folder / f"{id_}.none"
+        if missing.exists() and time.time() - missing.stat().st_mtime < COVER_RETRY_S:
+            raise ItemNonexistent(id_)
+        folder.mkdir(parents=True, exist_ok=True)
+        content = _download_cover(book)
+        if content is None:
+            missing.touch()
+            raise ItemNonexistent(id_)
+        tmp = path.with_suffix(".tmp")
+        tmp.write_bytes(content)
+        os.replace(tmp, path)
+        missing.unlink(missing_ok=True)
+        return path
 
     def edit_book(self, id_: str, have: bool) -> dict[str, Any]:
         if id_ not in _BOOKS:
@@ -231,3 +262,26 @@ class Knowledge:
                 state["notas"][stage_id] = dados["nota_id"]
             self._write(state)
             return self._stage(stage, state, self._readings())
+
+
+def _first_author(author: str) -> str:
+    first = author.replace(" e ", ",").split(",")[0]
+    return first.split("(")[0].strip()
+
+
+def _download_cover(book: dict[str, Any]) -> bytes | None:
+    """Searches the original title (then the translated one) and returns the first cover found."""
+    for title in (book["original"], book["titulo"]):
+        if not title:
+            continue
+        query = urllib.parse.urlencode({
+            "title": title, "author": _first_author(book["autor"]), "fields": "cover_i", "limit": 5,
+        })
+        with urllib.request.urlopen(URL_SEARCH.format(query=query), timeout=15) as r:
+            docs = json.loads(r.read()).get("docs", [])
+        for doc in docs:
+            if doc.get("cover_i"):
+                url = URL_COVER.format(cover=doc["cover_i"])
+                with urllib.request.urlopen(url, timeout=20) as r:
+                    return r.read()
+    return None

@@ -191,7 +191,7 @@ def dataset():
     from esteira import bench
     from esteira.dataset import index, app_training
     situ = index.status()
-    tasks = [{"tarefa": t, "app": app_training.R.TAREFAS[t], **x} for t, x in situ.items() if t != "peca_html"]
+    tasks = [{"tarefa": t, "app": app_training.R.TASKS[t], **x} for t, x in situ.items() if t != "peca_html"]
     adaptadores = []
     folder = app_training._folder()
     for m in sorted(folder.glob("*.json")) if folder.exists() else []:

@@ -102,6 +102,18 @@ class _MappingPanelState extends State<MappingPanel> {
     }
   }
 
+  Future<void> _cancel() async {
+    setState(() => _sending = true);
+    try {
+      final m = await widget.api.cancelMapping(widget.projectId);
+      if (mounted) setState(() => _m = m);
+    } on ApiErro catch (e) {
+      if (mounted) _notify(e.mensagem);
+    } finally {
+      if (mounted) setState(() => _sending = false);
+    }
+  }
+
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
@@ -124,6 +136,12 @@ class _MappingPanelState extends State<MappingPanel> {
             icon: const Icon(Icons.manage_search),
             label: const Text('Refazer mapeamento'),
             onPressed: busy ? null : _redo,
+          ),
+        if (_running)
+          OutlinedButton.icon(
+            icon: const Icon(Icons.stop_circle_outlined),
+            label: const Text('Parar mapeamento'),
+            onPressed: _sending ? null : _cancel,
           ),
       ],
     );

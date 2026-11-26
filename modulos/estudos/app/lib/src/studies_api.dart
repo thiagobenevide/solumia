@@ -78,6 +78,10 @@ class StudiesApi {
     for (final j in await _api.get('api/estudos/conhecimento/livros') as List) TrackBook.fromJson(j),
   ];
 
+  Uri coverUrl(String id) => _api.url('api/estudos/conhecimento/livros/$id/capa');
+
+  Map<String, String> get headers => _api.cabecalhos;
+
   Future<TrackBook> markBook(String id, bool owned) async =>
       TrackBook.fromJson(await _api.patch('api/estudos/conhecimento/livros/$id', {'tenho': owned}));
 
@@ -118,6 +122,10 @@ class StudiesApi {
   /// Runs the mapping again (after downloading the pending PDFs).
   Future<Map<String, dynamic>> redoMapping(String id) async =>
       (await _api.post('api/estudos/projetos/$id/mapeamento', {}) as Map).cast<String, dynamic>();
+
+  /// Stops the running mapping.
+  Future<Map<String, dynamic>> cancelMapping(String id) async =>
+      (await _api.delete('api/estudos/projetos/$id/mapeamento') as Map).cast<String, dynamic>();
 
   // --- Linguagem (`/api/estudos/linguagem`): local LLM and worker voice, never Claude ---
 

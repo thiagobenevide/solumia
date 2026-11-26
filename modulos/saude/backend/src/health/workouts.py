@@ -112,13 +112,13 @@ class Workouts:
         raise NotFound(id_)
 
     def delete_exercise(self, id_: str) -> None:
-        """Deletes the exercise, its photo and its agenda entries."""
+        """Deletes the exercise, its photo and its agenda entries. Idempotent: an id that is
+        already gone (stale list on another device) still cleans up what is left."""
         with self._lock:
             items = self._exercises()
             restantes = [e for e in items if e["id"] != id_]
-            if len(restantes) == len(items):
-                raise NotFound(id_)
-            _write(self._file_exercises, restantes)
+            if len(restantes) != len(items):
+                _write(self._file_exercises, restantes)
             agenda = _read(self._file_agenda, [])
             _write(self._file_agenda, [i for i in agenda if i["exercicio_id"] != id_])
             for f in self.imagens.glob(f"{id_}.*"):

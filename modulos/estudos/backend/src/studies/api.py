@@ -6,6 +6,7 @@ import unicodedata
 from typing import Annotated, Any
 
 from fastapi import APIRouter, Depends, HTTPException, Request, Response
+from fastapi.responses import FileResponse
 from pydantic import BaseModel, Field
 
 from studies.api_language import router as linguagem_router
@@ -224,6 +225,17 @@ def mark_stage(estudos: StudiesDep, id_: str, etapa: str, corpo: MarkStage) -> A
 @router.get("/conhecimento/livros")
 def books_knowledge(estudos: StudiesDep) -> Any:
     return estudos.knowledge.livros()
+
+
+@router.get("/conhecimento/livros/{id_}/capa")
+def book_cover(estudos: StudiesDep, id_: str) -> FileResponse:
+    try:
+        path = estudos.knowledge.cover(id_)
+    except ItemNonexistent as e:
+        raise _error(e) from e
+    except OSError as e:
+        raise HTTPException(502, "Capa indisponível no momento") from e
+    return FileResponse(path, headers={"Cache-Control": "max-age=604800"})
 
 
 @router.patch("/conhecimento/livros/{id_}")
