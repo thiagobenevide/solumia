@@ -19,7 +19,7 @@ set -euo pipefail
 dir="$(docker ps -q | head -n1 | xargs -r docker inspect -f '{{ index .Config.Labels "com.docker.compose.project.working_dir" }}' 2>/dev/null || true)"
 repo="${dir%/infra/docker}"
 if [ ! -x "$repo/infra/scripts/instalar_vps" ]; then
-    for d in ~/agent /opt/agent /root/agent /home/*/agent; do
+    for d in ~/solumia /opt/solumia /root/solumia /home/*/solumia ~/agent /opt/agent /root/agent /home/*/agent; do
         [ -x "$d/infra/scripts/instalar_vps" ] && repo="$d" && break
     done
 fi
@@ -43,14 +43,14 @@ curl -s -o /dev/null -w '/api/codigo/arvore → HTTP %{http_code} (401 = exists,
 # script runs inside it, the worker restart is scheduled 60 s later (outside the service) so it does
 # not kill the session that asked for the update.
 echo "▶ Restarting the PC services"
-if systemctl --user cat agent-esteira >/dev/null 2>&1; then
-    systemctl --user restart agent-esteira && echo "agent-esteira restarted"
+if systemctl --user cat solumia-esteira >/dev/null 2>&1; then
+    systemctl --user restart solumia-esteira && echo "solumia-esteira restarted"
 fi
-if systemctl --user cat agent-worker >/dev/null 2>&1; then
-    if grep -q 'agent-worker\.service' /proc/self/cgroup; then
-        systemd-run --user --quiet --on-active=60 systemctl --user restart agent-worker \
-            && echo "agent-worker restarts in 60 s (this request runs inside it)"
+if systemctl --user cat solumia-worker >/dev/null 2>&1; then
+    if grep -q 'solumia-worker\.service' /proc/self/cgroup; then
+        systemd-run --user --quiet --on-active=60 systemctl --user restart solumia-worker \
+            && echo "solumia-worker restarts in 60 s (this request runs inside it)"
     else
-        systemctl --user restart agent-worker && echo "agent-worker restarted"
+        systemctl --user restart solumia-worker && echo "solumia-worker restarted"
     fi
 fi
