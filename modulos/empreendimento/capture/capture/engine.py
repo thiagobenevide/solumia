@@ -66,10 +66,21 @@ FACTORIES = {"nvh264": "nvcudah264enc", "nvh265": "nvcudah265enc", "x264": "x264
 PEAK = re.compile(r"peak=\([A-Za-z]+\)[{<]([^}>]*)[}>]")
 SOURCE_NAME = re.compile(r"s_([0-9a-f]{8})_")
 AUDIO_CAPS = "audio/x-raw,format=S16LE,rate=48000,channels=2,layout=interleaved"
-LIVE_KEYS = {"text", "font", "color", "shadow", "volume", "muted", "follow_mouse", "auto_zoom",
-             "dead_zone"}
+LIVE_KEYS = {"text", "font", "color", "shadow", "volume", "muted", "delay_ms", "follow_mouse",
+             "auto_zoom", "dead_zone"}
+# audio sync: the phone image reaches the canvas ~0.5 s after the PC microphone
+MAX_DELAY_MS = 1500
 TICK_MS = 33
 PREVIEW_FPS = 30
+
+
+def delay_ns(value) -> int:
+    """Audio delay from the source config (ms), clamped, as a pad offset in nanoseconds."""
+    try:
+        ms = float(value or 0)
+    except (TypeError, ValueError):
+        ms = 0.0
+    return int(max(0.0, min(MAX_DELAY_MS, ms)) * Gst.MSECOND)
 
 
 class Engine:
@@ -83,6 +94,7 @@ class Engine:
         self.shaders: dict[str, Gst.Element] = {}
         self.aspects: dict[str, float] = {}
         self.volumes: dict[str, Gst.Element] = {}
+        self.delays: dict[str, Gst.Pad] = {}
         self.texts: dict[str, Gst.Element] = {}
         self.raw_tees: dict[str, Gst.Element] = {}
         self.bridges: dict[str, Gst.Pipeline] = {}
@@ -233,6 +245,7 @@ class Engine:
         self.pads.clear()
         self.shaders.clear()
         self.volumes.clear()
+        self.delays.clear()
         self.texts.clear()
         self.raw_tees.clear()
         self.levels.clear()
@@ -461,10 +474,16 @@ class Engine:
                       mute=bool(config.get("muted", False)))
         self.volumes[source.id] = volume
         self.raw_tees[source.id] = raw
+        # pad offset delays the source (mix and its own track) to line it up with late video
+        delay = src.get_static_pad("src")
+        delay.set_offset(delay_ns(config.get("delay_ms", 0)))
+        self.delays[source.id] = delay
         chain = [
             src, make("audioconvert"), make("audioresample"), caps(AUDIO_CAPS), raw, volume,
             make("level", prefix + "level", interval=100 * Gst.MSECOND, post_messages=True),
-            make("queue", prefix + "queue"),
+            # holds the delayed audio until the mixer reaches its timestamps
+            make("queue", prefix + "queue", max_size_time=3 * Gst.SECOND, max_size_buffers=0,
+                 max_size_bytes=0),
         ]
         for element in chain:
             self.pipeline.add(element)
@@ -714,6 +733,9 @@ class Engine:
                 volume.set_property("volume", max(0.0, min(4.0, float(config["volume"]))))
             if "muted" in config:
                 volume.set_property("mute", bool(config["muted"]))
+        delay = self.delays.get(source.id)
+        if delay is not None and "delay_ms" in config:
+            delay.set_offset(delay_ns(config["delay_ms"]))
         if "auto_zoom" in config and not config["auto_zoom"] and source.id in self.live:
             self.live[source.id][3] = 1.0
 

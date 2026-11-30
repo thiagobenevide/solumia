@@ -18,6 +18,9 @@ class PhoneCameraScreen extends StatefulWidget {
   State<PhoneCameraScreen> createState() => _PhoneCameraScreenState();
 }
 
+/// Tallest size offered: 1440p and below deliver 60 fps on the phone, 4K only 30.
+const _maxHeight = 1440;
+
 const _whiteBalances = [
   ('auto', 'Auto'),
   ('daylight', 'Luz do dia'),
@@ -99,12 +102,13 @@ class _PhoneCameraScreenState extends State<PhoneCameraScreen> {
 
   void _chooseCamera(CameraInfo camera) {
     _info = camera;
-    // default: the largest size that still delivers 60 fps (4K60 on the S23)
+    // default: the largest size that still delivers 60 fps (1440p60 on the S23)
+    final sizes = _usableSizes(camera);
     VideoSize? best;
-    for (final size in camera.sizes) {
+    for (final size in sizes) {
       if (size.maxFps >= 60 && (best == null || size.width > best.width)) best = size;
     }
-    _size = best ?? camera.sizes.first;
+    _size = best ?? sizes.first;
     _fps = _pickFps(camera, _size!.maxFps);
     _hlg = _hlg && camera.hlg;
     if (!camera.hevc) _codec = 'avc';
@@ -112,7 +116,18 @@ class _PhoneCameraScreenState extends State<PhoneCameraScreen> {
     _settings.zoom = 1.0.clamp(camera.zoomMin, camera.zoomMax);
   }
 
-  /// 60 when the camera and the size allow it, otherwise the highest available.
+  /// Up to 1440p: 4K only reaches 30 fps on the phone and the Studio runs at 1080p60, so it only
+  /// costs bandwidth and delay. Falls back to every size if the camera has none that small.
+  List<VideoSize> _usableSizes(CameraInfo camera) {
+    final result = <VideoSize>[];
+    for (final size in camera.sizes) {
+      if (size.height <= _maxHeight) result.add(size);
+    }
+    return result.isEmpty ? camera.sizes : result;
+  }
+
+  /// 60 when the camera and the size allow it, otherwise the highest available. Never above what the
+  /// size reports: the PC stamps each frame at 1/fps, so a 30 fps sensor sent as 60 plays at 2x.
   int _pickFps(CameraInfo camera, int maxFps) {
     var result = 30;
     for (final f in camera.fps) {
@@ -208,8 +223,9 @@ class _PhoneCameraScreenState extends State<PhoneCameraScreen> {
   }
 
   void _keepFormat(CameraInfo camera, int? width, int? height, int fps) {
-    for (final size in camera.sizes) {
-      if (size.width == width && size.height == height) _size = size;
+    for (final size in _usableSizes(camera)) {
+      // a size stuck below the fps on the new lens is not kept: the 60 fps default stays
+      if (size.width == width && size.height == height && size.maxFps >= fps) _size = size;
     }
     if (camera.fps.contains(fps)) _fps = fps;
   }
@@ -779,7 +795,7 @@ class _PhoneCameraScreenState extends State<PhoneCameraScreen> {
 
   List<Widget> _sizeChips(CameraInfo camera) {
     final result = <Widget>[];
-    for (final size in camera.sizes) {
+    for (final size in _usableSizes(camera)) {
       result.add(ChoiceChip(
         label: Text('${size.label} (até ${size.maxFps})'),
         selected: _size == size,
