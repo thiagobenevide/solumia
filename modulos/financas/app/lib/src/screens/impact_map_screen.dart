@@ -19,18 +19,6 @@ const _kindLabels = {
   'outro': 'Outro',
 };
 
-const _kindIcons = {
-  'acao': Icons.show_chart,
-  'fii_tijolo': Icons.apartment,
-  'fii_papel': Icons.description_outlined,
-  'fii_hibrido': Icons.domain,
-  'governo': Icons.account_balance,
-  'externo': Icons.public,
-  'commodity': Icons.oil_barrel_outlined,
-  'setor': Icons.category_outlined,
-  'outro': Icons.circle_outlined,
-};
-
 Color impactColor(String? impact) => switch (impact) {
   'positivo' => Colors.green,
   'negativo' => Colors.red,
@@ -248,6 +236,7 @@ class _MapContentState extends State<_MapContent> {
             final wide = box.maxWidth > 900;
             final graph = _Graph(
               focus: focus,
+              name: '${widget.map['nome']}',
               nodes: _nodes,
               quotes: widget.quotes,
               selected: _hovered ?? _pinned,
@@ -301,15 +290,87 @@ class _Legend extends StatelessWidget {
           const SizedBox(width: 4),
           Text(impact, style: Theme.of(context).textTheme.bodySmall),
         ]),
-      Text('linha mais grossa = influência mais forte · passe o mouse ou toque num nó', style: Theme.of(context).textTheme.bodySmall),
+      Text('linha contínua = influência forte, pontilhada = fraca ou média · toque num cartão para ver os fatos · arraste para mover, roda para zoom',
+          style: Theme.of(context).textTheme.bodySmall),
     ],
   );
 }
 
-/// Focus in the middle, linked nodes around it grouped by kind; edges colored by impact.
-class _Graph extends StatelessWidget {
+/// Lanes of the operation-graph style: one band per kind of link, the company in the middle band,
+/// cards linked to it by curves (solid = strong influence, dotted = weak or medium).
+const _lanes = <(String, List<String>)>[
+  ('EMPRESAS NA B3', ['acao', 'setor']),
+  ('FUNDOS IMOBILIÁRIOS', ['fii_tijolo', 'fii_papel', 'fii_hibrido']),
+  ('EMPRESA', []),
+  ('GOVERNO E REGULAÇÃO', ['governo']),
+  ('CENÁRIO EXTERNO E COMMODITIES', ['externo', 'commodity']),
+  ('OUTROS', ['outro']),
+];
+const _focusLane = 2;
+const _cardW = 176.0;
+const _cardH = 46.0;
+const _focusW = 260.0;
+const _focusH = 58.0;
+const _gapX = 22.0;
+const _laneH = 92.0;
+const _laneGap = 14.0;
+const _pad = 24.0;
+
+int _laneOf(String kind) {
+  for (final (i, lane) in _lanes.indexed) {
+    if (lane.$2.contains(kind)) return i;
+  }
+  return _lanes.length - 1;
+}
+
+class _Layout {
+  _Layout(this.lanes, this.cards, this.focus, this.size);
+
+  final List<(String, Rect)> lanes;
+  final Map<String, Rect> cards;
+  final Rect focus;
+  final Size size;
+}
+
+_Layout _layout(List<Doc> nodes) {
+  final members = [for (final _ in _lanes) <Doc>[]];
+  for (final n in nodes) {
+    members[_laneOf('${n['tipo']}')].add(n);
+  }
+  var widest = _focusW;
+  for (final m in members) {
+    widest = max(widest, m.length * (_cardW + _gapX) - _gapX);
+  }
+  final width = widest + 2 * _pad + 2 * 16;
+  final lanes = <(String, Rect)>[];
+  final cards = <String, Rect>{};
+  var focus = Rect.zero;
+  var y = _pad;
+  for (final (i, lane) in _lanes.indexed) {
+    final m = members[i];
+    if (i != _focusLane && m.isEmpty) continue;
+    final band = Rect.fromLTWH(_pad, y, width - 2 * _pad, _laneH);
+    lanes.add((lane.$1, band));
+    final top = y + 30;
+    if (i == _focusLane) {
+      focus = Rect.fromLTWH(width / 2 - _focusW / 2, top - 6, _focusW, _focusH);
+    } else {
+      final row = m.length * (_cardW + _gapX) - _gapX;
+      var x = width / 2 - row / 2;
+      for (final n in m) {
+        cards[n['id'] as String] = Rect.fromLTWH(x, top, _cardW, _cardH);
+        x += _cardW + _gapX;
+      }
+    }
+    y += _laneH + _laneGap;
+  }
+  return _Layout(lanes, cards, focus, Size(width, y - _laneGap + _pad));
+}
+
+class _Graph extends StatefulWidget {
   const _Graph({
     required this.focus,
+    required this.name,
     required this.nodes,
     required this.quotes,
     required this.selected,
@@ -318,10 +379,8 @@ class _Graph extends StatelessWidget {
     required this.onTap,
   });
 
-  static const double _size = 64;
-  static const double _height = 560;
-
   final String focus;
+  final String name;
   final List<Doc> nodes;
   final Doc quotes;
   final String? selected;
@@ -329,111 +388,279 @@ class _Graph extends StatelessWidget {
   final ValueChanged<String?> onHover;
   final ValueChanged<String> onTap;
 
-  List<Doc> _ordered() {
-    final order = _kindLabels.keys.toList();
-    final list = [...nodes];
-    list.sort((a, b) => order.indexOf('${a['tipo']}').compareTo(order.indexOf('${b['tipo']}')));
-    return list;
-  }
+  @override
+  State<_Graph> createState() => _GraphState();
+}
 
-  Offset _position(int i, int total, Offset center, double radius) {
-    final angle = -pi / 2 + 2 * pi * i / max(total, 1);
-    return center + Offset(cos(angle) * radius, sin(angle) * radius);
+class _GraphState extends State<_Graph> {
+  final _view = TransformationController();
+  Size _viewport = Size.zero;
+  Size _canvas = Size.zero;
+  bool _fitted = false;
+
+  @override
+  void didUpdateWidget(_Graph old) {
+    super.didUpdateWidget(old);
+    if (old.nodes != widget.nodes) _fitted = false;
   }
 
   @override
-  Widget build(BuildContext context) => LayoutBuilder(
-    builder: (context, box) {
-      final width = box.maxWidth;
-      final center = Offset(width / 2, _height / 2);
-      final radius = min(width, _height) / 2 - _size;
-      final ordered = _ordered();
-      final positions = <String, Offset>{};
-      for (final (i, n) in ordered.indexed) {
-        positions[n['id'] as String] = _position(i, ordered.length, center, radius);
-      }
-      return SizedBox(
-        height: _height,
-        child: Stack(
-          children: [
-            Positioned.fill(
-              child: CustomPaint(painter: _EdgesPainter(center: center, nodes: ordered, positions: positions, selected: selected)),
-            ),
-            _placed(center, _FocusNode(ticker: focus, logo: logoOf(focus))),
-            for (final n in ordered)
-              _placed(
-                positions[n['id']]!,
-                _NodeBubble(
-                  node: n,
-                  quote: quotes['${n['ticker']}'] as Doc?,
-                  highlighted: selected == n['id'],
-                  logo: '${n['ticker']}'.isEmpty ? null : logoOf('${n['ticker']}'),
-                  onHover: onHover,
-                  onTap: onTap,
+  void dispose() {
+    _view.dispose();
+    super.dispose();
+  }
+
+  /// Whole map visible, centered (never enlarged past 100%).
+  void _fit() {
+    if (_viewport.isEmpty || _canvas.isEmpty) return;
+    final s = min(1.0, min(_viewport.width / _canvas.width, _viewport.height / _canvas.height));
+    final dx = (_viewport.width - _canvas.width * s) / 2;
+    final dy = (_viewport.height - _canvas.height * s) / 2;
+    _view.value = Matrix4.translationValues(dx, max(dy, 0), 0).multiplied(Matrix4.diagonal3Values(s, s, 1));
+  }
+
+  void _zoom(double factor) {
+    final c = _viewport.center(Offset.zero);
+    final around = Matrix4.translationValues(c.dx, c.dy, 0)
+        .multiplied(Matrix4.diagonal3Values(factor, factor, 1))
+        .multiplied(Matrix4.translationValues(-c.dx, -c.dy, 0));
+    _view.value = around.multiplied(_view.value);
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final cs = Theme.of(context).colorScheme;
+    final layout = _layout(widget.nodes);
+    final height = layout.size.height.clamp(320.0, 620.0);
+    return LayoutBuilder(
+      builder: (context, box) {
+        _viewport = Size(box.maxWidth, height);
+        _canvas = layout.size;
+        if (!_fitted) {
+          _fitted = true;
+          WidgetsBinding.instance.addPostFrameCallback((_) => mounted ? _fit() : null);
+        }
+        return Container(
+          height: height,
+          margin: const EdgeInsets.only(top: 8),
+          clipBehavior: Clip.antiAlias,
+          decoration: BoxDecoration(
+            color: cs.surfaceContainerLowest,
+            borderRadius: BorderRadius.circular(12),
+            border: Border.all(color: cs.outlineVariant.withValues(alpha: 0.4)),
+          ),
+          child: Stack(
+            children: [
+              Positioned.fill(child: CustomPaint(painter: _DotsPainter(cs.outlineVariant.withValues(alpha: 0.35)))),
+              InteractiveViewer(
+                transformationController: _view,
+                constrained: false,
+                minScale: 0.3,
+                maxScale: 2.5,
+                boundaryMargin: const EdgeInsets.all(400),
+                child: SizedBox.fromSize(size: layout.size, child: _canvasStack(context, layout)),
+              ),
+              Positioned(
+                top: 8,
+                right: 8,
+                child: Card(
+                  margin: EdgeInsets.zero,
+                  child: Row(mainAxisSize: MainAxisSize.min, children: [
+                    IconButton(tooltip: 'Diminuir', visualDensity: VisualDensity.compact, onPressed: () => _zoom(0.8), icon: const Icon(Icons.remove, size: 18)),
+                    IconButton(tooltip: 'Ajustar à tela', visualDensity: VisualDensity.compact, onPressed: _fit, icon: const Icon(Icons.fit_screen, size: 18)),
+                    IconButton(tooltip: 'Aumentar', visualDensity: VisualDensity.compact, onPressed: () => _zoom(1.25), icon: const Icon(Icons.add, size: 18)),
+                  ]),
                 ),
               ),
-          ],
-        ),
-      );
-    },
-  );
+            ],
+          ),
+        );
+      },
+    );
+  }
 
-  Widget _placed(Offset at, Widget child) =>
-      Positioned(left: at.dx - 55, top: at.dy - _size / 2, width: 110, child: child);
+  Widget _canvasStack(BuildContext context, _Layout layout) {
+    final cs = Theme.of(context).colorScheme;
+    return Stack(
+      children: [
+        Positioned.fill(
+          child: CustomPaint(
+            painter: _LanesPainter(
+              layout: layout,
+              nodes: widget.nodes,
+              selected: widget.selected,
+              band: cs.surfaceContainerLow.withValues(alpha: 0.7),
+              border: cs.outlineVariant.withValues(alpha: 0.35),
+              label: cs.onSurfaceVariant,
+            ),
+          ),
+        ),
+        Positioned.fromRect(
+          rect: layout.focus,
+          child: _FocusCard(
+            ticker: widget.focus,
+            name: widget.name,
+            quote: widget.quotes[widget.focus] as Doc?,
+            logo: widget.logoOf(widget.focus),
+          ),
+        ),
+        for (final n in widget.nodes)
+          if (layout.cards[n['id']] != null)
+            Positioned.fromRect(
+              rect: layout.cards[n['id']]!,
+              child: _NodeCard(
+                node: n,
+                quote: widget.quotes['${n['ticker']}'] as Doc?,
+                highlighted: widget.selected == n['id'],
+                dimmed: widget.selected != null && widget.selected != n['id'],
+                logo: '${n['ticker']}'.isEmpty ? null : widget.logoOf('${n['ticker']}'),
+                onHover: widget.onHover,
+                onTap: widget.onTap,
+              ),
+            ),
+      ],
+    );
+  }
 }
 
-class _EdgesPainter extends CustomPainter {
-  _EdgesPainter({required this.center, required this.nodes, required this.positions, required this.selected});
+/// Dotted background of the viewport (stays still while the map moves, like a drawing board).
+class _DotsPainter extends CustomPainter {
+  _DotsPainter(this.color);
 
-  final Offset center;
-  final List<Doc> nodes;
-  final Map<String, Offset> positions;
-  final String? selected;
+  final Color color;
 
   @override
   void paint(Canvas canvas, Size size) {
-    for (final n in nodes) {
-      final isSelected = n['id'] == selected;
-      final alpha = selected == null || isSelected ? 0.85 : 0.25;
-      final paint = Paint()
-        ..color = impactColor(n['impacto'] as String?).withValues(alpha: alpha)
-        ..strokeWidth = 1.5 * ((n['forca'] as num?) ?? 1) + (isSelected ? 1.5 : 0)
-        ..style = PaintingStyle.stroke;
-      canvas.drawLine(center, positions[n['id']]!, paint);
+    final paint = Paint()..color = color;
+    for (var x = 8.0; x < size.width; x += 18) {
+      for (var y = 8.0; y < size.height; y += 18) {
+        canvas.drawCircle(Offset(x, y), 0.9, paint);
+      }
     }
   }
 
   @override
-  bool shouldRepaint(_EdgesPainter old) => old.selected != selected || old.nodes != nodes;
+  bool shouldRepaint(_DotsPainter old) => old.color != color;
 }
 
-class _FocusNode extends StatelessWidget {
-  const _FocusNode({required this.ticker, required this.logo});
+/// Lane bands with their labels, and the links from the company to each card.
+class _LanesPainter extends CustomPainter {
+  _LanesPainter({
+    required this.layout,
+    required this.nodes,
+    required this.selected,
+    required this.band,
+    required this.border,
+    required this.label,
+  });
+
+  final _Layout layout;
+  final List<Doc> nodes;
+  final String? selected;
+  final Color band;
+  final Color border;
+  final Color label;
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    for (final (title, rect) in layout.lanes) {
+      final r = RRect.fromRectAndRadius(rect, const Radius.circular(10));
+      canvas.drawRRect(r, Paint()..color = band);
+      canvas.drawRRect(r, Paint()..color = border..style = PaintingStyle.stroke);
+      final text = TextPainter(
+        text: TextSpan(text: title, style: TextStyle(fontSize: 9.5, letterSpacing: 1.1, fontWeight: FontWeight.w600, color: label)),
+        textDirection: TextDirection.ltr,
+      )..layout();
+      text.paint(canvas, rect.topLeft + const Offset(10, 7));
+    }
+    for (final n in nodes) {
+      final card = layout.cards[n['id']];
+      if (card != null) _link(canvas, n, card);
+    }
+  }
+
+  void _link(Canvas canvas, Doc n, Rect card) {
+    final focus = layout.focus;
+    final above = card.center.dy < focus.center.dy;
+    final start = Offset(card.center.dx.clamp(focus.left + 16, focus.right - 16), above ? focus.top : focus.bottom);
+    final end = above ? card.bottomCenter : card.topCenter;
+    final bend = (end.dy - start.dy) / 2;
+    final path = Path()
+      ..moveTo(start.dx, start.dy)
+      ..cubicTo(start.dx, start.dy + bend, end.dx, end.dy - bend, end.dx, end.dy);
+    final isSelected = n['id'] == selected;
+    final strength = ((n['forca'] as num?) ?? 1).toDouble();
+    final alpha = selected == null ? 0.75 : (isSelected ? 1.0 : 0.15);
+    final paint = Paint()
+      ..color = impactColor(n['impacto'] as String?).withValues(alpha: alpha)
+      ..strokeWidth = 0.8 + strength * 0.6 + (isSelected ? 1.2 : 0)
+      ..style = PaintingStyle.stroke
+      ..strokeCap = StrokeCap.round;
+    if (strength >= 3 || isSelected) {
+      canvas.drawPath(path, paint);
+      return;
+    }
+    for (final metric in path.computeMetrics()) {
+      for (var d = 0.0; d < metric.length; d += 7) {
+        canvas.drawPath(metric.extractPath(d, min(d + 2.5, metric.length)), paint);
+      }
+    }
+    canvas.drawCircle(end, 2.5, Paint()..color = paint.color);
+  }
+
+  @override
+  bool shouldRepaint(_LanesPainter old) => old.selected != selected || old.nodes != nodes || old.band != band;
+}
+
+class _FocusCard extends StatelessWidget {
+  const _FocusCard({required this.ticker, required this.name, required this.quote, required this.logo});
 
   final String ticker;
+  final String name;
+  final Doc? quote;
   final ImageProvider logo;
 
   @override
   Widget build(BuildContext context) {
     final cs = Theme.of(context).colorScheme;
-    final initials = Text(ticker, style: TextStyle(color: cs.onPrimary, fontWeight: FontWeight.bold, fontSize: 12));
-    return Column(children: [
-      Container(
-        width: 64,
-        height: 64,
-        alignment: Alignment.center,
-        decoration: BoxDecoration(shape: BoxShape.circle, color: cs.primary, border: Border.all(color: cs.primary, width: 3)),
-        child: LogoImage(image: logo, size: 58, fallback: initials),
+    final change = _nn(quote?['variacao_pct']);
+    final initials = Text(ticker.substring(0, min(4, ticker.length)), style: TextStyle(fontSize: 10, fontWeight: FontWeight.bold, color: cs.primary));
+    return Container(
+      padding: const EdgeInsets.symmetric(horizontal: 10),
+      decoration: BoxDecoration(
+        color: Color.alphaBlend(cs.primary.withValues(alpha: 0.16), cs.surfaceContainerHigh),
+        borderRadius: BorderRadius.circular(8),
+        border: Border.all(color: cs.primary, width: 2),
       ),
-    ]);
+      child: Row(children: [
+        LogoImage(image: logo, size: 34, fallback: initials),
+        const SizedBox(width: 10),
+        Expanded(
+          child: Column(
+            mainAxisAlignment: MainAxisAlignment.center,
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text(ticker, style: const TextStyle(fontSize: 14, fontWeight: FontWeight.bold)),
+              Text(
+                change == null ? name : '${pct(change)} hoje · $name',
+                maxLines: 1,
+                overflow: TextOverflow.ellipsis,
+                style: TextStyle(fontSize: 10.5, color: change == null ? cs.onSurfaceVariant : valueColor(change, cs)),
+              ),
+            ],
+          ),
+        ),
+      ]),
+    );
   }
 }
 
-class _NodeBubble extends StatelessWidget {
-  const _NodeBubble({
+class _NodeCard extends StatelessWidget {
+  const _NodeCard({
     required this.node,
     required this.quote,
     required this.highlighted,
+    required this.dimmed,
     required this.logo,
     required this.onHover,
     required this.onTap,
@@ -442,48 +669,60 @@ class _NodeBubble extends StatelessWidget {
   final Doc node;
   final Doc? quote;
   final bool highlighted;
+  final bool dimmed;
   final ImageProvider? logo;
   final ValueChanged<String?> onHover;
   final ValueChanged<String> onTap;
 
-  Widget _avatar(Color color) {
-    final ticker = '${node['ticker']}';
-    final Widget inside = ticker.isEmpty
-        ? Icon(_kindIcons[node['tipo']] ?? Icons.circle_outlined, size: 20, color: color)
-        : Text(ticker.length > 4 ? ticker.substring(0, 4) : ticker,
-            style: TextStyle(fontSize: 11, fontWeight: FontWeight.bold, color: color));
+  Widget _badge(Color color) {
+    final dot = Container(width: 8, height: 8, decoration: BoxDecoration(color: color, shape: BoxShape.circle));
     final image = logo;
-    return Container(
-      width: 44,
-      height: 44,
-      alignment: Alignment.center,
-      decoration: BoxDecoration(
-        shape: BoxShape.circle,
-        color: color.withValues(alpha: 0.12),
-        border: Border.all(color: color, width: highlighted ? 3 : 1.5),
-      ),
-      child: image == null ? inside : LogoImage(image: image, size: 38, fallback: inside),
-    );
+    if (image == null) return dot;
+    return LogoImage(image: image, size: 22, fallback: dot);
   }
 
   @override
   Widget build(BuildContext context) {
+    final cs = Theme.of(context).colorScheme;
     final id = node['id'] as String;
     final color = impactColor(node['impacto'] as String?);
+    final ticker = '${node['ticker']}';
     final change = _nn(quote?['variacao_pct']);
-    final label = '${node['ticker']}'.isEmpty ? '${node['nome']}' : '${node['ticker']}';
+    final kind = _kindLabels[node['tipo']] ?? 'Outro';
+    final title = ticker.isEmpty ? '${node['nome']}' : '$ticker · ${node['nome']}';
+    final subtitle = change == null ? '$kind · ${node['impacto']}' : '$kind · ${pct(change)} hoje';
     return MouseRegion(
       cursor: SystemMouseCursors.click,
       onEnter: (_) => onHover(id),
       onExit: (_) => onHover(null),
       child: GestureDetector(
         onTap: () => onTap(id),
-        child: Column(children: [
-          _avatar(color),
-          Text(label, maxLines: 2, overflow: TextOverflow.ellipsis, textAlign: TextAlign.center, style: const TextStyle(fontSize: 11)),
-          if (change != null)
-            Text(pct(change), style: TextStyle(fontSize: 10, color: valueColor(change, Theme.of(context).colorScheme))),
-        ]),
+        child: AnimatedOpacity(
+          duration: const Duration(milliseconds: 150),
+          opacity: dimmed ? 0.45 : 1,
+          child: Container(
+            padding: const EdgeInsets.symmetric(horizontal: 8),
+            decoration: BoxDecoration(
+              color: Color.alphaBlend(color.withValues(alpha: highlighted ? 0.24 : 0.10), cs.surfaceContainerHigh),
+              borderRadius: BorderRadius.circular(6),
+              border: Border.all(color: color.withValues(alpha: highlighted ? 1 : 0.55), width: highlighted ? 2 : 1),
+            ),
+            child: Row(children: [
+              _badge(color),
+              const SizedBox(width: 7),
+              Expanded(
+                child: Column(
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(title, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 11.5, fontWeight: FontWeight.w600)),
+                    Text(subtitle, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontSize: 9.5, color: color)),
+                  ],
+                ),
+              ),
+            ]),
+          ),
+        ),
       ),
     );
   }
