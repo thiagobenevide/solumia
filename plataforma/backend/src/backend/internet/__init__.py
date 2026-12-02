@@ -51,6 +51,9 @@ _ONGOING = {
     "acoes": "as cotações da bolsa",
     "indicadores": "os indicadores do Banco Central",
     "mercado": "as maiores altas e baixas da B3",
+    "cotacoes_b3": "as cotações de toda a B3",
+    "logo": "o logo da empresa",
+    "buscar_noticias": "as notícias do assunto",
     "proventos": "os proventos",
     "noticias": "as últimas notícias",
     "buscar_web": "a web",
@@ -109,6 +112,14 @@ class Internet:
                         return await f.indicators(c)
                     case "mercado":
                         return await f.market(c, tipo=str(args.get("tipo") or "stock"))
+                    case "buscar_noticias":
+                        return await f.search_news(
+                            c, str(args.get("consulta", "")), int(args.get("dias") or 30)
+                        )
+                    case "logo":
+                        return await f.logo_svg(c, str(args.get("ticker", "")))
+                    case "cotacoes_b3":
+                        return await f.b3_quotes(c)
                     case "noticias":
                         return await f.news(c, str(args.get("tema") or "economia"))
                     case "proventos":

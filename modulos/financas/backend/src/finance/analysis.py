@@ -4,9 +4,11 @@ everywhere), vertical and horizontal analysis of the income statement, questionn
 automatic checks, which together give the investment verdict. Also the portfolio: positions,
 average price, result and dividends from the trades."""
 
+import math
 from collections import defaultdict
 from typing import Any
 
+from finance.cvm import base_ticker
 from finance.patterns import FIT, WATCH
 from finance.warehouse import Invalid, Warehouse
 
@@ -182,22 +184,57 @@ def valuation(
     return v
 
 
+def clean_trailing(t: dict[str, Any] | None) -> dict[str, Any] | None:
+    """The last 12 months line (CVM ITR) in the statements format, with its end date."""
+    if not t or not t.get("periodo"):
+        return None
+    [line] = clean_statements([t])
+    line["periodo"] = str(t["periodo"])
+    return line
+
+
+def current_basis(
+    dem: list[dict[str, Any]],
+    serie: list[dict[str, Any]],
+    trailing: dict[str, Any] | None,
+    company: dict[str, Any],
+) -> tuple[dict[str, Any], dict[str, Any], dict[str, Any] | None]:
+    """What today's price is measured against: the last 12 months up to the latest quarterly
+    report when there is one, otherwise the last closed year. Returns (statement, indicators,
+    the 12-month statement and indicators together for the app, or None)."""
+    t = clean_trailing(trailing)
+    if t is None:
+        return dem[-1], serie[-1], None
+    ind = indicators_year(t, None, company)
+    ind["periodo"] = t["periodo"]
+    return t, ind, {**t, **ind}
+
+
 def summary_card(
-    dem: list[dict[str, Any]], preco: float | None, sector: str = ""
+    dem: list[dict[str, Any]],
+    preco: float | None,
+    sector: str = "",
+    trailing: dict[str, Any] | None = None,
 ) -> dict[str, Any]:
     """Yearly indicators, valuation and growth for the Market sheet (without a registered company:
-    only the CVM statements and today's quote)."""
+    only the CVM statements and today's quote). Price multiples use the last 12 months (ITR)."""
     dem = clean_statements(dem)
     if not dem:
-        return {"indicadores": [], "valuation": {}, "cagr_receita": None, "cagr_lucro": None}
-    serie = [
-        indicators_year(d, dem[i - 1] if i else None, {"acoes": 0, "setor": sector})
-        for i, d in enumerate(dem)
-    ]
-    val = valuation({"cotacao": preco or 0, "acoes": 0, "preco_teto": 0}, dem[-1], serie[-1])
+        return {
+            "indicadores": [],
+            "valuation": {},
+            "cagr_receita": None,
+            "cagr_lucro": None,
+            "ultimos_12m": None,
+        }
+    company = {"acoes": 0, "setor": sector}
+    serie = [indicators_year(d, dem[i - 1] if i else None, company) for i, d in enumerate(dem)]
+    ult, ind, recent = current_basis(dem, serie, trailing, company)
+    val = valuation({"cotacao": preco or 0, "acoes": 0, "preco_teto": 0}, ult, ind)
     years = len(dem) - 1
     return {
         "indicadores": serie,
+        "ultimos_12m": recent,
         "valuation": val,
         "cagr_receita": _cagr(dem[0]["receita_liquida"], dem[-1]["receita_liquida"], years),
         "cagr_lucro": _cagr(dem[0]["lucro_liquido"], dem[-1]["lucro_liquido"], years),
@@ -385,8 +422,19 @@ def sector_analysis(arm: Warehouse, sector: dict[str, Any]) -> dict[str, Any]:
     }
 
 
-def portfolio(arm: Warehouse) -> dict[str, Any]:
-    cotacoes = {e["ticker"]: e for e in arm.todos("empresas")}
+def portfolio_tickers(arm: Warehouse) -> list[str]:
+    """Every share ever traded (fractional KLBN3F counts as KLBN3), for the live quotes."""
+    tickers = set()
+    for o in arm.todos("operacoes"):
+        tickers.add(base_ticker(o["ticker"]))
+    return sorted(tickers)
+
+
+def portfolio(arm: Warehouse, quotes: dict[str, float] | None = None) -> dict[str, Any]:
+    """Positions by share: the fractional lot (KLBN3F) is the same share in custody, so it joins
+    KLBN3 in the average price. `quotes` (live) wins over the price stored in the company."""
+    quotes = quotes or {}
+    cotacoes = {base_ticker(e["ticker"]): e for e in arm.todos("empresas")}
     pos: dict[str, dict[str, float]] = defaultdict(
         lambda: {
             "quantidade": 0.0,
@@ -397,7 +445,7 @@ def portfolio(arm: Warehouse) -> dict[str, Any]:
         }
     )
     for o in sorted(arm.todos("operacoes"), key=lambda o: o["data"] or ""):
-        p = pos[o["ticker"].upper()]
+        p = pos[base_ticker(o["ticker"])]
         if o["tipo"] == "compra":
             total = o["quantidade"] * o["preco"] + o["taxas"]
             p["quantidade"] += o["quantidade"]
@@ -412,12 +460,12 @@ def portfolio(arm: Warehouse) -> dict[str, Any]:
             p["quantidade"] -= qtd
             p["custo"] -= qtd * medio
     for pr in arm.todos("proventos"):
-        pos[pr["ticker"].upper()]["proventos"] += pr["valor"]
+        pos[base_ticker(pr["ticker"])]["proventos"] += pr["valor"]
 
     items = []
     for ticker, p in pos.items():
         e = cotacoes.get(ticker)
-        preco = e["cotacao"] if e and e["cotacao"] else None
+        preco = quotes.get(ticker) or (e["cotacao"] if e and e["cotacao"] else None)
         medio = p["custo"] / p["quantidade"] if p["quantidade"] > 0 else None
         current = preco * p["quantidade"] if preco is not None else p["custo"]
         items.append(
@@ -443,6 +491,8 @@ def portfolio(arm: Warehouse) -> dict[str, Any]:
         i["peso"] = _div(i["valor_atual"], total, 100) if i["quantidade"] > 0 else 0.0
         if i["quantidade"] > 0:
             by_sector[i["setor"] or "Sem setor"] += i["valor_atual"]
+            company = cotacoes.get(i["ticker"])
+            i["recomendacao"] = buy_advice(arm, i, company)
     items.sort(key=lambda i: -i["valor_atual"])
     cost = sum(i["custo"] for i in items if i["quantidade"] > 0)
     dividends_month: dict[str, float] = defaultdict(float)
@@ -466,3 +516,131 @@ def portfolio(arm: Warehouse) -> dict[str, Any]:
             "proventos": round(sum(i["proventos"] for i in items), 2),
         },
     }
+
+
+# ---------- second opinion on buying more ----------
+
+MAX_WEIGHT = 25.0  # % of the portfolio in one share before advising to wait
+PM_CUTS = (5, 10, 20)  # average price cuts offered as buy options (%)
+
+
+def buy_options(quantidade: float, custo: float, preco: float | None) -> list[dict[str, Any]]:
+    """Shares to buy at today's price to cut the average price by each step: from
+    (C + q·P) / (Q + q) = alvo comes q = (C − alvo·Q) / (alvo − P)."""
+    options: list[dict[str, Any]] = []
+    if not preco or quantidade <= 0:
+        return options
+    medio = custo / quantidade
+    for cut in PM_CUTS:
+        alvo = medio * (1 - cut / 100)
+        if alvo <= preco:
+            break
+        q = math.ceil((custo - alvo * quantidade) / (alvo - preco))
+        options.append(
+            {
+                "reducao_pct": cut,
+                "quantidade": q,
+                "valor": round(q * preco, 2),
+                "novo_pm": round((custo + q * preco) / (quantidade + q), 4),
+            }
+        )
+    return options
+
+
+def fair_price_reason(preco: float, val: dict[str, Any]) -> tuple[str, str]:
+    """Where today's price sits against Graham and Bazin (CVM data, not the person's ceiling)."""
+    fair = []
+    for name in ("preco_graham", "preco_bazin"):
+        if val.get(name):
+            fair.append(val[name])
+    if not fair:
+        return "sem_preco_justo", "Sem preço justo objetivo (falta lucro, patrimônio ou dividendo)."
+    text = " e ".join(_money(v) for v in fair)
+    if preco <= min(fair):
+        return "barato", f"Cotação {_money(preco)} abaixo do preço justo (Graham/Bazin: {text})."
+    if preco > max(fair):
+        return "caro", f"Cotação {_money(preco)} acima do preço justo (Graham/Bazin: {text})."
+    return "neutro", f"Cotação {_money(preco)} entre os preços justos (Graham/Bazin: {text})."
+
+
+def _money(v: float) -> str:
+    return f"R$ {v:,.2f}".replace(",", "X").replace(".", ",").replace("X", ".")
+
+
+def buy_advice(
+    arm: Warehouse, item: dict[str, Any], company: dict[str, Any] | None
+) -> dict[str, Any]:
+    """An impartial second opinion on buying more of a position, from facts only: CVM indicators,
+    Graham/Bazin fair prices, today's quote, average price and portfolio weight. The person's
+    questionnaire and price ceiling stay out of the decision and are shown apart (`sua_visao`),
+    so the advice does not echo their own bias. The decision is always the person's."""
+    preco, medio = item["cotacao"], item["preco_medio"]
+    reasons: list[str] = []
+    result: dict[str, Any] = {
+        "acao": "sem análise",
+        "motivos": reasons,
+        "opcoes": buy_options(item["quantidade"], item["custo"], preco),
+        "nota_indicadores": None,
+        "sua_visao": None,
+    }
+    if not preco or not medio:
+        reasons.append("Sem cotação de mercado agora: não dá para avaliar a compra.")
+        return result
+    gap = (preco / medio - 1) * 100
+    if gap < 0:
+        reasons.append(f"Cotação {abs(gap):.1f}% abaixo do seu preço médio: comprar baixa o PM.")
+    else:
+        reasons.append(f"Cotação {gap:.1f}% acima do seu preço médio: comprar sobe o PM.")
+    if not company or not clean_statements(company["demonstrativos"]):
+        reasons.append(
+            "Empresa sem demonstrativos: cadastre-a e importe da CVM para ter os indicadores."
+        )
+        return result
+
+    # the person's ceiling is left out on purpose: only market and CVM data decide
+    a = analyze(arm, {**company, "cotacao": preco, "preco_teto": 0})
+    note = a["nota_indicadores"]
+    result["nota_indicadores"] = note
+    result["sua_visao"] = {
+        "nota": a["nota_final"],
+        "veredito": a["veredito"],
+        "preco_teto": company["preco_teto"] or None,
+    }
+    failed = [c["nome"] for c in a["checagens"] if c["ok"] is False]
+    if failed:
+        reasons.append("Não passa em: " + "; ".join(failed[:4]) + ".")
+    price_level, price_text = fair_price_reason(preco, a["valuation"])
+    reasons.append(price_text)
+    if item["peso"] and item["peso"] > MAX_WEIGHT:
+        reasons.append(
+            f"Já pesa {item['peso']:.1f}% da carteira (limite sugerido {MAX_WEIGHT:.0f}%)."
+        )
+
+    result["acao"] = opinion(note, price_level, (item["peso"] or 0) > MAX_WEIGHT)
+    if result["acao"] == "não comprar":
+        reasons.append(
+            f"Indicadores fracos (nota {note:.0f}): baixar o PM de uma empresa fraca aumenta a "
+            "exposição ao problema."
+        )
+    return result
+
+
+def opinion(note: float | None, price_level: str, overweight: bool = False) -> str:
+    """Objective call from the indicator note and where the price sits against Graham/Bazin."""
+    if note is None:
+        return "sem análise"
+    if note < WATCH:
+        return "não comprar"
+    if price_level == "caro" or overweight:
+        return "aguardar"
+    if note >= FIT and price_level == "barato":
+        return "comprar"
+    return "comprar com cautela"
+
+
+def checks_note(checks: list[dict[str, Any]]) -> float | None:
+    """Share of the objective checks passed (0–100); checks without data do not count."""
+    rated = [c for c in checks if c["ok"] is not None]
+    if not rated:
+        return None
+    return round(100 * sum(1 for c in rated if c["ok"]) / len(rated), 1)

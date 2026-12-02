@@ -5,6 +5,8 @@ import 'package:flutter/material.dart';
 import 'finance_api.dart';
 import 'screens/scenarios_screen.dart';
 import 'screens/market_screen.dart';
+import 'screens/sectors_screen.dart';
+import 'screens/impact_map_screen.dart';
 import 'screens/news_screen.dart';
 import 'screens/common.dart';
 import 'screens/accounts_screen.dart';
@@ -67,7 +69,7 @@ class _FinancesState extends State<_Finances> {
       future: _load,
       reload: () => setState(() => _load = m.registry.carregar()),
       construir: (_) => DefaultTabController(
-        length: 9,
+        length: 11,
         child: Column(
           children: [
             const TabBar(
@@ -81,6 +83,8 @@ class _FinancesState extends State<_Finances> {
                 Tab(icon: Icon(Icons.query_stats), text: 'Investimentos'),
                 Tab(icon: Icon(Icons.auto_graph), text: 'Cenários'),
                 Tab(icon: Icon(Icons.candlestick_chart_outlined), text: 'Mercado'),
+                Tab(icon: Icon(Icons.leaderboard_outlined), text: 'Oportunidades'),
+                Tab(icon: Icon(Icons.hub_outlined), text: 'Impactos'),
                 Tab(icon: Icon(Icons.newspaper), text: 'Notícias'),
                 Tab(icon: Icon(Icons.school_outlined), text: 'Estudos'),
               ],
@@ -96,6 +100,8 @@ class _FinancesState extends State<_Finances> {
                   InvestmentsScreen(api: m.api, files: m.files, registry: m.registry),
                   ScenariosScreen(api: m.api),
                   MarketScreen(api: m.api, files: m.files),
+                  SectorsScreen(api: m.api, files: m.files),
+                  ImpactsScreen(api: m.api),
                   NewsScreen(api: m.api),
                   FinanceStudyScreen(api: m.api, files: m.files),
                 ],

@@ -1,6 +1,7 @@
 import 'dart:typed_data';
 
 import 'package:agent_core/agent_core.dart';
+import 'package:flutter/painting.dart';
 import 'package:http/http.dart' as http;
 
 import 'format.dart';
@@ -137,6 +138,23 @@ class FinanceApi {
     final t = await _api.post('$_root/mercado/ativo', {'q': q}) as Doc;
     return waitForTask(t['tarefa'] as String,
         isCancelled: isCancelled, onPartial: onPartial, intervalo: const Duration(milliseconds: 700));
+  }
+
+  /// Best opportunities by sector (top 10, competitors, sector median); `preparando` while the server reads
+  /// the CVM statements of the day.
+  Future<Doc> sectorRanking() async => await _api.get('$_root/mercado/setores') as Doc;
+
+  /// Company logo as PNG (the server converts the source's SVG); kept on the device after the first load.
+  ImageProvider logo(String ticker) =>
+      ImagemRede(_api.url('$_root/mercado/logo/${ticker.toUpperCase()}.png').toString(), headers: _api.cabecalhos);
+
+  /// The company's stored impact map (`atual` false when missing or from another day) with live quotes.
+  Future<Doc> impactMap(String ticker) async => await _api.get('$_root/mercado/mapa/$ticker') as Doc;
+
+  /// Generates the impact map from the latest headlines (local LLM; Claude only reviews a failed answer).
+  Future<Doc> generateImpactMap(String ticker, {String provider = 'local'}) async {
+    final t = await _api.post('$_root/mercado/mapa/$ticker?provedor=$provider') as Doc;
+    return waitForTask(t['tarefa'] as String, intervalo: const Duration(seconds: 3));
   }
 
   /// Search while typing (stocks and FIIs): ticker by prefix, name, nickname and similar name.

@@ -95,7 +95,7 @@ class StudioSourcesPanel extends StatelessWidget {
   List<Widget> _audioControls(CaptureSource source) {
     final muted = source.config['muted'] == true;
     final volume = ((source.config['volume'] as num?)?.toDouble() ?? 1).clamp(0.0, 2.0);
-    return [
+    final result = <Widget>[
       Row(
         children: [
           Expanded(child: Text(source.name, overflow: TextOverflow.ellipsis)),
@@ -107,8 +107,39 @@ class StudioSourcesPanel extends StatelessWidget {
         ],
       ),
       _meter(null, state.failures.containsKey(source.id) ? -100 : state.level(source.id)),
-      _VolumeSlider(value: volume, onEnd: (v) => onConfig(source.id, {'volume': v})),
+      _EndSlider(
+        value: volume,
+        max: 2,
+        divisions: 40,
+        label: (v) => '${(v * 100).round()}%',
+        onEnd: (v) => onConfig(source.id, {'volume': v}),
+      ),
     ];
+    if (source.kind == 'microphone') result.add(_delayControl(source));
+    return result;
+  }
+
+  /// Delays the microphone so the voice lines up with the phone image, which arrives later.
+  Widget _delayControl(CaptureSource source) {
+    final delay = ((source.config['delay_ms'] as num?)?.toDouble() ?? 0).clamp(0.0, 1000.0);
+    return Row(
+      children: [
+        const Tooltip(
+          message: 'Atraso do microfone para alinhar a voz com a imagem do celular',
+          child: Text('Sincronia', style: TextStyle(fontSize: 12)),
+        ),
+        Expanded(
+          child: _EndSlider(
+            value: delay,
+            max: 1000,
+            divisions: 100,
+            label: (v) => '${v.round()} ms',
+            onEnd: (v) => onConfig(source.id, {'delay_ms': v.round()}),
+          ),
+        ),
+        SizedBox(width: 52, child: Text('${delay.round()} ms', style: const TextStyle(fontSize: 11))),
+      ],
+    );
   }
 
   Widget _meter(String? label, double db) {
@@ -136,27 +167,37 @@ class StudioSourcesPanel extends StatelessWidget {
   }
 }
 
-class _VolumeSlider extends StatefulWidget {
-  const _VolumeSlider({required this.value, required this.onEnd});
+/// Slider that only reports the value when the drag ends (one request per change).
+class _EndSlider extends StatefulWidget {
+  const _EndSlider({
+    required this.value,
+    required this.max,
+    required this.divisions,
+    required this.label,
+    required this.onEnd,
+  });
 
   final double value;
+  final double max;
+  final int divisions;
+  final String Function(double) label;
   final ValueChanged<double> onEnd;
 
   @override
-  State<_VolumeSlider> createState() => _VolumeSliderState();
+  State<_EndSlider> createState() => _EndSliderState();
 }
 
-class _VolumeSliderState extends State<_VolumeSlider> {
+class _EndSliderState extends State<_EndSlider> {
   double? _dragging;
 
   @override
   Widget build(BuildContext context) {
     final value = _dragging ?? widget.value;
     return Slider(
-      max: 2,
-      divisions: 40,
+      max: widget.max,
+      divisions: widget.divisions,
       value: value,
-      label: '${(value * 100).round()}%',
+      label: widget.label(value),
       onChanged: (v) => setState(() => _dragging = v),
       onChangeEnd: _end,
     );

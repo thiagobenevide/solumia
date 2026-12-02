@@ -17,6 +17,7 @@ dependencies = [
     "xlrd>=2.0",
     # baixar documentos da CVM para o módulo Arquivos
     "httpx>=0.27",
+    "resvg-py>=0.2",
 ]
 
 [tool.hatch.build.targets.wheel]
