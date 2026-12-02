@@ -485,7 +485,7 @@ async def active(request: Request, arm: ArmDep, corpo: Payload) -> Any:
         )
 
     async def trabalho() -> Any:
-        ticker = q.upper() if re.fullmatch(r"[A-Za-z0-9]{4}\d{1,2}", q) else ""
+        ticker = m_cvm.base_ticker(q) if re.fullmatch(r"[A-Za-z0-9]{4}\d{1,2}[Ff]?", q) else ""
         if not ticker:  # name or nickname: the most likely search result (stock or REIT)
             suggestions = await asyncio.to_thread(base.suggest, q, 1)
             if suggestions and suggestions[0]["tipo"] == "fii":
@@ -521,11 +521,15 @@ async def active(request: Request, arm: ArmDep, corpo: Payload) -> Any:
         carregando += ["cotacao", "demonstrativos", "documentos"]
         partial.update({**e, "tipo": "acao", "ticker": ticker, "outros": found[1:5]})
         partial["demonstrativos"] = []
+        last_12m: dict[str, Any] = {}  # the ITR line, kept out of the partial the app polls
 
         def resumir() -> None:
             """Indicators and valuation with what has arrived (redone when more arrives)."""
             preco = (partial.get("cotacao") or {}).get("preco")
-            partial.update(analysis.summary_card(partial["demonstrativos"], preco, e["setor"]))
+            card = analysis.summary_card(
+                partial["demonstrativos"], preco, e["setor"], last_12m.get("linha")
+            )
+            partial.update(card)
 
         async def cotacao() -> None:
             cot, prov = await cotacoes
@@ -542,6 +546,12 @@ async def active(request: Request, arm: ArmDep, corpo: Payload) -> Any:
         async def demonstrativos() -> None:
             d = await asyncio.to_thread(base.statements, e["codigo_cvm"], ao_ano=ao_ano)
             partial["demonstrativos"] = analysis.clean_statements(d) if d else []
+            import contextlib
+
+            from finance.cvm import ErrorCVM
+
+            with contextlib.suppress(ErrorCVM):  # no ITR: the closed year is the basis
+                last_12m["linha"] = await asyncio.to_thread(base.trailing, e["codigo_cvm"])
             carregando.remove("demonstrativos")
             resumir()
 
@@ -581,6 +591,8 @@ async def import_cvm(request: Request, arm: ArmDep, id_: str) -> Any:
     quote, P/E, P/B and fair price stay empty."""
     import asyncio
 
+    from finance import cvm as m_cvm
+
     try:
         company = arm.obter("empresas", id_)
     except NotFound as e:
@@ -592,7 +604,8 @@ async def import_cvm(request: Request, arm: ArmDep, id_: str) -> Any:
         if not found:
             raise Invalid(f"{company['ticker']} não está na CVM.")
         e = found[0]
-        ticker = company["ticker"].upper() if company["ticker"] in e["tickers"] else ""
+        own = m_cvm.base_ticker(company["ticker"])
+        ticker = own if own in e["tickers"] else ""
         ticker = ticker or (e["tickers"][0] if e["tickers"] else "")
         years, cot = await asyncio.gather(
             asyncio.to_thread(base.statements, e["codigo_cvm"]),
@@ -902,9 +915,190 @@ def study_quotes(request: Request) -> Any:
     return {"projeto_id": project["id"], "obras": list(works.values())}
 
 
+@router.get("/mercado/logo/{ticker}.png")
+async def logo(request: Request, arm: ArmDep, ticker: str) -> Any:
+    """The company's logo as PNG (converted from the source's SVG once and kept), or 404."""
+    import asyncio
+
+    from fastapi import Response
+
+    from finance import cvm as m_cvm
+    from finance import logos
+
+    t = m_cvm.base_ticker(ticker)
+    base = _cvm(arm).pasta.parent
+    png = await asyncio.to_thread(logos.stored, base, t)
+    if png is None:
+        internet = getattr(request.app.state, "internet", None)
+        if internet is None:
+            raise HTTPException(404, "Sem logo.")
+        r = await internet.use("logo", {"ticker": t})
+        png = await asyncio.to_thread(logos.save, base, t, r.get("svg"))
+    if not png:
+        raise HTTPException(404, "Sem logo.")
+    return Response(png, media_type="image/png", headers={"Cache-Control": "max-age=604800"})
+
+
+@router.get("/mercado/mapa/{ticker}")
+async def impact_map_get(request: Request, arm: ArmDep, ticker: str) -> Any:
+    """The company's stored impact map (`atual` false when it is from another day or missing)
+    with today's quote of every linked ticker."""
+    import asyncio
+
+    from finance import cvm as m_cvm
+    from finance import impact_map
+
+    t = m_cvm.base_ticker(ticker)
+    stored = await asyncio.to_thread(impact_map.load, _cvm(arm), t)
+    return await _with_quotes(request, stored, t)
+
+
+@router.post("/mercado/mapa/{ticker}", status_code=202)
+async def impact_map_generate(
+    request: Request, arm: ArmDep, llms: LLMsDep, ticker: str, provedor: str = "local"
+) -> Any:
+    """Reads the last headlines about the company and asks the local LLM who and what moves its
+    price; Claude only steps in when the local answer fails or is clearly wrong."""
+    import asyncio
+
+    from finance import cvm as m_cvm
+    from finance import impact_map
+
+    t = m_cvm.base_ticker(ticker)
+    llm = llms.get(provedor) or llms.get("claude")
+    if llm is None:
+        raise HTTPException(503, "Nenhuma IA disponível (o worker do PC está ligado?).")
+    reviewer = llms.get("claude") if provedor != "claude" else None
+    internet, base = _internet(request), _cvm(arm)
+
+    async def trabalho() -> Any:
+        found = await asyncio.to_thread(base.suggest, t, 1)
+        if not found or t not in found[0]["tickers"]:
+            raise Invalid(f"Não achei {t} na CVM.")
+        company = found[0]
+        name = impact_map.search_name(company)
+        searches = []
+        for query, days in impact_map.news_queries(name, t):
+            searches.append(internet.use("buscar_noticias", {"consulta": query, "dias": days}))
+        headlines = impact_map.merge_headlines(await asyncio.gather(*searches))
+        result = await impact_map.generate(llm, base, company, t, headlines, reviewer)
+        await asyncio.to_thread(impact_map.save, base, result)
+        return await _with_quotes(request, result, t)
+
+    return _task(trabalho)
+
+
+async def _with_quotes(request: Request, stored: dict[str, Any] | None, ticker: str) -> Any:
+    from finance import impact_map
+
+    tickers = [ticker]
+    for node in (stored or {}).get("nos", []):
+        if node["ticker"]:
+            tickers.append(node["ticker"])
+    return {
+        "mapa": stored,
+        "atual": impact_map.is_today(stored),
+        "cotacoes": await _quote_details(request, tickers),
+    }
+
+
+async def _quote_details(request: Request, tickers: list[str]) -> dict[str, Any]:
+    """Price and day change of a few tickers (stocks and REITs), 8 per call."""
+    import asyncio
+
+    internet = getattr(request.app.state, "internet", None)
+    if internet is None or not tickers:
+        return {}
+    calls = []
+    for i in range(0, len(tickers), 8):
+        call = internet.use("acoes", {"tickers": tickers[i : i + 8]})
+        calls.append(asyncio.wait_for(call, timeout=10))
+    output: dict[str, Any] = {}
+    for r in await asyncio.gather(*calls, return_exceptions=True):
+        if not isinstance(r, dict):
+            continue
+        for t, q in (r.get("cotacoes") or {}).items():
+            if isinstance(q, dict) and q.get("preco"):
+                output[t.upper()] = {"preco": q["preco"], "variacao_pct": q.get("variacao_pct")}
+    return output
+
+
+_B3_QUOTES: dict[str, Any] = {"quando": 0.0, "dados": {}}
+B3_QUOTES_SECONDS = 600  # the ranking follows the market during the day, 10 minutes at a time
+
+
+@router.get("/mercado/setores")
+async def sector_ranking(request: Request, arm: ArmDep) -> Any:
+    """Best opportunities by sector (top 10 + competitors + sector median). The first call of the
+    day starts reading the CVM statements in the background (`preparando`); meanwhile the previous
+    day's file is used when there is one."""
+    import asyncio
+
+    from finance import sector_ranking as sr
+
+    base = _cvm(arm)
+    companies, fresh = await asyncio.to_thread(sr.load, base)
+    if not fresh:
+        sr.start_build(base)
+    if companies is None:
+        return {"preparando": True, "setores": [], "regras": sr.RULES}
+    quotes, updated = await _b3_quotes(request)
+    owned = set(analysis.portfolio_tickers(arm))
+    result = await asyncio.to_thread(sr.rank, companies, quotes, owned)
+    result.update(preparando=sr.building(), cotacoes_em=updated, sem_cotacoes=not quotes)
+    return result
+
+
+async def _b3_quotes(request: Request) -> tuple[dict[str, Any], str | None]:
+    import asyncio
+    import time
+
+    if time.time() - _B3_QUOTES["quando"] < B3_QUOTES_SECONDS and _B3_QUOTES["dados"]:
+        return _B3_QUOTES["dados"], _B3_QUOTES.get("atualizado")
+    internet = getattr(request.app.state, "internet", None)
+    if internet is None:
+        return {}, None
+    try:
+        r = await asyncio.wait_for(internet.use("cotacoes_b3", {}), timeout=40)
+    except TimeoutError:
+        r = {}
+    quotes = r.get("cotacoes") or {}
+    if quotes:
+        _B3_QUOTES.update(quando=time.time(), dados=quotes, atualizado=r.get("atualizado"))
+        return quotes, r.get("atualizado")
+    return _B3_QUOTES["dados"], _B3_QUOTES.get("atualizado")  # keeps the last good one
+
+
 @router.get("/carteira")
-def portfolio(arm: ArmDep) -> Any:
-    return analysis.portfolio(arm)
+async def portfolio(request: Request, arm: ArmDep) -> Any:
+    """Positions with today's market quote (the one stored in the company when it fails)."""
+    import asyncio
+
+    quotes = await _live_quotes(request, analysis.portfolio_tickers(arm))
+    return await asyncio.to_thread(analysis.portfolio, arm, quotes)
+
+
+async def _live_quotes(request: Request, tickers: list[str]) -> dict[str, float]:
+    import asyncio
+
+    internet = getattr(request.app.state, "internet", None)
+    if internet is None:  # no internet: the stored quotes are enough
+        return {}
+    batches = []
+    for i in range(0, len(tickers), 8):  # the quote tool takes up to 8 tickers per call
+        batch = tickers[i : i + 8]
+        call = internet.use("acoes", {"tickers": batch})
+        batches.append(asyncio.wait_for(call, timeout=10))
+    results = await asyncio.gather(*batches, return_exceptions=True)
+    quotes: dict[str, float] = {}
+    for r in results:
+        if not isinstance(r, dict):
+            continue  # a failed batch keeps the stored quotes
+        for ticker, q in (r.get("cotacoes") or {}).items():
+            preco = (q or {}).get("preco")
+            if isinstance(preco, int | float) and preco > 0:
+                quotes[ticker.upper()] = float(preco)
+    return quotes
 
 
 # --- generic CRUD ---

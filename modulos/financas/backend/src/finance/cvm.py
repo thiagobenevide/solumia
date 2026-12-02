@@ -161,6 +161,11 @@ class CVM:
                 f"inf_mensal_fii_{year}.zip",
                 "https://dados.cvm.gov.br/dados/FII/DOC/INF_MENSAL/DADOS",
             )
+        elif doc == "FII_INF_TRIMESTRAL":
+            name, path = (
+                f"inf_trimestral_fii_{year}.zip",
+                "https://dados.cvm.gov.br/dados/FII/DOC/INF_TRIMESTRAL/DADOS",
+            )
         else:
             name, path = f"{doc.lower()}_cia_aberta_{year}.zip", f"{BASE}/{doc}/DADOS"
         destination = self.pasta / name
@@ -222,7 +227,13 @@ class CVM:
         """Keeps the sheet ZIPs downloaded and up to date (the download is the slow part of the
         click)."""
         today = date.today().year
-        docs = (("FCA", today), ("ITR", today), ("IPE", today), ("FII_INF_MENSAL", today))
+        docs = (
+            ("FCA", today),
+            ("ITR", today),
+            ("IPE", today),
+            ("FII_INF_MENSAL", today),
+            ("FII_INF_TRIMESTRAL", today),
+        )
         for doc, year in docs:
             try:
                 self._year_existente(doc, year)
@@ -317,7 +328,7 @@ class CVM:
         target = _norm(query)
         if not target:
             return []
-        compact = re.sub(r"[^a-z0-9]", "", target).upper()
+        compact = base_ticker(re.sub(r"[^a-z0-9]", "", target))
         nicknames = {
             t for name, t in NICKNAMES.items() if name.startswith(target) and len(target) >= 2
         }
@@ -327,6 +338,10 @@ class CVM:
             points = 0.0
             if compact in x["tickers"]:
                 points = 100
+            elif _same_issuer(compact, x):
+                # a class missing from the FCA (KLBN3, KLBN4 next to KLBN11) finds the company
+                points = 100
+                x = {**x, "tickers": sorted({*x["tickers"], compact})}
             elif len(compact) >= 2 and any(t.startswith(compact) for t in x["tickers"]):
                 points = 90
             elif nicknames & set(x["tickers"]):
@@ -381,30 +396,12 @@ class CVM:
                 zf = self._zip("DFP", year_file)
             except ErrorCVM:
                 continue
-            for part in ("DRE_con", "BPA_con", "BPP_con", "DFC_MI_con", "DFC_MD_con"):
+            for part in STATEMENT_PARTS:
                 for r in self._lines(zf, part, str(code_cvm)):
                     if _cd(r["CD_CVM"]) != code_cvm:
                         continue
                     cnpj = cnpj or r["CNPJ_CIA"]
-                    year = int(r["DT_FIM_EXERC"][:4])
-                    # each year comes from its own file; the "previous" one only serves the oldest
-                    # year
-                    if r["ORDEM_EXERC"] != "ÚLTIMO" and year > last - years:
-                        continue
-                    line = by_year.setdefault(year, {"ano": year})
-                    scale = 1000 if r["ESCALA_MOEDA"].upper() == "UNIDADE" else 1
-                    value = float(r["VL_CONTA"]) / scale
-                    account, desc = r["CD_CONTA"], _norm(r["DS_CONTA"])
-                    for key in _accounts(part, account, desc):
-                        if key == "_divida":
-                            line.setdefault("_divida", {})[account] = value
-                        elif key == "_lpa":
-                            if float(r["VL_CONTA"]):
-                                line.setdefault("_lpa", float(r["VL_CONTA"]))
-                        else:
-                            line.setdefault(key, value)
-                    if part.startswith("DFC"):
-                        _flow(line, account, desc, value)
+                    _add_row(by_year, part, r, last - years)
             if cnpj:
                 for r in self._lines(zf, "composicao_capital", cnpj):
                     if r["CNPJ_CIA"] == cnpj and int(r["DT_REFER"][:4]) in by_year:
@@ -414,6 +411,89 @@ class CVM:
             if ao_ano is not None:
                 ao_ano(_close(by_year))
         return _close(by_year)[-6:]
+
+    def all_statements(self, years: int = 3) -> dict[int, list[dict[str, Any]]]:
+        """Closed years of every company at once (CVM code → years), for the sector ranking: each
+        DFP file is read whole a single time instead of once per company. Slow (minutes): the
+        caller keeps the result for the day."""
+        last = self._year_existente("DFP", date.today().year - 1)
+        by_company: dict[int, dict[int, dict[str, Any]]] = {}
+        cnpjs: dict[str, int] = {}
+        for year_file in range(last, last - years, -1):
+            try:
+                zf = self._zip("DFP", year_file)
+            except ErrorCVM:
+                continue
+            for part in STATEMENT_PARTS:
+                for r in self._lines(zf, part):
+                    code = _cd(r["CD_CVM"])
+                    cnpjs.setdefault(r["CNPJ_CIA"], code)
+                    _add_row(by_company.setdefault(code, {}), part, r, last - years)
+            for r in self._lines(zf, "composicao_capital"):
+                code = cnpjs.get(r["CNPJ_CIA"])
+                by_year = by_company.get(code) if code is not None else None
+                if by_year is not None and int(r["DT_REFER"][:4]) in by_year:
+                    q = _num(r["QT_ACAO_TOTAL_CAP_INTEGR"]) or 0
+                    q -= _num(r["QT_ACAO_TOTAL_TESOURO"]) or 0
+                    by_year[int(r["DT_REFER"][:4])]["_qt"] = q
+        output = {}
+        for code, by_year in by_company.items():
+            output[code] = _close(by_year)[-(years + 1) :]
+        return output
+
+    # ---------- last 12 months (ITR) ----------
+
+    def trailing(self, code_cvm: int) -> dict[str, Any] | None:
+        """The last 12 months up to the latest quarterly report (ITR), in the statements format,
+        or None when the last closed year (DFP) is already the newest data."""
+        return _memo(("ultimos_12m", str(self.pasta), code_cvm), lambda: self._trailing(code_cvm))
+
+    def _trailing(self, code_cvm: int) -> dict[str, Any] | None:
+        quarters = self._quarters(str(code_cvm))
+        q = quarters.get(code_cvm)
+        if q is None:
+            return None
+        return trailing_line(self.statements(code_cvm), q)
+
+    def all_trailing(
+        self, annual: dict[int, list[dict[str, Any]]]
+    ) -> dict[int, dict[str, Any]]:
+        """`trailing` of every company at once, from the closed years `all_statements` read."""
+        output = {}
+        for code, q in self._quarters().items():
+            line = trailing_line(annual.get(code) or [], q)
+            if line is not None:
+                output[code] = line
+        return output
+
+    def _quarters(self, criteria: str = "") -> dict[int, dict[str, Any]]:
+        """Per company, its latest ITR: year-to-date flows of this year ("atual") and of the same
+        months last year ("anterior"), the balance sheet at the quarter end and the shares."""
+        try:
+            zf = self._zip("ITR", self._year_existente("ITR", date.today().year))
+        except ErrorCVM:
+            return {}
+        by_company: dict[int, dict[str, Any]] = {}
+        cnpjs: dict[str, int] = {}
+        for part in STATEMENT_PARTS:
+            for r in self._lines(zf, part, criteria):
+                code = _cd(r["CD_CVM"])
+                if criteria and str(code) != criteria:
+                    continue
+                q = _latest_quarter(by_company, code, r["DT_REFER"])
+                if q is None:
+                    continue
+                cnpjs[r["CNPJ_CIA"]] = code
+                bucket = _quarter_bucket(part, r)
+                if bucket:
+                    _put(q[bucket], part, r)
+        for r in self._lines(zf, "composicao_capital"):
+            code = cnpjs.get(r["CNPJ_CIA"])
+            q = by_company.get(code) if code is not None else None
+            if q is not None and r["DT_REFER"] == q["data"]:
+                shares = _num(r["QT_ACAO_TOTAL_CAP_INTEGR"]) or 0
+                q["atual"]["_qt"] = shares - (_num(r["QT_ACAO_TOTAL_TESOURO"]) or 0)
+        return by_company
 
     # ---------- documentos e links ----------
 
@@ -509,6 +589,21 @@ COMPOSITION_FII = {
     "Titulos_Publicos": "títulos públicos",
     "Disponibilidades": "caixa",
 }
+
+
+def base_ticker(t: str) -> str:
+    """KLBN4F → KLBN4: the fractional market (odd lots) trades the same share under an F suffix."""
+    t = t.upper().strip()
+    if re.fullmatch(r"[A-Z0-9]{4}\d{1,2}F", t):
+        return t[:-1]
+    return t
+
+
+def _same_issuer(ticker: str, item: dict[str, Any]) -> bool:
+    """KLBN3 belongs to the company listed only as KLBN11: on B3 the 4-letter root is the issuer."""
+    if item["tipo"] != "acao" or not re.fullmatch(r"[A-Z0-9]{4}\d{1,2}", ticker):
+        return False
+    return any(t[:4] == ticker[:4] for t in item["tickers"])
 
 
 def ticker_of_isin(isin: str) -> str:
@@ -666,6 +761,89 @@ def _close(by_year: dict[int, dict[str, Any]]) -> list[dict[str, Any]]:
             line["acoes"] = _actions_thousand(qtd, line.get("lucro_liquido"), raw.get("_lpa"))
         output.append(line)
     return output
+
+
+# Flows add up over the year (income statement, cash flow); the balance sheet is a photo.
+BALANCE_KEYS = (
+    "ativo_total",
+    "ativo_circulante",
+    "caixa",
+    "passivo_circulante",
+    "divida_bruta",
+    "patrimonio_liquido",
+    "acoes",
+)
+
+
+def _latest_quarter(by_company: dict[int, dict[str, Any]], code: int, ref: str) -> Any:
+    """The company's bucket for the report date `ref`, reset when a newer quarter appears; None for
+    rows of an older quarter."""
+    q = by_company.get(code)
+    if q is None or ref > q["data"]:
+        q = {"data": ref, "atual": {}, "anterior": {}}
+        by_company[code] = q
+    return q if ref == q["data"] else None
+
+
+def _quarter_bucket(part: str, r: dict[str, str]) -> str:
+    """Year-to-date rows only (the income statement also brings the quarter alone)."""
+    current = r["ORDEM_EXERC"] == "ÚLTIMO"
+    if part.startswith("BP"):
+        return "atual" if current else ""
+    if (r.get("DT_INI_EXERC") or "")[5:] != "01-01":
+        return ""
+    return "atual" if current else "anterior"
+
+
+def trailing_line(annual: list[dict[str, Any]], q: dict[str, Any]) -> dict[str, Any] | None:
+    """Last closed year + this year to date − the same months last year. Balance sheet and shares
+    from the quarter. None if the closed year before the quarter is missing or a December report."""
+    year = int(q["data"][:4])
+    closed = next((a for a in annual if a.get("ano") == year - 1), None)
+    newer = any(int(a.get("ano") or 0) >= year for a in annual)
+    if closed is None or newer or q["data"][5:7] == "12":
+        return None
+    [current, before] = _close({1: {"ano": 1, **q["atual"]}, 2: {"ano": 2, **q["anterior"]}})
+    line: dict[str, Any] = {"ano": year, "periodo": q["data"]}
+    for key in set(closed) | set(current):
+        if key in ("ano", "periodo"):
+            continue
+        if key in BALANCE_KEYS:
+            line[key] = current.get(key, closed.get(key) if key == "acoes" else None)
+        elif key in closed and key in current and key in before:
+            line[key] = closed[key] + current[key] - before[key]
+    if not line.get("receita_liquida") and not line.get("lucro_liquido"):
+        return None
+    return line
+
+
+STATEMENT_PARTS = ("DRE_con", "BPA_con", "BPP_con", "DFC_MI_con", "DFC_MD_con")
+
+
+def _add_row(by_year: dict[int, dict[str, Any]], part: str, r: dict[str, str], oldest: int) -> None:
+    """One CVM account line into its year. Each year comes from its own file; the "previous"
+    column only serves the oldest year (`oldest` is the year before the first file's)."""
+    year = int(r["DT_FIM_EXERC"][:4])
+    if r["ORDEM_EXERC"] != "ÚLTIMO" and year > oldest:
+        return
+    _put(by_year.setdefault(year, {"ano": year}), part, r)
+
+
+def _put(line: dict[str, Any], part: str, r: dict[str, str]) -> None:
+    """One CVM account line into the statement line (thousands of R$)."""
+    scale = 1000 if r["ESCALA_MOEDA"].upper() == "UNIDADE" else 1
+    value = float(r["VL_CONTA"]) / scale
+    account, desc = r["CD_CONTA"], _norm(r["DS_CONTA"])
+    for key in _accounts(part, account, desc):
+        if key == "_divida":
+            line.setdefault("_divida", {})[account] = value
+        elif key == "_lpa":
+            if float(r["VL_CONTA"]):
+                line.setdefault("_lpa", float(r["VL_CONTA"]))
+        else:
+            line.setdefault(key, value)
+    if part.startswith("DFC"):
+        _flow(line, account, desc, value)
 
 
 def _flow(line: dict[str, Any], account: str, desc: str, value: float) -> None:

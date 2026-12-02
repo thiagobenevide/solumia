@@ -105,6 +105,9 @@ async def _currencies_yahoo(
 
 def _ticker_yahoo(t: str) -> str:
     t = t.upper().strip()
+    # fractional market (KLBN4F) is the same share: quote the round lot (KLBN4)
+    if re.fullmatch(r"[A-Z]{4}\d{1,2}F", t):
+        t = t[:-1]
     # PETR4, ITUB4, MXRF11, BOVA11 → B3 (.SA); AAPL, ^BVSP stay as they are
     return f"{t}.SA" if re.fullmatch(r"[A-Z]{4}\d{1,2}", t) else t
 
@@ -145,7 +148,7 @@ async def actions(cliente: httpx.AsyncClient, tickers: list[str]) -> dict[str, A
 async def _brapi(cliente: httpx.AsyncClient, t: str, motivo: Exception) -> dict[str, Any]:
     """Second source for B3 (brapi.dev; without a token only a few tickers)."""
     try:
-        r = (await _json(cliente, f"https://brapi.dev/api/quote/{t.upper()}"))["results"][0]
+        r = (await _json(cliente, f"https://brapi.dev/api/quote/{_ticker_yahoo(t).removesuffix('.SA')}"))["results"][0]
         return {
             "preco": r.get("regularMarketPrice"),
             "fechamento_anterior": r.get("regularMarketPreviousClose"),
@@ -225,6 +228,57 @@ async def market(cliente: httpx.AsyncClient, n: int = 10, tipo: str = "stock") -
     }
 
 
+async def logo_svg(cliente: httpx.AsyncClient, ticker: str) -> dict[str, Any]:
+    """The company's logo as SVG text (brapi icons; B3 has no logo endpoint)."""
+    t = re.sub(r"[^A-Z0-9]", "", ticker.upper())
+    try:
+        r = await cliente.get(
+            f"https://icons.brapi.dev/icons/{t}.svg", headers={"User-Agent": AGENT}, timeout=10
+        )
+    except httpx.HTTPError as e:
+        raise ToolFailed(f"logo: {e.__class__.__name__}") from e
+    if r.status_code != 200 or "<svg" not in r.text[:2000]:
+        raise ToolFailed(f"sem logo de {t}")
+    return {"ticker": t, "svg": r.text}
+
+
+async def b3_quotes(cliente: httpx.AsyncClient, pages: int = 6) -> dict[str, Any]:
+    """Quote, change and traded volume of every B3 stock (most traded first, 150 per page), for
+    the sector ranking: one call instead of one per ticker. Odd lots (F) left out."""
+    quotes: dict[str, Any] = {}
+    for page in range(1, pages + 1):
+        d = await _json(
+            cliente,
+            "https://brapi.dev/api/quote/list",
+            params={
+                "sortBy": "volume",
+                "sortOrder": "desc",
+                "limit": 150,
+                "page": page,
+                "type": "stock",
+            },
+        )
+        for x in d.get("stocks", []):
+            if not x.get("close") or x["stock"].endswith("F"):
+                continue
+            quotes[x["stock"]] = {
+                "preco": x["close"],
+                "variacao_pct": round(x["change"], 2) if x.get("change") is not None else None,
+                "volume": x.get("volume"),
+                "valor_mercado": x.get("market_cap"),
+                "logo": x.get("logo"),
+            }
+        if not d.get("hasNextPage", page < (d.get("totalPages") or 0)):
+            break
+    if not quotes:
+        raise ToolFailed("cotações da B3 indisponíveis")
+    return {
+        "fonte": "brapi.dev (B3)",
+        "atualizado": datetime.now(BRASILIA).isoformat(timespec="minutes"),
+        "cotacoes": quotes,
+    }
+
+
 # ---------- today's news ----------
 
 THEMES_NEWS = {
@@ -300,6 +354,38 @@ async def news(
         "atualizado": datetime.now(BRASILIA).isoformat(timespec="minutes"),
         "noticias": _keep_photos(items, n),
     }
+
+
+async def search_news(
+    cliente: httpx.AsyncClient, consulta: str, dias: int = 30, n: int = 40
+) -> dict[str, Any]:
+    """Google News headlines about any subject (a company, a bill, a commodity) from the last
+    `dias` days, newest first; no photos, for an AI to read."""
+    try:
+        r = await cliente.get(
+            "https://news.google.com/rss/search",
+            params={
+                "q": f"{consulta} when:{dias}d",
+                "hl": "pt-BR",
+                "gl": "BR",
+                "ceid": "BR:pt-419",
+            },
+            headers={"User-Agent": AGENT},
+            timeout=15,
+        )
+        r.raise_for_status()
+        root = ElementTree.fromstring(r.content)
+    except (httpx.HTTPError, ElementTree.ParseError) as e:
+        raise ToolFailed(f"notícias: {e.__class__.__name__}") from e
+    items: list[dict[str, Any]] = []
+    seen: set[str] = set()
+    for it in root.iter("item"):
+        item = _google_item(it)
+        if item and _norm(item["titulo"]) not in seen:
+            seen.add(_norm(item["titulo"]))
+            items.append(item)
+    items.sort(key=lambda i: i.get("data") or "", reverse=True)
+    return {"fonte": "Google Notícias", "consulta": consulta, "noticias": items[:n]}
 
 
 async def _fill_photos(cliente: httpx.AsyncClient, items: list[dict[str, Any]]) -> None:

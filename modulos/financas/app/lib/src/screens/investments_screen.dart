@@ -461,7 +461,7 @@ class _PortfolioState extends State<_Portfolio> {
             left: [
               Section(
                 title: 'Posições',
-                subtitle: 'cotação vem do cadastro da empresa',
+                subtitle: 'cotação de mercado agora · toque numa posição para a 2ª opinião e simular compra',
                 child: openItems.isEmpty
                     ? const Text('Sem posições abertas.')
                     : SingleChildScrollView(
@@ -477,6 +477,7 @@ class _PortfolioState extends State<_Portfolio> {
                             DataColumn(label: Text('Result.'), numeric: true),
                             DataColumn(label: Text('Peso'), numeric: true),
                             DataColumn(label: Text('YoC'), numeric: true),
+                            DataColumn(label: Text('2ª opinião')),
                           ],
                           rows: [
                             for (final p in openItems)
@@ -489,6 +490,10 @@ class _PortfolioState extends State<_Portfolio> {
                                 DataCell(Text(pct(nn(p['rentabilidade'])), style: TextStyle(color: valueColor(nn(p['rentabilidade']), cs)))),
                                 DataCell(Text(pct(nn(p['peso'])))),
                                 DataCell(Text(pct(nn(p['yield_on_cost'])))),
+                                DataCell(
+                                  Tag(adviceLabel(p), color: adviceColor(p)),
+                                  onTap: () => showDialog<void>(context: context, builder: (_) => BuyAdviceDialog(position: p)),
+                                ),
                               ]),
                           ],
                         ),
@@ -562,6 +567,136 @@ class _PortfolioState extends State<_Portfolio> {
       );
     },
   );
+}
+
+// --- second opinion on buying more ---
+
+String adviceLabel(Doc position) => ((position['recomendacao'] as Doc?)?['acao'] as String?) ?? 'sem análise';
+
+Color adviceColor(Doc position) => switch (adviceLabel(position)) {
+  'comprar' => Colors.green,
+  'comprar com cautela' => Colors.lightGreen,
+  'aguardar' => Colors.orange,
+  'não comprar' => Colors.red,
+  _ => Colors.grey,
+};
+
+/// Impartial second opinion (CVM indicators, Graham/Bazin, market quote, weight), the person's own view
+/// apart, ready-made options to cut the average price and a simulator: the decision stays with the person.
+class BuyAdviceDialog extends StatefulWidget {
+  const BuyAdviceDialog({super.key, required this.position});
+
+  final Doc position;
+
+  @override
+  State<BuyAdviceDialog> createState() => _BuyAdviceDialogState();
+}
+
+class _BuyAdviceDialogState extends State<BuyAdviceDialog> {
+  late final _quantity = TextEditingController();
+  late final _price = TextEditingController(text: _initialPrice());
+
+  String _initialPrice() {
+    final price = widget.position['cotacao'];
+    if (price == null) return '';
+    return n(price).toStringAsFixed(2).replaceAll('.', ',');
+  }
+
+  @override
+  void dispose() {
+    _quantity.dispose();
+    _price.dispose();
+    super.dispose();
+  }
+
+  double _parse(String text) => double.tryParse(text.trim().replaceAll('.', '').replaceAll(',', '.')) ?? 0;
+
+  Widget _simulation() {
+    final quantity = n(widget.position['quantidade']);
+    final cost = n(widget.position['custo']);
+    final buy = _parse(_quantity.text);
+    final price = _parse(_price.text);
+    if (buy <= 0 || price <= 0) return const Text('Digite a quantidade e o preço para ver o novo preço médio.');
+    final newAverage = (cost + buy * price) / (quantity + buy);
+    final oldAverage = quantity > 0 ? cost / quantity : 0.0;
+    final change = oldAverage > 0 ? (newAverage / oldAverage - 1) * 100 : 0.0;
+    return Text(
+      'Investe ${currency(buy * price)} · fica com ${number(quantity + buy, decimals: 0)} ações · '
+      'novo PM ${currency(newAverage)} (${pct(change)})',
+    );
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final p = widget.position;
+    final advice = (p['recomendacao'] as Doc?) ?? const {};
+    final view = advice['sua_visao'] as Doc?;
+    final options = (advice['opcoes'] as List?) ?? const [];
+    final note = advice['nota_indicadores'];
+    return AlertDialog(
+      title: Text('${p['ticker']} · PM ${currency(nn(p['preco_medio']))} · cotação ${currency(nn(p['cotacao']))}'),
+      content: SizedBox(
+        width: 520,
+        child: SingleChildScrollView(
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              Row(children: [
+                const Text('2ª opinião: '),
+                Tag(adviceLabel(p), color: adviceColor(p)),
+                if (note != null) Text('  nota dos indicadores ${number(n(note), decimals: 0)}'),
+              ]),
+              const SizedBox(height: 4),
+              Text(
+                'Só fatos: indicadores da CVM, preço justo de Graham/Bazin, cotação de mercado e peso na carteira. '
+                'Seu questionário e seu preço-teto ficam de fora. A decisão é sua.',
+                style: Theme.of(context).textTheme.bodySmall,
+              ),
+              const SizedBox(height: 8),
+              for (final m in (advice['motivos'] as List?) ?? const []) Text('• $m'),
+              if (view != null) ...[
+                const Divider(),
+                Text('Sua visão: ${view['veredito']}'
+                    '${view['nota'] != null ? ' (nota ${number(n(view['nota']), decimals: 0)})' : ''}'
+                    '${view['preco_teto'] != null ? ' · seu preço-teto ${currency(n(view['preco_teto']))}' : ''}'),
+              ],
+              const Divider(),
+              Text('Para baixar o preço médio', style: Theme.of(context).textTheme.titleSmall),
+              if (options.isEmpty) const Text('Cotação igual ou acima do PM: comprar agora não baixa o preço médio.'),
+              for (final o in options)
+                Text('−${o['reducao_pct']}% no PM: comprar ${number(n(o['quantidade']), decimals: 0)} '
+                    '(${currency(n(o['valor']))}) → PM ${currency(n(o['novo_pm']))}'),
+              const Divider(),
+              Text('Simular compra', style: Theme.of(context).textTheme.titleSmall),
+              Row(children: [
+                Expanded(
+                  child: TextField(
+                    controller: _quantity,
+                    keyboardType: TextInputType.number,
+                    decoration: const InputDecoration(labelText: 'Quantidade'),
+                    onChanged: (_) => setState(() {}),
+                  ),
+                ),
+                const SizedBox(width: 12),
+                Expanded(
+                  child: TextField(
+                    controller: _price,
+                    keyboardType: const TextInputType.numberWithOptions(decimal: true),
+                    decoration: const InputDecoration(labelText: 'Preço (R\$)'),
+                    onChanged: (_) => setState(() {}),
+                  ),
+                ),
+              ]),
+              const SizedBox(height: 8),
+              _simulation(),
+            ],
+          ),
+        ),
+      ),
+      actions: [TextButton(onPressed: () => Navigator.pop(context), child: const Text('Fechar'))],
+    );
+  }
 }
 
 // --- questionnaire (template) ---

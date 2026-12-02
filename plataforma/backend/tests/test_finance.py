@@ -295,3 +295,72 @@ def test_opening_the_company_refreshes_a_missing_quote(api: TestClient) -> None:
     a = api.get(f"/api/financas/empresas/{e['id']}/analise").json()
     assert a["valuation"]["cotacao"] == 42.5
     assert api.get(f"/api/financas/empresas/{e['id']}").json()["cotacao"] == 42.5
+
+
+def test_fractional_lot_joins_the_share_and_options_cut_the_average(api: TestClient) -> None:
+    base = "/api/financas"
+    buys = (("KLBN3", 100, 15.0), ("KLBN3F", 50, 15.0))
+    for ticker, quantity, price in buys:
+        r = api.post(
+            f"{base}/operacoes",
+            json={"data": "2026-01-10", "ticker": ticker, "quantidade": quantity, "preco": price},
+        )
+        assert r.status_code == 201
+    positions = api.get(f"{base}/carteira").json()["posicoes"]
+    assert [p["ticker"] for p in positions] == ["KLBN3"]
+    assert positions[0]["quantidade"] == 150
+    assert positions[0]["preco_medio"] == 15.0
+
+    from finance.analysis import buy_options
+
+    options = buy_options(100, 1500, 10)
+    assert [o["reducao_pct"] for o in options] == [5, 10, 20]
+    assert options[-1]["quantidade"] == 150
+    assert options[-1]["novo_pm"] == 12.0
+    assert buy_options(100, 1500, 16) == []  # above the average price buying raises it
+
+
+def test_sector_ranking_orders_by_opportunity_and_compares_with_median() -> None:
+    from finance import sector_ranking as sr
+
+    def company(code: int, ticker: str, profit: float) -> dict:
+        years = []
+        for year in (2023, 2024, 2025):
+            years.append(
+                {
+                    "ano": year,
+                    "receita_liquida": 1000.0 + year - 2023,
+                    "lucro_liquido": profit,
+                    "patrimonio_liquido": 1000.0,
+                    "ativo_total": 2000.0,
+                    "ativo_circulante": 800.0,
+                    "passivo_circulante": 400.0,
+                    "ebit": profit * 1.5,
+                    "dividendos": profit / 2,
+                    "fco": profit,
+                    "acoes": 100.0,
+                }
+            )
+        return {
+            "nome": ticker,
+            "codigo_cvm": code,
+            "setor": "Papel e Celulose",
+            "atividade": "",
+            "tickers": [ticker],
+            "demonstrativos": years,
+        }
+
+    companies = [company(1, "BOAS3", 250.0), company(2, "RUIM3", -50.0), company(3, "SECA3", 100.0)]
+    quotes = {
+        "BOAS3": {"preco": 10.0, "volume": 1_000_000},
+        "RUIM3": {"preco": 10.0, "volume": 1_000_000},
+        "SECA3": {"preco": 10.0, "volume": 10},  # no liquidity: out of the ranking
+    }
+    result = sr.rank(companies, quotes, owned={"BOAS3"})
+    [sector] = result["setores"]
+    assert [c["ticker"] for c in sector["empresas"]] == ["BOAS3", "RUIM3"]
+    best = sector["empresas"][0]
+    assert best["na_carteira"] is True
+    assert best["score"] > sector["empresas"][1]["score"]
+    assert sector["empresas"][1]["opiniao"] == "não comprar"
+    assert sector["mediana"]["roe"] is not None

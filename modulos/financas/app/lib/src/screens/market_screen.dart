@@ -12,6 +12,7 @@ import '../finance_api.dart';
 import '../format.dart';
 import 'common.dart';
 import 'company_screen.dart';
+import 'impact_map_screen.dart';
 
 double _n(dynamic v) => (v as num?)?.toDouble() ?? 0;
 double? _nn(dynamic v) => (v as num?)?.toDouble();
@@ -280,7 +281,16 @@ class AssetScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => Scaffold(
-    appBar: AppBar(title: Text(query.toUpperCase())),
+    appBar: AppBar(
+      title: Text(query.toUpperCase()),
+      actions: [
+        IconButton(
+          tooltip: 'Mapa de impactos',
+          icon: const Icon(Icons.hub_outlined),
+          onPressed: () => abrirTela<void>(context, (_) => ImpactMapPage(api: api, ticker: query.trim())),
+        ),
+      ],
+    ),
     body: MarketSheet(api: api, files: files, query: query),
   );
 }
@@ -505,17 +515,26 @@ class _StockSheet extends StatelessWidget {
     final div = d['proventos'] as Doc? ?? const {};
     final docs = d['documentos'] as Doc? ?? const {};
     final series = ((d['indicadores'] as List?) ?? const []).cast<Doc>();
-    final ind = series.isEmpty ? const <String, dynamic>{} : series.last;
+    // Last 12 months up to the latest quarterly report (ITR), when newer than the closed year.
+    final recent = d['ultimos_12m'] as Doc?;
+    final ind = recent ?? (series.isEmpty ? const <String, dynamic>{} : series.last);
+    final year = recent ?? last;
+    var basis = 'Demonstrações consolidadas entregues à CVM e cotação do dia.';
+    if (recent != null) {
+      basis = 'Último ano fechado (DFP) + trimestres de ${recent['ano']} (ITR), consolidados, e cotação do dia.';
+    }
     final v = d['valuation'] as Doc? ?? const {};
     final financial = ind['financeira'] == true;
     return _Sheet(
       principal: [
         _header(context, d, '${d['setor']} · ${d['atividade']}'),
         Section(
-          title: 'Indicadores${last['ano'] == null ? '' : ' de ${last['ano']}'}',
+          title: recent != null
+              ? 'Indicadores dos 12 meses até ${dataBr(recent['periodo'] as String?)}'
+              : 'Indicadores${last['ano'] == null ? '' : ' de ${last['ano']}'}',
           subtitle: financial
               ? 'Banco/seguradora: EBITDA, ROIC e dívida não se aplicam; olhe ROE, P/L, P/VP e dividendos.'
-              : 'Demonstrações consolidadas entregues à CVM e cotação do dia.',
+              : basis,
           stocks: [
             if (canFollow)
               TextButton.icon(
@@ -539,7 +558,7 @@ class _StockSheet extends StatelessWidget {
                     ),
                   ],
                 ),
-              for (final (title, itens) in _groups(d, last, ind, v, div, financial))
+              for (final (title, itens) in _groups(d, year, ind, v, div, financial))
                 if (itens.isNotEmpty) ...[
                   Text(title, style: Theme.of(context).textTheme.titleSmall),
                   IndicatorGrid(children: itens),

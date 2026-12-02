@@ -7,6 +7,7 @@ import time
 import zipfile
 from datetime import date
 from pathlib import Path
+from typing import Any
 
 import pytest
 from conftest import AUTH_HEADERS, CLIENT_API_KEY
@@ -75,18 +76,55 @@ def _accounts(ano: int, ordem: str, contas: list[tuple[str, str, float]]) -> lis
     ]
 
 
+LUCRO, PL = "Lucro/Prejuízo Consolidado do Período", "Patrimônio Líquido Consolidado"
+
+
+def _itr(
+    ref: str, ordem: str, ini: str, fim: str, contas: list[tuple[str, str, float]]
+) -> list[list[str]]:
+    rows = []
+    for c, d, v in contas:
+        rows.append(
+            ["11.111.111/0001-11", ref, "1", "EMPRESA X", "009999", "g", "REAL", "MIL", ordem,
+             ini, fim, c, d, str(v), "S"]
+        )
+    return rows
+
+
+def _itr_files() -> dict[str, bytes]:
+    """September report of this year (plus an older June one that must be ignored)."""
+    sep, prev = f"{ANO}-09-30", f"{ANO - 1}-09-30"
+    dre = (
+        _itr(sep, "ÚLTIMO", f"{ANO}-01-01", sep, [("3.01", "Receita", 900.0), ("3.11", LUCRO, 90)])
+        + _itr(sep, "ÚLTIMO", f"{ANO}-07-01", sep, [("3.01", "Receita", 300.0)])
+        + _itr(sep, "PENÚLTIMO", f"{ANO - 1}-01-01", prev,
+               [("3.01", "Receita", 700.0), ("3.11", LUCRO, 60.0)])
+        + _itr(f"{ANO}-06-30", "ÚLTIMO", f"{ANO}-01-01", f"{ANO}-06-30", [("3.01", "Receita", 5.0)])
+    )
+    bpp = _itr(sep, "ÚLTIMO", "", sep, [("2.03", PL, 600.0), ("2.01.04", "Emprést CP", 50.0)])
+    bpp += _itr(sep, "PENÚLTIMO", "", f"{ANO - 1}-12-31", [("2.03", PL, 1.0)])
+    dfc = _itr(sep, "ÚLTIMO", f"{ANO}-01-01", sep, [("6.01", "FCO", 250.0)])
+    dfc += _itr(sep, "PENÚLTIMO", f"{ANO - 1}-01-01", prev, [("6.01", "FCO", 200.0)])
+    return {
+        f"itr_cia_aberta_DRE_con_{ANO}.csv": _csv(DEM, dre),
+        f"itr_cia_aberta_BPA_con_{ANO}.csv": _csv(DEM, []),
+        f"itr_cia_aberta_BPP_con_{ANO}.csv": _csv(DEM, bpp),
+        f"itr_cia_aberta_DFC_MI_con_{ANO}.csv": _csv(DEM, dfc),
+    }
+
+
 @pytest.fixture
 def pasta(tmp_path: Path) -> Path:
     cvm = tmp_path / "cvm"
     cvm.mkdir()
     # every year the route can ask for: nothing goes to the network
     for a in range(ANO - 6, ANO + 1):
-        dre = _accounts(a, "ÚLTIMO", [("3.01", "Receita", 1000.0 + a), ("3.11", "Lucro", 100.0)])
+        dre = _accounts(a, "ÚLTIMO", [("3.01", "Receita", 1000.0 + a), ("3.11", LUCRO, 100.0)])
         bpp = _accounts(
             a,
             "ÚLTIMO",
             [
-                ("2.03", "PL", 500.0),
+                ("2.03", PL, 500.0),
                 ("2.01.04", "Emprést CP", 50.0),
                 ("2.02.01", "Emprést LP", 150.0),
             ],
@@ -136,7 +174,10 @@ def pasta(tmp_path: Path) -> Path:
                 f"dfp_cia_aberta_DFC_MI_con_{a}.csv": _csv(DEM, dfc),
             },
         )
-        _zip(cvm / f"itr_cia_aberta_{a}.zip", {f"itr_cia_aberta_{a}.csv": idx})
+        itr = {f"itr_cia_aberta_{a}.csv": idx}
+        if a == ANO:
+            itr.update(_itr_files())
+        _zip(cvm / f"itr_cia_aberta_{a}.zip", itr)
         _zip(
             cvm / f"ipe_cia_aberta_{a}.zip",
             {
@@ -277,12 +318,79 @@ def pasta(tmp_path: Path) -> Path:
             ),
         },
     )
+    fund, other = "22.222.222/0001-22", "33.333.333/0001-33"
+    _zip(
+        cvm / f"inf_trimestral_fii_{ANO}.zip",
+        {
+            f"inf_trimestral_fii_ativo_{ANO}.csv": _csv(
+                ["CNPJ_Fundo_Classe", "Data_Referencia", "Tipo", "Emissor", "CNPJ_Emissor",
+                 "Codigo_Acao", "Valor"],
+                [
+                    [fund, f"{ANO}-03-31", "Ações", "EMPRESA X", "11111111000111", "EMPX4", "9e6"],
+                    [fund, f"{ANO}-06-30", "Ações", "EMPRESA X", "11111111000111", "EMPX4", "2e6"],
+                    [other, f"{ANO}-06-30", "CRI/CRA", "OPEA SEC", "2773542000122", "", "1e6"],
+                ],
+            ),
+            f"inf_trimestral_fii_ativo_garantia_rentabilidade_{ANO}.csv": _csv(
+                ["CNPJ_Fundo_Classe", "Data_Referencia", "Nome_Ativo"], []
+            ),
+            f"inf_trimestral_fii_imovel_{ANO}.csv": _csv(
+                ["CNPJ_Fundo_Classe", "Data_Referencia", "Nome_Imovel", "Percentual_Receitas_FII"],
+                [
+                    [fund, f"{ANO}-06-30", "Galpão Empresa X - Cajamar", "0.3"],
+                    [fund, f"{ANO}-06-30", "Empresa Xavante", "0.5"],
+                ],
+            ),
+            f"inf_trimestral_fii_imovel_renda_acabado_contrato_{ANO}.csv": _csv(
+                ["CNPJ_Fundo_Classe", "Data_Referencia", "Nome_Endereco_Imovel",
+                 "Caracteristicas_Contratuais"],
+                [
+                    [fund, f"{ANO}-03-31", "Galpão", "Locatária: Empresa X, prazo 10 anos"],
+                    [fund, f"{ANO}-06-30", "Galpão", "Locatária: outra empresa"],
+                ],
+            ),
+        },
+    )
     return tmp_path
+
+
+def test_fii_links_from_quarterly_report(pasta: Path) -> None:
+    from finance import fii_links
+
+    c = CVM(pasta)
+    [company] = c.fetch("EMPX4")
+    [node] = fii_links.find(c, company, "Empresa X")
+    assert node["ticker"] == "FUND11" and node["tipo"] == "fii_tijolo" and node["forca"] == 3
+    # last quarter only (June): R$ 2 mi of shares and the building; the March contract is old
+    assert [f["texto"] for f in node["fatos"]] == [
+        "Tem EMPX4 da empresa: R$ 2.0 mi no fim do trimestre.",
+        'Imóvel "Galpão Empresa X - Cajamar": 30% da receita do fundo.',
+    ]
+    assert node["fatos"][0]["url"].endswith("cnpjFundo=22222222000122")
+    merged = fii_links.merge([{"id": "n1", "ticker": "FUND11", "fatos": [{"texto": "a"}]}], [node])
+    assert len(merged) == 1 and merged[0]["fatos"][-1] == {"texto": "a"}
 
 
 def test_reit_isin() -> None:
     assert ticker_of_isin("BRMXRFCTF008") == "MXRF11"
     assert ticker_of_isin("BRPETRACNPR6") == ""
+
+
+def test_last_12_months_from_quarterly_report(pasta: Path) -> None:
+    from finance import analysis
+
+    c = CVM(pasta)
+    t = c.trailing(9999)
+    assert t is not None and t["periodo"] == f"{ANO}-09-30"
+    # closed year + year to date − same months last year; balance sheet from September
+    assert t["receita_liquida"] == 1000.0 + ANO - 1 + 900 - 700
+    assert (t["lucro_liquido"], t["fco"]) == (130.0, 350.0)
+    assert (t["patrimonio_liquido"], t["divida_bruta"]) == (600.0, 50.0)
+    assert c.all_trailing(c.all_statements(3))[9999] == t
+    card = analysis.summary_card(c.statements(9999), 10.0, "Energia", t)
+    assert card["ultimos_12m"]["periodo"] == f"{ANO}-09-30"
+    assert card["ultimos_12m"]["lucro_liquido"] == 130.0
+    assert card["indicadores"][-1]["ano"] == ANO - 1  # the yearly series stays closed years
 
 
 def test_company_statements_and_links(pasta: Path) -> None:
@@ -436,3 +544,72 @@ def test_currencies_fall_back_to_yahoo_when_awesomeapi_refuses() -> None:
 
     d = asyncio.run(rodar())
     assert d["fonte"] == "Yahoo Finance" and d["cotacoes"]["USD-BRL"]["venda"] == 5.59
+
+
+def test_all_statements_match_the_per_company_reading(pasta: Path) -> None:
+    c = CVM(pasta)
+    one = c.statements(9999)
+    assert one
+    assert c.all_statements(5)[9999] == one
+
+
+def test_impact_map_local_first_and_claude_only_on_bad_answer(pasta: Path) -> None:
+    import asyncio
+    import json as js
+
+    from finance import impact_map
+
+    c = CVM(pasta)
+    [company] = c.fetch("EMPX4")
+    headlines = [
+        {"titulo": "Governo muda imposto do setor", "url": "https://x/1", "fonte": "X"},
+        {"titulo": "Cliente da empresa amplia contrato", "url": "https://x/2", "fonte": "Y"},
+    ]
+    good = {
+        "resumo": "Depende do governo.",
+        "nos": [
+            {"nome": "Governo federal", "tipo": "governo", "impacto": "negativo", "forca": 3,
+             "relacao": "Imposto", "fatos": [{"texto": "Imposto maior", "noticia": 1}]},
+            {"nome": "Cliente", "ticker": "INVENTADO3", "tipo": "acao", "impacto": "positivo",
+             "relacao": "Compra", "fatos": [{"texto": "Contrato", "noticia": 2}]},
+            {"nome": "Dólar", "tipo": "externo", "relacao": "Exporta",
+             "fatos": [{"texto": "Exporta", "noticia": 0}]},
+        ],
+    }
+    bad = {"resumo": "", "nos": [{"nome": "X", "ticker": "NADA3", "relacao": "?"}]}
+    calls: list[str] = []
+
+    def fake(name: str, answer: dict) -> Any:
+        async def llm(messages: list) -> str:
+            calls.append(name)
+            return js.dumps(answer)
+
+        return llm
+
+    local, claude = fake("local", good), fake("claude", bad)
+    m = asyncio.run(impact_map.generate(local, c, company, "EMPX4", headlines, claude))
+    assert calls == ["local"] and m["gerado_por"] == "local" and not m["problema"]
+    client = next(n for n in m["nos"] if n["nome"] == "Cliente")
+    assert client["ticker"] == ""  # made-up ticker dropped, the name stays
+    assert m["nos"][0]["fatos"][0]["url"] == "https://x/1"
+    assert m["nos"][2]["fatos"][0]["conferir"] is True
+
+    calls.clear()
+    local, claude = fake("local", bad), fake("claude", good)
+    m = asyncio.run(impact_map.generate(local, c, company, "EMPX4", headlines, claude))
+    assert calls == ["local", "claude"]
+    assert m["gerado_por"] == "claude" and m["motivo_revisao"] == "poucas ligações"
+
+
+def test_logo_converted_to_png_and_missing_remembered(tmp_path: Path) -> None:
+    from finance import logos
+
+    svg = (
+        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 10 10">'
+        '<rect width="10" height="10"/></svg>'
+    )
+    assert logos.stored(tmp_path, "PETR4") is None
+    png = logos.save(tmp_path, "PETR4", svg)
+    assert png.startswith(b"\x89PNG") and logos.stored(tmp_path, "petr4") == png
+    assert logos.save(tmp_path, "NADA3", None) == b""
+    assert logos.stored(tmp_path, "NADA3") == b""  # no new fetch for a week
