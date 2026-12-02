@@ -15,7 +15,7 @@ from finance import ai, fii_links
 from finance.cvm import CVM, NICKNAMES, base_ticker
 
 MAX_NODES = 18
-MAX_HEADLINES = 45
+MAX_HEADLINES = 30  # the local LLM answers in about a minute; 45 made it time out
 KINDS = (
     "acao",
     "fii_tijolo",
@@ -153,7 +153,7 @@ async def _attempt(
     try:
         data = await ai._ask_json(llm, SYSTEM, text)
     except Exception as e:  # noqa: BLE001 — LLM off, timeout or no JSON: the reviewer may fix it
-        return {"resumo": "", "nos": [], "problema": f"a IA falhou ({e})"}
+        return {"resumo": "", "nos": [], "problema": f"a IA falhou ({str(e) or type(e).__name__})"}
     nodes = clean_nodes(data, ticker, known, headlines)
     resumo = str(data.get("resumo") or "") if isinstance(data, dict) else ""
     problem = quality_problem(data, nodes, known, headlines)

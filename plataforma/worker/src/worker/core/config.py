@@ -37,8 +37,9 @@ class WorkerSettings(BaseSettings):
     """Argumentos do roteador: um modelo na VRAM por vez, camadas na GPU, contexto, template de chat
     e descarga após 10 min parado. Valem também quando a esteira sobe o servidor."""
 
-    provider_timeout_seconds: float = 120.0
-    """Timeout aguardando resposta do llama-server por requisição."""
+    provider_timeout_seconds: float = 600.0
+    """Timeout aguardando resposta do llama-server por requisição. Teto: o gateway já limita cada
+    pedido (120 s no chat, 600 s no design e no mapa de impactos); 120 s aqui cortava esses."""
 
     heartbeat_interval_seconds: int = 20
     reconnect_min_backoff_seconds: float = 1.0
