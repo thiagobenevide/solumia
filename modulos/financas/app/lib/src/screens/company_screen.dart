@@ -5,6 +5,7 @@ import 'package:flutter/material.dart';
 import '../finance_api.dart';
 import '../format.dart';
 import 'common.dart';
+import 'company_knowledge.dart';
 import 'investments_screen.dart';
 import 'market_screen.dart';
 
@@ -88,7 +89,7 @@ class _CompanyScreenState extends State<CompanyScreen> {
       final (a, questions) = d;
       final e = a['empresa'] as Doc;
       return DefaultTabController(
-        length: 7,
+        length: 8,
         child: Scaffold(
           appBar: AppBar(
             title: Text('${e['ticker']} · ${e['nome']}'),
@@ -123,6 +124,7 @@ class _CompanyScreenState extends State<CompanyScreen> {
               isScrollable: true,
               tabAlignment: TabAlignment.start,
               tabs: [
+                Tab(text: 'Resumo'),
                 Tab(text: 'Mercado'),
                 Tab(text: 'Análise'),
                 Tab(text: 'Demonstrativos'),
@@ -135,6 +137,7 @@ class _CompanyScreenState extends State<CompanyScreen> {
           ),
           body: TabBarView(
             children: [
+              KnowledgeSummary(a: a),
               '${e['ticker']}'.isEmpty
                   ? const Center(child: Text('Cadastre o ticker para ver cotação, proventos e documentos.'))
                   : MarketSheet(api: widget.api, files: widget.files, query: '${e['ticker']}', canFollow: false),
