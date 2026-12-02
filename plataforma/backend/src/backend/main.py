@@ -762,6 +762,13 @@ def create_app(settings: Settings | None = None) -> FastAPI:
         app.state.worker_registry, settings, app.state.modelo_llm, "Finanças", timeout=600
     )
     app.state.financas_llms = _llms_panel(financas_local, settings, app.state.medidor)
+    # Long JSON answers checked by code (impact map): no reasoning, which alone took minutes.
+    financas_direto = _chat_llm(
+        app.state.worker_registry, settings, app.state.modelo_llm, "Finanças", 600, pensar=False
+    )
+    app.state.financas_llms["local_direto"] = _llms_panel(
+        financas_direto, settings, app.state.medidor
+    )["local"]
     # Scenarios conversation (text/voice): no reasoning, to answer in seconds.
     financas_rapido = _chat_llm(
         app.state.worker_registry, settings, app.state.modelo_llm, "Finanças", pensar=False

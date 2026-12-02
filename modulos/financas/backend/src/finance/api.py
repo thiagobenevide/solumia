@@ -965,7 +965,9 @@ async def impact_map_generate(
     from finance import impact_map
 
     t = m_cvm.base_ticker(ticker)
-    llm = llms.get(provedor) or llms.get("claude")
+    # Local without reasoning: the code checks the answer, and reasoning made it time out.
+    llm = llms.get("local_direto") if provedor == "local" else None
+    llm = llm or llms.get(provedor) or llms.get("claude")
     if llm is None:
         raise HTTPException(503, "Nenhuma IA disponível (o worker do PC está ligado?).")
     reviewer = llms.get("claude") if provedor != "claude" else None
@@ -982,6 +984,8 @@ async def impact_map_generate(
             searches.append(internet.use("buscar_noticias", {"consulta": query, "dias": days}))
         headlines = impact_map.merge_headlines(await asyncio.gather(*searches))
         result = await impact_map.generate(llm, base, company, t, headlines, reviewer)
+        if not result["nos"]:  # a failed map is not kept as today's: the next try runs again
+            raise Invalid(f"Não consegui montar o mapa de {t}: {result['problema']}.")
         await asyncio.to_thread(impact_map.save, base, result)
         return await _with_quotes(request, result, t)
 
