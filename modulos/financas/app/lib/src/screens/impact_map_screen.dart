@@ -1,8 +1,10 @@
+import 'dart:convert';
 import 'dart:math';
 import 'dart:ui' show PathMetric;
 
 import 'package:agent_core/agent_core.dart';
 import 'package:flutter/material.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 
 import '../finance_api.dart';
 import '../format.dart';
@@ -41,6 +43,7 @@ class ImpactsScreen extends StatefulWidget {
 
 class _ImpactsScreenState extends State<ImpactsScreen> with AutomaticKeepAliveClientMixin {
   final _field = TextEditingController();
+  final _hold = ValueNotifier(false);
   String _ticker = '';
 
   @override
@@ -49,6 +52,7 @@ class _ImpactsScreenState extends State<ImpactsScreen> with AutomaticKeepAliveCl
   @override
   void dispose() {
     _field.dispose();
+    _hold.dispose();
     super.dispose();
   }
 
@@ -62,7 +66,10 @@ class _ImpactsScreenState extends State<ImpactsScreen> with AutomaticKeepAliveCl
   @override
   Widget build(BuildContext context) {
     super.build(context);
-    return ListView(
+    return ValueListenableBuilder<bool>(
+      valueListenable: _hold,
+      builder: (context, held, _) => ListView(
+      physics: held ? const NeverScrollableScrollPhysics() : null,
       padding: const EdgeInsets.all(8),
       children: [
         TextField(
@@ -87,8 +94,9 @@ class _ImpactsScreenState extends State<ImpactsScreen> with AutomaticKeepAliveCl
               textAlign: TextAlign.center,
             ),
           ),
-        if (_ticker.isNotEmpty) ImpactMapView(key: ValueKey(_ticker), api: widget.api, ticker: _ticker, onFocus: _focus),
+        if (_ticker.isNotEmpty) ImpactMapView(key: ValueKey(_ticker), api: widget.api, ticker: _ticker, hold: _hold, onFocus: _focus),
       ],
+      ),
     );
   }
 }
@@ -106,25 +114,39 @@ class ImpactMapPage extends StatefulWidget {
 
 class _ImpactMapPageState extends State<ImpactMapPage> {
   late String _ticker = widget.ticker.toUpperCase();
+  final _hold = ValueNotifier(false);
+
+  @override
+  void dispose() {
+    _hold.dispose();
+    super.dispose();
+  }
 
   @override
   Widget build(BuildContext context) => Scaffold(
     appBar: AppBar(title: Text('Mapa de impactos · $_ticker')),
-    body: ListView(
-      padding: const EdgeInsets.all(8),
-      children: [
-        ImpactMapView(key: ValueKey(_ticker), api: widget.api, ticker: _ticker, onFocus: (t) => setState(() => _ticker = t)),
-      ],
+    body: ValueListenableBuilder<bool>(
+      valueListenable: _hold,
+      builder: (context, held, _) => ListView(
+        physics: held ? const NeverScrollableScrollPhysics() : null,
+        padding: const EdgeInsets.all(8),
+        children: [
+          ImpactMapView(key: ValueKey(_ticker), api: widget.api, ticker: _ticker, hold: _hold, onFocus: (t) => setState(() => _ticker = t)),
+        ],
+      ),
     ),
   );
 }
 
 /// Loads the stored map; when it is not from today, the local LLM generates it on opening.
 class ImpactMapView extends StatefulWidget {
-  const ImpactMapView({super.key, required this.api, required this.ticker, required this.onFocus});
+  const ImpactMapView({super.key, required this.api, required this.ticker, required this.hold, required this.onFocus});
 
   final FinanceApi api;
   final String ticker;
+
+  /// Set while a finger is on the graph, so the page around it stops scrolling.
+  final ValueNotifier<bool> hold;
   final ValueChanged<String> onFocus;
 
   @override
@@ -174,6 +196,7 @@ class _ImpactMapViewState extends State<ImpactMapView> {
         map: map,
         quotes: (d['cotacoes'] as Doc?) ?? const {},
         logoOf: widget.api.logo,
+        hold: widget.hold,
         onFocus: widget.onFocus,
         onRegenerate: _regenerate,
       );
@@ -202,7 +225,6 @@ const _cardH = 54.0;
 const _cardGap = 10.0;
 const _groupPad = 10.0;
 const _headerH = 46.0;
-const _groupW = _cardW + 2 * _groupPad;
 const _innerGap = 170.0;
 const _colGap = 110.0;
 const _centerW = 250.0;
@@ -270,11 +292,12 @@ DateTime? _day(String? v) => v == null || v.length < 10 ? null : DateTime.tryPar
 String _dayMonth(DateTime d) => '${d.day.toString().padLeft(2, '0')}/${d.month.toString().padLeft(2, '0')}';
 
 class _MapContent extends StatefulWidget {
-  const _MapContent({required this.map, required this.quotes, required this.logoOf, required this.onFocus, required this.onRegenerate});
+  const _MapContent({required this.map, required this.quotes, required this.logoOf, required this.hold, required this.onFocus, required this.onRegenerate});
 
   final Doc map;
   final Doc quotes;
   final ImageProvider Function(String ticker) logoOf;
+  final ValueNotifier<bool> hold;
   final ValueChanged<String> onFocus;
   final VoidCallback onRegenerate;
 
@@ -358,12 +381,14 @@ class _MapContentState extends State<_MapContent> {
         _Graph(
           focus: '${widget.map['ticker']}',
           name: '${widget.map['nome']}',
+          mapDate: '${widget.map['data']}',
           nodes: visible,
           quotes: widget.quotes,
           selected: selected,
           dimmed: _dimmed(),
           collapsed: _collapsed,
           fitSignal: _fitSignal,
+          hold: widget.hold,
           logoOf: widget.logoOf,
           onHover: (id) => setState(() => _hovered = id),
           onTap: _pin,
@@ -601,8 +626,9 @@ class _Timeline extends StatelessWidget {
         ),
       ));
     }
-    for (var k = 0; k <= 6; k++) {
-      final d = first.add(Duration(days: (span * k / 6).round()));
+    final ticks = (width / 70).floor().clamp(2, 6);
+    for (var k = 0; k <= ticks; k++) {
+      final d = first.add(Duration(days: (span * k / ticks).round()));
       out.add(Positioned(
         left: scale.x(d) - 20,
         width: 40,
@@ -747,16 +773,100 @@ class _Group {
   final bool collapsed;
 
   bool get outer => column > 0;
+
+  _Group shifted(Offset by) => _Group(title, rect.shift(by), members, left: left, column: column, collapsed: collapsed);
+}
+
+/// The user's look of the graph, like Obsidian's graph settings; kept between sessions.
+class _GraphSettings {
+  double nodeGap = 1;
+  double linkLength = 1;
+  double nodeWidth = 1;
+  double lineWidth = 1;
+  double text = 1;
+  bool labels = true;
+  bool animate = true;
+
+  static const key = 'impact_map.settings';
+
+  void reset() {
+    nodeGap = 1;
+    linkLength = 1;
+    nodeWidth = 1;
+    lineWidth = 1;
+    text = 1;
+    labels = true;
+    animate = true;
+  }
+
+  Map<String, Object> toJson() => {
+    'node_gap': nodeGap,
+    'link_length': linkLength,
+    'node_width': nodeWidth,
+    'line_width': lineWidth,
+    'text': text,
+    'labels': labels,
+    'animate': animate,
+  };
+
+  void read(Map<String, dynamic> json) {
+    nodeGap = _numOr(json['node_gap'], 1);
+    linkLength = _numOr(json['link_length'], 1);
+    nodeWidth = _numOr(json['node_width'], 1);
+    lineWidth = _numOr(json['line_width'], 1);
+    text = _numOr(json['text'], 1);
+    labels = json['labels'] != false;
+    animate = json['animate'] != false;
+  }
+}
+
+double _numOr(Object? v, double fallback) => v is num ? v.toDouble() : fallback;
+
+/// Sizes and gaps of the canvas after the user's settings.
+class _Metrics {
+  _Metrics(_GraphSettings s, {double cardWidth = _cardW})
+    : cardW = cardWidth * s.nodeWidth,
+      cardH = _cardH * s.text,
+      cardGap = _cardGap * s.nodeGap,
+      stackGap = _stackGap * s.nodeGap,
+      colGap = _colGap * s.nodeGap,
+      innerGap = _innerGap * s.linkLength,
+      hubGap = _hubGap * s.linkLength,
+      link = s.linkLength,
+      headerH = _headerH * max(1.0, s.text),
+      focusH = _focusH * max(1.0, s.text),
+      text = s.text,
+      line = s.lineWidth,
+      labels = s.labels,
+      motion = s.animate;
+
+  final double cardW;
+  final double cardH;
+  final double cardGap;
+  final double stackGap;
+  final double colGap;
+  final double innerGap;
+  final double hubGap;
+  final double link;
+  final double headerH;
+  final double focusH;
+  final double text;
+  final double line;
+  final bool labels;
+  final bool motion;
+
+  double get groupW => cardW + 2 * _groupPad;
 }
 
 class _Layout {
-  _Layout(this.hub, this.focus, this.groups, this.cards, this.size, {this.trunkX});
+  _Layout(this.hub, this.focus, this.groups, this.cards, this.size, this.m, {this.trunkX});
 
   final Rect hub;
   final Rect focus;
   final List<_Group> groups;
   final Map<String, Rect> cards;
   final Size size;
+  final _Metrics m;
 
   /// Set by the column layout: x of the trunk that feeds the stacked groups.
   final double? trunkX;
@@ -773,44 +883,48 @@ List<List<Doc>> _membersByGroup(List<Doc> nodes) {
   return members;
 }
 
+/// Column cards take the screen's width (tablets show whole names), never narrower than the board's.
+double _columnCardWidth(double width) => (width - 2 * _pad - 2 * _trunkIn - 2 * _groupPad - 4).clamp(_cardW, 460.0);
+
 /// Narrow screens (phone, tablet upright): hub and company on top, the groups stacked in one
 /// column, every card fed by a trunk that drops from the company along the left side.
-_Layout _layoutColumn(List<Doc> nodes, Set<String> collapsed) {
+_Layout _layoutColumn(List<Doc> nodes, Set<String> collapsed, _Metrics m) {
   final members = _membersByGroup(nodes);
-  const width = 2 * _pad + 2 * _trunkIn + _groupW;
-  const x = width - _pad - _groupW;
-  final hub = Rect.fromCenter(center: Offset(width / 2, _pad + _hubD / 2), width: _hubD, height: _hubD);
-  final focus = Rect.fromLTWH(width / 2 - _focusW / 2, hub.bottom + 40, _focusW, _focusH);
+  final trunkIn = _trunkIn * m.link;
+  final width = max(2 * _pad + _focusW, 2 * _pad + 2 * trunkIn + m.groupW);
+  final x = width - _pad - m.groupW;
+  final focus = Rect.fromLTWH(_pad, _pad + _hubD + 40 * m.link, _focusW, m.focusH);
+  final hub = Rect.fromCenter(center: Offset(focus.center.dx, _pad + _hubD / 2), width: _hubD, height: _hubD);
   final groups = <_Group>[];
   final cards = <String, Rect>{};
-  var y = focus.bottom + 40;
+  var y = focus.bottom + 40 * m.link;
   for (var i = 0; i < _groups.length; i++) {
     if (members[i].isEmpty) continue;
-    final g = _placeGroup(i, members[i], collapsed, cards, x: x, top: y, left: false, column: 0);
+    final g = _placeGroup(i, members[i], collapsed, cards, m, x: x, top: y, left: false, column: 0);
     groups.add(g);
-    y = g.rect.bottom + _stackGap;
+    y = g.rect.bottom + m.stackGap;
   }
-  return _Layout(hub, focus, groups, cards, Size(width, y - _stackGap + _pad), trunkX: x - _trunkIn);
+  return _Layout(hub, focus, groups, cards, Size(width, y - m.stackGap + _pad), m, trunkX: _pad + trunkIn);
 }
 
-double _sideWidth(int columns) => columns == 0 ? 0 : _innerGap + columns * _groupW + (columns - 1) * _colGap;
+double _sideWidth(int columns, _Metrics m) => columns == 0 ? 0 : m.innerGap + columns * m.groupW + (columns - 1) * m.colGap;
 
-_Group _placeGroup(int index, List<Doc> members, Set<String> collapsed, Map<String, Rect> cards,
+_Group _placeGroup(int index, List<Doc> members, Set<String> collapsed, Map<String, Rect> cards, _Metrics m,
     {required double x, required double top, required bool left, required int column}) {
   final title = _groups[index].$1;
   final closed = collapsed.contains(title);
-  var height = _headerH;
+  var height = m.headerH;
   if (!closed) {
-    height += members.length * (_cardH + _cardGap) - _cardGap + _groupPad;
+    height += members.length * (m.cardH + m.cardGap) - m.cardGap + _groupPad;
     for (final (k, n) in members.indexed) {
-      cards[n['id'] as String] = Rect.fromLTWH(x + _groupPad, top + _headerH + k * (_cardH + _cardGap), _cardW, _cardH);
+      cards[n['id'] as String] = Rect.fromLTWH(x + _groupPad, top + m.headerH + k * (m.cardH + m.cardGap), m.cardW, m.cardH);
     }
   }
-  return _Group(title, Rect.fromLTWH(x, top, _groupW, height), members, left: left, column: column, collapsed: closed);
+  return _Group(title, Rect.fromLTWH(x, top, m.groupW, height), members, left: left, column: column, collapsed: closed);
 }
 
 /// Company hub on top, the company card in the center column and one container per group beside it; groups past the first column on each side link from the hub.
-_Layout _layout(List<Doc> nodes, Set<String> collapsed) {
+_Layout _layout(List<Doc> nodes, Set<String> collapsed, _Metrics m) {
   final members = _membersByGroup(nodes);
   final left = <int>[];
   final right = <int>[];
@@ -822,30 +936,65 @@ _Layout _layout(List<Doc> nodes, Set<String> collapsed) {
       right.add(i);
     }
   }
-  final width = 2 * _pad + _sideWidth(left.length) + _centerW + _sideWidth(right.length);
-  final centerX = _pad + _sideWidth(left.length) + _centerW / 2;
-  final top = _pad + _hubD + _hubGap;
+  final width = 2 * _pad + _sideWidth(left.length, m) + _centerW + _sideWidth(right.length, m);
+  final centerX = _pad + _sideWidth(left.length, m) + _centerW / 2;
+  final top = _pad + _hubD + m.hubGap;
   final groups = <_Group>[];
   final cards = <String, Rect>{};
-  var innerH = _focusH;
+  var innerH = m.focusH;
   for (final (j, i) in left.indexed) {
-    final x = centerX - _centerW / 2 - _innerGap - _groupW - j * (_groupW + _colGap);
-    groups.add(_placeGroup(i, members[i], collapsed, cards, x: x, top: top, left: true, column: j));
+    final x = centerX - _centerW / 2 - m.innerGap - m.groupW - j * (m.groupW + m.colGap);
+    groups.add(_placeGroup(i, members[i], collapsed, cards, m, x: x, top: top, left: true, column: j));
   }
   for (final (j, i) in right.indexed) {
-    final x = centerX + _centerW / 2 + _innerGap + j * (_groupW + _colGap);
-    groups.add(_placeGroup(i, members[i], collapsed, cards, x: x, top: top, left: false, column: j));
+    final x = centerX + _centerW / 2 + m.innerGap + j * (m.groupW + m.colGap);
+    groups.add(_placeGroup(i, members[i], collapsed, cards, m, x: x, top: top, left: false, column: j));
   }
   for (final g in groups) {
     if (!g.outer) innerH = max(innerH, g.rect.height);
   }
-  final focus = Rect.fromLTWH(centerX - _focusW / 2, top + (innerH - _focusH) / 2, _focusW, _focusH);
+  final focus = Rect.fromLTWH(centerX - _focusW / 2, top + (innerH - m.focusH) / 2, _focusW, m.focusH);
   final hub = Rect.fromCenter(center: Offset(centerX, _pad + _hubD / 2), width: _hubD, height: _hubD);
   var bottom = focus.bottom;
   for (final g in groups) {
     bottom = max(bottom, g.rect.bottom);
   }
-  return _Layout(hub, focus, groups, cards, Size(width, bottom + _pad));
+  return _Layout(hub, focus, groups, cards, Size(width, bottom + _pad), m);
+}
+
+/// The layout with the pieces the user dragged moved by their offsets ('hub', 'focus', 'g:' + group title,
+/// 'n:' + node id); the canvas grows to keep them inside.
+_Layout _shifted(_Layout l, Map<String, Offset> offsets) {
+  if (offsets.isEmpty) return l;
+  final groups = <_Group>[];
+  final cards = <String, Rect>{};
+  var right = l.size.width - _pad;
+  var bottom = l.size.height - _pad;
+  for (final g in l.groups) {
+    final by = offsets['g:${g.title}'] ?? Offset.zero;
+    final moved = g.shifted(by);
+    groups.add(moved);
+    right = max(right, moved.rect.right);
+    bottom = max(bottom, moved.rect.bottom);
+    for (final n in g.members) {
+      final id = n['id'] as String;
+      final rect = l.cards[id];
+      if (rect == null) continue;
+      final card = rect.shift(by + (offsets['n:$id'] ?? Offset.zero));
+      cards[id] = card;
+      right = max(right, card.right);
+      bottom = max(bottom, card.bottom);
+    }
+  }
+  final focusBy = offsets['focus'] ?? Offset.zero;
+  final hub = l.hub.shift(offsets['hub'] ?? Offset.zero);
+  final focus = l.focus.shift(focusBy);
+  for (final r in [hub, focus]) {
+    right = max(right, r.right);
+    bottom = max(bottom, r.bottom);
+  }
+  final trunk = l.trunkX;
+  return _Layout(hub, focus, groups, cards, Size(right + _pad, bottom + _pad), l.m, trunkX: trunk == null ? null : trunk + focusBy.dx);
 }
 
 /// Scale and offset that fit the whole canvas in the minimap.
@@ -858,12 +1007,14 @@ class _Graph extends StatefulWidget {
   const _Graph({
     required this.focus,
     required this.name,
+    required this.mapDate,
     required this.nodes,
     required this.quotes,
     required this.selected,
     required this.dimmed,
     required this.collapsed,
     required this.fitSignal,
+    required this.hold,
     required this.logoOf,
     required this.onHover,
     required this.onTap,
@@ -872,12 +1023,16 @@ class _Graph extends StatefulWidget {
 
   final String focus;
   final String name;
+  final String mapDate;
   final List<Doc> nodes;
   final Doc quotes;
   final String? selected;
   final Set<String> dimmed;
   final Set<String> collapsed;
   final int fitSignal;
+
+  /// True while a finger is on the graph: the page stops scrolling so the drag pans or moves nodes.
+  final ValueNotifier<bool> hold;
   final ImageProvider Function(String ticker) logoOf;
   final ValueChanged<String?> onHover;
   final ValueChanged<String> onTap;
@@ -890,9 +1045,22 @@ class _Graph extends StatefulWidget {
 class _GraphState extends State<_Graph> with SingleTickerProviderStateMixin {
   final _view = TransformationController();
   late final _flow = AnimationController(vsync: this, duration: const Duration(seconds: 3));
+  final _settings = _GraphSettings();
+  final _offsets = <String, Offset>{};
   Size _viewport = Size.zero;
   Size _canvas = Size.zero;
   bool _fitted = false;
+  bool _column = false;
+  bool _tall = false;
+  bool _panel = false;
+  String? _positionsKey;
+  int _pointers = 0;
+
+  @override
+  void initState() {
+    super.initState();
+    _loadSettings();
+  }
 
   @override
   void didUpdateWidget(_Graph old) {
@@ -907,13 +1075,84 @@ class _GraphState extends State<_Graph> with SingleTickerProviderStateMixin {
     super.dispose();
   }
 
-  /// Whole map visible, centered (never enlarged past 100%).
+  Future<void> _loadSettings() async {
+    final prefs = await SharedPreferences.getInstance();
+    final raw = prefs.getString(_GraphSettings.key);
+    if (raw == null || !mounted) return;
+    setState(() => _settings.read(jsonDecode(raw) as Map<String, dynamic>));
+  }
+
+  void _editSettings(VoidCallback change) {
+    setState(change);
+    final raw = jsonEncode(_settings.toJson());
+    SharedPreferences.getInstance().then((prefs) => prefs.setString(_GraphSettings.key, raw));
+  }
+
+  /// Positions are kept per company, map day and layout (the column and the board differ).
+  String _positionsKeyFor(bool column) => 'impact_map.positions.${widget.focus}.${widget.mapDate}.${column ? 'column' : 'board'}';
+
+  void _usePositions(String key) {
+    if (key == _positionsKey) return;
+    _positionsKey = key;
+    _offsets.clear();
+    _fitted = false;
+    SharedPreferences.getInstance().then((prefs) => _readPositions(key, prefs.getString(key)));
+  }
+
+  void _readPositions(String key, String? raw) {
+    if (raw == null || !mounted || key != _positionsKey) return;
+    final json = jsonDecode(raw) as Map<String, dynamic>;
+    setState(() {
+      for (final e in json.entries) {
+        final xy = e.value as List;
+        _offsets[e.key] = Offset((xy[0] as num).toDouble(), (xy[1] as num).toDouble());
+      }
+    });
+  }
+
+  void _saveOffsets() {
+    final key = _positionsKey;
+    if (key == null) return;
+    final json = <String, List<double>>{};
+    for (final e in _offsets.entries) {
+      json[e.key] = [e.value.dx, e.value.dy];
+    }
+    final raw = jsonEncode(json);
+    SharedPreferences.getInstance().then((prefs) => prefs.setString(key, raw));
+  }
+
+  /// Moves a piece by the drag, never past the canvas' top or left edge.
+  void _drag(String key, Rect current, Offset delta) {
+    final by = Offset(max(delta.dx, 4 - current.left), max(delta.dy, 4 - current.top));
+    setState(() => _offsets[key] = (_offsets[key] ?? Offset.zero) + by);
+  }
+
+  void _restorePositions() {
+    setState(() {
+      _offsets.clear();
+      _fitted = false;
+    });
+    _saveOffsets();
+  }
+
+  void _press(PointerDownEvent _) {
+    _pointers++;
+    widget.hold.value = true;
+  }
+
+  void _release(PointerEvent _) {
+    _pointers = max(0, _pointers - 1);
+    if (_pointers == 0) widget.hold.value = false;
+  }
+
+  /// Board: whole map visible. Column: its width fills the screen, from the top. Never past 100%.
   void _fit() {
     if (_viewport.isEmpty || _canvas.isEmpty) return;
-    final s = min(1.0, min(_viewport.width / _canvas.width, _viewport.height / _canvas.height));
+    var s = min(1.0, _viewport.width / _canvas.width);
+    if (!_column) s = min(s, _viewport.height / _canvas.height);
     final dx = (_viewport.width - _canvas.width * s) / 2;
     final dy = (_viewport.height - _canvas.height * s) / 2;
-    _view.value = Matrix4.translationValues(dx, max(dy, 0), 0).multiplied(Matrix4.diagonal3Values(s, s, 1));
+    _view.value = Matrix4.translationValues(max(dx, 0), max(dy, 0), 0).multiplied(Matrix4.diagonal3Values(s, s, 1));
   }
 
   void _zoom(double factor) {
@@ -924,9 +1163,9 @@ class _GraphState extends State<_Graph> with SingleTickerProviderStateMixin {
     _view.value = around.multiplied(_view.value);
   }
 
-  /// Links keep flowing unless the system asks for reduced motion.
+  /// Links keep flowing unless the system asks for reduced motion or the user turned it off.
   void _syncFlow(BuildContext context) {
-    if (MediaQuery.disableAnimationsOf(context)) {
+    if (MediaQuery.disableAnimationsOf(context) || !_settings.animate) {
       _flow.stop();
     } else if (!_flow.isAnimating) {
       _flow.repeat();
@@ -945,11 +1184,16 @@ class _GraphState extends State<_Graph> with SingleTickerProviderStateMixin {
     _syncFlow(context);
     return LayoutBuilder(
       builder: (context, box) {
-        final board = _layout(widget.nodes, widget.collapsed);
-        if (box.maxWidth < _narrow || box.maxWidth / board.size.width < _minBoardScale) {
-          return _columnView(context, box.maxWidth);
-        }
-        return _boardView(context, board, box.maxWidth);
+        final width = box.maxWidth;
+        // The layout mode follows the screen only, so the settings never flip it.
+        final standard = _layout(widget.nodes, widget.collapsed, _Metrics(_GraphSettings()));
+        final column = width < _narrow || width / standard.size.width < _minBoardScale;
+        _usePositions(_positionsKeyFor(column));
+        if (column != _column) _fitted = false;
+        _column = column;
+        var base = _layout(widget.nodes, widget.collapsed, _Metrics(_settings));
+        if (column) base = _layoutColumn(widget.nodes, widget.collapsed, _Metrics(_settings, cardWidth: _columnCardWidth(width)));
+        return _boardView(context, _shifted(base, _offsets), width);
       },
     );
   }
@@ -964,66 +1208,98 @@ class _GraphState extends State<_Graph> with SingleTickerProviderStateMixin {
     border: Border.all(color: cs.outlineVariant.withValues(alpha: 0.4)),
   );
 
-  /// Phone and tablet: the whole column at the screen's width, no inner pan, so the page
-  /// scrolls as usual under the finger.
-  Widget _columnView(BuildContext context, double width) {
-    final cs = Theme.of(context).colorScheme;
-    final layout = _layoutColumn(widget.nodes, widget.collapsed);
-    final scale = min(1.25, (width - 2) / layout.size.width);
-    return Container(
-      margin: const EdgeInsets.only(top: 10),
-      clipBehavior: Clip.antiAlias,
-      decoration: _board(cs),
-      child: Column(children: [
-        SizedBox(
-          height: layout.size.height * scale,
-          child: Stack(children: [
-            Positioned.fill(child: CustomPaint(painter: _DotsPainter(cs.outlineVariant.withValues(alpha: 0.35)))),
-            Positioned.fill(
-              child: FittedBox(child: SizedBox.fromSize(size: layout.size, child: _canvasStack(context, layout))),
-            ),
-          ]),
-        ),
-        const Padding(padding: EdgeInsets.fromLTRB(8, 0, 8, 10), child: _Legend()),
-      ]),
-    );
+  double _height(_Layout layout, double width, double screen) {
+    final room = max(320.0, screen - 140);
+    if (_tall) return room;
+    if (_column) return (layout.size.height * min(1.0, width / layout.size.width)).clamp(320.0, max(320.0, screen * 0.72));
+    return layout.size.height.clamp(380.0, max(380.0, min(660.0, screen * 0.8)));
   }
 
-  /// Wide screens (desktop): the lane flow with pan, zoom and the minimap.
+  /// Every screen: the flow with pan, pinch/wheel zoom, draggable pieces and the settings panel.
   Widget _boardView(BuildContext context, _Layout layout, double width) {
     final cs = Theme.of(context).colorScheme;
-    final height = layout.size.height.clamp(380.0, 660.0);
-    final viewport = Size(width, height);
-    if (viewport != _viewport) _fitted = false;
-    _viewport = viewport;
+    final height = _height(layout, width, MediaQuery.sizeOf(context).height);
+    if (width != _viewport.width) _fitted = false;
+    _viewport = Size(width, height);
     _canvas = layout.size;
     if (!_fitted) {
       _fitted = true;
       WidgetsBinding.instance.addPostFrameCallback((_) => mounted ? _fit() : null);
     }
-    return Container(
+    final narrow = width < 600;
+    final board = Container(
       height: height,
       margin: const EdgeInsets.only(top: 10),
       clipBehavior: Clip.antiAlias,
       decoration: _board(cs),
-      child: Stack(
-        children: [
-          Positioned.fill(child: CustomPaint(painter: _DotsPainter(cs.outlineVariant.withValues(alpha: 0.35)))),
-          InteractiveViewer(
-            transformationController: _view,
-            constrained: false,
-            minScale: 0.25,
-            maxScale: 2.5,
-            boundaryMargin: const EdgeInsets.all(400),
-            child: SizedBox.fromSize(size: layout.size, child: _canvasStack(context, layout)),
-          ),
-          Positioned(
-            left: 12,
-            bottom: 12,
-            child: _MiniMap(view: _view, layout: layout, viewport: _viewport, onZoom: _zoom, onFit: _fit, onJump: _jump),
-          ),
-          const Positioned(right: 12, bottom: 12, child: _Legend()),
-        ],
+      child: Listener(
+        onPointerDown: _press,
+        onPointerUp: _release,
+        onPointerCancel: _release,
+        child: Stack(
+          children: [
+            Positioned.fill(child: CustomPaint(painter: _DotsPainter(cs.outlineVariant.withValues(alpha: 0.35)))),
+            InteractiveViewer(
+              transformationController: _view,
+              constrained: false,
+              minScale: 0.1,
+              maxScale: 3,
+              boundaryMargin: const EdgeInsets.all(400),
+              child: MediaQuery(
+                data: MediaQuery.of(context).copyWith(textScaler: TextScaler.linear(layout.m.text)),
+                child: SizedBox.fromSize(size: layout.size, child: _canvasStack(context, layout)),
+              ),
+            ),
+            Positioned(
+              left: 12,
+              bottom: 12,
+              child: _MiniMap(
+                view: _view,
+                layout: layout,
+                viewport: _viewport,
+                showMap: !narrow,
+                tall: _tall,
+                onZoom: _zoom,
+                onFit: _fit,
+                onJump: _jump,
+                onTall: () => setState(() => _tall = !_tall),
+              ),
+            ),
+            if (!narrow) const Positioned(right: 12, bottom: 12, child: _Legend()),
+            Positioned(top: 10, right: 10, child: _panelOrButton(width, height, narrow)),
+          ],
+        ),
+      ),
+    );
+    if (!narrow) return board;
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [board, const Padding(padding: EdgeInsets.only(top: 8), child: _Legend())],
+    );
+  }
+
+  void _openPanel() => setState(() => _panel = true);
+
+  Widget _panelOrButton(double width, double height, bool narrow) {
+    if (!_panel) {
+      if (narrow) {
+        return _Pill(padding: EdgeInsets.zero, child: IconButton(tooltip: 'Ajustes do grafo', onPressed: _openPanel, icon: const Icon(Icons.tune, size: 18)));
+      }
+      return _Pill(
+        padding: EdgeInsets.zero,
+        child: TextButton.icon(onPressed: _openPanel, icon: const Icon(Icons.tune, size: 18), label: const Text('Ajustes do grafo')),
+      );
+    }
+    return SizedBox(
+      width: min(310.0, width - 20),
+      child: ConstrainedBox(
+        constraints: BoxConstraints(maxHeight: height - 20),
+        child: _SettingsPanel(
+          settings: _settings,
+          onEdit: _editSettings,
+          onPositions: _restorePositions,
+          onClose: () => setState(() => _panel = false),
+        ),
       ),
     );
   }
@@ -1050,18 +1326,39 @@ class _GraphState extends State<_Graph> with SingleTickerProviderStateMixin {
     for (final g in layout.groups) {
       children.add(Positioned.fromRect(
         rect: g.rect,
-        child: _GroupBox(group: g, onToggle: () => widget.onToggleGroup(g.title)),
+        child: _GroupBox(
+          group: g,
+          header: layout.m.headerH,
+          onToggle: () => widget.onToggleGroup(g.title),
+          onDrag: (d) => _drag('g:${g.title}', g.rect, d),
+          onDragEnd: _saveOffsets,
+        ),
       ));
     }
-    children.add(Positioned.fromRect(rect: layout.hub, child: _Hub(ticker: widget.focus, logo: widget.logoOf(widget.focus))));
+    children.add(Positioned.fromRect(
+      rect: layout.hub,
+      child: _Movable(
+        onDrag: (d) => _drag('hub', layout.hub, d),
+        onEnd: _saveOffsets,
+        child: _Hub(ticker: widget.focus, logo: widget.logoOf(widget.focus)),
+      ),
+    ));
     children.add(Positioned.fromRect(
       rect: layout.focus,
-      child: _FocusCard(ticker: widget.focus, name: widget.name, quote: widget.quotes[widget.focus] as Doc?),
+      child: _Movable(
+        onDrag: (d) => _drag('focus', layout.focus, d),
+        onEnd: _saveOffsets,
+        child: _FocusCard(ticker: widget.focus, name: widget.name, quote: widget.quotes[widget.focus] as Doc?),
+      ),
     ));
     for (final g in layout.groups) {
       for (final n in g.members) {
         final rect = layout.cards[n['id']];
-        if (rect != null) children.add(Positioned.fromRect(rect: rect, child: _card(n)));
+        if (rect == null) continue;
+        children.add(Positioned.fromRect(
+          rect: rect,
+          child: _Movable(onDrag: (d) => _drag('n:${n['id']}', rect, d), onEnd: _saveOffsets, child: _card(n)),
+        ));
       }
     }
     return Stack(children: children);
@@ -1078,6 +1375,102 @@ class _GraphState extends State<_Graph> with SingleTickerProviderStateMixin {
       logo: ticker.isEmpty ? null : widget.logoOf(ticker),
       onHover: widget.onHover,
       onTap: widget.onTap,
+    );
+  }
+}
+
+/// Drag to move a piece of the graph, like the nodes of Obsidian's graph view.
+class _Movable extends StatelessWidget {
+  const _Movable({required this.onDrag, required this.onEnd, required this.child});
+
+  final ValueChanged<Offset> onDrag;
+  final VoidCallback onEnd;
+  final Widget child;
+
+  @override
+  Widget build(BuildContext context) => MouseRegion(
+    cursor: SystemMouseCursors.grab,
+    child: GestureDetector(
+      onPanUpdate: (d) => onDrag(d.delta),
+      onPanEnd: (_) => onEnd(),
+      child: child,
+    ),
+  );
+}
+
+/// Sliders of the graph's look, like Obsidian's graph settings; every change is saved.
+class _SettingsPanel extends StatelessWidget {
+  const _SettingsPanel({required this.settings, required this.onEdit, required this.onPositions, required this.onClose});
+
+  final _GraphSettings settings;
+  final ValueChanged<VoidCallback> onEdit;
+  final VoidCallback onPositions;
+  final VoidCallback onClose;
+
+  Widget _slider(String label, double value, double low, double high, ValueChanged<double> onChanged) => Column(
+    crossAxisAlignment: CrossAxisAlignment.stretch,
+    children: [
+      Padding(
+        padding: const EdgeInsets.only(right: 8, top: 4),
+        child: Row(children: [
+          Expanded(child: Text(label, style: const TextStyle(fontSize: 12.5))),
+          Text('${(value * 100).round()}%', style: const TextStyle(fontSize: 12)),
+        ]),
+      ),
+      Slider(value: value.clamp(low, high), min: low, max: high, divisions: ((high - low) * 20).round(), onChanged: onChanged),
+    ],
+  );
+
+  @override
+  Widget build(BuildContext context) {
+    final cs = Theme.of(context).colorScheme;
+    final s = settings;
+    return _Pill(
+      padding: const EdgeInsets.fromLTRB(14, 4, 4, 10),
+      child: SingleChildScrollView(
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            Row(children: [
+              const Icon(Icons.tune, size: 18),
+              const SizedBox(width: 8),
+              const Expanded(child: Text('Ajustes do grafo', style: TextStyle(fontWeight: FontWeight.w600))),
+              IconButton(visualDensity: VisualDensity.compact, tooltip: 'Fechar', onPressed: onClose, icon: const Icon(Icons.close, size: 18)),
+            ]),
+            Padding(
+              padding: const EdgeInsets.only(right: 10),
+              child: Text(
+                'Arraste os nós, a empresa e os grupos (pelo título) para reorganizar; pinça ou roda do mouse para o zoom.',
+                style: TextStyle(fontSize: 11, color: cs.onSurfaceVariant),
+              ),
+            ),
+            _slider('Espaçamento entre nós', s.nodeGap, 0.3, 3, (v) => onEdit(() => s.nodeGap = v)),
+            _slider('Distância das ligações', s.linkLength, 0.4, 3, (v) => onEdit(() => s.linkLength = v)),
+            _slider('Largura dos nós', s.nodeWidth, 0.7, 2, (v) => onEdit(() => s.nodeWidth = v)),
+            _slider('Espessura das linhas', s.lineWidth, 0.3, 3, (v) => onEdit(() => s.lineWidth = v)),
+            _slider('Tamanho do texto', s.text, 0.8, 1.6, (v) => onEdit(() => s.text = v)),
+            SwitchListTile(
+              dense: true,
+              contentPadding: const EdgeInsets.only(right: 4),
+              title: const Text('Textos nas ligações'),
+              value: s.labels,
+              onChanged: (v) => onEdit(() => s.labels = v),
+            ),
+            SwitchListTile(
+              dense: true,
+              contentPadding: const EdgeInsets.only(right: 4),
+              title: const Text('Animação das ligações'),
+              value: s.animate,
+              onChanged: (v) => onEdit(() => s.animate = v),
+            ),
+            Wrap(spacing: 8, runSpacing: 4, children: [
+              OutlinedButton.icon(onPressed: onPositions, icon: const Icon(Icons.open_with, size: 16), label: const Text('Posições originais')),
+              TextButton.icon(onPressed: () => onEdit(s.reset), icon: const Icon(Icons.restart_alt, size: 16), label: const Text('Ajustes padrão')),
+            ]),
+          ],
+        ),
+      ),
     );
   }
 }
@@ -1121,13 +1514,15 @@ Path _elbow(Offset a, Offset b, double midX) {
   return path;
 }
 
-/// Down from [a] to [b]'s height, then right to [b], one rounded corner.
+/// Down (or up) from [a] to [b]'s height, then sideways to [b], one rounded corner.
 Path _drop(Offset a, Offset b) {
+  final sx = (b.dx - a.dx).sign;
+  final sy = (b.dy - a.dy).sign;
   final r = min(_radius, min((b.dx - a.dx).abs(), (b.dy - a.dy).abs()));
   return Path()
     ..moveTo(a.dx, a.dy)
-    ..lineTo(a.dx, b.dy - r)
-    ..quadraticBezierTo(a.dx, b.dy, a.dx + r, b.dy)
+    ..lineTo(a.dx, b.dy - sy * r)
+    ..quadraticBezierTo(a.dx, b.dy, a.dx + sx * r, b.dy)
     ..lineTo(b.dx, b.dy);
 }
 
@@ -1177,10 +1572,10 @@ class _FlowPainter extends CustomPainter {
     final focus = layout.focus;
     _links = 0;
     _pulse(canvas, hub);
-    _stroke(canvas, Path()..moveTo(hub.center.dx, hub.bottom)..lineTo(focus.center.dx, focus.top), neutral, 3, faded: false);
+    _stroke(canvas, _elbow(hub.bottomCenter, focus.topCenter, (hub.center.dx + focus.center.dx) / 2), neutral, 3, faded: false);
     _port(canvas, hub.bottomCenter, neutral);
     _port(canvas, focus.topCenter, neutral);
-    _text(canvas, _linkCount(total), Offset(hub.center.dx - 12, (hub.bottom + focus.top) / 2), vertical: true);
+    _text(canvas, _linkCount(total), Offset(hub.center.dx - 12 * m.text, (hub.bottom + focus.top) / 2), vertical: true);
     final trunk = layout.trunkX;
     if (trunk != null) {
       for (final g in layout.groups) {
@@ -1205,19 +1600,33 @@ class _FlowPainter extends CustomPainter {
     return selected != null && selected != n['id'];
   }
 
+  _Metrics get m => layout.m;
+
+  Rect _header(_Group g) => Rect.fromLTWH(g.rect.left, g.rect.top, g.rect.width, m.headerH);
+
+  /// Port on the side of [card] facing [fromX]: the group's edge while the card sits in its group,
+  /// the card's own edge once the user dragged it out.
+  Offset _portOf(_Group g, Rect card, double fromX) {
+    var box = card;
+    if (g.rect.contains(card.center)) box = g.rect;
+    final x = box.center.dx < fromX ? box.right : box.left;
+    return Offset(x, card.center.dy);
+  }
+
+  double _side(Rect r, double towardX) => towardX < r.center.dx ? r.left : r.right;
+
   void _inner(Canvas canvas, _Group g) {
     final focus = layout.focus;
-    final startX = g.left ? focus.left : focus.right;
-    final portX = g.left ? g.rect.right : g.rect.left;
-    final midX = (startX + portX) / 2;
+    final lift = 14 * m.text;
     if (g.collapsed) {
       final color = impactColor(_dominant(g.members));
-      final end = Offset(portX, g.rect.top + _headerH / 2);
-      final start = Offset(startX, focus.center.dy);
+      final end = _portOf(g, _header(g), focus.center.dx);
+      final start = Offset(_side(focus, end.dx), focus.center.dy);
+      final midX = (start.dx + end.dx) / 2;
       _stroke(canvas, _elbow(start, end, midX), color, 3, faded: selected != null);
       _port(canvas, start, color);
       _port(canvas, end, color);
-      _text(canvas, _linkCount(g.members.length), Offset((midX + portX) / 2, end.dy - 14));
+      _text(canvas, _linkCount(g.members.length), Offset((midX + end.dx) / 2, end.dy - lift));
       return;
     }
     final count = g.members.length;
@@ -1226,22 +1635,23 @@ class _FlowPainter extends CustomPainter {
       if (card == null) continue;
       var startY = focus.center.dy;
       if (count > 1) startY = focus.top + 12 + (focus.height - 24) * k / (count - 1);
-      final start = Offset(startX, startY);
-      final end = Offset(portX, card.center.dy);
+      final end = _portOf(g, card, focus.center.dx);
+      final start = Offset(_side(focus, end.dx), startY);
+      final midX = (start.dx + end.dx) / 2;
       final color = impactColor(n['impacto'] as String?);
       final faded = _faded(n);
       _stroke(canvas, _elbow(start, end, midX), color, _strength(n), faded: faded, bold: n['id'] == selected);
       _port(canvas, start, color.withValues(alpha: faded ? 0.2 : 1));
       _port(canvas, end, color.withValues(alpha: faded ? 0.2 : 1));
-      _text(canvas, _linkText(n, quotes), Offset((midX + portX) / 2, end.dy - 14), faded: faded);
+      _text(canvas, _linkText(n, quotes), Offset((midX + end.dx) / 2, end.dy - lift), faded: faded);
     }
   }
 
-  /// Column layout: down the trunk and right into each card (or the closed group's header).
+  /// Column layout: down the trunk and sideways into each card (or the closed group's header).
   void _column(Canvas canvas, _Group g, Offset start) {
     if (g.collapsed) {
       final color = impactColor(_dominant(g.members));
-      final end = Offset(g.rect.left, g.rect.top + _headerH / 2);
+      final end = _portOf(g, _header(g), start.dx);
       _stroke(canvas, _drop(start, end), color, 3, faded: selected != null);
       _port(canvas, end, color);
       return;
@@ -1249,7 +1659,7 @@ class _FlowPainter extends CustomPainter {
     for (final n in g.members) {
       final card = layout.cards[n['id']];
       if (card == null) continue;
-      final end = Offset(g.rect.left, card.center.dy);
+      final end = _portOf(g, card, start.dx);
       final color = impactColor(n['impacto'] as String?);
       final faded = _faded(n);
       _stroke(canvas, _drop(start, end), color, _strength(n), faded: faded, bold: n['id'] == selected);
@@ -1259,7 +1669,8 @@ class _FlowPainter extends CustomPainter {
 
   void _outer(Canvas canvas, _Group g) {
     final hub = layout.hub;
-    final start = Offset(g.left ? hub.left : hub.right, hub.center.dy + (g.column - 1) * 10);
+    final left = g.rect.center.dx < hub.center.dx;
+    final start = Offset(left ? hub.left : hub.right, hub.center.dy + (g.column - 1) * 10);
     final end = g.rect.topCenter;
     final color = impactColor(_dominant(g.members));
     var faded = selected != null;
@@ -1270,8 +1681,8 @@ class _FlowPainter extends CustomPainter {
     _port(canvas, start, color);
     _port(canvas, end, color);
     // Beside the drop to the group, so labels of two outer groups on one side never overlap.
-    final toward = g.left ? 46.0 : -46.0;
-    _text(canvas, _linkCount(g.members.length), Offset(end.dx + toward, start.dy - 12), faded: faded);
+    final toward = left ? 46.0 : -46.0;
+    _text(canvas, _linkCount(g.members.length), Offset(end.dx + toward * m.text, start.dy - 12 * m.text), faded: faded);
   }
 
   /// Paths run from the company outwards; the dashes and the dot move back along them, so the
@@ -1282,7 +1693,7 @@ class _FlowPainter extends CustomPainter {
     if (faded) alpha = 0.12;
     final paint = Paint()
       ..color = color.withValues(alpha: alpha)
-      ..strokeWidth = 0.8 + strength * 0.5 + (bold ? 1.2 : 0)
+      ..strokeWidth = (0.8 + strength * 0.5 + (bold ? 1.2 : 0)) * m.line
       ..style = PaintingStyle.stroke
       ..strokeCap = StrokeCap.round;
     final seed = (_links++ * 0.37) % 1;
@@ -1293,7 +1704,7 @@ class _FlowPainter extends CustomPainter {
       } else {
         _dashes(canvas, metric, paint);
       }
-      if (!faded) _spark(canvas, metric, color, seed);
+      if (!faded && m.motion) _spark(canvas, metric, color, seed);
     }
   }
 
@@ -1319,6 +1730,7 @@ class _FlowPainter extends CustomPainter {
 
   /// Ring growing and fading around the company logo.
   void _pulse(Canvas canvas, Rect hub) {
+    if (!m.motion) return;
     final t = (flow.value * 2) % 1;
     canvas.drawCircle(
       hub.center,
@@ -1336,8 +1748,9 @@ class _FlowPainter extends CustomPainter {
   }
 
   void _text(Canvas canvas, String text, Offset center, {bool vertical = false, bool faded = false}) {
+    if (!m.labels) return;
     final painter = TextPainter(
-      text: TextSpan(text: text, style: TextStyle(fontSize: 10.5, color: label.withValues(alpha: faded ? 0.3 : 0.9))),
+      text: TextSpan(text: text, style: TextStyle(fontSize: 10.5 * m.text, color: label.withValues(alpha: faded ? 0.3 : 0.9))),
       textDirection: TextDirection.ltr,
     )..layout();
     if (!vertical) {
@@ -1375,14 +1788,29 @@ class _Legend extends StatelessWidget {
 
 /// Overview of the canvas with the visible area, zoom percent and zoom buttons.
 class _MiniMap extends StatelessWidget {
-  const _MiniMap({required this.view, required this.layout, required this.viewport, required this.onZoom, required this.onFit, required this.onJump});
+  const _MiniMap({
+    required this.view,
+    required this.layout,
+    required this.viewport,
+    required this.showMap,
+    required this.tall,
+    required this.onZoom,
+    required this.onFit,
+    required this.onJump,
+    required this.onTall,
+  });
 
   final TransformationController view;
   final _Layout layout;
   final Size viewport;
+
+  /// Phones keep only the buttons: the overview would cover half of the graph.
+  final bool showMap;
+  final bool tall;
   final ValueChanged<double> onZoom;
   final VoidCallback onFit;
   final ValueChanged<Offset> onJump;
+  final VoidCallback onTall;
 
   void _tap(TapDownDetails d) {
     final (k, offset) = _miniFit(layout.size);
@@ -1398,9 +1826,9 @@ class _MiniMap extends StatelessWidget {
         final m = view.value;
         final visible = MatrixUtils.transformRect(Matrix4.inverted(m), Offset.zero & viewport);
         return _Pill(
-          padding: const EdgeInsets.fromLTRB(8, 8, 8, 0),
+          padding: EdgeInsets.fromLTRB(8, showMap ? 8 : 0, 8, 0),
           child: Column(mainAxisSize: MainAxisSize.min, children: [
-            GestureDetector(
+            if (showMap) GestureDetector(
               onTapDown: _tap,
               child: SizedBox.fromSize(
                 size: _miniSize,
@@ -1412,6 +1840,12 @@ class _MiniMap extends StatelessWidget {
               Text('${(m.getMaxScaleOnAxis() * 100).round()}%', style: const TextStyle(fontSize: 12)),
               IconButton(visualDensity: VisualDensity.compact, tooltip: 'Aumentar', onPressed: () => onZoom(1.25), icon: const Icon(Icons.add, size: 16)),
               IconButton(visualDensity: VisualDensity.compact, tooltip: 'Ajustar à tela', onPressed: onFit, icon: const Icon(Icons.fit_screen, size: 16)),
+              IconButton(
+                visualDensity: VisualDensity.compact,
+                tooltip: tall ? 'Altura normal' : 'Altura da tela',
+                onPressed: onTall,
+                icon: Icon(tall ? Icons.unfold_less : Icons.unfold_more, size: 16),
+              ),
             ]),
           ]),
         );
@@ -1452,10 +1886,13 @@ class _MiniPainter extends CustomPainter {
 }
 
 class _GroupBox extends StatelessWidget {
-  const _GroupBox({required this.group, required this.onToggle});
+  const _GroupBox({required this.group, required this.header, required this.onToggle, required this.onDrag, required this.onDragEnd});
 
   final _Group group;
+  final double header;
   final VoidCallback onToggle;
+  final ValueChanged<Offset> onDrag;
+  final VoidCallback onDragEnd;
 
   @override
   Widget build(BuildContext context) {
@@ -1468,8 +1905,11 @@ class _GroupBox extends StatelessWidget {
         boxShadow: _shadow(cs),
       ),
       alignment: Alignment.topLeft,
-      child: SizedBox(
-        height: _headerH,
+      child: _Movable(
+        onDrag: onDrag,
+        onEnd: onDragEnd,
+        child: SizedBox(
+        height: header,
         child: Row(children: [
           const SizedBox(width: 8),
           Material(
@@ -1494,6 +1934,7 @@ class _GroupBox extends StatelessWidget {
             child: Text('${group.members.length}', style: TextStyle(fontSize: 11, color: cs.primary, fontWeight: FontWeight.w600)),
           ),
         ]),
+      ),
       ),
     );
   }
@@ -1613,7 +2054,10 @@ class _NodeCard extends StatelessWidget {
     var subtitle = '$kind · $impact';
     if (ticker.isNotEmpty) subtitle = '${node['nome']}';
     final image = logo;
-    return MouseRegion(
+    return Tooltip(
+      message: '${node['nome']}\n${node['relacao']}',
+      waitDuration: const Duration(milliseconds: 600),
+      child: MouseRegion(
       cursor: SystemMouseCursors.click,
       onEnter: (_) => onHover(id),
       onExit: (_) => onHover(null),
@@ -1664,6 +2108,7 @@ class _NodeCard extends StatelessWidget {
             ]),
           ),
         ),
+      ),
       ),
     );
   }
@@ -1852,15 +2297,17 @@ class _LinksTableState extends State<_LinksTable> {
         builder: (context, box) {
           final wide = box.maxWidth > 560;
           final kind = box.maxWidth > 420;
+          final impactW = box.maxWidth < 380 ? 68.0 : 84.0;
+          final todayW = box.maxWidth < 380 ? 56.0 : 76.0;
           return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
             Row(children: [
               const SizedBox(width: 54),
               Expanded(flex: 3, child: Text('Ligação', style: head)),
               if (kind) Expanded(flex: 2, child: Text('Tipo', style: head)),
               if (wide) Expanded(flex: 4, child: Text('Relação', style: head)),
-              SizedBox(width: 84, child: Text('Impacto', style: head)),
+              SizedBox(width: impactW, child: Text('Impacto', style: head)),
               SizedBox(
-                width: 76,
+                width: todayW,
                 child: InkWell(
                   onTap: () => setState(() => _byChange = !_byChange),
                   child: Row(mainAxisAlignment: MainAxisAlignment.end, children: [
@@ -1871,14 +2318,14 @@ class _LinksTableState extends State<_LinksTable> {
               ),
             ]),
             const SizedBox(height: 4),
-            for (final n in _sorted()) _row(context, n, wide: wide, kind: kind),
+            for (final n in _sorted()) _row(context, n, wide: wide, kind: kind, impactW: impactW, todayW: todayW),
           ]);
         },
       ),
     );
   }
 
-  Widget _row(BuildContext context, Doc n, {required bool wide, required bool kind}) {
+  Widget _row(BuildContext context, Doc n, {required bool wide, required bool kind, required double impactW, required double todayW}) {
     final cs = Theme.of(context).colorScheme;
     final id = n['id'] as String;
     final impact = n['impacto'] as String?;
@@ -1903,12 +2350,16 @@ class _LinksTableState extends State<_LinksTable> {
           Container(width: 14, height: 3, margin: const EdgeInsets.only(right: 8), color: color),
           Expanded(
             flex: 3,
-            child: Text(ticker.isEmpty ? '${n['nome']}' : '$ticker · ${n['nome']}', maxLines: 1, overflow: TextOverflow.ellipsis, style: text),
+            child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+              Text(ticker.isEmpty ? '${n['nome']}' : '$ticker · ${n['nome']}', maxLines: 1, overflow: TextOverflow.ellipsis, style: text),
+              if (!wide)
+                Text('${n['relacao']}', maxLines: 2, overflow: TextOverflow.ellipsis, style: TextStyle(fontSize: 11, color: cs.onSurfaceVariant)),
+            ]),
           ),
           if (kind) Expanded(flex: 2, child: Text(_kindLabels[n['tipo']] ?? 'Outro', maxLines: 1, overflow: TextOverflow.ellipsis, style: text)),
           if (wide) Expanded(flex: 4, child: Text('${n['relacao']}', maxLines: 1, overflow: TextOverflow.ellipsis, style: text)),
           SizedBox(
-            width: 84,
+            width: impactW,
             child: Align(
               alignment: Alignment.centerLeft,
               child: Container(
@@ -1919,7 +2370,7 @@ class _LinksTableState extends State<_LinksTable> {
             ),
           ),
           SizedBox(
-            width: 76,
+            width: todayW,
             child: Text(
               change == null ? '—' : _signed(change),
               textAlign: TextAlign.right,
