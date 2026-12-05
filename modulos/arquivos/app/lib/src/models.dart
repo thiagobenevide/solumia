@@ -457,3 +457,91 @@ String newId() =>
     DateTime.now().microsecondsSinceEpoch.toRadixString(36) + _random.nextInt(1 << 20).toRadixString(36);
 
 double _round(double v) => (v * 100).roundToDouble() / 100;
+
+/// What a shelf item is (`material` of `/api/arquivos/literatura`, classified by Claude).
+enum WorkKind {
+  article('artigo', 'Artigos científicos'),
+  book('livro', 'Livros'),
+  other('outro', 'Outros conteúdos');
+
+  const WorkKind(this.key, this.label);
+
+  final String key;
+  final String label;
+
+  static WorkKind? of(String? key) {
+    for (final m in WorkKind.values) {
+      if (m.key == key) return m;
+    }
+    return null;
+  }
+}
+
+/// One work on the literature shelf: a readable file of Arquivos or a Leituras card without a file.
+class LiteratureItem {
+  LiteratureItem({
+    required this.id,
+    required this.fromFile,
+    required this.fileId,
+    required this.title,
+    required this.material,
+    required this.subtype,
+    required this.authors,
+    required this.year,
+    required this.area,
+    required this.readingStatus,
+    required this.highlights,
+    required this.ready,
+  });
+
+  factory LiteratureItem.fromJson(Map<String, dynamic> j) => LiteratureItem(
+    id: j['id'] as String,
+    fromFile: j['origem'] == 'arquivo',
+    fileId: j['arquivo_id'] as String?,
+    title: j['titulo'] as String? ?? '',
+    material: WorkKind.of(j['material'] as String?),
+    subtype: j['subtipo'] as String? ?? '',
+    authors: j['autores'] as String? ?? '',
+    year: (j['ano'] as num?)?.toInt(),
+    area: j['area'] as String? ?? '',
+    readingStatus: j['status_leitura'] as String?,
+    highlights: (j['destaques'] as num?)?.toInt() ?? 0,
+    ready: j['status'] == 'pronto',
+  );
+
+  final String id;
+  final bool fromFile;
+  final String? fileId;
+  final String title;
+
+  /// `null` while Claude has not classified it.
+  final WorkKind? material;
+  final String subtype;
+  final String authors;
+  final int? year;
+  final String area;
+
+  /// `quero ler`, `lendo`, `lido` when there is a Leituras card.
+  final String? readingStatus;
+  final int highlights;
+  final bool ready;
+}
+
+/// Claude's organizing run: `parado`, `rodando`, `concluido` or `erro`.
+class ShelfOrganizing {
+  ShelfOrganizing(this.state, this.done, this.total, this.error);
+
+  factory ShelfOrganizing.fromJson(Map<String, dynamic> j) => ShelfOrganizing(
+    j['estado'] as String? ?? 'parado',
+    (j['feitos'] as num?)?.toInt() ?? 0,
+    (j['total'] as num?)?.toInt() ?? 0,
+    j['erro'] as String?,
+  );
+
+  final String state;
+  final int done;
+  final int total;
+  final String? error;
+
+  bool get running => state == 'rodando';
+}

@@ -43,6 +43,26 @@ class FilesApi {
 
   Future<void> delete(String id) => _api.delete('api/arquivos/$id');
 
+  /// The literature shelf: readable files + Leituras cards without a file, and Claude's organizing run.
+  Future<(List<LiteratureItem>, ShelfOrganizing)> literature() async {
+    final j = await _api.get('api/arquivos/literatura') as Map<String, dynamic>;
+    final items = <LiteratureItem>[];
+    for (final i in j['itens'] as List) {
+      items.add(LiteratureItem.fromJson(i as Map<String, dynamic>));
+    }
+    return (items, ShelfOrganizing.fromJson(j['organizacao'] as Map<String, dynamic>));
+  }
+
+  /// Claude classifies what is not classified yet ([all] redoes everything).
+  Future<ShelfOrganizing> organizeLiterature({bool all = false}) async =>
+      ShelfOrganizing.fromJson(await _api.post('api/arquivos/literatura/classificar', {'todos': all}));
+
+  Future<ShelfOrganizing> organizingState() async =>
+      ShelfOrganizing.fromJson(await _api.get('api/arquivos/literatura/classificar'));
+
+  /// The person corrects the class Claude chose.
+  Future<void> setMaterial(String fileId, WorkKind m) => _api.patch('api/arquivos/$fileId', {'material': m.key});
+
   Future<FileItem> duplicate(String id) async => FileItem.fromJson(await _api.post('api/arquivos/$id/duplicar'));
 
   Future<void> reconvert(String id) => _api.post('api/arquivos/$id/converter');
@@ -59,6 +79,8 @@ class FilesApi {
   /// Replaces the original with the edited version; DOCX/PPTX/spreadsheets go back to `convertendo`.
   Future<FileItem> replaceOriginal(String id, String name, List<int> bytes) async =>
       FileItem.fromJson(await _api.enviarArquivo('api/arquivos/$id/original', 'arquivo', name, bytes, metodo: 'PUT'));
+
+  Uri thumbnailOf(String id) => _api.url('api/arquivos/$id/miniatura');
 
   Uri thumbnailUrl(FileItem a) => _api.url('api/arquivos/${a.id}/miniatura?v=${a.updated.millisecondsSinceEpoch}');
 

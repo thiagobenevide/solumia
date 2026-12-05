@@ -20,6 +20,7 @@ import '../models.dart';
 import '../offline.dart';
 import 'highlight_actions.dart';
 import 'highlights_tab.dart';
+import 'shelf_tab.dart';
 
 const acceptedExtensions = [
   'pdf',
@@ -101,11 +102,12 @@ class LibraryScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => DefaultTabController(
-    length: 2,
+    length: 3,
     child: Column(
       children: [
         const TabBar(
           tabs: [
+            Tab(icon: Icon(Icons.shelves), text: 'Estante'),
             Tab(icon: Icon(Icons.folder_open_outlined), text: 'Arquivos'),
             Tab(icon: Icon(Icons.border_color_outlined), text: 'Destaques'),
           ],
@@ -113,6 +115,7 @@ class LibraryScreen extends StatelessWidget {
         Expanded(
           child: TabBarView(
             children: [
+              ShelfTab(api: api),
               _FilesTab(api: api),
               HighlightsTab(api: api),
             ],
