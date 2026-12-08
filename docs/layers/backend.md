@@ -92,4 +92,4 @@ htmx visual editor. It runs on the PC and is exposed to the VPS through a revers
 ## Tests
 
 `plataforma/backend/tests`, `plataforma/worker/tests`, `modulos/empreendimento/esteira/tests`. Run them with
-`infra/scripts/verificar` (changed files only).
+`infra/scripts/check` (changed files only).

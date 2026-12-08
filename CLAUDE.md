@@ -5,11 +5,14 @@ Monorepo local-first: `plataforma/` (backend FastAPI na VPS, worker no PC com GP
 YAML compatível com o Obsidian) e `modulos/<m>/` (backend/worker/app de cada domínio). Só `empreendimento` tem código:
 `esteira/` (pipeline de vídeos, venv próprio, tem `CLAUDE.md` próprio), `youtube/` (canais como notas do cofre,
 `/api/youtube`; importa do vault com `python -m youtube.importer`) e `app/` (telas Flutter, `CLAUDE.md` próprio).
+Módulos são plugins (ARCHITECTURE §9): backend por entry point `solumia.plugins` (`<pacote>/plugin.py`),
+worker por `solumia.worker_plugins`, app por `lib/plugin.dart` + `infra/scripts/plugins_app`; nada de importar
+módulo em `main.py`/`main.dart`/`ws_client.py`. SDK de terceiros em `sdk/` (`AGENTS.md`).
 Decisões em `docs/ARCHITECTURE.md` (ler só a seção pedida, por `grep -n '^## '`).
 
 ## Comandos
 
-- Validar: `infra/scripts/verificar [caminhos]` — ruff, pytest e `flutter analyze` só do que mudou, saída
+- Validar: `infra/scripts/check [caminhos]` — ruff, pytest e `flutter analyze` só do que mudou, saída
   compacta. É a única validação padrão; não rodar as ferramentas soltas com saída cheia.
 - Flutter fora do PATH: `~/development/flutter/bin/flutter`. Pub workspace na raiz (`flutter pub get` na raiz).
 - Artigos científicos: `docs/research/` (pasta por problema; fonte = `catalog.toml`); `infra/scripts/papers
@@ -27,7 +30,7 @@ Processo para cada pedido:
    ou se a mudança atravessar o arquivo. Nunca reler o que já está no contexto nem o que acabou de editar.
 4. **Editar** com `Edit` (troca mínima). `Write` só para arquivo novo ou reescrita real. Várias edições
    independentes no mesmo turno, em paralelo.
-5. **Validar uma vez** no fim com `infra/scripts/verificar`; se falhar, corrigir e rodar de novo só o caminho.
+5. **Validar uma vez** no fim com `infra/scripts/check`; se falhar, corrigir e rodar de novo só o caminho.
 6. **Responder curto**: o que mudou (arquivo:linha), o que falhou, próximo passo. Sem colar código já
    escrito, sem repetir saída de comando, sem resumo do que o usuário pediu.
 
@@ -38,7 +41,7 @@ Proibido sem pedido explícito:
   `linux/flutter/generated_*`, `tests/dados/`, `$AGENT_DATA` (`~/agent-data`). Para JSON grande:
   `jq` com filtro ou `head -c 2000`; para logs: `tail -n 50` ou `grep`.
 - `git log -p`, `git diff` sem `--stat` em mudança grande (ver `--stat` primeiro e depois o arquivo).
-- Rodar o app ou servidores para "ver se funciona" quando `verificar` basta.
+- Rodar o app ou servidores para "ver se funciona" quando `check` basta.
 
 Saída de comandos: sempre o modo quieto (`-q`, `--quiet`, `--no-header`, `| tail -n 30`). Teste falhando:
 rodar só ele (`pytest caminho::teste -q`).
@@ -61,4 +64,4 @@ Anthropic (SDK `anthropic`/chave): padrão em `plataforma/shared/src/shared/clau
 ## Compact instructions
 
 Ao compactar, manter: pedido atual, arquivos tocados (caminho:linha), decisões tomadas e falhas pendentes do
-`verificar`. Descartar saídas de comandos, conteúdo de arquivos lidos e tentativas já descartadas.
+`check`. Descartar saídas de comandos, conteúdo de arquivos lidos e tentativas já descartadas.

@@ -63,7 +63,7 @@ sequenceDiagram
 
 ## In-app updates
 
-`infra/scripts/publicar_app` builds the APK, the Linux app and the watch app with
+`infra/scripts/publish_app` builds the APK, the Linux app and the watch app with
 `--dart-define=BUILD=<minutes since 1970>` and publishes them to the VPS; the app compares against
 `/api/atualizacoes` and offers an **update** button (`plataforma/app/lib/atualizacao.dart`, `ota_update` on
 Android). Build `0` (development) never offers to update itself.
@@ -73,10 +73,10 @@ Android). Build `0` (development) never offers to update itself.
 - `plataforma/app/android/.../consumo/ConsumoPlugin.kt`: app usage reading (`PACKAGE_USAGE_STATS`) for the
   Saúde module. Read-only; see the VPN decision in [Network](network.md#vpn).
 - Rule: phone and watch features **work in the background**, never depending on an open screen.
-- Native code is not covered by `infra/scripts/verificar`; it requires an on-device build.
+- Native code is not covered by `infra/scripts/check`; it requires an on-device build.
 
 ## Conventions
 
 - UI strings and identifiers follow the codebase language (Portuguese).
 - Modules with non-obvious structure carry their own `CLAUDE.md` (`modulos/*/app/CLAUDE.md`).
-- Validation: `flutter analyze` through `infra/scripts/verificar`.
+- Validation: `flutter analyze` through `infra/scripts/check`.

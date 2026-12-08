@@ -1,0 +1,7 @@
+name: solumia_ui
+description: Solumia plugin SDK for Dart (contract types generated from sdk/contracts).
+version: 0.1.0
+publish_to: none
+
+environment:
+  sdk: ^3.5.0

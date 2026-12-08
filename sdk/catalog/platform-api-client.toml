@@ -1,0 +1,7 @@
+name = "Platform API client"
+language = "python"
+kind = "community + official"
+where = "sdk/python/solumia_sdk/client.py"
+api = "PlatformApi().chat(messages) · notes(q) · note(id) · create_note(...) · get/put/delete(key) · publish(topic, data) · events(since) · worker(task, payload)"
+purpose = "Every call of an out-of-process plugin to the platform, with the plugin token; 403 when the manifest lacks the permission."
+example = "sdk/templates/community-python/my_plugin/server.py"

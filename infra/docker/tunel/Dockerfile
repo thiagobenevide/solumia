@@ -1,4 +1,4 @@
-# VPS end of the reverse SSH tunnel: the PC connects (infra/scripts/conectar_vps) and publishes the esteira
+# VPS end of the reverse SSH tunnel: the PC connects (infra/scripts/connect_vps) and publishes the esteira
 # (its :8765) as tunel:8765 on the compose network. Key only, reverse forwarding only.
 FROM alpine:3.20
 

@@ -42,4 +42,4 @@ Galeria de quadros + quadro infinito vetorial. Fala com `/api/design` (ver `../R
   paleta, arrastar/redimensionar com grade 4 px, props por tipo, listas em JSON, notas, desfazer, autosalvar 1,2 s,
   menu IA exportar/importar; a exportação manda antes o PNG de cada tela via `renderizarTela`), `galeria.dart`. Teste: `test/wireframe_test.dart`.
 
-Validar: `infra/scripts/verificar modulos/design`.
+Validar: `infra/scripts/check modulos/design`.

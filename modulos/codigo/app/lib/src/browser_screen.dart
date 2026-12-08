@@ -69,7 +69,7 @@ class _BrowserScreenState extends State<BrowserScreen> {
       // 404 here = VPS backend older than the browser (the /arvore and /arquivo routes do not exist there yet).
       final error = e is ApiErro && e.status == 404
           ? 'O backend da VPS está desatualizado e ainda não tem o navegador de código. '
-                'Atualize a VPS (peça aqui no Código "atualizar a VPS" ou rode infra/scripts/atualizar_vps) e tente de novo.'
+                'Atualize a VPS (peça aqui no Código "atualizar a VPS" ou rode infra/scripts/update_vps) e tente de novo.'
           : e;
       if (mounted) setState(() => _error = error);
     } finally {

@@ -21,7 +21,7 @@ sealed interface Stage {
 }
 
 /**
- * Update from the watch itself: `publicar_app` puts `relogio.apk` on the VPS with the same `build`
+ * Update from the watch itself: `publish_app` puts `relogio.apk` on the VPS with the same `build`
  * as `versao.json`; if it is greater than the installed versionCode, Home shows "Atualizar". After
  * installing, the first open shows the celebration ([justUpdated]).
  */

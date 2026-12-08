@@ -48,7 +48,7 @@ FIELDS_TRACK = {
 }
 
 
-class NotFound(Exception):
+class NotFound(LookupError):
     pass
 
 

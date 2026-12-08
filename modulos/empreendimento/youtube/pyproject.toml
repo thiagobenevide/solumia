@@ -9,10 +9,17 @@ description = "YouTube channels backend (Empreendimento): channels, themes, stor
 requires-python = ">=3.12"
 license = { text = "MIT" }
 dependencies = [
+    "agent-shared",
     "fastapi>=0.115,<1.0",
     "pydantic>=2.9,<3.0",
     "pyyaml>=6.0",
 ]
+
+[project.entry-points."solumia.plugins"]
+"solumia.empreendimento" = "youtube.plugin:PLUGIN"
+
+[tool.uv.sources]
+agent-shared = { workspace = true }
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/youtube"]

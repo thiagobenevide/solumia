@@ -3,7 +3,7 @@ import subprocess
 from pathlib import Path
 from types import SimpleNamespace
 
-from worker.coding import Code, changes, lines_new, stages
+from coding.worker import Code, changes, lines_new, stages
 
 
 def test_new_lines_and_changes() -> None:

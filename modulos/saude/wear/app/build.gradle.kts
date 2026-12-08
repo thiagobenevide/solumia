@@ -14,7 +14,7 @@ android {
         applicationId = "com.thiagobenevide.agent.relogio"
         minSdk = 30 // Wear OS 3 (Galaxy Watch 4 em diante)
         targetSdk = 36
-        // build from publicar_app/instalar (-Pbuild=minutes since 1970): "Atualizar app" compares against it
+        // build from publish_app/instalar (-Pbuild=minutes since 1970): "Atualizar app" compares against it
         versionCode = (findProperty("build") as String?)?.toInt() ?: 1
         versionName = (findProperty("versionName") as String?) ?: "0.1.0"
     }

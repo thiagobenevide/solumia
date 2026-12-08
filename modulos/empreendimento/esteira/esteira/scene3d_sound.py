@@ -136,6 +136,15 @@ def write_wav(samples, path):
     return path
 
 
+def make_streamable(video):
+    """Moves the moov atom to the front so the browser starts playing before the download ends."""
+    output = video.with_name(video.stem + ".fast.mp4")
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(video), "-c", "copy",
+                    "-movflags", "+faststart", str(output)], check=True)
+    output.replace(video)
+    return video
+
+
 def add_to_video(data, video):
     """Synthesizes the scene's Foley and muxes it into the video (video stream copied)."""
     if not contacts(data) and data.get("ground") != "moon":
@@ -143,7 +152,8 @@ def add_to_video(data, video):
     track = write_wav(mix(data, data["duration"]), video.with_suffix(".wav"))
     output = video.with_name(video.stem + ".sound.mp4")
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(video), "-i", str(track),
-                    "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", str(output)],
+                    "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest",
+                    "-movflags", "+faststart", str(output)],
                    check=True)
     output.replace(video)
     track.unlink()

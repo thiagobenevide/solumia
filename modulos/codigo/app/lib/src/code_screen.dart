@@ -364,7 +364,7 @@ class _SessionViewState extends State<SessionView> {
                 SwitchListTile(
                   contentPadding: EdgeInsets.zero,
                   title: const Text('Publicar versão do app'),
-                  subtitle: const Text('infra/scripts/publicar_app: novo build no "Atualizar app"'),
+                  subtitle: const Text('infra/scripts/publish_app: novo build no "Atualizar app"'),
                   value: publish,
                   onChanged: (v) => setValue(() => publish = v),
                 ),

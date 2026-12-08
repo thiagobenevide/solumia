@@ -1058,7 +1058,9 @@ def build(brief, pack="", render=False, seconds=8.0, words=None, reference=""):
         local.free_gpu()  # Cycles renders on the GPU: the LLM leaves the VRAM first
         run_blender(scene_file, "video", folder / "scene.mp4")
         from esteira import scene3d_sound  # Foley from the animation's contacts
-        scene3d_sound.add_to_video(json.loads(scene_file.read_text()), folder / "scene.mp4")
+        video = folder / "scene.mp4"
+        if scene3d_sound.add_to_video(json.loads(scene_file.read_text()), video) is None:
+            scene3d_sound.make_streamable(video)
         write_credits(scene_file, folder)
         print(f"  video: {folder / 'scene.mp4'} ({scene.duration:g}s)")
     print(f"  scene: {folder / 'scene.json'}")

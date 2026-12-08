@@ -79,6 +79,25 @@ class Settings(BaseSettings):
     chat_request_timeout_seconds: float = 120.0
     """Timeout aguardando a resposta do worker para um chat completion."""
 
+    # --- Plugins (ARCHITECTURE §9) ---
+    plugins_dir: str = "~/agent-data/plugins"
+    """Plugins de terceiros: `installed/<id>/` (código + plugin.toml), `data/<id>/` (dados de cada
+    um), `enabled.json` (ligados) e `plugins.lock` (versões e checksums instalados)."""
+
+    plugins_indice_oficial: str = ""
+    """URL do índice oficial (JSON `{"plugins": [...]}` num repositório git); vazio: sem
+    catálogo."""
+
+    plugins_chave_oficial: str = "vHVr2e3Fz8xIuQog1+thqZmSTUngw/fRijh9YWrOxU0="
+    """Chave pública Ed25519 (base64, 32 bytes) do índice oficial: os pacotes dele só instalam com
+    assinatura válida, e só com ela aparece o selo "verificado"."""
+
+    plugins_indice_comunidade: str = ""
+    """URL do índice da comunidade; outros índices o usuário adiciona na tela Plugins."""
+
+    plugins_chave_comunidade: str = ""
+    """Chave pública Ed25519 do índice da comunidade (vazio: pacotes sem assinatura)."""
+
     # --- Notes ---
     notas_dir: str = "~/agent-data/notas"
     """Pasta dos Markdown das notas (pode ser o vault do Obsidian ou uma subpasta dele)."""
@@ -111,7 +130,7 @@ class Settings(BaseSettings):
 
     # --- App update ---
     atualizacoes_dir: str = "~/agent-data/atualizacoes"
-    """APK, pacote Linux e versao.json publicados por infra/scripts/publicar_app."""
+    """APK, pacote Linux e versao.json publicados por infra/scripts/publish_app."""
 
     # --- Health ---
     saude_dir: str = "~/agent-data/saude"

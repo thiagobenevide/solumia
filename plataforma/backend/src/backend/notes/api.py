@@ -51,8 +51,13 @@ def list_all(cofre: VaultDep, q: str = "", tipo: str | None = None, tag: str | N
 
 
 @router.get("/tipos")
-def kinds() -> Any:
-    return KINDS
+def kinds(request: Request) -> Any:
+    found = list(KINDS)
+    host = getattr(request.app.state, "plugin_host", None)
+    if host is not None:
+        for kinds_of_plugin in host.collect("note_types"):
+            found += kinds_of_plugin
+    return found
 
 
 @router.get("/sugestoes")

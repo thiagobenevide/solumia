@@ -77,7 +77,7 @@ def test_tab_receives_request_steps_and_continues_session(api: TestClient) -> No
     api.post(f"/api/codigo/sessoes/{aba['id']}/commit", json={"push": True, "publicar": True})
     _, payload = api.app.state.requests[-1]  # type: ignore[attr-defined]
     assert payload["claude_sessao"] == "abc"
-    assert "git push" in payload["texto"] and "publicar_app" in payload["texto"]
+    assert "git push" in payload["texto"] and "publish_app" in payload["texto"]
 
 
 def test_stop_unlocks_tab_without_process_on_pc(api: TestClient) -> None:

@@ -48,7 +48,7 @@ class CodeApi {
 
   Future<CodeTab> parar(String id) async => CodeTab.fromJson(await _api.post('api/codigo/sessoes/$id/parar'));
 
-  /// Asks the tab's Claude to commit what it changed; [push] and [publish] (`publicar_app`).
+  /// Asks the tab's Claude to commit what it changed; [push] and [publish] (`publish_app`).
   Future<CodeTab> commit(String id, {String mensagem = '', bool push = true, bool publish = false}) async =>
       CodeTab.fromJson(await _api.post('api/codigo/sessoes/$id/commit', {
         'mensagem': mensagem,

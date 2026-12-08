@@ -822,8 +822,6 @@ class Mapper:
         that
         have none yet, and fills missing DOI/link/reference in the existing ones, so the matrix and
         the spreadsheet cite correctly and with the article link."""
-        from studies.studies import AREAS
-
         cards = {
             x["arquivo_id"]: x for x in self.studies.readings.ler() if x.get("arquivo_id")
         }
@@ -845,7 +843,7 @@ class Mapper:
                 "titulo": ref["titulo"] or ref["arquivo_titulo"] or reference[:200],
                 "autor": ref["autor_citacao"],
                 "tipo": "artigo",
-                "area": AREAS[0],
+                "area": getattr(self.app.state, "estudos_area_padrao", "Geral"),
                 "status": "lido",
                 "arquivo_id": ref["arquivo_id"],
                 "ano": ref["ano"],
@@ -903,11 +901,9 @@ MapperDep = Annotated[Mapper, Depends(get_mapper)]
 
 
 def _project(m: Mapper, id_: str) -> dict[str, Any]:
-    from studies.studies import NotFound
-
     try:
         project: dict[str, Any] = m.studies.projects.obter(id_)
-    except NotFound as e:
+    except LookupError as e:  # Studies' NotFound
         raise HTTPException(404, "Projeto não encontrado") from e
     return project
 

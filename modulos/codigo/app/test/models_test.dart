@@ -24,9 +24,9 @@ void main() {
   test('atividade mostra a última ferramenta e some no fim', () {
     final steps = [
       SessionStep({'tipo': 'pedido', 'texto': 'crie', 'imagens': ['000-a.png']}),
-      SessionStep({'tipo': 'ferramenta', 'nome': 'Bash', 'resumo': 'infra/scripts/verificar'}),
+      SessionStep({'tipo': 'ferramenta', 'nome': 'Bash', 'resumo': 'infra/scripts/check'}),
     ];
-    expect(activity(steps), 'Bash: infra/scripts/verificar');
+    expect(activity(steps), 'Bash: infra/scripts/check');
     expect(steps.first.images, ['000-a.png']);
     steps.add(SessionStep({'tipo': 'fim', 'turnos': 4, 'duracao_ms': 75000, 'custo_usd': 0.5}));
     expect(activity(steps), '');

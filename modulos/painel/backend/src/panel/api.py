@@ -20,6 +20,7 @@ from pydantic import BaseModel, Field
 from panel import agent, performance
 from panel.meter import Meter
 from panel.nagger import Invalid, Nagger, NotFound
+from shared.plugins import LLMUnavailable  # noqa: F401 (re-exported)
 
 router = APIRouter(tags=["painel"])
 log = logging.getLogger(__name__)
@@ -46,8 +47,6 @@ SYSTEM = (
 )
 
 
-class LLMUnavailable(Exception):
-    pass
 
 
 @dataclass

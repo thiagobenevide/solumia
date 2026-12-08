@@ -40,7 +40,7 @@ recorded as a new decision in [section 3](#3-decision-log).
 
 Today the system works, but its configuration is spread across:
 
-- shell scripts (`infra/scripts/instalar_vps`, `atualizar_vps`, `conectar_vps`, `backup`, `publicar_app`);
+- shell scripts (`infra/scripts/install_vps`, `update_vps`, `connect_vps`, `backup`, `publish_app`);
 - several `.env` files (`.env.prd`, `.env.pc`, `plataforma/backend/.env`, `plataforma/worker/.env`);
 - values hard-coded for the owner's machines (domain defaults in scripts, the PC's MAC address, paths such as
   `~/development/flutter`, `~/Documents/github/agent`);
@@ -464,7 +464,7 @@ Somebody must build every artifact for every platform. GitHub Actions, with Linu
 
 | Workflow | Trigger | Does |
 |---|---|---|
-| `check` | every push and PR | ruff, mypy, pytest, `flutter analyze`, Flutter tests (the same as `infra/scripts/verificar`) |
+| `check` | every push and PR | ruff, mypy, pytest, `flutter analyze`, Flutter tests (the same as `infra/scripts/check`) |
 | `release` | version tag `vX.Y.Z` | builds all artifacts, generates `SHA256SUMS`, signs, publishes the release and images |
 | `security` | weekly and on PR | secret scanning (gitleaks), dependency audit |
 
@@ -570,21 +570,21 @@ current repository.
 
 | Where | Value | Becomes |
 |---|---|---|
-| `infra/scripts/atualizar_vps`, `publicar_app`, `empacotar_linux` | owner's domain as fallback | required manifest value |
+| `infra/scripts/update_vps`, `publish_app`, `package_linux` | owner's domain as fallback | required manifest value |
 | `plataforma/backend/src/backend/core/config.py` | PC MAC address (`wol_mac`) | manifest, empty by default |
 | `plataforma/worker/src/worker/core/config.py:112` | `~/Documents/github/agent` | manifest (`repo` capability) |
 | `plataforma/worker/src/worker/core/config.py:124` | `~/development/flutter` | detected or configured path |
 | `modulos/empreendimento/esteira/esteira/ia/llama.py` | `~/development/llama.cpp/...` | detected or configured path |
-| `empacotar_linux` | desktop entry with the owner's package id | neutral project id |
+| `package_linux` | desktop entry with the owner's package id | neutral project id |
 
 ### 17.8 Scripts become role implementations
 
 | Current script | Becomes |
 |---|---|
-| `instalar_vps`, `atualizar_vps` | `gateway`, `tunnel`, `collabora` roles applied by the core |
-| `conectar_vps` | `worker` and `tunnel` client on the host |
+| `install_vps`, `update_vps` | `gateway`, `tunnel`, `collabora` roles applied by the core |
+| `connect_vps` | `worker` and `tunnel` client on the host |
 | `backup` | backup step of the core, scheduled by the core |
-| `publicar_app` | CI `release` workflow |
+| `publish_app` | CI `release` workflow |
 | `python -m backend.auth.security` | Account screen |
 
 The scripts can remain during the transition, called by the core, and are removed once each role is native.

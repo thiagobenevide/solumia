@@ -19,10 +19,16 @@ agent-worker = { workspace = true }
 line-length = 100
 target-version = "py312"
 src = ["plataforma/*/src", "modulos/*/backend/src"]
+# vendored Claude Code skill (reel editor), kept as upstream wrote it
+extend-exclude = ["modulos/empreendimento/skill-vertical-main"]
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "UP", "B", "ASYNC", "SIM"]
 ignore = ["B008", "SIM108"]  # if/else explícito é preferido ao ternário
+
+[tool.ruff.lint.per-file-ignores]
+# templates are copied and renamed: their package name is not first-party here
+"sdk/templates/**" = ["I001"]
 
 [tool.ruff.lint.isort]
 known-first-party = ["backend", "worker", "shared", "health", "studies", "routines", "design", "electronics", "coding", "finance", "panel", "youtube", "exams"]

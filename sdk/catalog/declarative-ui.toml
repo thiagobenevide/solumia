@@ -1,0 +1,7 @@
+name = "Declarative UI"
+language = "dart (renderer) + any (plugin)"
+kind = "community"
+where = "plataforma/app_core/lib/src/ui_declarativa.dart · contract UiNode in sdk/contracts/contracts.json"
+api = "GET /ui -> {ui: UiNode}; button acao {metodo, caminho, enviar} -> {ui?, mensagem?}"
+purpose = "A screen in the app without shipping Dart code (store policies, no app rebuild)."
+example = "sdk/templates/community-python/my_plugin/server.py (screen, greet)"

@@ -1,0 +1,7 @@
+name = "Contract types"
+language = "python, dart, kotlin"
+kind = "community + official"
+where = "sdk/contracts/contracts.json -> generate.py"
+api = "Manifest, UiNode, UiAction, ChatInput, NoteInput, Event, IndexEntry, ..."
+purpose = "One source for the three languages; the check fails when generated code drifts."
+example = "sdk/python/solumia_sdk/contracts.py"

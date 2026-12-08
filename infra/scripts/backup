@@ -4,9 +4,9 @@
 # that day. The Drive is read-only: an edit made there is undone by the next upload (it goes to versoes/).
 #   infra/scripts/backup                       # all modules
 #   infra/scripts/backup financas notas        # only these
-#   infra/scripts/backup --restaurar <module> --destino <folder> [--data YYYY-MM-DD]
-#   infra/scripts/backup --testar [<module>]   # restores into a temporary folder and checks it (monthly test)
-#   infra/scripts/backup --instalar            # daily timer (systemd --user, 03:30)
+#   infra/scripts/backup --restore <module> --dest <folder> [--date YYYY-MM-DD]
+#   infra/scripts/backup --test [<module>]     # restores into a temporary folder and checks it (monthly test)
+#   infra/scripts/backup --install             # daily timer (systemd --user, 03:30)
 # Optional in ~/.config/agent/backup.env: BACKUP_VPS=user@host (copies the VPS agent-data volume).
 set -euo pipefail
 
@@ -165,7 +165,7 @@ Description=Monthly backup restore test
 
 [Service]
 Type=oneshot
-ExecStart=$root/infra/scripts/backup --testar financas
+ExecStart=$root/infra/scripts/backup --test financas
 EOF
   cat > "$u/agent-backup-teste.timer" <<EOF
 [Unit]
@@ -184,13 +184,13 @@ EOF
 }
 
 case "${1:-}" in
-  --instalar) install; exit ;;
-  --testar) self_test "${2:-}"; exit ;;
-  --restaurar)
-    m=${2:?usage: backup --restaurar <module> --destino <folder> [--data D]}; shift 2
+  --install) install; exit ;;
+  --test|--testar) self_test "${2:-}"; exit ;;  # --testar: timers installed before the rename
+  --restore)
+    m=${2:?usage: backup --restore <module> --dest <folder> [--date D]}; shift 2
     dst=""; date=""
-    while [ $# -gt 0 ]; do case "$1" in --destino) dst=$2; shift 2 ;; --data) date=$2; shift 2 ;; *) shift ;; esac; done
-    restore "$m" "${dst:?--destino is required}" "$date"; exit ;;
+    while [ $# -gt 0 ]; do case "$1" in --dest) dst=$2; shift 2 ;; --date) date=$2; shift 2 ;; *) shift ;; esac; done
+    restore "$m" "${dst:?--dest is required}" "$date"; exit ;;
 esac
 
 exec 9>"${XDG_RUNTIME_DIR:-/tmp}/agent-backup.lock"

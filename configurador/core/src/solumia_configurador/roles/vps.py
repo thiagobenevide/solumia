@@ -1,9 +1,9 @@
 """VPS installation over SSH, without a terminal: gateway, tunnel, Collabora, nginx, TLS and hardening.
 
-Replaces `infra/scripts/instalar_vps` + `endurecer_vps` and coexists with the current installation:
+Replaces `infra/scripts/install_vps` + `harden_vps` and coexists with the current installation:
 compose project `solumia`, ports and files prefixed with `solumia` (see `names.py`).
 
-Safeguards against getting locked out (inherited from endurecer_vps):
+Safeguards against getting locked out (inherited from harden_vps):
 1. the configurator key is installed and TESTED before any SSH change;
 2. before touching SSH/firewall, an automatic undo is scheduled on the VPS for 5 min later;
 3. the real SSH port is allowed in the firewall before the firewall is enabled;
@@ -247,7 +247,7 @@ def plan(m: Manifest, vault: Vault, options: VPSOptions) -> Plan:
     dc = f"docker compose -p {names.COMPOSE_PROJECT} --project-directory {D} -f {D}/compose.yml --env-file {D}/.env"
 
     def imagens(ctx: Context) -> None:
-        # Pinned Collabora and certbot versions: the digest is recorded the first time (like instalar_vps).
+        # Pinned Collabora and certbot versions: the digest is recorded the first time (like install_vps).
         cod, current = sessao(ctx).rodar(f"cat {D}/imagens.env", sudo=True, checar=False)
         if cod != 0 or "COLLABORA_IMAGEM=" not in current:
             lines = []

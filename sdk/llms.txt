@@ -1,0 +1,16 @@
+# Solumia plugin SDK
+
+> Build Solumia plugins: manifest plugin.toml, Platform API v1 (/plugin-api/v1),
+> declarative UI, contract types for Python/Dart/Kotlin.
+> Start at sdk/AGENTS.md and sdk/templates/.
+
+## Features
+- App plugin contract (native screens) [dart]: Native module screens compiled into the app and listed in plugins.g.dart; cross-module services (e.g. AbrirNoLeitor) without imports between modules. (plataforma/app_core/lib/src/plugin.dart)
+- Claude Code runner [python]: Claude through `claude -p` with the subscription logged in on the PC (never the Anthropic API); from a plugin use Host.claude_json(origin). (plataforma/shared/src/shared/claude_code.py)
+- Contract types [python, dart, kotlin]: One source for the three languages; the check fails when generated code drifts. (sdk/contracts/contracts.json -> generate.py)
+- Declarative UI [dart (renderer) + any (plugin)]: A screen in the app without shipping Dart code (store policies, no app rebuild). (plataforma/app_core/lib/src/ui_declarativa.dart · contract UiNode in sdk/contracts/contracts.json)
+- Official plugin contract (in-process) [python]: First-party modules mounted by entry points (solumia.plugins, solumia.worker_plugins); they share data only through hooks (period_data, actions, tasks, alerts, note_types). (plataforma/shared/src/shared/plugins.py)
+- Platform API client [python]: Every call of an out-of-process plugin to the platform, with the plugin token; 403 when the manifest lacks the permission. (sdk/python/solumia_sdk/client.py)
+- Plugin HTTP server [python]: JSON routes on 127.0.0.1:SOLUMIA_PORT; the app reaches them at /api/p/<id>/<path> through the host proxy. (sdk/python/solumia_sdk/server.py)
+- SPICE simulation [python]: ngspice on the worker (WorkerPlugin solumia.eletronica) or on the backend. (plataforma/shared/src/shared/ngspice.py)
+- Web search from the home IP [python]: Search engines block the VPS IP; the worker searches from home (task buscar_web). (plataforma/shared/src/shared/web_search.py)

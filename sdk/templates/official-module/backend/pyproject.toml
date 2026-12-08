@@ -1,0 +1,21 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "agent-example"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = ["agent-shared", "fastapi>=0.115,<1.0", "pydantic>=2.9,<3.0"]
+
+[project.entry-points."solumia.plugins"]
+"solumia.example" = "example.plugin:PLUGIN"
+
+[project.entry-points."solumia.worker_plugins"]
+"solumia.example" = "example.worker:WORKER_PLUGIN"
+
+[tool.uv.sources]
+agent-shared = { workspace = true }
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/example"]

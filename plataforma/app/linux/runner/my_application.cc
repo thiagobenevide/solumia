@@ -50,7 +50,7 @@ static void my_application_activate(GApplication* application) {
   gtk_window_set_default_size(window, 1280, 720);
 
   // Ícone da janela (barra de tarefas/alt-tab): agent.png ao lado do executável,
-  // posto pelo empacotar_linux; sem ele, cai no ícone do tema com o APPLICATION_ID.
+  // posto pelo package_linux; sem ele, cai no ícone do tema com o APPLICATION_ID.
   g_autofree gchar* exe = g_file_read_link("/proc/self/exe", nullptr);
   g_autofree gchar* dir = exe != nullptr ? g_path_get_dirname(exe) : nullptr;
   g_autofree gchar* icon = dir != nullptr ? g_build_filename(dir, "agent.png", nullptr) : nullptr;

@@ -38,7 +38,7 @@ flowchart LR
 
 - rclone with a `gdrive` remote (own OAuth client).
 - The Drive copy is **read-only**: edits made there are reverted on the next run (and moved to `versoes/`).
-- Install with `infra/scripts/backup --instalar`.
+- Install with `infra/scripts/backup --install`.
 
 ## Principles
 

@@ -5,7 +5,7 @@ import '../core.dart';
 import '../theme.dart';
 import '../plan.dart';
 
-/// VPS screen: everything that used to be done in the terminal (instalar_vps, endurecer_vps) happens here.
+/// VPS screen: everything that used to be done in the terminal (install_vps, harden_vps) happens here.
 class VpsScreen extends StatefulWidget {
   const VpsScreen({super.key, required this.core});
   final Core core;

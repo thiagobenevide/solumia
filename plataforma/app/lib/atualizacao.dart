@@ -6,7 +6,7 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:ota_update/ota_update.dart';
 
-/// Build deste executável (`--dart-define=BUILD=...`, posto por `infra/scripts/publicar_app`); 0 = build
+/// Build deste executável (`--dart-define=BUILD=...`, posto por `infra/scripts/publish_app`); 0 = build
 /// de desenvolvimento, que nunca se oferece para atualizar sozinho.
 const buildAtual = int.fromEnvironment('BUILD');
 
@@ -19,7 +19,7 @@ const _anil = Color(0xFF5557E8);
 const _roxo = Color(0xFF7543E5);
 const _gradiente = [_azul, _anil, _roxo, _azul];
 
-/// "12/11 às 05:56": o build é em minutos desde 1970 (ver `publicar_app`).
+/// "12/11 às 05:56": o build é em minutos desde 1970 (ver `publish_app`).
 String _rotulo(int build) {
   if (build < 1000000) return 'build $build';
   final d = DateTime.fromMillisecondsSinceEpoch(build * 60000);
@@ -156,7 +156,7 @@ class _DialogoAtualizarState extends State<_DialogoAtualizar> {
   bool get _rodando => _etapa == _Etapa.baixando || _etapa == _Etapa.instalando;
 
   (String, String) get _textos => switch (_etapa) {
-    _Etapa.semVersao => ('Nada publicado', 'Nenhuma versão na VPS ainda (infra/scripts/publicar_app).'),
+    _Etapa.semVersao => ('Nada publicado', 'Nenhuma versão na VPS ainda (infra/scripts/publish_app).'),
     _Etapa.emDia => ('Tudo em dia', 'Você já está na versão mais nova, de ${_rotulo(buildAtual)}.'),
     _Etapa.oferta => (
       'Nova versão disponível',

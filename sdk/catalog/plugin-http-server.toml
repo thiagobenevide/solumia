@@ -1,0 +1,7 @@
+name = "Plugin HTTP server"
+language = "python"
+kind = "community"
+where = "sdk/python/solumia_sdk/server.py"
+api = "plugin = Plugin(); @plugin.get('/path') def f(request) -> dict; plugin.run()"
+purpose = "JSON routes on 127.0.0.1:SOLUMIA_PORT; the app reaches them at /api/p/<id>/<path> through the host proxy."
+example = "sdk/templates/community-python/my_plugin/server.py"

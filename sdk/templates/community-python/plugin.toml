@@ -1,0 +1,12 @@
+id = "author.my-plugin"
+name = "My plugin"
+version = "0.1.0"
+description = "Template of a community plugin: one route that asks the local LLM."
+platform_api = ">=1,<2"
+permissions = ["llm.chat", "storage"]
+
+[backend]
+command = ["python3", "-m", "my_plugin.server"]
+
+[ui]
+kind = "declarative"

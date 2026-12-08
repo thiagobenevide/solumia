@@ -1,21 +1,12 @@
 import 'dart:async';
 
-import 'package:agent_arquivos/agent_arquivos.dart';
-import 'package:agent_codigo/agent_codigo.dart';
 import 'package:agent_core/agent_core.dart';
-import 'package:agent_design/agent_design.dart';
-import 'package:agent_eletronica/agent_eletronica.dart';
-import 'package:agent_empreendimento/agent_empreendimento.dart';
-import 'package:agent_financas/agent_financas.dart';
-import 'package:agent_notas/agent_notas.dart';
-import 'package:agent_painel/agent_painel.dart';
-import 'package:agent_estudos/agent_estudos.dart';
-import 'package:agent_saude/agent_saude.dart';
-import 'package:agent_rotinas/agent_rotinas.dart';
 import 'package:flutter/material.dart';
 
 import 'atualizacao.dart';
 import 'modulos.dart';
+import 'plugins.g.dart';
+import 'plugins_tela.dart';
 import 'shell.dart';
 
 /// Backend da plataforma (`/api/*`): `--dart-define=API_URL=https://...`. O acesso é pelo login
@@ -31,29 +22,37 @@ const urlEsteira = String.fromEnvironment(
 
 void main() => runApp(const AgentApp());
 
-/// Módulos montados com o token da sessão aberta no login.
-List<Modulo> modulosDaSessao(String token) {
-  final arquivos = FilesModule(url: urlApi, token: token);
+/// Módulos montados com o token da sessão aberta no login: os plugins compilados no app
+/// (`plugins.g.dart`, gerado por `infra/scripts/plugins_app`) que estão ligados na tela Plugins,
+/// os da comunidade (UI declarativa) e a própria tela Plugins. [ligados] `null` (backend sem a
+/// lista): todos os compilados.
+List<Modulo> modulosDaSessao(
+  String token, {
+  Set<String>? ligados,
+  List<Map<String, dynamic>> comunidade = const [],
+  VoidCallback? aoMudar,
+}) {
+  final contexto = ContextoPlugin(url: urlApi, token: token, urlEsteira: urlEsteira);
+  final api = ApiCliente(urlApi, cabecalhos: {'Authorization': 'Bearer $token'});
+  final compilados = <PluginApp>[];
+  for (final plugin in pluginsApp) {
+    if (ligados == null || ligados.contains(plugin.id)) compilados.add(plugin);
+  }
+  final declarativos = <Modulo>[];
+  for (final plugin in comunidade) {
+    declarativos.add(
+      ModuloDeclarativo(
+        api: api,
+        id: '${plugin['id']}',
+        nome: '${plugin['nome']}',
+        descricao: '${plugin['descricao'] ?? ''}',
+      ),
+    );
+  }
   return [
-    PanelModule(url: urlApi, token: token),
-    BusinessModule(pipelineUrl: urlEsteira, url: urlApi, token: token),
-    NotesModule(url: urlApi, token: token),
-    arquivos,
-    HealthModule(url: urlApi, token: token),
-    // Projetos de leitura abrem o trecho na página do PDF, no leitor de Arquivos.
-    StudiesModule(
-      url: urlApi,
-      token: token,
-      openInFile: (context, id, pagina) async {
-        final arquivo = await arquivos.api.fetch(id);
-        if (context.mounted) await openFile(context, arquivos.api, arquivo, page: pagina, read: true);
-      },
-    ),
-    RoutinesModule(url: urlApi, token: token),
-    FinanceModule(url: urlApi, token: token),
-    ModuloDesign(url: urlApi, token: token),
-    ElectronicsModule(url: urlApi, token: token),
-    CodeModule(url: urlApi, token: token),
+    ...montarPlugins(compilados, contexto),
+    ...declarativos,
+    ModuloPlugins(api: api, aoMudar: aoMudar ?? () {}),
     ...modulosEmBreve,
   ];
 }
@@ -168,14 +167,67 @@ class _AgentAppState extends State<AgentApp> {
         : _sessao == null
         ? TelaLogin(urlApi: urlApi, aviso: _aviso, aoEntrar: _entrar)
         // A chave nova recria os módulos a cada login, já com o token novo.
-        : Shell(
-            key: ValueKey(_sessao!.token),
-            modulos: modulosDaSessao(_sessao!.token),
-            aoSair: _sair,
-            usuario: _sessao!.usuario,
-            api: ApiCliente(urlApi, cabecalhos: {'Authorization': 'Bearer ${_sessao!.token}'}),
-          ),
+        : _SessaoAberta(key: ValueKey(_sessao!.token), sessao: _sessao!, aoSair: _sair),
   );
+}
+
+/// Sessão aberta: busca na tela Plugins quais módulos estão ligados e monta a navegação; ligar ou
+/// desligar um plugin remonta tudo.
+class _SessaoAberta extends StatefulWidget {
+  const _SessaoAberta({super.key, required this.sessao, required this.aoSair});
+
+  final Sessao sessao;
+  final VoidCallback aoSair;
+
+  @override
+  State<_SessaoAberta> createState() => _SessaoAbertaState();
+}
+
+class _SessaoAbertaState extends State<_SessaoAberta> {
+  late final ApiCliente _api = ApiCliente(urlApi, cabecalhos: {'Authorization': 'Bearer ${widget.sessao.token}'});
+  List<Modulo>? _modulos;
+  int _versao = 0;
+
+  @override
+  void initState() {
+    super.initState();
+    _carregar();
+  }
+
+  Future<void> _carregar() async {
+    Set<String>? ligados;
+    final comunidade = <Map<String, dynamic>>[];
+    try {
+      final lista = await _api.get('/api/plugins') as Map;
+      ligados = {};
+      for (final p in lista['oficiais'] as List) {
+        if (p['ligado'] == true) ligados.add('${p['id']}');
+      }
+      for (final p in lista['comunidade'] as List) {
+        if (p['ligado'] == true && p['ui'] == 'declarative') comunidade.add(Map<String, dynamic>.from(p as Map));
+      }
+    } on Object {
+      ligados = null; // backend antigo ou fora do ar: todos os módulos compilados
+    }
+    if (!mounted) return;
+    setState(() {
+      _versao++;
+      _modulos = modulosDaSessao(widget.sessao.token, ligados: ligados, comunidade: comunidade, aoMudar: _carregar);
+    });
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final modulos = _modulos;
+    if (modulos == null) return const Scaffold(body: Center(child: CircularProgressIndicator()));
+    return Shell(
+      key: ValueKey(_versao),
+      modulos: modulos,
+      aoSair: widget.aoSair,
+      usuario: widget.sessao.usuario,
+      api: _api,
+    );
+  }
 }
 
 class _DialogoCodigo extends StatefulWidget {

@@ -140,7 +140,7 @@ o interior dos módulos fora de `core/` e `ai/` (métodos, campos, parâmetros, 
 valores de `--mode`/`--intensity`, chaves próprias da API web (`processos`, `vagas`, `etapas`…) e da fila
 (`comando`, `vaga`, `estado`), chaves do `config.toml`, os prompts de `ai/prompts/` e o nome do pacote `esteira`. O script `artigo` do vault ainda grava a barra externa com
 `rotulo`/`feito`/`unidade` (`grafo._tarefa_externa` converte). O serviço do painel instalado por
-`infra/scripts/conectar_vps` precisa ser reinstalado: o comando agora é `dark panel --port 8765`.
+`infra/scripts/connect_vps` precisa ser reinstalado: o comando agora é `dark panel --port 8765`.
 
 ## Plataforma e backends dos módulos
 
@@ -160,7 +160,7 @@ catalogo_tecnologia → technology_catalog, analise → analysis, armazem → wa
 statement, ia → ai, padroes → patterns, relatorios → reports, agente → agent, cobrador → nagger, desempenho →
 performance, medidor → meter, notificador → notifier, quadro → board, bem_estar → wellbeing, consumo → consumption,
 relogio → watch, treinos → workouts, catalogo → catalog, canais → channels, esquema → schema, importar → importer
-(`python -m youtube.importer`). `infra/scripts/instalar_vps` chama `backend.auth.security.generate_hash_password`
+(`python -m youtube.importer`). `infra/scripts/install_vps` chama `backend.auth.security.generate_hash_password`
 e `generate_secret_totp`.
 
 ## Configurador — módulos (`configurador/core/src/solumia_configurador/`)

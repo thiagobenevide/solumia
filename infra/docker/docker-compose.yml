@@ -28,7 +28,7 @@ services:
       start_period: 10s
     restart: unless-stopped
 
-  # Reverse SSH tunnel: the PC publishes the esteira here (infra/scripts/conectar_vps). nginx serves it at
+  # Reverse SSH tunnel: the PC publishes the esteira here (infra/scripts/connect_vps). nginx serves it at
   # /esteira/ only with the login token; 18765 on localhost is for the host nginx (Scenario B).
   tunel:
     build: ./tunel
@@ -46,7 +46,7 @@ services:
   # GATEWAY_COLLABORA_URL=https://<domain>, GATEWAY_COLLABORA_INTERNO_URL=http://collabora:9980,
   # GATEWAY_WOPI_BASE_URL=http://gateway:48080 and GATEWAY_WOPI_SECRET in .env.
   collabora:
-    # Pinned version (digest) written by instalar_vps to infra/docker/imagens.env.
+    # Pinned version (digest) written by install_vps to infra/docker/imagens.env.
     image: ${COLLABORA_IMAGEM:-collabora/code:latest}
     cap_add:
       - MKNOD

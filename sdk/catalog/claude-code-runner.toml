@@ -1,0 +1,7 @@
+name = "Claude Code runner"
+language = "python"
+kind = "official"
+where = "plataforma/shared/src/shared/claude_code.py"
+api = "claude_json(prompt, system, schema, timeout_s, effort, tools, images) · rewrite(request)"
+purpose = "Claude through `claude -p` with the subscription logged in on the PC (never the Anthropic API); from a plugin use Host.claude_json(origin)."
+example = "modulos/concursos/backend/src/exams/plugin.py"

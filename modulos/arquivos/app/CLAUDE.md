@@ -48,4 +48,4 @@ Biblioteca + leitor PDF com anotação à tinta. Fala com `/api/arquivos` (ver `
 - Filtro por formato na grade: `Formato` (em `modelos.dart`) agrupa extensões; `abrirArquivo` escolhe o visualizador.
 
 `pdfrx` usa PDFium nativo: `flutter test`/build Linux precisam de `clang` (web e Android não).
-Validar: `infra/scripts/verificar modulos/arquivos/app`.
+Validar: `infra/scripts/check modulos/arquivos/app`.
