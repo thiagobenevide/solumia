@@ -41,6 +41,9 @@ class _TelaPluginsState extends State<TelaPlugins> {
   Map<String, dynamic>? _lista;
   List<dynamic>? _catalogo;
   String? _erro;
+  // load failures: the tab shows the error with "try again" instead of an endless spinner
+  ApiErro? _erroLista;
+  ApiErro? _erroCatalogo;
   bool _ocupado = false;
   bool _mudou = false;
 
@@ -59,18 +62,28 @@ class _TelaPluginsState extends State<TelaPlugins> {
   Future<void> _carregar() async {
     try {
       final lista = await widget.api.get('/api/plugins');
-      if (mounted) setState(() => _lista = Map<String, dynamic>.from(lista as Map));
+      if (mounted) {
+        setState(() {
+          _lista = Map<String, dynamic>.from(lista as Map);
+          _erroLista = null;
+        });
+      }
     } on ApiErro catch (e) {
-      if (mounted) setState(() => _erro = e.mensagem);
+      if (mounted) setState(() => _erroLista = e);
     }
   }
 
   Future<void> _carregarCatalogo() async {
     try {
       final catalogo = await widget.api.get('/api/plugins/catalogo');
-      if (mounted) setState(() => _catalogo = catalogo as List);
+      if (mounted) {
+        setState(() {
+          _catalogo = catalogo as List;
+          _erroCatalogo = null;
+        });
+      }
     } on ApiErro catch (e) {
-      if (mounted) setState(() => _erro = e.mensagem);
+      if (mounted) setState(() => _erroCatalogo = e);
     }
   }
 
@@ -88,7 +101,7 @@ class _TelaPluginsState extends State<TelaPlugins> {
         await _carregar();
       }
     } on ApiErro catch (e) {
-      if (mounted) setState(() => _erro = e.mensagem);
+      if (mounted) setState(() => _erro = mensagemDeErro(e));
     } finally {
       if (mounted) setState(() => _ocupado = false);
     }
@@ -189,7 +202,7 @@ class _TelaPluginsState extends State<TelaPlugins> {
           Expanded(
             child: TabBarView(
               children: [
-                lista == null ? const Center(child: CircularProgressIndicator()) : _instalados(lista),
+                _telaInstalados(lista),
                 _telaCatalogo(),
                 _AbaDesenvolvedor(aoInstalar: _instalar, aoAdicionarIndice: _adicionarIndice),
               ],
@@ -260,8 +273,27 @@ class _TelaPluginsState extends State<TelaPlugins> {
     );
   }
 
+  Widget _telaInstalados(Map<String, dynamic>? lista) {
+    if (lista != null) return _instalados(lista);
+    final erro = _erroLista;
+    if (erro != null) return ErroComRetry(erro: erro, tentar: _tentarLista);
+    return const Center(child: CircularProgressIndicator());
+  }
+
+  void _tentarLista() {
+    setState(() => _erroLista = null);
+    _carregar();
+  }
+
+  void _tentarCatalogo() {
+    setState(() => _erroCatalogo = null);
+    _carregarCatalogo();
+  }
+
   Widget _telaCatalogo() {
     final catalogo = _catalogo;
+    final erro = _erroCatalogo;
+    if (catalogo == null && erro != null) return ErroComRetry(erro: erro, tentar: _tentarCatalogo);
     if (catalogo == null) return const Center(child: CircularProgressIndicator());
     if (catalogo.isEmpty) {
       return const Center(child: Text('Nenhum índice configurado. Adicione um na aba Desenvolvedor.'));

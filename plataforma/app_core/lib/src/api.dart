@@ -12,8 +12,22 @@ class ApiErro implements Exception {
   final int status;
   final String mensagem;
 
+  /// 404 with FastAPI's default detail: the route itself does not exist, i.e. the server runs a backend
+  /// older than this app (a missing record comes with its own detail instead).
+  bool get rotaAusente => status == 404 && mensagem == 'Not Found';
+
   @override
   String toString() => status == 0 ? mensagem : 'HTTP $status: $mensagem';
+}
+
+/// Text for the person: a missing route becomes "update the server"; other errors keep their message.
+String mensagemDeErro(Object erro) {
+  if (erro is ApiErro && erro.rotaAusente) {
+    return 'O servidor ainda não tem esta função: o backend está numa versão anterior à do app. '
+        'Atualize o servidor (infra/scripts/update_vps) e tente de novo.';
+  }
+  if (erro is ApiErro) return erro.mensagem;
+  return '$erro';
 }
 
 /// Cliente JSON mínimo. Cada módulo cria o seu, apontando para o serviço que o atende.
