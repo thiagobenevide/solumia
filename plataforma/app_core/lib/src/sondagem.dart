@@ -2,6 +2,8 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 
+import 'api.dart';
+
 /// Carrega [carregar] agora e a cada [intervalo], e constrói com o último resultado. Se uma
 /// atualização falhar, mantém os dados anteriores na tela com um aviso de conexão no topo.
 class Sondagem<T> extends StatefulWidget {
@@ -69,7 +71,7 @@ class _SondagemState<T> extends State<Sondagem<T>> {
       children: [
         if (_erro != null)
           MaterialBanner(
-            content: Text('Sem atualização: $_erro'),
+            content: Text('Sem atualização: ${mensagemDeErro(_erro!)}'),
             leading: const Icon(Icons.cloud_off),
             actions: [TextButton(onPressed: _recarregar, child: const Text('Tentar de novo'))],
           ),
@@ -95,7 +97,7 @@ class ErroComRetry extends StatelessWidget {
         children: [
           Icon(Icons.cloud_off, size: 48, color: Theme.of(context).colorScheme.error),
           const SizedBox(height: 12),
-          Text('$erro', textAlign: TextAlign.center),
+          Text(mensagemDeErro(erro), textAlign: TextAlign.center),
           const SizedBox(height: 12),
           FilledButton.tonal(onPressed: tentar, child: const Text('Tentar de novo')),
         ],
