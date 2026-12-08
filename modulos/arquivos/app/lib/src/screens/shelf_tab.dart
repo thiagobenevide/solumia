@@ -1,85 +1,38 @@
 import 'dart:async';
 
 import 'package:agent_core/agent_core.dart';
+import 'package:file_picker/file_picker.dart';
 import 'package:flutter/material.dart';
 
 import '../files_api.dart';
 import '../models.dart';
 import 'highlight_actions.dart';
 import 'library_screen.dart';
+import 'shelf_detail.dart';
 import 'shelf_opening.dart';
+import 'shelf_parts.dart';
 
-/// The shelf is black so the spines stand out.
-const shelfBackground = Color(0xFF070707);
-const _plankTop = Color(0xFF2A2A2A);
-const _plankBottom = Color(0xFF111111);
-const _rowHeight = 196.0;
-const _plankHeight = 14.0;
-const _spineGap = 3.0;
+const _background = Color(0xFF0E0F13);
 
-/// Book spines: deep colors that read on black.
-const _bookColors = [
-  Color(0xFF8E2A2A),
-  Color(0xFF1F4E79),
-  Color(0xFF2E6B47),
-  Color(0xFF9A6B1E),
-  Color(0xFF5B2C6F),
-  Color(0xFF1E6F73),
-  Color(0xFF7A3B1F),
-  Color(0xFF3B4A8C),
-];
+/// Content filters of the left panel (`tese` comes from the subtype Claude wrote).
+const _contentArticle = 'artigo';
+const _contentBook = 'livro';
+const _contentThesis = 'tese';
+const _contentOther = 'outro';
+const _contentUnclassified = 'sem';
 
-/// Article spines are paper; the band on top marks the area.
-const _paper = Color(0xFFEDE8DA);
-const _otherColors = [Color(0xFF5E6672), Color(0xFF4F5B66), Color(0xFF6B6259)];
+const _quickUnread = 'naolidos';
+const _quickReading = 'lendo';
+const _quickHighlights = 'destaques';
+const _quickNotes = 'notas';
 
-/// Stable number per item (same size and color on every load).
-int _seed(String id) {
-  var h = 0;
-  for (final c in id.codeUnits) {
-    h = (h * 31 + c) & 0x7fffffff;
-  }
-  return h;
-}
+const _sortTitle = 'titulo';
+const _sortYear = 'ano';
+const _sortAuthor = 'autor';
 
-Color spineColor(LiteratureItem i) {
-  final s = _seed(i.area.isEmpty ? i.id : i.area);
-  return switch (i.material) {
-    WorkKind.book => _bookColors[s % _bookColors.length],
-    WorkKind.article => _paper,
-    WorkKind.other => _otherColors[s % _otherColors.length],
-    null => const Color(0xFF3A3A3A),
-  };
-}
-
-Color _bandColor(LiteratureItem i) => _bookColors[_seed(i.area.isEmpty ? i.id : i.area) % _bookColors.length];
-
-double _spineWidth(LiteratureItem i) {
-  final s = _seed(i.id);
-  return switch (i.material) {
-    WorkKind.book => 34.0 + s % 16,
-    WorkKind.article => 18.0 + s % 6,
-    WorkKind.other => 24.0 + s % 8,
-    null => 24.0,
-  };
-}
-
-double _spineHeight(LiteratureItem i) {
-  final s = _seed('${i.id}h');
-  return switch (i.material) {
-    WorkKind.book => 150.0 + s % 30,
-    WorkKind.article => 140.0 + s % 10,
-    WorkKind.other => 128.0 + s % 24,
-    null => 132.0,
-  };
-}
-
-/// Filter "not classified yet" next to the three materials.
-const _unclassified = 'sem';
-
-/// Literature shelf of Arquivos: readable files and Leituras cards, organized by Claude into scientific
-/// articles, books and other content, with filters. Opening a book plays it leaving the shelf and opening;
-/// an article has its page turned; then the usual reader opens.
+/// Literature shelf of Arquivos: covers facing out on a black bookcase, filters by theme, content and
+/// reading on the left, the chosen work on the right. Claude classifies (article, book, other) and summarizes.
+/// Opening a book plays it leaving the shelf and opening; an article has its page turned.
 class ShelfTab extends StatefulWidget {
   const ShelfTab({super.key, required this.api});
 
@@ -94,14 +47,19 @@ class _ShelfTabState extends State<ShelfTab> with SingleTickerProviderStateMixin
   ShelfOrganizing? _organizing;
   Object? _error;
 
-  /// `null` = all; a [WorkKind] key or [_unclassified].
-  String? _material;
-  String? _area;
+  String? _theme;
+  String? _content;
+  String? _quick;
+  String _sort = _sortTitle;
   String _search = '';
+  bool _sidebar = true;
+  String? _selectedId;
+  Rect? _selectedRect;
+  String? _sending;
   Timer? _polling;
   late final AnimationController _entry = AnimationController(
     vsync: this,
-    duration: const Duration(milliseconds: 1100),
+    duration: const Duration(milliseconds: 1200),
   );
 
   @override
@@ -116,6 +74,8 @@ class _ShelfTabState extends State<ShelfTab> with SingleTickerProviderStateMixin
     _entry.dispose();
     super.dispose();
   }
+
+  // --- data ---
 
   Future<void> _load() async {
     try {
@@ -156,13 +116,65 @@ class _ShelfTabState extends State<ShelfTab> with SingleTickerProviderStateMixin
     }
   }
 
+  Future<void> _import() async {
+    final chosen = await FilePicker.pickFiles(
+      dialogTitle: 'Importar PDF ou livro',
+      type: FileType.custom,
+      allowedExtensions: acceptedExtensions,
+    );
+    if (chosen.isEmpty || !mounted) return;
+    for (final (i, f) in chosen.indexed) {
+      setState(() => _sending = 'Enviando ${i + 1}/${chosen.length}');
+      try {
+        final bytes = await f.xFile.readAsBytes();
+        await widget.api.send(f.name, bytes);
+      } on ApiErro catch (e) {
+        if (mounted) notify(context, '${f.name}: ${e.mensagem}');
+      }
+    }
+    if (!mounted) return;
+    setState(() => _sending = null);
+    await _load();
+  }
+
+  // --- filters ---
+
+  bool _contentMatches(LiteratureItem i) => switch (_content) {
+    null => true,
+    _contentThesis => isThesis(i),
+    _contentUnclassified => i.material == null,
+    _contentArticle => i.material == WorkKind.article && !isThesis(i),
+    _contentBook => i.material == WorkKind.book,
+    _contentOther => i.material == WorkKind.other && !isThesis(i),
+    _ => true,
+  };
+
+  bool _quickMatches(LiteratureItem i) => switch (_quick) {
+    _quickUnread => i.readingStatus != 'lido',
+    _quickReading => i.readingStatus == 'lendo',
+    _quickHighlights => i.highlights > 0,
+    _quickNotes => i.notes.trim().isNotEmpty,
+    _ => true,
+  };
+
   bool _matches(LiteratureItem i) {
-    if (_material == _unclassified && i.material != null) return false;
-    if (_material != null && _material != _unclassified && i.material?.key != _material) return false;
-    if (_area != null && i.area != _area) return false;
+    if (_theme != null && i.area != _theme) return false;
+    if (!_contentMatches(i) || !_quickMatches(i)) return false;
     if (_search.isEmpty) return true;
     final text = '${i.title} ${i.authors} ${i.subtype} ${i.area} ${i.year ?? ''}'.toLowerCase();
     return text.contains(_search.toLowerCase());
+  }
+
+  int _compare(LiteratureItem a, LiteratureItem b) {
+    if (_sort == _sortYear) {
+      final byYear = (b.year ?? 0).compareTo(a.year ?? 0);
+      if (byYear != 0) return byYear;
+    }
+    if (_sort == _sortAuthor) {
+      final byAuthor = a.authors.toLowerCase().compareTo(b.authors.toLowerCase());
+      if (byAuthor != 0) return byAuthor;
+    }
+    return a.title.toLowerCase().compareTo(b.title.toLowerCase());
   }
 
   List<LiteratureItem> get _visible {
@@ -170,176 +182,17 @@ class _ShelfTabState extends State<ShelfTab> with SingleTickerProviderStateMixin
     for (final i in _items ?? const <LiteratureItem>[]) {
       if (_matches(i)) out.add(i);
     }
-    out.sort(_byMaterialThenTitle);
+    out.sort(_compare);
     return out;
   }
 
-  static int _materialOrder(LiteratureItem i) => i.material?.index ?? WorkKind.values.length;
-
-  static int _byMaterialThenTitle(LiteratureItem a, LiteratureItem b) {
-    final byMaterial = _materialOrder(a).compareTo(_materialOrder(b));
-    if (byMaterial != 0) return byMaterial;
-    return a.title.toLowerCase().compareTo(b.title.toLowerCase());
-  }
-
-  Future<void> _open(LiteratureItem i, Rect from) async {
-    final fileId = i.fileId;
-    if (fileId == null) {
-      return notify(context, '“${i.title}” não tem PDF: anexe em Estudos → Leituras para ler aqui.');
-    }
-    await playOpening(
-      context,
-      item: i,
-      from: from,
-      color: spineColor(i),
-      thumbnail: i.ready ? widget.api.thumbnailOf(fileId) : null,
-      headers: widget.api.cabecalhos,
-    );
-    if (!mounted) return;
-    try {
-      final file = await widget.api.fetch(fileId);
-      if (mounted) await openFile(context, widget.api, file);
-    } on ApiErro catch (e) {
-      if (mounted) notify(context, 'Não consegui abrir: ${e.mensagem}');
-    }
-  }
-
-  Future<void> _reclassify(LiteratureItem i) async {
-    final fileId = i.fileId;
-    if (fileId == null) return;
-    final chosen = await showDialog<WorkKind>(
-      context: context,
-      builder: (c) => SimpleDialog(
-        title: Text('“${i.title}” é…'),
-        children: [
-          for (final mat in WorkKind.values)
-            SimpleDialogOption(onPressed: () => Navigator.pop(c, mat), child: Text(mat.label)),
-        ],
-      ),
-    );
-    if (chosen == null) return;
-    await widget.api.setMaterial(fileId, chosen);
-    await _load();
-  }
-
-  @override
-  Widget build(BuildContext context) {
-    final items = _items;
-    return ColoredBox(
-      color: shelfBackground,
-      child: Theme(
-        data: ThemeData.dark(useMaterial3: true).copyWith(colorScheme: Theme.of(context).colorScheme),
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.stretch,
-          children: [
-            _toolbar(),
-            _materialFilters(),
-            _areaFilters(),
-            if (_organizing?.running ?? false) _progress(_organizing!),
-            if (_organizing?.state == 'erro')
-              MaterialBanner(
-                content: Text('A organização parou: ${_organizing!.error ?? 'erro'}'),
-                actions: [TextButton(onPressed: _organize, child: const Text('Continuar'))],
-              ),
-            if (_error != null)
-              MaterialBanner(
-                content: Text('Sem conexão com a estante: $_error'),
-                actions: [TextButton(onPressed: _load, child: const Text('Tentar de novo'))],
-              ),
-            Expanded(child: _body(items)),
-          ],
-        ),
-      ),
-    );
-  }
-
-  Widget _body(List<LiteratureItem>? items) {
-    if (items == null) {
-      return Center(child: _error == null ? const CircularProgressIndicator() : const SizedBox());
-    }
-    final visible = _visible;
-    if (visible.isEmpty) {
-      return const Center(
-        child: Text('Nenhum material aqui.', style: TextStyle(color: Colors.white70)),
-      );
-    }
-    return RefreshIndicator(
-      onRefresh: _load,
-      child: _ShelfBoard(items: visible, entry: _entry, onOpen: _open, onLongPress: _reclassify),
-    );
-  }
-
-  Widget _toolbar() {
-    final unclassified = (_items ?? const <LiteratureItem>[]).where((i) => i.material == null).length;
-    final running = _organizing?.running ?? false;
-    return Padding(
-      padding: const EdgeInsets.fromLTRB(16, 12, 16, 4),
-      child: Row(
-        spacing: 8,
-        children: [
-          Expanded(
-            child: TextField(
-              decoration: const InputDecoration(
-                prefixIcon: Icon(Icons.search),
-                hintText: 'Buscar por título, autor, área ou ano',
-                border: OutlineInputBorder(),
-                isDense: true,
-              ),
-              onChanged: (v) => setState(() => _search = v),
-            ),
-          ),
-          FilledButton.icon(
-            onPressed: running ? null : _organize,
-            icon: const Icon(Icons.auto_awesome),
-            label: Text(unclassified > 0 ? 'Organizar com o Claude ($unclassified)' : 'Organizar com o Claude'),
-          ),
-          PopupMenuButton<String>(
-            tooltip: 'Mais',
-            onSelected: (_) => _organize(all: true),
-            itemBuilder: (_) => const [
-              PopupMenuItem(value: 'todos', child: Text('Reclassificar tudo com o Claude')),
-            ],
-          ),
-        ],
-      ),
-    );
-  }
-
-  int _count(String? key) {
+  int _countWhere(bool Function(LiteratureItem) test) {
     var n = 0;
     for (final i in _items ?? const <LiteratureItem>[]) {
-      if (key == null) {
-        n++;
-      } else if (key == _unclassified && i.material == null) {
-        n++;
-      } else if (i.material?.key == key) {
-        n++;
-      }
+      if (test(i)) n++;
     }
     return n;
   }
-
-  Widget _chip(String label, String? key) => Padding(
-    padding: const EdgeInsets.only(right: 8),
-    child: FilterChip(
-      label: Text('$label (${_count(key)})'),
-      selected: _material == key,
-      onSelected: (_) => setState(() => _material = key),
-    ),
-  );
-
-  Widget _materialFilters() => SizedBox(
-    height: 48,
-    child: ListView(
-      scrollDirection: Axis.horizontal,
-      padding: const EdgeInsets.symmetric(horizontal: 16),
-      children: [
-        _chip('Todos', null),
-        for (final mat in WorkKind.values) _chip(mat.label, mat.key),
-        if (_count(_unclassified) > 0) _chip('Sem classificação', _unclassified),
-      ],
-    ),
-  );
 
   List<String> get _areas {
     final set = <String>{};
@@ -349,32 +202,268 @@ class _ShelfTabState extends State<ShelfTab> with SingleTickerProviderStateMixin
     return set.toList()..sort();
   }
 
-  Widget _areaFilters() {
-    final areas = _areas;
-    if (areas.isEmpty) return const SizedBox();
-    return SizedBox(
-      height: 44,
-      child: ListView(
-        scrollDirection: Axis.horizontal,
-        padding: const EdgeInsets.symmetric(horizontal: 16),
+  LiteratureItem? get _selected {
+    for (final i in _items ?? const <LiteratureItem>[]) {
+      if (i.id == _selectedId) return i;
+    }
+    return null;
+  }
+
+  void _clearFilters() => setState(() {
+    _theme = null;
+    _content = null;
+    _quick = null;
+  });
+
+  // --- actions on a work ---
+
+  Uri? _thumb(LiteratureItem i) => i.fileId != null && i.ready ? widget.api.thumbnailOf(i.fileId!) : null;
+
+  void _select(LiteratureItem i, Rect rect, {required bool narrow}) {
+    setState(() {
+      _selectedId = i.id;
+      _selectedRect = rect;
+    });
+    if (narrow) _detailSheet(i);
+  }
+
+  Future<void> _open(LiteratureItem i, {bool annotate = false}) async {
+    final fileId = i.fileId;
+    if (fileId == null) {
+      return notify(context, '“${i.title}” não tem PDF: anexe em Estudos → Leituras para ler aqui.');
+    }
+    // fetched while the scene plays: no wait before it starts
+    final file = widget.api.fetch(fileId);
+    final size = MediaQuery.sizeOf(context);
+    await playOpening(
+      context,
+      item: i,
+      from: _selectedRect ?? Rect.fromCenter(center: size.center(Offset.zero), width: coverWidth, height: coverHeight),
+      color: coverColor(i),
+      thumbnail: _thumb(i),
+      headers: widget.api.cabecalhos,
+      onOpen: () => unawaited(_launch(file, annotate)),
+    );
+  }
+
+  /// Opens the reader (under the opening scene) and reloads the shelf when it closes.
+  Future<void> _launch(Future<FileItem> file, bool annotate) async {
+    try {
+      final f = await file;
+      if (!mounted) return;
+      await openFile(context, widget.api, f, read: annotate);
+      if (mounted) await _load();
+    } on ApiErro catch (e) {
+      if (mounted) notify(context, 'Não consegui abrir: ${e.mensagem}');
+    }
+  }
+
+  Future<void> _reclassify(LiteratureItem i, WorkKind kind) async {
+    final fileId = i.fileId;
+    if (fileId == null) return;
+    await widget.api.setMaterial(fileId, kind);
+    await _load();
+  }
+
+  Widget _detailFor(LiteratureItem i, {VoidCallback? onClose}) => ShelfDetail(
+    key: ValueKey(i.id),
+    api: widget.api,
+    item: i,
+    onRead: () => _open(i),
+    onAnnotate: () => _open(i, annotate: true),
+    onReclassify: (k) => _reclassify(i, k),
+    onClose: onClose ?? () => setState(() => _selectedId = null),
+  );
+
+  Future<void> _detailSheet(LiteratureItem i) async {
+    await showModalBottomSheet<void>(
+      context: context,
+      isScrollControlled: true,
+      backgroundColor: panelColor,
+      builder: (c) => FractionallySizedBox(
+        heightFactor: 0.85,
+        child: _detailFor(i, onClose: () => Navigator.pop(c)),
+      ),
+    );
+    if (mounted) setState(() => _selectedId = null);
+  }
+
+  // --- layout ---
+
+  @override
+  Widget build(BuildContext context) => Theme(
+    data: ThemeData.dark(useMaterial3: true).copyWith(colorScheme: Theme.of(context).colorScheme),
+    child: ColoredBox(
+      color: _background,
+      child: LayoutBuilder(
+        builder: (context, c) {
+          final narrow = c.maxWidth < 900;
+          final showSidebar = _sidebar && c.maxWidth >= 1100;
+          final selected = _selected;
+          return Row(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              if (showSidebar) SizedBox(width: 250, child: _sidePanel()),
+              Expanded(child: _center(narrow)),
+              if (!narrow && selected != null) SizedBox(width: 340, child: _detailFor(selected)),
+            ],
+          );
+        },
+      ),
+    ),
+  );
+
+  Widget _sidePanel() {
+    final entries = <Widget>[
+      const SizedBox(height: 10),
+      SideEntry(
+        icon: Icons.home_outlined,
+        label: 'Biblioteca principal',
+        selected: _theme == null && _content == null && _quick == null,
+        count: _items?.length,
+        onTap: _clearFilters,
+      ),
+      const SideHeader('Por tema'),
+    ];
+    for (final a in _areas) {
+      entries.add(
+        SideEntry(
+          icon: Icons.label_outline,
+          label: a,
+          selected: _theme == a,
+          count: _countWhere((i) => i.area == a),
+          onTap: () => setState(() => _theme = _theme == a ? null : a),
+        ),
+      );
+    }
+    entries.add(const SideHeader('Por conteúdo'));
+    entries.addAll([
+      _contentEntry(Icons.article_outlined, 'Artigos científicos', _contentArticle),
+      _contentEntry(Icons.menu_book_outlined, 'Livros', _contentBook),
+      _contentEntry(Icons.school_outlined, 'Teses e dissertações', _contentThesis),
+      _contentEntry(Icons.folder_outlined, 'Outros conteúdos', _contentOther),
+    ]);
+    if (_countWhere((i) => i.material == null) > 0) {
+      entries.add(_contentEntry(Icons.help_outline, 'Sem classificação', _contentUnclassified));
+    }
+    entries.add(const SideHeader('Filtros rápidos'));
+    entries.addAll([
+      _quickEntry(Icons.visibility_off_outlined, 'Não lidos', _quickUnread),
+      _quickEntry(Icons.auto_stories_outlined, 'Lendo agora', _quickReading),
+      _quickEntry(Icons.border_color_outlined, 'Com destaques', _quickHighlights),
+      _quickEntry(Icons.sticky_note_2_outlined, 'Com notas', _quickNotes),
+    ]);
+    entries.add(const SideHeader('Ordenar'));
+    entries.addAll([
+      _sortEntry(Icons.sort_by_alpha, 'Título', _sortTitle),
+      _sortEntry(Icons.calendar_month_outlined, 'Ano de publicação', _sortYear),
+      _sortEntry(Icons.person_outline, 'Por autor', _sortAuthor),
+    ]);
+    return ColoredBox(color: panelColor, child: ListView(children: entries));
+  }
+
+  Widget _contentEntry(IconData icon, String label, String key) {
+    final probe = _content;
+    _content = key;
+    final count = _countWhere(_contentMatches);
+    _content = probe;
+    return SideEntry(
+      icon: icon,
+      label: label,
+      selected: _content == key,
+      count: count,
+      onTap: () => setState(() => _content = _content == key ? null : key),
+    );
+  }
+
+  Widget _quickEntry(IconData icon, String label, String key) {
+    final probe = _quick;
+    _quick = key;
+    final count = _countWhere(_quickMatches);
+    _quick = probe;
+    return SideEntry(
+      icon: icon,
+      label: label,
+      selected: _quick == key,
+      count: count,
+      onTap: () => setState(() => _quick = _quick == key ? null : key),
+    );
+  }
+
+  Widget _sortEntry(IconData icon, String label, String key) => SideEntry(
+    icon: icon,
+    label: label,
+    selected: _sort == key,
+    onTap: () => setState(() => _sort = key),
+  );
+
+  Widget _center(bool narrow) => Column(
+    crossAxisAlignment: CrossAxisAlignment.stretch,
+    children: [
+      _topBar(),
+      if (_organizing?.running ?? false) _progress(_organizing!),
+      if (_organizing?.state == 'erro')
+        MaterialBanner(
+          content: Text('A organização parou: ${_organizing!.error ?? 'erro'}'),
+          actions: [TextButton(onPressed: _organize, child: const Text('Continuar'))],
+        ),
+      if (_error != null)
+        MaterialBanner(
+          content: Text('Sem conexão com a estante: $_error'),
+          actions: [TextButton(onPressed: _load, child: const Text('Tentar de novo'))],
+        ),
+      Expanded(child: _shelf(narrow)),
+    ],
+  );
+
+  Widget _topBar() {
+    final unclassified = _countWhere((i) => i.material == null);
+    final running = _organizing?.running ?? false;
+    return Padding(
+      padding: const EdgeInsets.fromLTRB(12, 12, 12, 10),
+      child: Row(
+        spacing: 8,
         children: [
-          for (final a in <String?>[null, ...areas])
-            Padding(
-              padding: const EdgeInsets.only(right: 8),
-              child: ChoiceChip(
-                visualDensity: VisualDensity.compact,
-                label: Text(a ?? 'Todas as áreas'),
-                selected: _area == a,
-                onSelected: (_) => setState(() => _area = a),
+          IconButton(
+            tooltip: _sidebar ? 'Esconder filtros' : 'Mostrar filtros',
+            icon: Icon(_sidebar ? Icons.view_sidebar_outlined : Icons.view_sidebar),
+            onPressed: () => setState(() => _sidebar = !_sidebar),
+          ),
+          Expanded(
+            child: TextField(
+              decoration: const InputDecoration(
+                prefixIcon: Icon(Icons.search),
+                hintText: 'Buscar na biblioteca…',
+                border: OutlineInputBorder(),
+                isDense: true,
               ),
+              onChanged: (v) => setState(() => _search = v),
             ),
+          ),
+          FilledButton.tonalIcon(
+            onPressed: running ? null : _organize,
+            icon: const Icon(Icons.auto_awesome, size: 18),
+            label: Text(unclassified > 0 ? 'Organizar com o Claude ($unclassified)' : 'Organizar com o Claude'),
+          ),
+          PopupMenuButton<String>(
+            tooltip: 'Mais',
+            onSelected: (_) => _organize(all: true),
+            itemBuilder: (_) => const [
+              PopupMenuItem(value: 'todos', child: Text('Reclassificar e resumir tudo com o Claude')),
+            ],
+          ),
+          FilledButton.icon(
+            onPressed: _sending == null ? _import : null,
+            icon: const Icon(Icons.upload_file, size: 18),
+            label: Text(_sending ?? 'Importar PDF/Livro'),
+          ),
         ],
       ),
     );
   }
 
   Widget _progress(ShelfOrganizing o) => Padding(
-    padding: const EdgeInsets.fromLTRB(16, 4, 16, 8),
+    padding: const EdgeInsets.fromLTRB(16, 0, 16, 10),
     child: Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       spacing: 4,
@@ -384,226 +473,188 @@ class _ShelfTabState extends State<ShelfTab> with SingleTickerProviderStateMixin
       ],
     ),
   );
-}
 
-/// Rows of spines standing on black planks; the books rise into place when the shelf loads.
-class _ShelfBoard extends StatelessWidget {
-  const _ShelfBoard({required this.items, required this.entry, required this.onOpen, required this.onLongPress});
-
-  final List<LiteratureItem> items;
-  final Animation<double> entry;
-  final Future<void> Function(LiteratureItem, Rect) onOpen;
-  final Future<void> Function(LiteratureItem) onLongPress;
-
-  List<List<LiteratureItem>> _rows(double width) {
-    final rows = <List<LiteratureItem>>[];
-    var row = <LiteratureItem>[];
-    var used = 0.0;
-    for (final i in items) {
-      final w = _spineWidth(i) + _spineGap;
-      if (used + w > width && row.isNotEmpty) {
-        rows.add(row);
-        row = <LiteratureItem>[];
-        used = 0;
-      }
-      row.add(i);
-      used += w;
+  Widget _shelf(bool narrow) {
+    if (_items == null) {
+      return Center(child: _error == null ? const CircularProgressIndicator() : const SizedBox());
     }
-    if (row.isNotEmpty) rows.add(row);
-    return rows;
+    final visible = _visible;
+    return Container(
+      margin: const EdgeInsets.fromLTRB(12, 0, 12, 12),
+      decoration: BoxDecoration(
+        color: caseBack,
+        border: Border.all(color: caseFrame, width: 10),
+        borderRadius: BorderRadius.circular(6),
+        boxShadow: const [BoxShadow(color: Colors.black, blurRadius: 18)],
+      ),
+      child: visible.isEmpty
+          ? const Center(child: Text('Nenhum material com esses filtros.', style: TextStyle(color: Colors.white60)))
+          : LayoutBuilder(builder: (context, c) => _rows(visible, c.maxWidth, c.maxHeight, narrow)),
+    );
   }
 
-  @override
-  Widget build(BuildContext context) => LayoutBuilder(
-    builder: (context, c) {
-      final rows = _rows(c.maxWidth - 48);
-      var index = 0;
-      final children = <Widget>[];
-      for (final row in rows) {
-        children.add(_row(row, index));
-        index += row.length;
-      }
-      return ListView(padding: const EdgeInsets.fromLTRB(16, 8, 16, 96), children: children);
-    },
-  );
+  Widget _rows(List<LiteratureItem> visible, double width, double height, bool narrow) {
+    var columns = ((width - 24) / slotWidth).floor();
+    if (columns < 1) columns = 1;
+    var rowCount = (visible.length / columns).ceil();
+    // empty planks down to the bottom: it reads as a bookcase, not as a list
+    final fill = (height / rowHeight).ceil();
+    if (rowCount < fill) rowCount = fill;
+    return RefreshIndicator(
+      onRefresh: _load,
+      child: ListView.builder(
+        padding: const EdgeInsets.only(top: 8, bottom: 24),
+        itemCount: rowCount,
+        itemBuilder: (context, r) {
+          final start = r * columns;
+          if (start >= visible.length) return _row(const [], start, visible.length, narrow);
+          var end = start + columns;
+          if (end > visible.length) end = visible.length;
+          return _row(visible.sublist(start, end), start, visible.length, narrow);
+        },
+      ),
+    );
+  }
 
-  Widget _row(List<LiteratureItem> row, int firstIndex) {
-    final spines = <Widget>[];
+  Widget _row(List<LiteratureItem> row, int firstIndex, int total, bool narrow) {
+    final slots = <Widget>[];
     for (var k = 0; k < row.length; k++) {
-      spines.add(
-        _Spine(
-          item: row[k],
-          entry: entry,
-          order: (firstIndex + k) / (items.length + 1),
-          onOpen: onOpen,
-          onLongPress: onLongPress,
+      final item = row[k];
+      slots.add(
+        _ShelfSlot(
+          key: ValueKey(item.id),
+          item: item,
+          thumbnail: _thumb(item),
+          headers: widget.api.cabecalhos,
+          selected: item.id == _selectedId,
+          entry: _entry,
+          order: total == 0 ? 0 : (firstIndex + k) / total,
+          onTap: (rect) => _select(item, rect, narrow: narrow),
+          onOpen: (rect) {
+            _selectedRect = rect;
+            _open(item);
+          },
         ),
       );
     }
     return SizedBox(
-      height: _rowHeight + _plankHeight + 18,
-      child: Column(
+      height: rowHeight,
+      child: Stack(
         children: [
-          SizedBox(
-            height: _rowHeight,
-            child: Padding(
-              padding: const EdgeInsets.symmetric(horizontal: 16),
-              child: Row(crossAxisAlignment: CrossAxisAlignment.end, spacing: _spineGap, children: spines),
-            ),
+          const Positioned.fill(child: ShelfBackdrop()),
+          const Positioned(left: 0, right: 0, bottom: 0, child: ShelfPlank()),
+          Positioned(
+            left: 12,
+            right: 12,
+            bottom: plankHeight,
+            top: 0,
+            child: Row(crossAxisAlignment: CrossAxisAlignment.end, children: slots),
           ),
-          const _Plank(),
         ],
       ),
     );
   }
 }
 
-class _Plank extends StatelessWidget {
-  const _Plank();
-
-  @override
-  Widget build(BuildContext context) => Container(
-    height: _plankHeight,
-    decoration: const BoxDecoration(
-      gradient: LinearGradient(
-        begin: Alignment.topCenter,
-        end: Alignment.bottomCenter,
-        colors: [_plankTop, _plankBottom],
-      ),
-      boxShadow: [BoxShadow(color: Colors.black, blurRadius: 12, offset: Offset(0, 8))],
-    ),
-  );
-}
-
-/// One spine: rises into place on load, lifts on hover and opens on tap; long press reclassifies.
-class _Spine extends StatefulWidget {
-  const _Spine({
+/// One cover standing on the plank: rises into place on load, lifts on hover, jumps out tilted and glowing
+/// when chosen. Tap chooses, a tap on the chosen one opens.
+class _ShelfSlot extends StatefulWidget {
+  const _ShelfSlot({
+    super.key,
     required this.item,
+    required this.thumbnail,
+    required this.headers,
+    required this.selected,
     required this.entry,
     required this.order,
+    required this.onTap,
     required this.onOpen,
-    required this.onLongPress,
   });
 
   final LiteratureItem item;
+  final Uri? thumbnail;
+  final Map<String, String> headers;
+  final bool selected;
   final Animation<double> entry;
-
-  /// 0–1: position on the shelf, staggers the entry.
   final double order;
-  final Future<void> Function(LiteratureItem, Rect) onOpen;
-  final Future<void> Function(LiteratureItem) onLongPress;
+  final ValueChanged<Rect> onTap;
+  final ValueChanged<Rect> onOpen;
 
   @override
-  State<_Spine> createState() => _SpineState();
+  State<_ShelfSlot> createState() => _ShelfSlotState();
 }
 
-class _SpineState extends State<_Spine> {
+class _ShelfSlotState extends State<_ShelfSlot> {
   bool _hover = false;
 
-  void _tap() {
+  Rect _rect() {
     final box = context.findRenderObject() as RenderBox?;
-    if (box == null) return;
-    final origin = box.localToGlobal(Offset.zero);
-    widget.onOpen(widget.item, origin & box.size);
+    if (box == null) return Rect.zero;
+    return box.localToGlobal(Offset.zero) & box.size;
   }
 
-  String get _tooltip {
-    final i = widget.item;
-    final parts = <String>[
-      i.title,
-      if (i.authors.isNotEmpty) i.authors,
-      [?i.material?.label, if (i.subtype.isNotEmpty) i.subtype, if (i.year != null) '${i.year}'].join(' · '),
-      if (i.area.isNotEmpty) i.area,
-      if (i.highlights > 0) '${i.highlights} destaques',
-      if (i.fileId == null) 'Sem PDF (cartão de Leituras)',
-    ];
-    return parts.where((p) => p.isNotEmpty).join('\n');
+  /// The first tap chooses (the panel opens); a tap on the chosen one opens it.
+  void _tap() {
+    if (widget.selected) {
+      widget.onOpen(_rect());
+    } else {
+      widget.onTap(_rect());
+    }
+  }
+
+  double get _lift {
+    if (widget.selected) return 1;
+    if (_hover) return 0.25;
+    return 0;
   }
 
   @override
   Widget build(BuildContext context) {
-    final i = widget.item;
     final start = (widget.order * 0.6).clamp(0.0, 0.6);
-    final curve = CurvedAnimation(parent: widget.entry, curve: Interval(start, start + 0.4, curve: Curves.easeOutBack));
-    return AnimatedBuilder(
-      animation: curve,
-      builder: (context, child) => Opacity(
-        opacity: curve.value.clamp(0.0, 1.0),
-        child: Transform.translate(offset: Offset(0, (1 - curve.value) * 60), child: child),
-      ),
-      child: MouseRegion(
-        cursor: SystemMouseCursors.click,
-        onEnter: (_) => setState(() => _hover = true),
-        onExit: (_) => setState(() => _hover = false),
-        child: Tooltip(
-          message: _tooltip,
-          waitDuration: const Duration(milliseconds: 500),
-          child: GestureDetector(
-            onTap: _tap,
-            onLongPress: () => widget.onLongPress(i),
-            onSecondaryTap: () => widget.onLongPress(i),
-            child: AnimatedContainer(
-              duration: const Duration(milliseconds: 160),
-              curve: Curves.easeOut,
-              transform: Matrix4.translationValues(0, _hover ? -10 : 0, 0),
-              width: _spineWidth(i),
-              height: _spineHeight(i),
-              child: _SpineFace(item: i),
-            ),
+    final entry = CurvedAnimation(parent: widget.entry, curve: Interval(start, start + 0.4, curve: Curves.easeOutBack));
+    return SizedBox(
+      width: slotWidth,
+      child: Center(
+        child: AnimatedBuilder(
+          animation: entry,
+          builder: (context, child) => Opacity(
+            opacity: entry.value.clamp(0.0, 1.0),
+            child: Transform.translate(offset: Offset(0, (1 - entry.value) * 50), child: child),
           ),
-        ),
-      ),
-    );
-  }
-}
-
-class _SpineFace extends StatelessWidget {
-  const _SpineFace({required this.item});
-
-  final LiteratureItem item;
-
-  @override
-  Widget build(BuildContext context) {
-    final color = spineColor(item);
-    final dark = color.computeLuminance() < 0.4;
-    final ink = dark ? Colors.white : const Color(0xFF1C1C1C);
-    final isArticle = item.material == WorkKind.article;
-    return Material(
-      color: Colors.transparent,
-      child: DecoratedBox(
-        decoration: BoxDecoration(
-          borderRadius: BorderRadius.circular(isArticle ? 1 : 3),
-          gradient: LinearGradient(
-            colors: [Color.lerp(color, Colors.black, 0.3)!, color, Color.lerp(color, Colors.black, 0.2)!],
-            stops: const [0, 0.45, 1],
-          ),
-          border: item.material == null ? Border.all(color: Colors.white24) : null,
-        ),
-        child: Column(
-          children: [
-            if (isArticle) Container(height: 10, color: _bandColor(item)),
-            if (item.material == WorkKind.book) Container(height: 2, margin: const EdgeInsets.only(top: 10), color: Colors.white24),
-            Expanded(
-              child: Padding(
-                padding: const EdgeInsets.symmetric(vertical: 6),
-                child: RotatedBox(
-                  quarterTurns: 3,
-                  child: Text(
-                    item.title,
-                    maxLines: 1,
-                    overflow: TextOverflow.ellipsis,
-                    textAlign: TextAlign.center,
-                    style: TextStyle(color: ink, fontSize: 11, fontWeight: FontWeight.w600, letterSpacing: 0.2),
+          child: MouseRegion(
+            cursor: SystemMouseCursors.click,
+            onEnter: (_) => setState(() => _hover = true),
+            onExit: (_) => setState(() => _hover = false),
+            child: GestureDetector(
+              onTap: _tap,
+              child: TweenAnimationBuilder<double>(
+                tween: Tween(end: _lift),
+                duration: const Duration(milliseconds: 320),
+                curve: Curves.easeOutBack,
+                builder: (context, v, child) => Transform(
+                  alignment: Alignment.bottomCenter,
+                  transform: Matrix4.identity()
+                    ..translateByDouble(0, -18 * v, 0, 1)
+                    ..rotateZ(-0.1 * (widget.selected ? v : 0))
+                    ..scaleByDouble(1 + 0.12 * v, 1 + 0.12 * v, 1, 1),
+                  child: DecoratedBox(
+                    decoration: BoxDecoration(
+                      boxShadow: [
+                        if (widget.selected)
+                          BoxShadow(color: const Color(0xFF7AB8FF).withValues(alpha: 0.45 * v), blurRadius: 34, spreadRadius: 2),
+                      ],
+                    ),
+                    child: child,
                   ),
+                ),
+                child: Tooltip(
+                  message: widget.item.title,
+                  waitDuration: const Duration(milliseconds: 600),
+                  child: ShelfCover(item: widget.item, thumbnail: widget.thumbnail, headers: widget.headers),
                 ),
               ),
             ),
-            if (item.year != null)
-              Padding(
-                padding: const EdgeInsets.only(bottom: 6),
-                child: Text('${item.year! % 100}'.padLeft(2, '0'), style: TextStyle(color: ink.withValues(alpha: 0.7), fontSize: 9)),
-              ),
-          ],
+          ),
         ),
       ),
     );

@@ -1,0 +1,89 @@
+{
+ "id": "termo_burn_rate",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Define burn rate como o quanto a empresa gasta de caixa por mês, para explicar quanto tempo ela aguenta sem faturar.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Burn rate é o dinheiro que a empresa queima por mês.",
+  "Chamamos de burn rate o ritmo em que o caixa diminui.",
+  "Quanto maior o burn rate, menos meses a startup resiste.",
+  "Esse gasto mensal líquido tem nome: burn rate.",
+  "Pra saber o fôlego da startup, divida o caixa pelo burn rate."
+ ],
+ "exemplos_nao": [
+  "A startup captou 5 milhões de reais.",
+  "Primeiro, calcule o caixa; depois, o gasto.",
+  "Qual é o seu burn rate?"
+ ],
+ "temas": [
+  "negocios",
+  "startups"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "o termo",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Burn rate"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "definição em linguagem simples",
+   "obrigatorio": true,
+   "max_car": 120,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quanto dinheiro a empresa gasta por mês a mais do que ganha."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "área do termo",
+   "obrigatorio": false,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Caixa"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "termo"
+ ],
+ "sfx": {},
+ "notas": ""
+}

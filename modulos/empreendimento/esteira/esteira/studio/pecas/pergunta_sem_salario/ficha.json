@@ -1,0 +1,80 @@
+{
+ "id": "pergunta_sem_salario",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Uma pergunta que faz o espectador pensar por quantos meses aguentaria sem receber salário.",
+ "intencoes": [
+  "pergunta",
+  "chamada",
+  "destaque"
+ ],
+ "exemplos_sim": [
+  "Por quantos meses você aguenta sem salário?",
+  "Se o seu salário parar amanhã, o que acontece?",
+  "Quanto tempo o seu dinheiro dura sem renda?",
+  "E se você perdesse o emprego hoje?",
+  "Você teria dinheiro para um imprevisto de mil reais?"
+ ],
+ "exemplos_nao": [
+  "A reserva ideal é de seis meses de gastos.",
+  "Inscreva-se para ver o próximo vídeo.",
+  "Em 2020 o desemprego subiu."
+ ],
+ "temas": [
+  "reserva_de_emergencia",
+  "salario"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "urgente"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 7.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pergunta",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 80,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Por quantos meses você aguenta *sem salário*?"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "PENSE NISSO"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pergunta"
+ ],
+ "sfx": {
+  "pergunta": "riser"
+ },
+ "notas": ""
+}

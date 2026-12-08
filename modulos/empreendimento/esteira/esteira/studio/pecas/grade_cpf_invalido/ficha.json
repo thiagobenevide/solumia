@@ -1,0 +1,107 @@
+{
+ "id": "grade_cpf_invalido",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Uma grade de 100 pontos mostra visualmente a proporção de dados inválidos, com acendimento rítmico e contagem sincronizada para enfatizar a escala do problema.",
+ "intencoes": [
+  "numero",
+  "comparacao",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Em cada 100 cadastros do CRM, 23 tinham CPF duplicado ou inválido.",
+  "Antes de fazer o JOIN, descobrimos que 18 em cada 100 pedidos vinham sem cliente_id.",
+  "Nessa amostra de 100 linhas, 31 tinham e-mail repetido com grafias diferentes.",
+  "Quase um quarto das chaves estava sujo, e o JOIN duplicou receita sem ninguém notar.",
+  "Dos 100 produtos importados, 12 chegaram com o SKU em branco."
+ ],
+ "exemplos_nao": [
+  "O orçamento de 100 reais foi dividido em três partes.",
+  "A consulta lê 2,1 TB sem filtro de data.",
+  "O lakehouse combina camadas bruta, prata e ouro."
+ ],
+ "temas": [
+  "qualidade de dados",
+  "chaves",
+  "JOIN"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "urgente"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "Percentual ou N de cada 100, de 1 a 99",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 6,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "23%"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 56,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "dos cadastros com CPF duplicado ou inválido"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 80,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Amostra de 100 clientes do CRM, antes do JOIN com pedidos"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 34,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Olhe a chave antes do JOIN"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {
+  "numero": "tick"
+ },
+ "notas": "Percentual em monoespaçada."
+}

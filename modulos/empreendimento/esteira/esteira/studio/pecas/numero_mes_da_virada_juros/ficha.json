@@ -1,0 +1,107 @@
+{
+ "id": "numero_mes_da_virada_juros",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Revela em que mês o rendimento mensal de um investimento passa a ser maior que o aporte, o ponto de virada dos juros compostos.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "No mês 87, o dinheiro rende por mês mais do que os R$ 1.000 que você deposita.",
+  "Existe um mês em que o juro ganha do seu aporte, e ele chega por volta do mês 87.",
+  "Guardando mil por mês a 0,8% ao mês, a virada vem no mês 87, depois de sete anos.",
+  "Até o mês 87 você trabalha pelo dinheiro; depois, o dinheiro começa a trabalhar mais que você.",
+  "Esse é o mês em que o rendimento supera o aporte."
+ ],
+ "exemplos_nao": [
+  "Em trinta anos você junta R$ 1,2 milhão. (patrimônio final, não ponto de virada)",
+  "A Selic subiu 0,25 ponto em março. (não é sobre aporte nem rendimento)",
+  "São 12 meses em um ano e 52 semanas. (contagem de calendário, sem finanças pessoais)"
+ ],
+ "temas": [
+  "juros compostos",
+  "aporte",
+  "tempo"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "mês da virada",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 6,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "87"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "o que o número mede",
+   "obrigatorio": true,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "mês em que o rendimento passa o seu aporte"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "premissas da simulação",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "R$ 1.000 por mês a 0,8% ao mês"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada no alto",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "A virada dos juros compostos"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {
+  "numero": "ding"
+ },
+ "notas": "Cálculo do exemplo: aporte R$ 1.000/mês a 0,8% a.m. → saldo de R$ 125 mil por volta do mês 87."
+}

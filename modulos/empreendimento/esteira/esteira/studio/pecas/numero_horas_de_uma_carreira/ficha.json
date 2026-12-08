@@ -1,0 +1,109 @@
+{
+ "id": "numero_horas_de_uma_carreira",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra quantas horas da vida uma carreira inteira consome, num número gigante que conta e um traço que mede a vida de trabalho.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Somando tudo, uma carreira de 35 anos dá cerca de 90 mil horas de trabalho.",
+  "Você vai passar mais de 80 mil horas da vida trabalhando.",
+  "Em quarenta anos de carreira são quase 2 mil horas por ano.",
+  "Um dia de trabalho de oito horas vira 90 mil horas no fim da vida.",
+  "Isso é mais tempo do que você vai passar com qualquer pessoa da sua família.",
+  "Quem estuda dez anos para uma profissão vai usá-la por 90 mil horas."
+ ],
+ "exemplos_nao": [
+  "Em 2023 o salário médio do brasileiro subiu 7%.",
+  "Primeiro você lista as entregas, depois pede a reunião.",
+  "Qual profissão paga mais no Brasil hoje?"
+ ],
+ "temas": [
+  "educação",
+  "carreira",
+  "tempo"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "9:16",
+  "16:9"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 7.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "O número de horas dito, com unidade curta se houver",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 12,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "90 mil"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "O que o número mede",
+   "obrigatorio": true,
+   "max_car": 38,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "horas de trabalho numa carreira"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "Linha de apoio com a conta",
+   "obrigatorio": false,
+   "max_car": 80,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "35 anos × 220 dias × 8 horas"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 32,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "A conta da carreira"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {
+  "contagem": "tick",
+  "fim": "ding"
+ },
+ "notas": "Molde: numero. Respiro em cima e embaixo no 9:16."
+}

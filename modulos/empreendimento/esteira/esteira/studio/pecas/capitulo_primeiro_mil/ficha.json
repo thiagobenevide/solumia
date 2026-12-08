@@ -1,0 +1,92 @@
+{
+ "id": "capitulo_primeiro_mil",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Abertura de capítulo com destaque numérico e tipografia hierarquizada para introduzir o tema.",
+ "intencoes": [
+  "capitulo",
+  "transicao"
+ ],
+ "exemplos_sim": [
+  "Capítulo 2: do zero ao primeiro mil.",
+  "Parte 3: como sair da dívida.",
+  "Agora vamos à reserva de emergência, capítulo 4.",
+  "Capítulo 1: para onde vai o seu salário.",
+  "Passando para o capítulo 5: investir pouco, mas cedo."
+ ],
+ "exemplos_nao": [
+  "A inflação de 2022 foi de 5,8%.",
+  "Passo 2: programe a transferência.",
+  "Inscreva-se no canal."
+ ],
+ "temas": [
+  "reserva_de_emergencia",
+  "salario"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 6.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 3,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "02"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Do zero ao primeiro mil"
+  },
+  {
+   "nome": "subtitulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 70,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Como começar a guardar quando sobra pouco"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "titulo"
+ ],
+ "sfx": {
+  "numero": "whoosh"
+ },
+ "notas": ""
+}

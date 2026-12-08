@@ -1,0 +1,96 @@
+{
+ "id": "pouso_marte_sete_minutos",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Explica em etapas curtas os minutos de descida de uma sonda até a superfície de Marte, da entrada na atmosfera ao pouso suave.",
+ "intencoes": [
+  "processo",
+  "lista",
+  "conceito",
+  "narrativa_passado"
+ ],
+ "exemplos_sim": [
+  "A sonda entra na atmosfera de Marte a 20 mil km/h e precisa parar em sete minutos.",
+  "Primeiro o escudo térmico freia, depois abre o paraquedas, depois os foguetes seguram a descida.",
+  "O pouso em Marte é chamado de sete minutos de terror porque ninguém pode ajudar de longe.",
+  "O sinal leva mais de dez minutos para chegar à Terra, então a sonda pousa sozinha.",
+  "O guindaste de foguetes desceu o Perseverance até o chão de Marte."
+ ],
+ "exemplos_nao": [
+  "Marte tem duas luas, Fobos e Deimos.",
+  "A viagem da Terra a Marte dura cerca de sete meses.",
+  "O Curiosity pousou em Marte em 2012."
+ ],
+ "temas": [
+  "espaço",
+  "marte",
+  "missões"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "etapas em ordem, frases curtas",
+   "obrigatorio": true,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Entrada: o escudo térmico freia a nave",
+    "Paraquedas abre e segura a descida",
+    "Foguetes seguram a nave no ar",
+    "Guindaste baixa o rover até o chão"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Os 7 minutos de terror"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: NASA/JPL"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": ""
+}

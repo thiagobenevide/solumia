@@ -1,0 +1,103 @@
+{
+ "id": "anel_brasil_vs_mundo_renovavel",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Compara a matriz renovável do Brasil e do mundo através de anéis concêntricos que preenchem e contam o percentual.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "comparacao"
+ ],
+ "exemplos_sim": [
+  "No Brasil, cerca de 9 em cada 10 watts de eletricidade vêm de fontes renováveis.",
+  "No mundo, as renováveis geram pouco menos de um terço da eletricidade.",
+  "A eletricidade brasileira é muito mais limpa do que a média global.",
+  "Nos países da Europa, as renováveis passam de 40% da geração.",
+  "A fatia do carvão na eletricidade da Índia ainda é majoritária."
+ ],
+ "exemplos_nao": [
+  "Compare a emissão de três meios de transporte.",
+  "Em 2015 foi assinado o Acordo de Paris.",
+  "O número de painéis solares cresceu 30 vezes."
+ ],
+ "temas": [
+  "matriz energetica",
+  "renovaveis"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "A pergunta sobre o percentual.",
+   "obrigatorio": false,
+   "max_car": 70,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quanto da luz do Brasil já é renovável?"
+  },
+  {
+   "nome": "percentual",
+   "tipo": "pares",
+   "descricao": "Rótulo e percentual (0–100); o último é o destacado.",
+   "obrigatorio": true,
+   "max_car": 18,
+   "max_valor": 4,
+   "min_itens": 1,
+   "max_itens": 3,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Mundo",
+     "valor": "30"
+    },
+    {
+     "rotulo": "Brasil",
+     "valor": "89"
+    }
+   ]
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Fonte e ano.",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: EPE e Agência Internacional de Energia"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "percentual"
+ ],
+ "sfx": {
+  "anel": "swoosh",
+  "final": "ding"
+ },
+ "notas": "Valores do exemplo aproximados."
+}

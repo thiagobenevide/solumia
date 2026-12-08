@@ -1,0 +1,108 @@
+{
+ "id": "anel_nivel_reservatorios",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra o nível dos reservatórios das hidrelétricas por região, em anéis que enchem como se fossem água, com cor de alerta quando o nível está baixo.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "comparacao"
+ ],
+ "exemplos_sim": [
+  "Os reservatórios do Sudeste estão com 32% da capacidade, bem abaixo do ideal.",
+  "O nível das represas do Nordeste está em 58%, e o do Sul em 70%.",
+  "Quando o reservatório cai abaixo de 40%, a bandeira tarifária sobe.",
+  "Os reservatórios do Sudeste e Centro-Oeste guardam boa parte da energia do país, e hoje estão em 38%.",
+  "Quanto menos água nas represas, mais cara fica a energia."
+ ],
+ "exemplos_nao": [
+  "A usina de Itaipu gera 14 gigawatts.",
+  "O Brasil tem mais de 200 hidrelétricas.",
+  "Como as turbinas hidrelétricas funcionam?"
+ ],
+ "temas": [
+  "hidrelétricas",
+  "água",
+  "tarifa"
+ ],
+ "neutra": true,
+ "tom": [
+  "urgente",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "9:16",
+  "16:9"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "percentual",
+   "tipo": "pares",
+   "descricao": "região e nível em percentual",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 4,
+   "min_itens": 1,
+   "max_itens": 3,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Sudeste e Centro-Oeste",
+     "valor": "32"
+    },
+    {
+     "rotulo": "Nordeste",
+     "valor": "58"
+    },
+    {
+     "rotulo": "Sul",
+     "valor": "70"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "o que está sendo medido",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Nível dos reservatórios"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "origem do dado",
+   "obrigatorio": false,
+   "max_car": 32,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: ONS"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "percentual"
+ ],
+ "sfx": {
+  "anel": "shimmer",
+  "alerta": "ding"
+ },
+ "notas": ""
+}

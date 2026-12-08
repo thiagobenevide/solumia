@@ -1,0 +1,91 @@
+{
+ "id": "termo_navalha_ockham",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Define a navalha de Ockham como o critério de preferir a explicação mais simples que dá conta dos fatos, antes de aceitar uma mais complicada.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "A navalha de Ockham diz que, entre explicações que servem, a mais simples ganha.",
+  "Se você ouve cascos, pense em cavalos antes de pensar em zebras.",
+  "Ouviu barulho no telhado? Provavelmente é um gato, não um fantasma.",
+  "Entre duas hipóteses que explicam igual, a mais simples é a primeira a testar.",
+  "A navalha de Ockham não diz que a verdade é simples, só por onde começar."
+ ],
+ "exemplos_nao": [
+  "Guilherme de Ockham foi um frade inglês do século XIV.",
+  "A teoria mais simples é sempre a certa.",
+  "Newton formulou três leis do movimento."
+ ],
+ "temas": [
+  "método científico",
+  "filosofia da ciência"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "9:16",
+  "16:9"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Navalha de Ockham"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 140,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Entre explicações que dão conta dos fatos, comece pela mais simples."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Regra de bolso"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "termo"
+ ],
+ "sfx": {
+  "termo": "swoosh"
+ },
+ "notas": "O traço de corte é a ideia visual."
+}

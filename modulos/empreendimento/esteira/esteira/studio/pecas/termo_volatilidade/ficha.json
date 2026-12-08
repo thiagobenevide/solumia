@@ -1,0 +1,92 @@
+{
+ "id": "termo_volatilidade",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Define volatilidade em linguagem simples, como o quanto o preço de um ativo sobe e desce num período, ligando-a ao risco da renda variável.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Volatilidade é o quanto o preço sobe e desce num período.",
+  "Chamamos de volatilidade a oscilação de preço de um ativo.",
+  "Quanto maior a volatilidade, mais o valor balança no caminho.",
+  "Volatilidade não é perda, é o balanço do caminho.",
+  "Na renda variável, o risco aparece como volatilidade."
+ ],
+ "exemplos_nao": [
+  "A bolsa caiu 40% em 2008 (fato).",
+  "Aplique todo mês, sem olhar o preço (passo).",
+  "O CDB paga 100% do CDI (número)."
+ ],
+ "temas": [
+  "investimentos",
+  "risco"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Volatilidade"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 140,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O quanto o preço de um ativo sobe e desce num período."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Risco, em uma palavra"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "termo"
+ ],
+ "sfx": {
+  "termo": "type",
+  "traco": "swoosh"
+ },
+ "notas": ""
+}

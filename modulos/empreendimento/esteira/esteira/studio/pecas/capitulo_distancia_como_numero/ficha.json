@@ -1,0 +1,92 @@
+{
+ "id": "capitulo_distancia_como_numero",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Abre um capítulo cujo número é a distância percorrida na jornada pelo Sistema Solar (1 UA, 5 UA, 30 UA), com título e apoio.",
+ "intencoes": [
+  "capitulo",
+  "transicao"
+ ],
+ "exemplos_sim": [
+  "Agora saímos da Terra e chegamos a 5 UA: o reino dos gigantes gasosos.",
+  "Capítulo 3: depois de Netuno, a 30 UA, começa o cinturão de Kuiper.",
+  "Chegamos ao fim do mapa: 100 UA, onde o vento do Sol perde a força.",
+  "Parte 2: Marte, nosso vizinho a 1,5 UA.",
+  "Vamos para o próximo bloco: a Lua, a 1 segundo-luz de nós."
+ ],
+ "exemplos_nao": [
+  "Inscreva-se no canal para não perder o próximo vídeo.",
+  "Marte tem 6,8 mil km de diâmetro.",
+  "Resumo do que vimos até aqui."
+ ],
+ "temas": [
+  "astronomia",
+  "sistema solar",
+  "distâncias"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "texto",
+   "descricao": "Distância ou número do capítulo, curto",
+   "obrigatorio": true,
+   "max_car": 8,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "30 UA"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título do capítulo",
+   "obrigatorio": true,
+   "max_car": 44,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O cinturão de Kuiper"
+  },
+  {
+   "nome": "subtitulo",
+   "tipo": "texto",
+   "descricao": "Linha de apoio",
+   "obrigatorio": false,
+   "max_car": 70,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Gelo, escuridão e Plutão no meio do nada"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "bloco": "boom",
+  "traco": "whoosh"
+ },
+ "notas": ""
+}

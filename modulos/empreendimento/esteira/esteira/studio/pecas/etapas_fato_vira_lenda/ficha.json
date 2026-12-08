@@ -1,0 +1,97 @@
+{
+ "id": "etapas_fato_vira_lenda",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra em etapas como um fato histórico vai sendo contado, copiado e exagerado até virar lenda, com a última etapa em destaque.",
+ "intencoes": [
+  "processo",
+  "lista",
+  "narrativa_passado"
+ ],
+ "exemplos_sim": [
+  "Primeiro houve uma batalha de verdade, depois um cronista a registrou, depois os copistas exageraram e, séculos depois, virou lenda.",
+  "Um rei morreu em combate, os bardos cantaram sua morte, a canção cresceu e ele virou herói imortal.",
+  "Um escritor romano ouviu um boato, anotou como fato e a história passou de livro em livro.",
+  "Um porto foi saqueado, o relato cresceu a cada cópia e o saque virou o fim do mundo.",
+  "Uma fonte primária contou o caso e, a cada cópia feita pelos monges, algum detalhe foi inventado."
+ ],
+ "exemplos_nao": [
+  "Passo 1: pegue a farinha. Passo 2: misture o fermento.",
+  "O cerco de Troia durou dez anos segundo Homero.",
+  "Roma foi fundada em 753 a.C., segundo a tradição."
+ ],
+ "temas": [
+  "fontes historicas",
+  "lendas",
+  "metodo"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "de 3 a 5 etapas curtas; a última recebe o destaque",
+   "obrigatorio": true,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Um fato real",
+    "Um cronista anota o que ouviu",
+    "Copistas exageram",
+    "Vira lenda"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "o que o processo explica",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Como uma batalha vira lenda"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "origem do exemplo, se houver",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Exemplo comum em crônicas medievais"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {},
+ "notas": ""
+}

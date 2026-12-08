@@ -1,0 +1,88 @@
+{
+ "id": "termo_homeostase",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Define homeostase como o equilíbrio interno do corpo, com o termo grande, um traço e a definição em linguagem simples.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "A homeostase é o jeito do corpo manter tudo em equilíbrio.",
+  "Quando faz frio, você treme: isso é homeostase em ação.",
+  "O corpo mantém a temperatura perto de 36,5 graus por homeostase.",
+  "A glicose no sangue também é regulada por homeostase.",
+  "Sem homeostase, qualquer mudança de clima viraria doença."
+ ],
+ "exemplos_nao": [
+  "Diabetes é uma doença crônica que afeta a glicose.",
+  "Beber água ajuda a regular a temperatura.",
+  "O hormônio insulina é produzido no pâncreas."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Homeostase"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 140,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O equilíbrio interno do corpo: temperatura, glicose e pH ficam estáveis mesmo quando o ambiente muda."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fisiologia"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "termo"
+ ],
+ "sfx": {
+  "termo": "type"
+ },
+ "notas": "template termo"
+}

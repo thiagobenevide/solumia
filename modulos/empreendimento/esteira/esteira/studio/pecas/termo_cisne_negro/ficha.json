@@ -1,0 +1,90 @@
+{
+ "id": "termo_cisne_negro",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Define um conceito econômico com o termo grande, um traço sob ele e a explicação em linguagem simples logo abaixo.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Cisne negro é um evento raro e imprevisível que muda tudo e só parece óbvio depois.",
+  "Efeito manada é quando investidores copiam os outros em vez de analisar.",
+  "Circuit breaker é a pausa automática da bolsa quando a queda passa de um limite.",
+  "Senhoriagem é o lucro do governo ao emitir dinheiro.",
+  "Contágio é quando a crise de um país se espalha para outros.",
+  "Calote soberano é quando um governo não paga a própria dívida."
+ ],
+ "exemplos_nao": [
+  "O cisne negro de 2008 foi a quebra do Lehman Brothers.",
+  "Compare duas moedas fortes.",
+  "Os sinais de uma bolha são três."
+ ],
+ "temas": [
+  "conceitos",
+  "crises"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Cisne negro"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 140,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Evento raro e imprevisível que muda a economia e só parece óbvio depois que acontece."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Conceito de Nassim Taleb"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "termo"
+ ],
+ "sfx": {},
+ "notas": ""
+}

@@ -1,0 +1,94 @@
+{
+ "id": "frase_ponto_azul_poeira",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Destaca a frase de Carl Sagan sobre a Terra vista de longe como uma partícula de poeira num raio de sol.",
+ "intencoes": [
+  "citacao",
+  "destaque",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Carl Sagan descreveu a Terra como uma partícula de poeira suspensa num raio de sol.",
+  "Em 1990 a Voyager 1 virou a câmera e fotografou a Terra de seis bilhões de quilômetros.",
+  "Para Sagan, a Terra vista dali era um pontinho num raio de luz.",
+  "Toda a história humana aconteceu numa partícula de poeira suspensa num raio de sol.",
+  "A foto do Pálido Ponto Azul rendeu uma das frases mais lembradas da divulgação científica."
+ ],
+ "exemplos_nao": [
+  "A Voyager 1 foi lançada em 1977.",
+  "A Terra está a 150 milhões de km do Sol.",
+  "A foto foi tirada em 14 de fevereiro de 1990."
+ ],
+ "temas": [
+  "espaco",
+  "voyager",
+  "filosofia"
+ ],
+ "neutra": true,
+ "tom": [
+  "calma",
+  "dramatica"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "frase curta; a palavra entre asteriscos recebe a barra",
+   "obrigatorio": true,
+   "max_car": 110,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Uma partícula de *poeira* suspensa num raio de sol."
+  },
+  {
+   "nome": "autor",
+   "tipo": "texto",
+   "descricao": "autoria",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Carl Sagan, Pálido Ponto Azul"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "chamada curta no alto",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Visto de 6 bilhões de km"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {
+  "frase": "shimmer"
+ },
+ "notas": ""
+}

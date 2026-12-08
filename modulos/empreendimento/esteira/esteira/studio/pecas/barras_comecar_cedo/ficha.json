@@ -1,0 +1,107 @@
+{
+ "id": "barras_comecar_cedo",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra como o mesmo aporte mensal rende muito mais quanto antes se começa, com barras em pé que crescem de quem começou tarde ao que começou cedo.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Investindo 500 por mês, quem começa aos 25 chega a 1,6 milhão aos 65.",
+  "Quem começa aos 35 chega a 700 mil, menos da metade.",
+  "Esperar dez anos para começar custa centenas de milhares de reais.",
+  "Com o mesmo valor por mês, o tempo vale mais que o tamanho do aporte.",
+  "Aos 55 anos, os mesmos 500 por mês chegam só a 90 mil."
+ ],
+ "exemplos_nao": [
+  "O cartão cobra 400% ao ano no rotativo.",
+  "Compare o salário bruto e o líquido.",
+  "Em 1994 nasceu o Real."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "idade em que começou e quanto chegou aos 65, do começo mais tardio ao mais cedo",
+   "obrigatorio": true,
+   "max_car": 14,
+   "max_valor": 12,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Aos 55",
+     "valor": "R$ 90 mil"
+    },
+    {
+     "rotulo": "Aos 45",
+     "valor": "R$ 285 mil"
+    },
+    {
+     "rotulo": "Aos 35",
+     "valor": "R$ 700 mil"
+    },
+    {
+     "rotulo": "Aos 25",
+     "valor": "R$ 1,6 mi"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "o que a comparação mostra",
+   "obrigatorio": false,
+   "max_car": 48,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Mesmos R$ 500 por mês, começos diferentes"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "premissa da simulação",
+   "obrigatorio": false,
+   "max_car": 56,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Simulação: 8% ao ano, até os 65 anos"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "swoosh"
+ },
+ "notas": "Valores do exemplo são simulação ilustrativa."
+}

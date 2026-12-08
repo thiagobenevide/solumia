@@ -1,0 +1,110 @@
+{
+ "id": "barras_modulos_do_monolito",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Compara o tamanho dos módulos de um monólito em milhares de linhas de código, para mostrar qual módulo concentra o peso e deve sair primeiro.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "O módulo de faturamento sozinho tem 310 mil linhas, mais que o resto junto.",
+  "Nosso monólito tem cinco módulos, e eles são bem desiguais em tamanho.",
+  "Faturamento, estoque, pedidos, clientes e relatórios: olha a diferença de tamanho.",
+  "Antes de quebrar em microsserviços, medimos quanto código cada módulo carrega.",
+  "O maior módulo tem dez vezes mais código que o menor, e é por ele que a gente começa.",
+  "Esse é o mapa do monólito de 20 anos: o ERP legado concentra quase tudo."
+ ],
+ "exemplos_nao": [
+  "Um monólito é um sistema em que todo o código roda junto.",
+  "O módulo de faturamento fala com o ERP por uma fila.",
+  "A migração levou 14 meses."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Módulo e tamanho em milhares de linhas.",
+   "obrigatorio": true,
+   "max_car": 16,
+   "max_valor": 8,
+   "min_itens": 3,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Faturamento",
+     "valor": "310 mil"
+    },
+    {
+     "rotulo": "Pedidos",
+     "valor": "180 mil"
+    },
+    {
+     "rotulo": "Estoque",
+     "valor": "120 mil"
+    },
+    {
+     "rotulo": "Clientes",
+     "valor": "60 mil"
+    },
+    {
+     "rotulo": "Relatórios",
+     "valor": "30 mil"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Linhas de código por módulo do monólito"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Análise estática do repositório"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": ""
+}

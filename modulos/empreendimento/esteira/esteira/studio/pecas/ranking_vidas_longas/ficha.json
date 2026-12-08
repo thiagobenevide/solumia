@@ -1,0 +1,112 @@
+{
+ "id": "ranking_vidas_longas",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Ranking de longevidade com barras deitadas, destacando o maior ou o humano com um pulso visual ao final do crescimento.",
+ "intencoes": [
+  "comparacao",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "O tubarão-da-groenlândia passa dos 250 anos de vida.",
+  "A baleia-da-groenlândia pode viver mais de 200 anos.",
+  "Uma tartaruga-gigante chega a 150 anos, quase duas vidas humanas.",
+  "Em média, um ser humano vive cerca de 75 anos.",
+  "Compare quanto vive cada animal: do tubarão ao elefante.",
+  "Quem vive mais: baleia, tartaruga, humano ou elefante?"
+ ],
+ "exemplos_nao": [
+  "Em 2016, cientistas dataram o tubarão com radiocarbono.",
+  "A média de vida no Brasil era de 45 anos em 1940.",
+  "Qual dos animais é o mais rápido?"
+ ],
+ "temas": [
+  "biologia",
+  "longevidade"
+ ],
+ "neutra": true,
+ "tom": [
+  "leve",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 14.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título curto.",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quanto vive cada um (anos)"
+  },
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Ser vivo e anos de vida, valores com a mesma ordem de grandeza.",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 8,
+   "min_itens": 3,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Tubarão-da-groenlândia",
+     "valor": "270"
+    },
+    {
+     "rotulo": "Baleia-da-groenlândia",
+     "valor": "200"
+    },
+    {
+     "rotulo": "Tartaruga-gigante",
+     "valor": "150"
+    },
+    {
+     "rotulo": "Humano",
+     "valor": "75"
+    },
+    {
+     "rotulo": "Elefante",
+     "valor": "65"
+    }
+   ]
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Fonte do dado.",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: Science, 2016"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "pares": "tick"
+ },
+ "notas": "Valores aproximados: o roteiro deve dar a fonte."
+}

@@ -1,0 +1,102 @@
+{
+ "id": "etapas_imprevisto_vira_divida",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Como um imprevisto sem reserva vira bola de neve de dívida, em etapas encadeadas que vão esquentando até a última, a mais pesada.",
+ "intencoes": [
+  "processo",
+  "lista",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Primeiro o carro quebra, depois o dinheiro não está lá, o cheque especial entra, os juros crescem e a dívida vira bola de neve.",
+  "Veja o caminho: imprevisto, sem reserva, cheque especial, rotativo e dívida grande.",
+  "Sem reserva, um conserto de 800 reais pode virar uma dívida de 3 mil.",
+  "Passo a passo de como a dívida nasce de uma coisa pequena.",
+  "Tudo começa com um susto de saúde e termina com o nome sujo, em quatro etapas.",
+  "É assim que uma emergência sem colchão vira juros sobre juros."
+ ],
+ "exemplos_nao": [
+  "Monte sua reserva em três passos.",
+  "Negocie a dívida mais cara primeiro.",
+  "O que é cheque especial?",
+  "Os juros do rotativo passam de 400% ao ano."
+ ],
+ "temas": [
+  "dívida",
+  "reserva de emergência",
+  "cheque especial"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 12.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "etapas em ordem; a última é o desfecho",
+   "obrigatorio": true,
+   "max_car": 48,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "O carro quebra",
+    "Não há reserva",
+    "Entra o cheque especial",
+    "Os juros crescem sozinhos",
+    "Vira bola de neve"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "título",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Do susto à bola de neve"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "fonte, se houver",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": ""
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {
+  "itens": "click"
+ },
+ "notas": ""
+}

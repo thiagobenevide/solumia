@@ -1,0 +1,96 @@
+{
+ "id": "anel_renda_passiva_cobre",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra a porcentagem de despesas cobertas por dividendos através de um anel que preenche conforme o valor aumenta.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "comparacao"
+ ],
+ "exemplos_sim": [
+  "Meus dividendos já pagam 38% das contas do mês.",
+  "Com essa carteira, 62% da sua despesa fixa viria de renda passiva.",
+  "A meta é chegar a 100% das despesas cobertas pelos proventos.",
+  "Hoje os dividendos cobrem metade do aluguel e do mercado.",
+  "Quando o anel fecha, você não depende mais do salário para viver."
+ ],
+ "exemplos_nao": [
+  "A inflação foi de 4,5% no ano.",
+  "Em 2015 comecei a investir em ações.",
+  "Divida seu salário em três partes."
+ ],
+ "temas": [
+  "dividendos",
+  "renda passiva"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "percentual",
+   "tipo": "pares",
+   "descricao": "rotulo = o que o anel mede, valor = percentual numérico",
+   "obrigatorio": true,
+   "max_car": 36,
+   "max_valor": 6,
+   "min_itens": 1,
+   "max_itens": 1,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "DAS CONTAS PAGAS POR DIVIDENDOS",
+     "valor": "38"
+    }
+   ]
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Simulação com R$ 4 mil de gastos"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Renda passiva"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "percentual"
+ ],
+ "sfx": {},
+ "notas": ""
+}

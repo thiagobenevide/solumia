@@ -1,0 +1,115 @@
+{
+ "id": "barras_tempo_por_camada",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Compara em barras quantos milissegundos cada camada de um sistema gasta numa requisição, deixando a camada de gargalo, a mais lenta, em alerta.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "Numa requisição de pedido, o gateway gasta 12 ms, o serviço 45, a fila 120, o banco 380 e o ERP 2.100.",
+  "Das camadas do checkout, a integração com o ERP leva 2 segundos e o resto mal chega a meio segundo.",
+  "O cache responde em 2 ms, o banco em 85 e a busca no data warehouse em 1.400.",
+  "Cada salto de rede entre serviços soma uns 8 ms, mas a consulta sem índice custa 900.",
+  "Para emitir a nota fiscal, o tempo é 30 ms no front, 60 no serviço e 4.500 na SEFAZ."
+ ],
+ "exemplos_nao": [
+  "Latência é o tempo entre pedir e receber a resposta.",
+  "O gateway é a porta de entrada dos serviços.",
+  "A fila separa o envio do processamento."
+ ],
+ "temas": [
+  "arquitetura de software",
+  "latência",
+  "gargalo"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "camada e tempo em ms, do primeiro ao último passo da requisição",
+   "obrigatorio": true,
+   "max_car": 20,
+   "max_valor": 8,
+   "min_itens": 3,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Gateway",
+     "valor": "12"
+    },
+    {
+     "rotulo": "Serviço",
+     "valor": "45"
+    },
+    {
+     "rotulo": "Fila",
+     "valor": "120"
+    },
+    {
+     "rotulo": "Banco",
+     "valor": "380"
+    },
+    {
+     "rotulo": "ERP",
+     "valor": "2.100"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "MILISSEGUNDOS POR CAMADA"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Traço distribuído, p95, checkout"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "pop"
+ },
+ "notas": "Valores com escalas muito distintas: as primeiras barras viram filetes, o que é a graça."
+}

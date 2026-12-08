@@ -1,0 +1,98 @@
+{
+ "id": "etapas_pipeline_etl",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra em etapas como um pipeline ETL leva o dado bruto do sistema de origem até o warehouse: extrair, limpar e carregar.",
+ "intencoes": [
+  "processo",
+  "lista",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Todo pipeline de dados tem três passos: extrair, transformar e carregar.",
+  "Primeiro a gente puxa os pedidos do ERP, depois limpa duplicados e só então grava no warehouse.",
+  "O ETL roda toda madrugada: extrai, corrige as datas e carrega a tabela de vendas.",
+  "Antes de virar dashboard, o dado passa por extração, limpeza e carga.",
+  "Do banco transacional até o relatório, o caminho do dado tem quatro estações.",
+  "A ordem importa: validar antes de carregar evita lixo no warehouse."
+ ],
+ "exemplos_nao": [
+  "O pipeline processou 2,4 milhões de linhas em 12 minutos.",
+  "ETL ou ELT: qual deles é melhor para o seu caso?",
+  "Em 2012 a empresa migrou todos os dados para a nuvem."
+ ],
+ "temas": [
+  "engenharia de dados",
+  "ETL",
+  "pipeline"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "uma etapa por item, com o verbo da estação e o que acontece com o dado",
+   "obrigatorio": true,
+   "max_car": 80,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Extrair: 2,4 milhões de pedidos saem do ERP",
+    "Limpar: remove duplicados e corrige as datas",
+    "Validar: barra linhas sem id_cliente",
+    "Carregar: grava no warehouse às 3h da manhã"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Pipeline ETL"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Exemplo: vendas do e-commerce"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {},
+ "notas": ""
+}

@@ -1,0 +1,107 @@
+{
+ "id": "barras_custo_de_esperar",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Compara o patrimônio acumulado conforme a idade de início do investimento, destacando o impacto dramático de começar cedo.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Guardando 500 reais por mês, quem começa aos 25 chega a 1,4 milhão; aos 35, 634 mil; aos 45, 267 mil.",
+  "Quem espera 10 anos para investir perde mais da metade do patrimônio final.",
+  "Começar aos 20 rende o dobro de começar aos 30, com o mesmo aporte mensal.",
+  "Cada ano de espera custa mais do que o ano anterior, por causa dos juros compostos.",
+  "Mesmo guardando menos, quem começa antes termina na frente."
+ ],
+ "exemplos_nao": [
+  "A inflação de 2021 foi de 10,06%.",
+  "Abra uma conta numa corretora e escolha o título.",
+  "Quanto você tem guardado hoje?"
+ ],
+ "temas": [
+  "juros compostos",
+  "investimento",
+  "aposentadoria"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "momento de começar e o patrimônio final em mil reais, do mais cedo ao mais tarde",
+   "obrigatorio": true,
+   "max_car": 16,
+   "max_valor": 8,
+   "min_itens": 3,
+   "max_itens": 4,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Aos 25",
+     "valor": "1390"
+    },
+    {
+     "rotulo": "Aos 35",
+     "valor": "634"
+    },
+    {
+     "rotulo": "Aos 45",
+     "valor": "267"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "o que a barra mede, com a unidade",
+   "obrigatorio": false,
+   "max_car": 44,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Patrimônio aos 65 anos, em R$ mil"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "premissa da simulação",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "R$ 500 por mês a 0,6% ao mês"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "pop"
+ },
+ "notas": "Template barras. Valores só em mil reais para a proporção ser fiel."
+}

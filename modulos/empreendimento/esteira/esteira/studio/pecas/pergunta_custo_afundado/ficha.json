@@ -1,0 +1,79 @@
+{
+ "id": "pergunta_custo_afundado",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Faz ao espectador uma pergunta de decisão que expõe um viés, com um ponto de interrogação gigante pulsando atrás.",
+ "intencoes": [
+  "pergunta",
+  "chamada",
+  "destaque"
+ ],
+ "exemplos_sim": [
+  "Você terminaria um filme ruim só porque já pagou o ingresso?",
+  "Por que é tão difícil largar o que já custou caro?",
+  "Se hoje fosse o primeiro dia, você ainda escolheria isso?",
+  "Quantas vezes você insistiu só para não desperdiçar o que já gastou?",
+  "Você realmente decide ou só justifica o que já escolheu?"
+ ],
+ "exemplos_nao": [
+  "Em 1974 saiu o artigo.",
+  "Pare de fazer isso agora.",
+  "O número subiu para 55."
+ ],
+ "temas": [
+  "psicologia",
+  "custo afundado",
+  "decisao"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pergunta",
+   "tipo": "texto",
+   "descricao": "Pergunta direta ao espectador.",
+   "obrigatorio": true,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Você terminaria um filme ruim só porque já pagou o ingresso?"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "Chamada pequena acima.",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Custo afundado"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pergunta"
+ ],
+ "sfx": {},
+ "notas": "O ? gigante fica em tom bem sutil atrás do texto."
+}

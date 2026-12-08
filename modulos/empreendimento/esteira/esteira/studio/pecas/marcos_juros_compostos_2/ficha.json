@@ -1,0 +1,108 @@
+{
+ "id": "marcos_juros_compostos_2",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Os marcos crescem visualmente em escala para simular o efeito exponencial dos juros compostos ao longo do tempo.",
+ "intencoes": [
+  "dado_temporal",
+  "narrativa_passado",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Com 500 reais por mês, no ano 10 você tem 80 mil, no 20 tem 250 mil e no 30 tem 700 mil.",
+  "Aos 25 anos ele guardou 10 mil; aos 45, esse valor já era 80 mil.",
+  "Ano 1: 10 mil. Ano 10: 18 mil. Ano 30: 76 mil.",
+  "Em 1994 o Plano Real chegou; em 2002 a bolsa ficou parada; em 2020 explodiu.",
+  "No primeiro ano os juros são pequenos, mas depois de 20 anos o dinheiro dobra sozinho.",
+  "Em 5 anos, 10 anos e 20 anos, olhe como a curva do investimento se abre."
+ ],
+ "exemplos_nao": [
+  "A reserva de emergência deve cobrir seis meses de gastos.",
+  "Qual é o melhor investimento para o longo prazo?",
+  "O Tesouro Selic rende 14,75% ao ano."
+ ],
+ "temas": [
+  "investimentos",
+  "longo prazo",
+  "juros compostos"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "marcos em ordem cronológica; rótulo é o ano ou prazo, valor é o que aconteceu ou quanto tinha",
+   "obrigatorio": true,
+   "max_car": 12,
+   "max_valor": 28,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "ANO 1",
+     "valor": "R$ 10 mil"
+    },
+    {
+     "rotulo": "ANO 10",
+     "valor": "R$ 18 mil"
+    },
+    {
+     "rotulo": "ANO 20",
+     "valor": "R$ 40 mil"
+    },
+    {
+     "rotulo": "ANO 30",
+     "valor": "R$ 76 mil"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "etiqueta curta no topo",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "JUROS COMPOSTOS"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "premissa ou fonte, discreta",
+   "obrigatorio": false,
+   "max_car": 44,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Simulação com 10% ao ano"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": ""
+}

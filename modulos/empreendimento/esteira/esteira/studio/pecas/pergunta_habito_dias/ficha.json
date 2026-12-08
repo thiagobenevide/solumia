@@ -1,0 +1,79 @@
+{
+ "id": "pergunta_habito_dias",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Pergunta ao espectador quantos dias um hábito leva para virar rotina, para abrir a explicação de que o número real não é 21.",
+ "intencoes": [
+  "pergunta",
+  "chamada",
+  "destaque"
+ ],
+ "exemplos_sim": [
+  "Quantos dias você acha que leva para um hábito virar rotina?",
+  "Será que 21 dias bastam mesmo para criar um hábito?",
+  "Quanto tempo leva para você começar a treinar sem precisar de força de vontade?",
+  "Quantos dias de academia até o corpo pedir treino?",
+  "Por que será que é tão difícil manter um hábito saudável?"
+ ],
+ "exemplos_nao": [
+  "O hábito se forma por repetição no mesmo contexto.",
+  "Estudo diz que levam em média 66 dias.",
+  "Beba dois litros de água por dia."
+ ],
+ "temas": [
+  "saude",
+  "habitos",
+  "mitos"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pergunta",
+   "tipo": "texto",
+   "descricao": "a pergunta, com a palavra-chave entre asteriscos",
+   "obrigatorio": true,
+   "max_car": 80,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quantos *dias* leva para um hábito virar rotina?"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "chamada curta no alto",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Mito dos 21 dias"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "pergunta": "pop"
+ },
+ "notas": ""
+}

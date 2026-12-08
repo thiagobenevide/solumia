@@ -1,0 +1,91 @@
+{
+ "id": "termo_bandeira_tarifaria",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Define bandeira tarifária: a cor que mostra quanto a energia custa a mais no mês, conforme a situação da geração no país.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Bandeira tarifária é a cor que diz se a sua luz vai custar mais neste mês.",
+  "Na conta de luz aparece uma bandeira verde, amarela ou vermelha, e cada cor muda o preço.",
+  "A bandeira vermelha cobra um adicional por cada kWh quando falta água nas represas.",
+  "O que é a bandeira tarifária? Um aviso de custo extra de geração de energia.",
+  "Verde, amarela ou vermelha: essa é a bandeira que pesa na sua conta."
+ ],
+ "exemplos_nao": [
+  "A bandeira vermelha patamar 2 subiu para 7,87 reais a cada 100 kWh.",
+  "Ligue o ar-condicionado só nos horários mais baratos.",
+  "A Aneel decide a bandeira todo mês."
+ ],
+ "temas": [
+  "conta de luz",
+  "tarifa"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "9:16",
+  "16:9"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "o termo definido",
+   "obrigatorio": true,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Bandeira tarifária"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "definição em linguagem simples",
+   "obrigatorio": true,
+   "max_car": 150,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "A cor que avisa quanto a luz custa a mais no mês: verde, amarela ou vermelha, conforme a situação da geração."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "onde o termo aparece",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Na sua conta de luz"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "termo"
+ ],
+ "sfx": {
+  "termo": "stamp"
+ },
+ "notas": ""
+}

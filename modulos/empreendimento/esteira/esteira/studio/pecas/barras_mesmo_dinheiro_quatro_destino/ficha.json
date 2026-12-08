@@ -1,0 +1,111 @@
+{
+ "id": "barras_mesmo_dinheiro_quatro_destino",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Compara quanto o mesmo valor guardado vira depois de muitos anos em destinos diferentes, com destaque só na barra do melhor destino.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "Mil reais por 20 anos: debaixo do colchão continuam mil, na poupança viram 2.500 e na bolsa chegam a 6.000.",
+  "Veja onde 10 mil reais param depois de uma década: colchão, poupança, CDB e ações.",
+  "O mesmo aporte mensal, em quatro lugares, dá resultados bem diferentes no fim.",
+  "Quanto 500 reais por mês viram em 15 anos em cada tipo de investimento.",
+  "Quatro caminhos para os mesmos 50 mil reais, e só um deles ganha da inflação.",
+  "Comparando o patrimônio final de quem guardou, poupou, aplicou em renda fixa e foi para a bolsa."
+ ],
+ "exemplos_nao": [
+  "Em 2015 a inflação chegou a 10,67%.",
+  "Para investir bem é preciso seguir três passos.",
+  "O dividendo é a parte do lucro que a empresa distribui.",
+  "Qual é a sua maior dúvida sobre investir?"
+ ],
+ "temas": [
+  "longo prazo",
+  "inflação",
+  "renda fixa x variável"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "destino (rótulo) e valor final em mil reais (valor), em ordem crescente",
+   "obrigatorio": true,
+   "max_car": 18,
+   "max_valor": 9,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Colchão",
+     "valor": "1"
+    },
+    {
+     "rotulo": "Poupança",
+     "valor": "2,5"
+    },
+    {
+     "rotulo": "CDB",
+     "valor": "3,8"
+    },
+    {
+     "rotulo": "Ações",
+     "valor": "6"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "R$ 1.000 depois de 20 anos"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Simulação ilustrativa"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": ""
+}

@@ -1,0 +1,76 @@
+{
+ "id": "geo_passo_siga_o_dinheiro",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Um passo do método de leitura geopolítica: o número do passo num círculo e a frase de ação ao lado.",
+ "intencoes": [
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Passo 1: pergunte quem ganha dinheiro com o conflito antes de olhar a bandeira.",
+  "Passo 2: descubra por onde passam o gás, o petróleo e o grão que alimentam esse país.",
+  "Passo 3: procure a data em que o acordo vence e quem perde se ele não for renovado.",
+  "Passo 4: compare o que o líder diz com o que o orçamento do país financia.",
+  "Passo 5: confira quem depende de quem antes de prever uma sanção."
+ ],
+ "exemplos_nao": [
+  "A guerra começou em fevereiro de 2022.",
+  "Existem cinco formas de ler o mundo.",
+  "Inscreva-se para ver o próximo vídeo."
+ ],
+ "temas": [
+  "geopolitica",
+  "metodo"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 3,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "1"
+  },
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 110,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Siga o dinheiro: quem lucra com o conflito?"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {},
+ "notas": ""
+}

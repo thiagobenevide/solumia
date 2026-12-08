@@ -1,0 +1,112 @@
+{
+ "id": "rosca_fatura_do_mes",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra para onde foi o valor de uma fatura de cartão, em fatias de rosca com o total no furo e os juros e encargos como a fatia grifada.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "Da fatura de R$ 3.300, R$ 420 foram só de juros e encargos.",
+  "Olha para onde foi a fatura do mês: mercado, delivery, transporte, assinaturas e juros.",
+  "O delivery levou R$ 780 e as assinaturas esquecidas, mais R$ 310.",
+  "Quase um oitavo da fatura não comprou nada: foi juro do rotativo e IOF.",
+  "Abra a fatura e some por categoria: o total de R$ 3.300 se divide assim."
+ ],
+ "exemplos_nao": [
+  "O rotativo do cartão cobra mais de 400% ao ano.",
+  "Qual o limite do seu cartão hoje?",
+  "Em 1994 o Plano Real mudou como pagamos as contas."
+ ],
+ "temas": [
+  "financas",
+  "cartao de credito",
+  "fatura"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "categoria da fatura e valor, com juros e encargos por último",
+   "obrigatorio": true,
+   "max_car": 20,
+   "max_valor": 12,
+   "min_itens": 3,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Mercado",
+     "valor": "R$ 1.150"
+    },
+    {
+     "rotulo": "Delivery",
+     "valor": "R$ 780"
+    },
+    {
+     "rotulo": "Transporte",
+     "valor": "R$ 640"
+    },
+    {
+     "rotulo": "Assinaturas",
+     "valor": "R$ 310"
+    },
+    {
+     "rotulo": "Juros e encargos",
+     "valor": "R$ 420"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "total da fatura no furo",
+   "obrigatorio": false,
+   "max_car": 12,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "R$ 3.300"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Para onde foi a fatura"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "fatias": "swoosh"
+ },
+ "notas": ""
+}

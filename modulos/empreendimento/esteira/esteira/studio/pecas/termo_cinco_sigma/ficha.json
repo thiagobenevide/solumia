@@ -1,0 +1,92 @@
+{
+ "id": "termo_cinco_sigma",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Explica o conceito de cinco sigma como o rigor estatístico para descobertas científicas, destacando a baixíssima probabilidade de erro.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Por que o Higgs só foi anunciado com cinco sigma? Porque é 1 chance em 3,5 milhões de ser acaso.",
+  "P-valor é a chance de ver um resultado tão extremo se a hipótese nula fosse verdadeira.",
+  "Replicação é repetir o experimento, por outra equipe, e ver se o resultado volta.",
+  "Placebo é um tratamento sem efeito ativo, dado ao grupo de controle.",
+  "Duplo-cego é quando nem o paciente nem o pesquisador sabem quem recebeu o quê."
+ ],
+ "exemplos_nao": [
+  "Peter Higgs ganhou o Nobel em 2013.",
+  "A física é uma ciência natural.",
+  "Isso é difícil de explicar."
+ ],
+ "temas": [
+  "ciencia",
+  "fisica",
+  "estatistica"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 14.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "O termo a definir.",
+   "obrigatorio": true,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Cinco sigma"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "Definição em linguagem simples, com o dado (número) no final.",
+   "obrigatorio": true,
+   "max_car": 140,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O limite que a física exige para dizer 'descobrimos': só 1 chance em 3,5 milhões de ser acaso."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "Pergunta que o termo responde.",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Por que o Higgs esperou para ser anunciado?"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "termo"
+ ],
+ "sfx": {
+  "termo": "stamp"
+ },
+ "notas": "Para termos que carregam um número; o número deve vir no final da definição."
+}

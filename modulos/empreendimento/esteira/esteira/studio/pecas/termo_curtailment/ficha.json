@@ -1,0 +1,90 @@
+{
+ "id": "termo_curtailment",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Verbete técnico com hierarquia clara: termo em destaque gigante, kicker discreto e definição legível, com ornamentos que acompanham a seleção do usuário.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Curtailment é quando a energia limpa é desperdiçada porque a rede não aguenta.",
+  "Intermitência é a oscilação da energia solar e eólica conforme o sol e o vento.",
+  "Base de carga é a energia mínima que a rede precisa o tempo todo.",
+  "Pegada de carbono é a soma dos gases emitidos por uma atividade.",
+  "Matriz energética é o conjunto de fontes que um país usa.",
+  "Sequestro de carbono é retirar CO₂ do ar e guardá-lo."
+ ],
+ "exemplos_nao": [
+  "O Brasil desperdiçou 5% da energia eólica em 2023.",
+  "Calcule sua pegada em três passos.",
+  "Será que a energia solar compensa?"
+ ],
+ "temas": [
+  "energia",
+  "glossario"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "O termo técnico",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Curtailment"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "Definição simples em uma frase",
+   "obrigatorio": true,
+   "max_car": 140,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Energia limpa desperdiçada porque a rede não consegue transportar ou usar tudo."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "Categoria acima do termo",
+   "obrigatorio": false,
+   "max_car": 20,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "ENERGIA"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "termo"
+ ],
+ "sfx": {},
+ "notas": ""
+}

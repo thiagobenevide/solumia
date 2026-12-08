@@ -1,0 +1,97 @@
+{
+ "id": "lista_ler_stack_trace",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Lista na ordem certa o que olhar para ler um stack trace: tipo do erro, mensagem, primeira linha do seu código e a causa raiz.",
+ "intencoes": [
+  "lista",
+  "processo",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Para ler um stack trace, comece pelo tipo da exceção, depois a mensagem e só então procure a primeira linha do seu código.",
+  "Ignore as linhas de biblioteca e vá direto ao primeiro arquivo que é seu.",
+  "Em Python, a linha mais importante do traceback é a última; em Java, a primeira.",
+  "Passe os olhos nesta ordem: exceção, mensagem, arquivo e linha, e o Caused by lá no fim.",
+  "O erro parece enorme, mas só quatro coisas importam no stack trace."
+ ],
+ "exemplos_nao": [
+  "O erro 500 aconteceu às 14h09 e durou 47 minutos.",
+  "Nunca deixe um stack trace aparecer para o usuário final.",
+  "Compare o desempenho: 80 ms contra 240 ms."
+ ],
+ "temas": [
+  "programacao",
+  "depuracao",
+  "erros"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 6.0,
+ "duracao_max": 14.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "3 a 5 itens do que olhar, em ordem de leitura",
+   "obrigatorio": true,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "O tipo da exceção: NullPointerException",
+    "A mensagem: o que ficou vazio",
+    "A primeira linha do seu código, não da biblioteca",
+    "O Caused by: a causa raiz lá embaixo"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 45,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Como ler um stack trace"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Exemplo em Java"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {},
+ "notas": "Trechos entre crases no item aparecem em fonte mono destacada."
+}

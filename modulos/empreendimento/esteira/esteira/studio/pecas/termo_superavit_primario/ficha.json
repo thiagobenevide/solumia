@@ -1,0 +1,90 @@
+{
+ "id": "termo_superavit_primario",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Define superávit primário em verbete: a sobra de caixa do governo antes de pagar os juros da dívida.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Superávit primário é quando o governo arrecada mais do que gasta, sem contar os juros da dívida.",
+  "O governo fechou o ano com déficit primário de 40 bilhões.",
+  "Para a dívida parar de crescer, o país precisa de superávit primário.",
+  "A meta fiscal fala em primário, ou seja, a conta sem juros.",
+  "Primário é a sobra ou a falta de dinheiro antes dos juros."
+ ],
+ "exemplos_nao": [
+  "A dívida pública é de 78% do PIB.",
+  "O arcabouço fiscal foi aprovado em 2023.",
+  "O governo gasta 15% do orçamento com juros."
+ ],
+ "temas": [
+  "contas públicas",
+  "fiscal"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "o termo definido",
+   "obrigatorio": true,
+   "max_car": 26,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Superávit primário"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "definição em linguagem simples",
+   "obrigatorio": true,
+   "max_car": 110,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quando o governo arrecada mais do que gasta, sem contar os juros da dívida."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "o tema, no alto",
+   "obrigatorio": false,
+   "max_car": 26,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Contas públicas"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "termo",
+  "definicao"
+ ],
+ "sfx": {},
+ "notas": "Template termo."
+}

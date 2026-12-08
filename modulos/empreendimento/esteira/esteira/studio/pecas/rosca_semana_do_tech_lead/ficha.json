@@ -1,0 +1,110 @@
+{
+ "id": "rosca_semana_do_tech_lead",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra em fatias de rosca como um tech lead divide o tempo da semana entre reuniões, código, revisão, mentoria e planejamento.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "Quando vira tech lead, uma boa parte da semana vai para reunião: perto de 35%.",
+  "O tempo de código cai para uns 20% da semana, e muita gente estranha isso.",
+  "Revisão de código e mentoria juntas tomam quase um terço da agenda do lead.",
+  "Num dia comum, o lead passa mais tempo destravando o time do que programando.",
+  "Se você sente falta do código, lembre que o trabalho do lead é multiplicar o time."
+ ],
+ "exemplos_nao": [
+  "Um tech lead ganha em média R$ 18 mil por mês.",
+  "Para virar lead, leva de oito a dez anos.",
+  "O dev pleno divide o dia entre reunião e código."
+ ],
+ "temas": [
+  "tech lead",
+  "rotina",
+  "liderança"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Quatro a seis fatias; valor é o percentual, só número, somando cerca de 100.",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 6,
+   "min_itens": 3,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Reuniões",
+     "valor": "35"
+    },
+    {
+     "rotulo": "Código",
+     "valor": "20"
+    },
+    {
+     "rotulo": "Revisão de código",
+     "valor": "20"
+    },
+    {
+     "rotulo": "Mentoria e 1:1",
+     "valor": "15"
+    },
+    {
+     "rotulo": "Planejamento",
+     "valor": "10"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "O que vai no furo.",
+   "obrigatorio": false,
+   "max_car": 10,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "100%"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título da rosca.",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "A semana de um tech lead"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": ""
+}

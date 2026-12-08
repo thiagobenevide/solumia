@@ -1,0 +1,106 @@
+{
+ "id": "rosca_parcela_juros_2",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "A rosca divide o total em partes e a fatia dos juros engrossa e ganha a cor de destaque.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "Da parcela de 850 reais, só 500 abatem a dívida; o resto são juros e seguro.",
+  "Quase metade do que você paga no cartão rotativo vai embora em juros.",
+  "Nos primeiros anos do financiamento, a maior parte da parcela é juros.",
+  "Do salário de 5 mil, 1.200 vão para impostos e descontos.",
+  "A fatura de 2 mil tem 1.400 de compras, 400 de juros e 200 de taxas.",
+  "Dos 100 reais que você paga, 35 são só o custo do dinheiro."
+ ],
+ "exemplos_nao": [
+  "Divida o salário em 50% essenciais, 30% desejos e 20% futuro.",
+  "O Banco Central subiu a taxa Selic em 0,5 ponto.",
+  "Você precisa guardar dinheiro todos os meses."
+ ],
+ "temas": [
+  "divida",
+  "juros",
+  "financiamento",
+  "cartao"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Partes do total, com a de destaque por último.",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 8,
+   "min_itens": 2,
+   "max_itens": 4,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Abate a dívida",
+     "valor": "500"
+    },
+    {
+     "rotulo": "Seguros e taxas",
+     "valor": "100"
+    },
+    {
+     "rotulo": "Juros",
+     "valor": "250"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "O total que aparece no furo.",
+   "obrigatorio": false,
+   "max_car": 12,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "R$ 850"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Para onde vai a parcela"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "pares": "swoosh"
+ },
+ "notas": "Base: template rosca."
+}

@@ -1,0 +1,95 @@
+{
+ "id": "termo_efeito_barnum",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Define o efeito Barnum (ou Forer): aceitar como pessoal uma descrição vaga. A nota média de precisão no experimento de Forer foi 4,26 de 5.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Por que o horóscopo parece falar de você? É o efeito Barnum.",
+  "Forer deu o mesmo texto a todos os alunos e eles deram nota 4,26 de 5 para a precisão.",
+  "Efeito Barnum: achar que uma descrição genérica foi escrita só para você.",
+  "Frases como 'você às vezes duvida de si mesmo' servem para qualquer pessoa.",
+  "Testes de personalidade de revista usam o efeito Barnum o tempo todo.",
+  "Quanto uma descrição vaga parece precisa? 4,26 de 5, em média, segundo Forer."
+ ],
+ "exemplos_nao": [
+  "Barnum foi dono de um circo famoso no século 19.",
+  "Signos têm datas que dependem do dia do nascimento.",
+  "Todo mundo gosta de ouvir elogios."
+ ],
+ "temas": [
+  "psicologia",
+  "personalidade",
+  "pseudociência"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 6.0,
+ "duracao_max": 12.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "O termo definido.",
+   "obrigatorio": true,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Efeito Barnum"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "Definição; use *asteriscos* no dado final.",
+   "obrigatorio": true,
+   "max_car": 200,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Aceitar como pessoal uma descrição vaga que serve para qualquer um. No teste de Forer, o mesmo texto para todos recebeu nota *4,26 de 5*."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "A pergunta do espectador, acima do termo.",
+   "obrigatorio": true,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Por que o horóscopo parece falar de você?"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "termo",
+  "definicao"
+ ],
+ "sfx": {
+  "termo": "type",
+  "definicao": "ding"
+ },
+ "notas": "Forer, 1948: 39 alunos, média 4,26 em 5."
+}

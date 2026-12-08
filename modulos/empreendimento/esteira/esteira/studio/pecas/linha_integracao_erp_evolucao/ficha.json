@@ -1,0 +1,112 @@
+{
+ "id": "linha_integracao_erp_evolucao",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "A linha do tempo mostra a evolução da integração ERP, destacando a redução drástica do atraso do dado através de cores e escala.",
+ "intencoes": [
+  "narrativa_passado",
+  "dado_temporal",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Até 2012 a loja mandava um arquivo CSV toda noite; o ERP via os pedidos só no dia seguinte.",
+  "Em 2016, a integração por SOAP trouxe o pedido ao ERP em minutos, mas caía a cada instabilidade.",
+  "Em 2020 vieram as APIs REST: o dado chegava em poucos segundos.",
+  "Hoje, com eventos numa fila, o ERP recebe o pedido quase na hora e sem perder nada.",
+  "A integração foi de um dia de atraso para menos de um segundo em quatro etapas.",
+  "Da planilha de ontem ao evento de agora: assim a ponte com o ERP mudou."
+ ],
+ "exemplos_nao": [
+  "Um ERP é um sistema que integra os setores da empresa.",
+  "Os pedidos de ontem somaram 12 mil reais.",
+  "Nossa equipe vai migrar os serviços em três fases."
+ ],
+ "temas": [
+  "ERP",
+  "integração",
+  "evolução"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Data (ou fase) em destaque e o que mudou, com o atraso do dado, em ordem cronológica",
+   "obrigatorio": true,
+   "max_car": 10,
+   "max_valor": 50,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "2012",
+     "valor": "Arquivo CSV toda noite: 1 dia de atraso"
+    },
+    {
+     "rotulo": "2016",
+     "valor": "SOAP direto: minutos de atraso"
+    },
+    {
+     "rotulo": "2020",
+     "valor": "API REST: poucos segundos"
+    },
+    {
+     "rotulo": "2025",
+     "valor": "Eventos em fila: menos de 1 s"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Chamada no alto",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Da loja ao ERP: quanto o dado demora"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Origem ou observação",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Caso de uma rede de varejo"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "tick"
+ },
+ "notas": ""
+}

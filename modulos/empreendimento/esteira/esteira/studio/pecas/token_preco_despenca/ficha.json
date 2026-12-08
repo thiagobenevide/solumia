@@ -1,0 +1,105 @@
+{
+ "id": "token_preco_despenca",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "O número conta até o valor enquanto um traço se desenha e se estende como uma régua, seguido pelo rótulo e contexto.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "O preço de gerar texto com IA caiu 99% em três anos.",
+  "Hoje rodar um modelo custa uma fração do que custava em 2022.",
+  "Cada milhão de tokens ficou 99% mais barato.",
+  "O custo de computação despencou e isso mudou quem consegue usar IA.",
+  "O que custava mil dólares agora custa dez."
+ ],
+ "exemplos_nao": [
+  "A IA vai mudar tudo nos próximos anos.",
+  "O custo dos chips depende de vários fatores complexos.",
+  "Em 2022 o preço era um, em 2025 outro, e hoje é um terceiro."
+ ],
+ "temas": [
+  "tecnologia",
+  "ia",
+  "custo"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 7.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "o número que impressiona, com unidade",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "99%"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "o que o número mede",
+   "obrigatorio": true,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "de queda no preço por milhão de tokens"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "período ou comparação",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "em apenas três anos"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada curta no alto",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Custo de computação"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {},
+ "notas": ""
+}

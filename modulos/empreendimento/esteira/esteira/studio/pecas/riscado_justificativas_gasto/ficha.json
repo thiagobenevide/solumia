@@ -1,0 +1,81 @@
+{
+ "id": "riscado_justificativas_gasto",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra as desculpas que a mente inventa para justificar uma compra ruim, como contabilidade mental, e risca cada uma.",
+ "intencoes": [
+  "lista",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "Já está pago, então vou usar de qualquer jeito.",
+  "Estava em promoção, então economizei.",
+  "Foi do dinheiro extra, então não conta.",
+  "Todo mundo tem um desses.",
+  "Mereço, trabalhei muito este mês.",
+  "Se eu parar agora, perdi tudo o que gastei."
+ ],
+ "exemplos_nao": [
+  "O desconto médio da Black Friday foi de 12%.",
+  "Quanto você gasta por mês com assinaturas?",
+  "Crie uma planilha de gastos em quatro passos."
+ ],
+ "temas": [
+  "psicologia",
+  "contabilidade mental",
+  "decisões"
+ ],
+ "neutra": true,
+ "tom": [
+  "leve",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "Desculpas na voz de quem gasta.",
+   "obrigatorio": true,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Estava em promoção, economizei",
+    "Foi dinheiro extra, não conta",
+    "Já paguei, agora vou usar"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título do quadro.",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Desculpas que gastam por você"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": ""
+}

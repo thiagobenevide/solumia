@@ -1,0 +1,109 @@
+{
+ "id": "linha_luz_ate_la",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra quanto tempo a luz leva para chegar a destinos cada vez mais distantes, da Lua à estrela mais próxima.",
+ "intencoes": [
+  "dado_temporal",
+  "processo",
+  "narrativa_passado"
+ ],
+ "exemplos_sim": [
+  "A luz leva 1,3 segundo para chegar da Lua até nós.",
+  "A luz do Sol demora oito minutos para chegar à Terra.",
+  "Até Plutão, a luz viaja cerca de cinco horas.",
+  "A estrela mais próxima está a 4,2 anos-luz: a luz de lá demora 4 anos.",
+  "Do segundo à década: veja quanto a luz precisa para ir daqui até cada ponto."
+ ],
+ "exemplos_nao": [
+  "A velocidade da luz é de 300 mil quilômetros por segundo.",
+  "Em 1969, Apolo 11 levou três dias para chegar à Lua.",
+  "Um ano-luz é a distância que a luz percorre em um ano."
+ ],
+ "temas": [
+  "curiosidades",
+  "espaco",
+  "tempo"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 11.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "tempo da luz (valor, em destaque) e destino (rótulo)",
+   "obrigatorio": true,
+   "max_car": 28,
+   "max_valor": 14,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Lua",
+     "valor": "1,3 s"
+    },
+    {
+     "rotulo": "Sol",
+     "valor": "8 min"
+    },
+    {
+     "rotulo": "Plutão",
+     "valor": "5 h"
+    },
+    {
+     "rotulo": "Próxima Centauri",
+     "valor": "4,2 anos"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quanto a luz demora até lá"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Distâncias médias"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": ""
+}

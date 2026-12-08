@@ -1,0 +1,80 @@
+{
+ "id": "pergunta_e_se_apagasse",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Pergunta hipotética sobre o que aconteceria se uma fonte de energia ou o consumo parasse, com um ponto de interrogação gigante que pulsa ou pisca como um apagão.",
+ "intencoes": [
+  "pergunta",
+  "chamada",
+  "destaque"
+ ],
+ "exemplos_sim": [
+  "E se o Brasil apagasse todas as luzes por uma hora?",
+  "O que aconteceria se o carvão sumisse amanhã?",
+  "E se toda a sua cidade vivesse só de energia solar?",
+  "Quanto o planeta respiraria se ficássemos um dia sem carros?",
+  "E se a sua conta de luz caísse pela metade?",
+  "E se a energia limpa fosse mais barata que a suja?"
+ ],
+ "exemplos_nao": [
+  "Em 2022 o Brasil gerou 88% da eletricidade de fontes renováveis.",
+  "Primeiro, desligue o aparelho da tomada.",
+  "Inscreva-se no canal para ver mais."
+ ],
+ "temas": [
+  "energia",
+  "consumo",
+  "hipotese"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pergunta",
+   "tipo": "texto",
+   "descricao": "A pergunta hipotética, começando por E se ou O que aconteceria",
+   "obrigatorio": true,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "E se o Brasil apagasse todas as luzes por uma hora?"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "Chamada curta acima da pergunta",
+   "obrigatorio": false,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "IMAGINE"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pergunta"
+ ],
+ "sfx": {},
+ "notas": ""
+}

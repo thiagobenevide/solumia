@@ -1,0 +1,123 @@
+{
+ "id": "dois_numeros_pj_vs_clt",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "O PJ precisa de um valor maior para compensar os benefícios e encargos do regime CLT.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "Quem ganha 9 mil no CLT precisa cobrar uns 13,5 mil como PJ para ficar no mesmo lugar.",
+  "A proposta PJ de 12 mil parece melhor, mas equivale a menos de 9 mil no CLT.",
+  "Sem 13º, férias e FGTS, o PJ precisa cobrar bem mais para empatar.",
+  "Um salário de 7 mil no CLT pede cerca de 10,5 mil no PJ.",
+  "Antes de aceitar o PJ, compare: 15 mil por mês contra 10 mil no CLT com benefícios.",
+  "O dev que migra para PJ ganha o dobro no papel, mas nem sempre no bolso.",
+  "O pacote do CLT vale 30% a mais do que o número na carteira."
+ ],
+ "exemplos_nao": [
+  "PJ significa pessoa jurídica e exige abrir um CNPJ.",
+  "Muitas empresas de tecnologia contratam de forma híbrida.",
+  "Escolha o regime conforme seu momento de vida e sua tolerância a risco."
+ ],
+ "temas": [
+  "carreira",
+  "tecnologia",
+  "clt",
+  "pj"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero_a",
+   "tipo": "numero",
+   "descricao": "Salário no CLT",
+   "obrigatorio": true,
+   "max_car": 14,
+   "max_valor": 14,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "R$ 9.000"
+  },
+  {
+   "nome": "numero_b",
+   "tipo": "numero",
+   "descricao": "Valor equivalente no PJ, o destaque",
+   "obrigatorio": true,
+   "max_car": 14,
+   "max_valor": 14,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "R$ 13.500"
+  },
+  {
+   "nome": "rotulo_a",
+   "tipo": "texto",
+   "descricao": "O que é o primeiro valor",
+   "obrigatorio": false,
+   "max_car": 32,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "CLT: salário na carteira"
+  },
+  {
+   "nome": "rotulo_b",
+   "tipo": "texto",
+   "descricao": "O que é o segundo valor",
+   "obrigatorio": false,
+   "max_car": 32,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "PJ: mínimo para empatar"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Tema da comparação",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Mesmo dinheiro, regimes diferentes"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero_b"
+ ],
+ "sfx": {
+  "numero_b": "riser",
+  "pulso": "ding"
+ },
+ "notas": "Valores de exemplo."
+}

@@ -1,0 +1,81 @@
+{
+ "id": "pergunta_mesmo_salario",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Pergunta ao espectador qual profissão escolheria se todas pagassem o mesmo salário, para abrir uma discussão sobre vocação e dinheiro.",
+ "intencoes": [
+  "pergunta",
+  "chamada",
+  "destaque"
+ ],
+ "exemplos_sim": [
+  "Se todas as profissões pagassem igual, qual você escolheria?",
+  "E se o salário fosse o mesmo, você continuaria na mesma carreira?",
+  "Você faria o seu trabalho de graça?",
+  "Se o dinheiro não contasse, qual seria a sua profissão?",
+  "Qual profissão você escolheria sem olhar o contracheque?"
+ ],
+ "exemplos_nao": [
+  "Qual é o salário médio de um engenheiro no Brasil?",
+  "Inscreva-se no canal para ver mais.",
+  "O que é salário de reserva?"
+ ],
+ "temas": [
+  "carreira",
+  "vocacao",
+  "salario"
+ ],
+ "neutra": true,
+ "tom": [
+  "leve",
+  "dramatica"
+ ],
+ "energia": "baixa",
+ "peso": "texto",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pergunta",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Se todas as profissões pagassem igual, qual você escolheria?"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "IMAGINE"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pergunta"
+ ],
+ "sfx": {
+  "pergunta": "shimmer"
+ },
+ "notas": "Template pergunta."
+}

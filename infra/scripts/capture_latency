@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# Latency bench (modulos/empreendimento/capture/LATENCY.md): capture_latency baseline | send | measure [--port N] | screen
+cd "$(dirname "$0")/../../modulos/empreendimento/capture"
+exec /usr/bin/python3 -m capture.latency "$@"

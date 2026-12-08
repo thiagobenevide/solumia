@@ -1,0 +1,112 @@
+{
+ "id": "rosca_anatomia_requisicao",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra onde vai o tempo de uma requisição web, em fatias de rosca: DNS e TLS, rede, API, banco e serialização, com o total em milissegundos no furo.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "Dos 480 ms da requisição, 210 são só a consulta ao banco.",
+  "Quase metade do tempo da resposta é espera pelo banco de dados.",
+  "O DNS e o TLS levam 60 ms, a rede 90, a API 80 e o banco 210.",
+  "Olhando o tempo total de 480 milissegundos, a serialização do JSON é a fatia menor.",
+  "Antes de otimizar o código, veja onde o tempo realmente está sendo gasto."
+ ],
+ "exemplos_nao": [
+  "O endpoint devolve um JSON com 12 campos.",
+  "A API usa autenticação por token JWT.",
+  "O cliente envia um POST com o corpo em JSON."
+ ],
+ "temas": [
+  "programacao",
+  "http",
+  "desempenho"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "etapa e tempo em ms (só o número)",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 10,
+   "min_itens": 3,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "DNS e TLS",
+     "valor": "60"
+    },
+    {
+     "rotulo": "rede",
+     "valor": "90"
+    },
+    {
+     "rotulo": "API",
+     "valor": "80"
+    },
+    {
+     "rotulo": "banco de dados",
+     "valor": "210"
+    },
+    {
+     "rotulo": "serialização",
+     "valor": "40"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 12,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "480 ms"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Para onde vai o tempo"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "fatia": "tick"
+ },
+ "notas": ""
+}

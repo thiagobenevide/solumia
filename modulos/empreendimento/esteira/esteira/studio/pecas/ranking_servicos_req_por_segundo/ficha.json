@@ -1,0 +1,114 @@
+{
+ "id": "ranking_servicos_req_por_segundo",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Ordena os serviços de um sistema pelo número de requisições por segundo que recebem, para mostrar onde o tráfego se concentra e o que merece cache ou escala.",
+ "intencoes": [
+  "comparacao",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "O serviço de catálogo recebe 12 mil requisições por segundo, o de busca 8 mil e o de pedidos só 900.",
+  "Quem mais pede dados ao banco é o serviço de sessão, com 15 mil consultas por segundo.",
+  "O gateway recebe 20 mil chamadas por segundo, mas o ERP aguenta 40.",
+  "Dos cinco serviços, o de preços é o mais chamado, com 6 mil por segundo.",
+  "Na Black Friday, o carrinho saltou para 9 mil requisições por segundo, à frente do pagamento."
+ ],
+ "exemplos_nao": [
+  "Requisições por segundo medem o volume de tráfego.",
+  "O balanceador distribui as chamadas entre as instâncias.",
+  "Cada serviço tem uma responsabilidade bem definida."
+ ],
+ "temas": [
+  "arquitetura de software",
+  "tráfego",
+  "escala"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "serviço e requisições por segundo, do maior para o menor",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 10,
+   "min_itens": 3,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Catálogo",
+     "valor": "12.000"
+    },
+    {
+     "rotulo": "Busca",
+     "valor": "8.000"
+    },
+    {
+     "rotulo": "Carrinho",
+     "valor": "3.500"
+    },
+    {
+     "rotulo": "Pedidos",
+     "valor": "900"
+    },
+    {
+     "rotulo": "ERP",
+     "valor": "40"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "REQUISIÇÕES POR SEGUNDO"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Média do pico, Black Friday"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "swoosh"
+ },
+ "notas": "O líder fica em ciano; alerta só se o roteiro falar de falha."
+}

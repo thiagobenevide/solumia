@@ -1,0 +1,108 @@
+{
+ "id": "numero_imposto_por_segundo",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra quanto dinheiro de imposto o governo arrecada a cada segundo, num número que dispara e um traço que mede o segundo.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "O Brasil arrecada quase 100 mil reais de imposto por segundo.",
+  "A cada segundo que você leva pra ler isso, o governo recolhe mais de 90 mil reais.",
+  "Só de IPVA, os estados juntam milhões de reais por dia.",
+  "A arrecadação federal passa de 2 trilhões de reais por ano.",
+  "Por minuto, entram quase 6 milhões de reais nos cofres federais.",
+  "Em um dia inteiro, são mais de 8 bilhões em tributos."
+ ],
+ "exemplos_nao": [
+  "A Selic subiu de 2% para 15% em quatro anos.",
+  "Imposto é a contribuição obrigatória paga ao Estado.",
+  "O PIB do Brasil é de cerca de 11 trilhões de reais."
+ ],
+ "temas": [
+  "impostos",
+  "arrecadação"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "urgente"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "9:16",
+  "16:9"
+ ],
+ "duracao_min": 3.5,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "Valor por segundo, com ou sem sufixo (mil, milhões)",
+   "obrigatorio": true,
+   "max_car": 12,
+   "max_valor": 10,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "95 mil"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "O que o número mede",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "reais de imposto por segundo"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "Linha de apoio com o total anual",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Mais de R$ 3 trilhões por ano"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Chamada curta no alto",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Enquanto você lê isto"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {
+  "numero": "tick",
+  "fim": "stamp"
+ },
+ "notas": "Conferir o valor com a fonte (Receita/Tesouro) antes de usar."
+}

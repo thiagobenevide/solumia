@@ -1,0 +1,80 @@
+{
+ "id": "geo_pergunta_quem_paga",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Uma pergunta em destaque no centro, com um ponto de interrogação gigante atrás, que põe o espectador diante do custo ou do responsável.",
+ "intencoes": [
+  "pergunta",
+  "chamada",
+  "destaque"
+ ],
+ "exemplos_sim": [
+  "Se o estreito fechar amanhã, quem paga a conta do combustível?",
+  "O país promete ajuda, mas quem fica com a dívida?",
+  "E se o maior vizinho cortar o gás no inverno?",
+  "Por que as potências só se sentam à mesa quando o prejuízo é geral?",
+  "Quem ganha quando dois países se enfrentam por um mesmo território?",
+  "O que acontece com a aliança quando um dos membros sai?"
+ ],
+ "exemplos_nao": [
+  "A população chegou a 8 bilhões em 2022.",
+  "Cinco passos para formar uma aliança.",
+  "Inscreva-se no canal."
+ ],
+ "temas": [
+  "geopolitica",
+  "energia",
+  "risco"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "urgente"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pergunta",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 110,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Se o estreito fechar amanhã, quem paga a conta?"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "A CONTA CHEGA"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pergunta"
+ ],
+ "sfx": {},
+ "notas": "Template pergunta."
+}

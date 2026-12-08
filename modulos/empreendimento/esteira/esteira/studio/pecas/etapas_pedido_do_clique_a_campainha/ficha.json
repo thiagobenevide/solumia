@@ -1,0 +1,100 @@
+{
+ "id": "etapas_pedido_do_clique_a_campainha",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "O caminho de um pedido de comida no app, do toque no botão até o aviso no celular, passando por gateway, serviço de pedidos e fila.",
+ "intencoes": [
+  "processo",
+  "lista",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Quando você toca em Pedir, o app fala com o gateway, que chama o serviço de pedidos, que joga na fila.",
+  "Seu pedido de pizza passa por cinco paradas até o restaurante receber o aviso.",
+  "O app envia o pedido, o gateway confere quem é você, o serviço registra e uma fila avisa o restaurante.",
+  "Por trás do botão Pedir há um caminho: gateway, pedidos, fila e notificação.",
+  "Você só vê o botão, mas por baixo o pedido faz uma viagem em etapas."
+ ],
+ "exemplos_nao": [
+  "O pedido demorou 1.400 milissegundos no banco.",
+  "Na Black Friday a fila chegou a 40 mil mensagens.",
+  "O iFood foi fundado em 2011 em Campinas."
+ ],
+ "temas": [
+  "gateway",
+  "filas",
+  "microsserviços"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 11.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "Etapas do caminho do pedido, em ordem, cada uma curta.",
+   "obrigatorio": true,
+   "max_car": 38,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "App envia o pedido",
+    "Gateway confere quem é você",
+    "Serviço de pedidos registra",
+    "Fila avisa restaurante e entregador",
+    "Você recebe a notificação"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título curto.",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Do toque ao aviso"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Nota de rodapé.",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fluxo simplificado de um app de delivery"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {
+  "itens": "pop"
+ },
+ "notas": "Base: template etapas. Cada cartão com número da etapa e texto curto; sem vermelho."
+}

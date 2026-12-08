@@ -1,0 +1,124 @@
+{
+ "id": "dois_numeros_sete_virou_quatro",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra como a ciência corrigiu a capacidade da memória de trabalho: de 7 itens (Miller, 1956) para cerca de 4 (Cowan, 2001).",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "narrativa_passado",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Durante décadas se disse que cabem sete coisas na memória de trabalho. Hoje a estimativa é quatro.",
+  "Miller escreveu sete mais ou menos dois, em 1956. Cowan refez a conta em 2001 e chegou a quatro.",
+  "O famoso número sete encolheu: o que cabe de verdade na cabeça são uns quatro blocos.",
+  "Quantas coisas você segura de cabeça ao mesmo tempo? Menos do que se achava: 4, não 7.",
+  "Telefones de sete dígitos pareciam o limite; a medida mais cuidadosa mostrou quatro.",
+  "A memória de trabalho segura uns 4 blocos de informação por vez."
+ ],
+ "exemplos_nao": [
+  "O cérebro humano tem cerca de 86 bilhões de neurônios.",
+  "Decorei o telefone dividindo em três grupos.",
+  "Estudar em blocos de 25 minutos ajuda a concentração."
+ ],
+ "temas": [
+  "psicologia",
+  "memória",
+  "ciência cognitiva"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 6.0,
+ "duracao_max": 12.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero_a",
+   "tipo": "numero",
+   "descricao": "A estimativa antiga.",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 3,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "7"
+  },
+  {
+   "nome": "numero_b",
+   "tipo": "numero",
+   "descricao": "A estimativa atual.",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 3,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "4"
+  },
+  {
+   "nome": "rotulo_a",
+   "tipo": "texto",
+   "descricao": "Quem disse e quando.",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Miller, 1956: sete, mais ou menos dois"
+  },
+  {
+   "nome": "rotulo_b",
+   "tipo": "texto",
+   "descricao": "A correção.",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Cowan, 2001: quatro blocos"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "A pergunta.",
+   "obrigatorio": true,
+   "max_car": 70,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quantas coisas cabem na sua memória de trabalho?"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero_a",
+  "numero_b"
+ ],
+ "sfx": {
+  "numero_a": "tick",
+  "numero_b": "stamp"
+ },
+ "notas": "Miller (1956) e Cowan (2001). A unidade são 'blocos' (chunks), não itens soltos."
+}

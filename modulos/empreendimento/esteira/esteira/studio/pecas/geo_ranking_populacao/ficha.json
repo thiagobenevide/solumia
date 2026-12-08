@@ -1,0 +1,115 @@
+{
+ "id": "geo_ranking_populacao",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Ordena países ou regiões pela população, do maior para o menor, em barras deitadas que crescem uma a uma.",
+ "intencoes": [
+  "comparacao",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "Os cinco países mais populosos: Índia, China, Estados Unidos, Indonésia e Paquistão.",
+  "Veja quem tem mais gente: Índia, 1,43 bilhão; China, 1,41 bilhão.",
+  "Entre as maiores populações, o Brasil aparece em sétimo lugar.",
+  "A Nigéria deve ser o terceiro país mais populoso até 2050.",
+  "Os dez países mais densamente povoados do mundo.",
+  "Ranking das megacidades: Tóquio, Délhi, Xangai."
+ ],
+ "exemplos_nao": [
+  "A população brasileira cresceu 6,5% no último censo.",
+  "A Índia ultrapassou a China em 2023.",
+  "A taxa de natalidade caiu em quase todo o mundo."
+ ],
+ "temas": [
+  "geopolitica",
+  "populacao",
+  "ranking"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "País e população já com unidade",
+   "obrigatorio": true,
+   "max_car": 18,
+   "max_valor": 12,
+   "min_itens": 3,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Índia",
+     "valor": "1,43 bi"
+    },
+    {
+     "rotulo": "China",
+     "valor": "1,41 bi"
+    },
+    {
+     "rotulo": "EUA",
+     "valor": "340 mi"
+    },
+    {
+     "rotulo": "Indonésia",
+     "valor": "279 mi"
+    },
+    {
+     "rotulo": "Paquistão",
+     "valor": "240 mi"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 32,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "PAÍSES MAIS POPULOSOS"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: ONU, 2024"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "tick"
+ },
+ "notas": ""
+}

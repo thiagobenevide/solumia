@@ -1,0 +1,109 @@
+{
+ "id": "grade_faturas_no_rotativo",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Uma grade de 100 pontos ilustra o percentual de faturas no rotativo, com o número contando em sincronia com o acendimento dos pontos.",
+ "intencoes": [
+  "numero",
+  "comparacao",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "De cada cem faturas de cartão, quatorze não são pagas por inteiro e caem no rotativo.",
+  "Quase uma em cada cinco faturas vira dívida no mês seguinte.",
+  "Dos cem clientes do banco, trinta e cinco só pagam o mínimo da fatura.",
+  "Cerca de 40% dos brasileiros com cartão já pagaram só o mínimo alguma vez.",
+  "De cada cem reais gastos no cartão, doze viram saldo devedor.",
+  "Em cada cem famílias, vinte e três entram o mês seguinte devendo a fatura."
+ ],
+ "exemplos_nao": [
+  "O rotativo chega a cobrar mais de 400% ao ano.",
+  "Pague sempre a fatura inteira.",
+  "Quanto você paga de juros por dia?",
+  "O limite do cartão é definido pelo banco."
+ ],
+ "temas": [
+  "cartão de crédito",
+  "rotativo",
+  "dívida"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "percentual de 0 a 100; os N primeiros pontos acendem",
+   "obrigatorio": true,
+   "max_car": 6,
+   "max_valor": 3,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "14%"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "o que o percentual mede",
+   "obrigatorio": true,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "das faturas ficam no rotativo"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "o que cada ponto representa",
+   "obrigatorio": false,
+   "max_car": 80,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Cada ponto é uma fatura de cartão"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada curta no alto",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Cem faturas, uma por ponto"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {
+  "numero": "tick"
+ },
+ "notas": ""
+}

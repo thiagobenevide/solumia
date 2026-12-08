@@ -1,0 +1,106 @@
+{
+ "id": "numero_dias_ordem_imperial",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mede em dias ou semanas o tempo que uma ordem ou notícia levava para atravessar um império antigo, e mostra a distância pelo tamanho de um traço.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "alerta",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Uma carta de Roma até a Britânia levava cerca de 45 dias para chegar.",
+  "Uma ordem do imperador podia levar três meses para alcançar as fronteiras do Oriente.",
+  "Um mensageiro persa cruzava a Estrada Real em sete dias, enquanto um viajante comum levava três meses.",
+  "A notícia da queda de Constantinopla demorou semanas para chegar a Lisboa.",
+  "Na Idade Média, uma ordem do rei podia levar 20 dias só para atravessar o reino."
+ ],
+ "exemplos_nao": [
+  "O Império Romano teve quase 60 mil quilômetros de estradas.",
+  "Em 410 os visigodos saquearam Roma.",
+  "Hoje uma mensagem chega em um segundo."
+ ],
+ "temas": [
+  "logistica",
+  "imperio romano",
+  "comunicacao"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "quantidade de dias, semanas ou meses",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 12,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "45 dias"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "o que o tempo mede",
+   "obrigatorio": false,
+   "max_car": 70,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "para uma carta ir de Roma à Britânia"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "comparação com o presente ou o tipo de transporte",
+   "obrigatorio": false,
+   "max_car": 80,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Hoje, o mesmo recado chega em um segundo."
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada curta no alto",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O império tinha um problema"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {},
+ "notas": ""
+}

@@ -1,0 +1,91 @@
+{
+ "id": "termo_piramide_financeira",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Define pirâmide financeira (esquema Ponzi): pagar investidores antigos com o dinheiro dos novos, sem lucro real, até a conta não fechar.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Isso tem nome: pirâmide financeira.",
+  "Pirâmide financeira é quando os rendimentos de quem entrou antes saem do bolso de quem entrou depois.",
+  "Esse esquema leva o nome de Charles Ponzi, que o aplicou nos anos 1920.",
+  "Se a empresa só sobrevive enquanto chegam novos investidores, é pirâmide.",
+  "Foi assim que muitos 'trading de criptomoedas' prometeram retorno fixo e sumiram.",
+  "O truque da pirâmide é pagar rendimento de verdade no começo para você confiar."
+ ],
+ "exemplos_nao": [
+  "Marketing multinível é permitido quando vende produto de verdade.",
+  "A bolsa de valores é um mercado de ações.",
+  "O Banco Central regula as instituições financeiras."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "urgente"
+ ],
+ "energia": "baixa",
+ "peso": "texto",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 6.0,
+ "duracao_max": 14.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "O termo definido.",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Pirâmide financeira"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "Definição em linguagem simples, até duas frases.",
+   "obrigatorio": true,
+   "max_car": 170,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Esquema que paga os investidores antigos com o dinheiro dos novos, e não com lucro real. Quando param de entrar pessoas, tudo desaba."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "Chamada pequena no alto.",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Também chamada de esquema Ponzi"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "termo",
+  "definicao"
+ ],
+ "sfx": {
+  "termo": "stamp",
+  "traco": "swoosh"
+ },
+ "notas": "Template termo."
+}

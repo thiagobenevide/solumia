@@ -1,0 +1,96 @@
+{
+ "id": "frase_regra_dos_72",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Apresenta uma regra de bolso de finanças em frase forte, com o número-chave destacado e uma barra de destaque que se desenha, e o nome da regra como autoria.",
+ "intencoes": [
+  "citacao",
+  "destaque",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Divida 72 pela taxa e saiba em quantos anos o dinheiro dobra.",
+  "Se você não consegue pagar à vista, é sinal de que não pode comprar.",
+  "Pague primeiro a você mesmo: separe a reserva antes de gastar.",
+  "Reserva de emergência: de seis a doze meses do seu custo de vida.",
+  "Quem não controla o gasto não vai controlar o investimento.",
+  "Juros compostos são a oitava maravilha do mundo."
+ ],
+ "exemplos_nao": [
+  "Em 2024 a taxa Selic chegou a 10,5% ao ano.",
+  "Veja o ranking dos bancos com menores tarifas.",
+  "Primeiro, abra a planilha e anote cada gasto da semana."
+ ],
+ "temas": [
+  "regras",
+  "juros_compostos",
+  "planejamento"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "texto",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "A regra em uma frase, com *palavra* para destacar.",
+   "obrigatorio": true,
+   "max_car": 110,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Divida *72* pela taxa e descubra em quantos anos o dinheiro dobra."
+  },
+  {
+   "nome": "autor",
+   "tipo": "texto",
+   "descricao": "Nome da regra ou de quem disse.",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Regra dos 72"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "Chamada pequena acima da frase.",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Conta de cabeça"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {
+  "frase": "stamp"
+ },
+ "notas": "Base: template frase."
+}

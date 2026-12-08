@@ -1,0 +1,77 @@
+{
+ "id": "passo_registre_decisao_tecnica",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Um passo do método de crescer para sênior: registrar por escrito as decisões técnicas e o motivo delas, com o número do passo e a frase de ação.",
+ "intencoes": [
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Passo um: toda decisão técnica relevante vira um documento curto, com o porquê.",
+  "Antes de começar a codar, escreva uma página explicando o problema e as opções.",
+  "Passo dois: peça revisão do seu design doc a quem vai manter esse código.",
+  "Registre o motivo da escolha, porque daqui a seis meses ninguém lembra por que usamos aquele banco.",
+  "O primeiro passo para pensar como sênior é escrever o que você decidiu e o que descartou."
+ ],
+ "exemplos_nao": [
+  "Documentação demais atrapalha: times rápidos quase não escrevem nada.",
+  "Eram 40% dos desenvolvedores que relataram falta de documentação na pesquisa.",
+  "Como funciona o Git por baixo dos panos?"
+ ],
+ "temas": [
+  "carreira",
+  "engenharia de software",
+  "senioridade"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "número do passo, no círculo",
+   "obrigatorio": true,
+   "max_car": 3,
+   "max_valor": 3,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "1"
+  },
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "a ação do passo, em uma frase",
+   "obrigatorio": true,
+   "max_car": 110,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Escreva uma página com o problema, as opções e o motivo da escolha antes de codar."
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {},
+ "notas": "Template passo. Frase única; sem lista dentro dela."
+}

@@ -1,0 +1,111 @@
+{
+ "id": "linha_calendario_dividendos",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra em que meses uma carteira recebe dividendos, marco a marco, com o mês em destaque e o valor que cai na conta.",
+ "intencoes": [
+  "dado_temporal",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Meu banco paga dividendos em fevereiro, maio, agosto e novembro. Quem monta a carteira certa recebe todo trimestre.",
+  "Em março cai o primeiro pagamento do ano: 42 centavos por ação. Em junho, mais 38.",
+  "Se você misturar empresas com calendários diferentes, o dinheiro entra todo mês, não só uma vez por ano.",
+  "Janeiro é fraco, mas fevereiro já traz o pagamento da elétrica, e em abril chega o do banco.",
+  "Olha como fica o ano de uma carteira de dividendos: março, junho, setembro e dezembro.",
+  "O fundo imobiliário paga todo mês, mas as ações pagam em datas específicas, e vale decorar esse calendário."
+ ],
+ "exemplos_nao": [
+  "Dividendo é a parte do lucro que a empresa divide com os acionistas. (definição, não calendário)",
+  "Quanto você precisa investir para viver de dividendos? (pergunta, não sequência de datas)",
+  "Em 2008 o mercado inteiro desabou e os dividendos caíram junto. (episódio histórico, não calendário de pagamentos)"
+ ],
+ "temas": [
+  "dividendos",
+  "investimentos",
+  "renda passiva"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 6.0,
+ "duracao_max": 14.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Cada marco: o mês de pagamento (rótulo) e quem paga e quanto (valor), em ordem de calendário.",
+   "obrigatorio": true,
+   "max_car": 10,
+   "max_valor": 44,
+   "min_itens": 3,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Fev",
+     "valor": "Banco A paga R$ 0,42 por ação"
+    },
+    {
+     "rotulo": "Mai",
+     "valor": "Elétrica B paga R$ 0,61 por ação"
+    },
+    {
+     "rotulo": "Ago",
+     "valor": "Banco A paga R$ 0,45 por ação"
+    },
+    {
+     "rotulo": "Nov",
+     "valor": "Mineradora C paga R$ 1,20 por ação"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 44,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quando o dividendo cai na conta"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Calendário de proventos, exemplo ilustrativo"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "tick"
+ },
+ "notas": ""
+}

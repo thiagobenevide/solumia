@@ -1,0 +1,99 @@
+{
+ "id": "anel_limite_endividamento",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra quanto da renda já está comprometida com parcelas, num anel que preenche até o limite saudável e depois até a situação real.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "comparacao"
+ ],
+ "exemplos_sim": [
+  "O limite saudável é 30% da renda em parcelas, e você está em 42%.",
+  "Quase metade do salário já nasce comprometido com dívida.",
+  "Os especialistas dizem para não passar de 30% da renda com prestações.",
+  "Em média, 29% da renda do brasileiro vai para dívidas.",
+  "Se as parcelas passam de 30%, o orçamento começa a sufocar."
+ ],
+ "exemplos_nao": [
+  "O dinheiro rende 0,8% ao mês na poupança.",
+  "Primeiro quite a dívida, depois monte a reserva.",
+  "Em 1994 nasceu o Real."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "urgente"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "percentual",
+   "tipo": "pares",
+   "descricao": "porcentagem (só o número, de 0 a 100) e o que ela mede; o primeiro par é a referência, o segundo é o caso real",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 5,
+   "min_itens": 1,
+   "max_itens": 2,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "limite saudável da renda",
+     "valor": "30"
+    },
+    {
+     "rotulo": "da sua renda já está comprometida",
+     "valor": "42"
+    }
+   ]
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "origem do critério",
+   "obrigatorio": false,
+   "max_car": 56,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Referência usada por educadores financeiros"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada curta",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quanto da renda a dívida come"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "percentual"
+ ],
+ "sfx": {
+  "percentual": "tick"
+ },
+ "notas": "Com um par só, mostra um único anel."
+}

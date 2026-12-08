@@ -89,6 +89,55 @@ gabarito em `$AGENT_DATA/.../bancada/`).
 Edição manual: `./dark open <ep>` → FilmCraft; `./dark export <ep>` reexporta; `assemble` guarda o
 `.fcproj` editado à mão como `projeto.manual-*.fcproj` antes de gerar outro.
 
+Pesquisa → produção com LLM local (plano e artigos em `docs/research/ROADMAP.md` na raiz; relatórios em `cache/<módulo>/`):
+`factcheck.py` (`./dark factcheck <canal:N> [--annotate]`: afirmações atômicas × trechos de ~400 tokens dos PDFs
+citados, juiz fatorado, evidência conferida palavra por palavra; o `script` roda e anota no fim), `research.py`
+(`./dark research`: perguntas STORM → OpenAlex aberto → trechos por embeddings → achados com frase do PDF; o
+`script` usa o pacote e cai no modo antigo com < 2 fatos), `policy.py` (`./dark policy <ep|canal:N>`: diretrizes
+do YouTube em texto e imagem), `audience.py` (`./dark audience "sementes"`: sugestões de busca + comentários via
+`yt-dlp` do venv → facetas → grupos → oportunidade), `ideas.py` (`./dark ideas <mapa> --channel`: gera, deduplica,
+rubrica e torneio por pares), `corrections.py` (`./dark fix <ep> "pedido"` → `adjust`; log em
+`cache/corrections.jsonl`), `moments.py` (`./dark library moments`: janelas de 3 s descritas; `media` escolhe o
+trecho), 3D: `scene3d.py` (`./dark scene3d "..." --seconds 60 --pack <slug> --render`: roteiro de planos → cada
+plano → tempos oficiais → crítica por plano), `scene3d_runner.py` (roda dentro do Blender: câmera por plano,
+legendas presas à câmera), `scene3d_prefabs.py` (astronauta articulado, Terra, Lua, estação), `scene3d_actions.py`
++ `scene3d_motion.py` (ações → quadros-chave; a matemática é testável), `scene3d_assets.py` (Poly Haven CC0:
+`./dark scene3d-assets sync|search`, arquivos em `DATA/assets3d/`; o catálogo de modelos inclui os 219 da NASA, slug
+`nasa:`), `scene3d_packs.py` (pacotes solar_system/moon/earth_nature/spacecraft: instalados sob demanda pela cena ou
+`./dark scene3d-assets packs install <pacote|nicho|all>`, nichos technology/finance/astronomy/history; créditos CC BY
+em `credits.txt` ao lado do vídeo), `scene3d_sources.py` (fontes abertas: Smithsonian 3D CC0 no catálogo de modelos
+como `si:`, Sketchfab CC BY/CC0 quando nada da biblioteca serve e há `SKETCHFAB_TOKEN`, ícones Iconify só de licença
+aberta, fotos ESA/Hubble/Webb CC BY no céu com `stars` + `environment`, países do Natural Earth),
+`scene3d_graphics.py` (kinds `icon` = SVG extrudado em pé; `map` = países em relevo, os de `text` em destaque),
+`blend_study.py` + `blend_inspect.py` (`./dark blend-study <pasta>`: .blend de referência → relatório só de estrutura por
+arquivo, um Blender por arquivo com `--disable-autoexec`, do menor ao maior, pula o que não cabe na RAM livre; resumo
+sem nomes em `DATA/blend_study/knowledge.md` para a LLM local), e o que ele ensinou já está no runner: profundidade de campo por enquadramento
+(`F_STOP`, foco no sujeito; f/8 em foto de produto), três pontos com luz de área fora do espaço e da Lua (potência =
+irradiância do sol × π d²), Corrective Smooth + Weighted Normal nas pessoas e `preflight` antes do render (liga no render
+o modificador só do viewport; avisa textura faltando, escala negativa/não aplicada, malha pesada, sem câmera),
+`scene3d_sound.py` (Foley sintetizado dos contatos da animação: passos; na Lua, som conduzido pelo traje),
+`scene3d_electronics.py` (wafer, die, chip cpu/gpu/ram, transistor FinFET; cena de eletrônica = foto de produto:
+softboxes só nos reflexos + sonda de reflexo), `scene3d_people.py` (pessoas MPFB/MakeHuman CC0 por descrição, cache
+`DATA/assets3d/people/<slug>.blend`; MPFB instalado no Blender do usuário, por isso sem `--factory-startup`),
+`scene3d_finance.py` (casa com texturas Poly Haven e tela de cotações com velas; carro = modelo Khronos CC BY). O chão
+na Terra segue o ambiente (`ground_surface`: asfalto na cidade, piso em interior, grama em parque).
+Interiores: `scene3d_rooms.py` (salas office/dealership/living_room/bank: acabamentos + móveis Poly Haven, sem bpy) e
+`scene3d_interiors.py` (set com paredes de backface culling, janelas, luz de teto; câmera presa dentro da sala por
+`stay_inside`). Objetos de mão (phone, car_key, card, cash, document ou qualquer model pequeno): `parent` = personagem e
+`hold` = left/right/either (either = mão livre, direita primeiro); `scene3d_hands.py`: objeto fino (< 5 mm: cartão,
+notas, papel) em pinça nos dedos; o resto em pega de força (lado mais fino deitado na palma, o mais longo atravessado,
+borda além dos nós para os dedos envolverem), assenta o objeto contra a pele da palma e fecha cada falange até o contato com a malha do objeto (auto-grasp do GraspIt!, por cinemática direta
+no repouso da mão; sem malha ou sem dedos, curvatura fixa) e faz a ação `hand_over` (target = objeto segurado, `to` = quem recebe, `hand` opcional = mão que recebe, senão a livre:
+viram-se, estendem o braço, troca de mão no meio por Child Of com influência constante).
+As ações do elenco são gravadas antes das câmeras: cada plano enquadra o sujeito onde ele está no início do plano. Comandos falados (`voice_commands.py`): "IA, monta…"
+na gravação é achado no limpar (como a claquete), sai do corte e vai para `<ep>/commands.json`; `./dark commands <ep>
+[--render]` interpreta (LLM local: scene3d, hand_overlay, broll, graphic), acha o instante na narração editada e gera o 3D.
+Logo na mão (`hand_overlay.py`): MediaPipe Hands + filtro 1€ + Simple Icons; `studio/camera.cut_camera` devolve
+`camera.hands.mp4` quando há pedido. B-roll por voz: `commands --render` busca a mídia (`prepare_media`) e o
+`compiler._media` a põe por cima do plano na janela do comando (no apresentador, B-roll obrigatório); gráfico por voz:
+`direction.direct` lê o momento com as palavras do pedido (`steer_moments`) e sempre põe peça (decisão "voz"). Realismo 3D: astronauta = traje EMU da NASA com rig (`scene3d_rig.py`, `./dark
+scene3d-assets rig` → `assets3d/nasa/astronaut_rig.blend`; sem ele, o boneco de primitivas), Terra/Lua com mapas
+reais em `assets3d/planets/`, chão (`ground: moon|earth`) com relevo, rochas e sol duro na Lua; ação `walk` (Froude). Blender 4.5 em `~/development/blender` ou `BLENDER`.
 Migração para inglês em andamento (`docs/GLOSSARIO-INGLES.md` na raiz): `esteira/core/`, `esteira/ai/` e a CLI já migrados; dados gravados
 antes dela são reescritos por `python -m esteira.migrate_english` (com o painel e os `./dark` parados).
 

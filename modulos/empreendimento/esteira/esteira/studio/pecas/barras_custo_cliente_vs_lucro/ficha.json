@@ -1,0 +1,102 @@
+{
+ "id": "barras_custo_cliente_vs_lucro",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Compara o custo de aquisição com o lucro do cliente usando barras verticais e uma linha de referência para o custo.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "Conquistar um cliente custa 300 reais, mas ele deixa 120 de lucro.",
+  "Cada cliente custa 80 reais para entrar e rende 450 ao longo da vida.",
+  "A empresa gasta 50 para atrair e ganha 40: está perdendo dinheiro.",
+  "Para trazer um cliente, 200 reais; o que ele devolve, 1.000.",
+  "Atrair o usuário custa 15 dólares e ele paga 90 no total."
+ ],
+ "exemplos_nao": [
+  "O número de clientes dobrou em um ano.",
+  "A empresa tem três tipos de plano.",
+  "Marketing é um custo importante.",
+  "A receita por região foi 10, 20, 30 e 40 milhões."
+ ],
+ "temas": [
+  "unit_economics",
+  "marketing",
+  "clientes"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "9:16",
+  "16:9"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "rótulo e valor; o primeiro par deve ser o custo, que vira a linha de referência",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 8,
+   "min_itens": 2,
+   "max_itens": 3,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Custo para atrair",
+     "valor": "300"
+    },
+    {
+     "rotulo": "Lucro do cliente",
+     "valor": "120"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada no alto",
+   "obrigatorio": false,
+   "max_car": 45,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quanto custa um cliente"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "unidade ou origem",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "valores em reais, por cliente"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "pares": "pop"
+ },
+ "notas": ""
+}

@@ -1,0 +1,109 @@
+{
+ "id": "linha_tempo_cafeina_noite",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra em marcos de horário como a cafeína de um café da tarde continua no corpo pela noite e atrapalha o sono.",
+ "intencoes": [
+  "narrativa_passado",
+  "dado_temporal",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Você toma um café às 15h, e às 21h ainda tem metade da cafeína no corpo.",
+  "A cafeína leva em média cinco a seis horas para cair pela metade.",
+  "Às 3 da tarde é o café, às 9 da noite metade ainda circula e à meia-noite sobra um quarto.",
+  "Veja o que acontece com o café depois das 16h até a hora de deitar.",
+  "Quando a hora de dormir chega, a cafeína do café da tarde ainda está trabalhando."
+ ],
+ "exemplos_nao": [
+  "Dormir pouco aumenta a fome no dia seguinte.",
+  "O café é a bebida mais consumida no Brasil depois da água.",
+  "Em 1900 eram 9 horas de sono e hoje são 7."
+ ],
+ "temas": [
+  "saude",
+  "sono",
+  "cafeina"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "horário e o que acontece naquele momento",
+   "obrigatorio": true,
+   "max_car": 10,
+   "max_valor": 32,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "15h",
+     "valor": "Café forte"
+    },
+    {
+     "rotulo": "21h",
+     "valor": "Metade ainda no corpo"
+    },
+    {
+     "rotulo": "00h",
+     "valor": "Um quarto ainda age"
+    },
+    {
+     "rotulo": "03h",
+     "valor": "Sono mais leve"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada curta",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Do café ao sono"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "origem do dado",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Meia-vida média: 5 a 6 horas"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "pares": "tick"
+ },
+ "notas": ""
+}

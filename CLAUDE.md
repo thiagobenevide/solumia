@@ -12,6 +12,8 @@ Decisões em `docs/ARCHITECTURE.md` (ler só a seção pedida, por `grep -n '^##
 - Validar: `infra/scripts/verificar [caminhos]` — ruff, pytest e `flutter analyze` só do que mudou, saída
   compacta. É a única validação padrão; não rodar as ferramentas soltas com saída cheia.
 - Flutter fora do PATH: `~/development/flutter/bin/flutter`. Pub workspace na raiz (`flutter pub get` na raiz).
+- Artigos científicos: `docs/research/` (pasta por problema; fonte = `catalog.toml`); `infra/scripts/papers
+  sync|add|find|status|login` baixa, renomeia pelo título e gera os README. PDFs fora do git.
 - Python da plataforma: `.venv/bin/python` (workspace `uv`); esteira: `modulos/empreendimento/esteira/.venv`.
 
 ## Economia de tokens (regra fixa, vale para todo pedido)

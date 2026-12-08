@@ -1,0 +1,78 @@
+{
+ "id": "pergunta_certo_ou_talvez",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Faz o espectador escolher entre um ganho certo e uma aposta de ganho maior, para abrir a conversa sobre aversão a risco.",
+ "intencoes": [
+  "pergunta",
+  "chamada",
+  "destaque"
+ ],
+ "exemplos_sim": [
+  "Você prefere mil reais garantidos ou meio por cento de chance de dobrar?",
+  "Se pudesse escolher: 5% garantidos ou 50% de chance de ganhar 12%?",
+  "Receber 10 mil hoje ou uma chance em duas de receber 25 mil?",
+  "Você aceitaria perder 20% um ano para ganhar 40% no seguinte?",
+  "Entre o certo e o talvez, qual você escolheria com o seu dinheiro?"
+ ],
+ "exemplos_nao": [
+  "A aversão à perda faz a dor de perder pesar o dobro do prazer de ganhar.",
+  "Qual o risco de um fundo de ações? Depende do prazo.",
+  "Inscreva-se e comente sua resposta abaixo."
+ ],
+ "temas": [
+  "investimentos",
+  "risco e retorno"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pergunta",
+   "tipo": "texto",
+   "descricao": "Pergunta com a escolha entre certo e arriscado",
+   "obrigatorio": true,
+   "max_car": 110,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "R$ 1.000 certos ou 50% de chance de R$ 2.500?"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "ESCOLHA RÁPIDA"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pergunta"
+ ],
+ "sfx": {},
+ "notas": ""
+}

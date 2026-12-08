@@ -1,0 +1,118 @@
+{
+ "id": "geo_numero_estreito",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Um número gigante conta o fluxo, sobreposto a uma régua que se estreita como um gargalo, enfatizando a importância estratégica do estreito.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "Pelo Estreito de Ormuz passam 21 milhões de barris por dia.",
+  "Um quinto de todo o petróleo do mundo cruza um canal de 3 km de largura.",
+  "O Canal de Suez movimenta 12% do comércio global.",
+  "A China consome 15 milhões de barris por dia.",
+  "Uma única refinaria pode produzir 1,4 milhão de barris por dia.",
+  "A Índia ganha 24 milhões de habitantes por ano."
+ ],
+ "exemplos_nao": [
+  "Em 1956 o Egito fechou o canal.",
+  "O Irã ameaçou bloquear o estreito.",
+  "Compare as duas maiores economias."
+ ],
+ "temas": [
+  "geopolitica",
+  "energia",
+  "logistica"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "urgente"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "Número com unidade curta",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 10,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "21 mi"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 42,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "de barris de petróleo por dia"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 70,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Passam por Ormuz, um canal de 3 km de largura"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "ESTREITO DE ORMUZ"
+  }
+ ],
+ "botoes": [
+  {
+   "nome": "contagem",
+   "valores": [
+    "rapida",
+    "lenta"
+   ],
+   "padrao": "rapida",
+   "descricao": "Velocidade da contagem"
+  }
+ ],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {
+  "numero": "boom"
+ },
+ "notas": ""
+}

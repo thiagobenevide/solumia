@@ -1,0 +1,109 @@
+{
+ "id": "percentual_cadastro_duplicado",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra quantos de cada 100 clientes aparecem duplicados num cadastro, como receber a mesma carta duas vezes.",
+ "intencoes": [
+  "numero",
+  "comparacao",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Em cada 100 clientes de uma loja, 17 aparecem duplicados no cadastro.",
+  "Mesmo nome, CPF escrito de outro jeito: o sistema acha que são duas pessoas.",
+  "É por isso que você recebe a mesma promoção duas vezes no e-mail.",
+  "Num cadastro de teste, 17% das linhas eram clientes repetidos.",
+  "De cada 100 linhas, 17 só existem por erro de digitação.",
+  "Depois da deduplicação, a base encolheu e o marketing parou de mandar mensagem em dobro."
+ ],
+ "exemplos_nao": [
+  "A tabela de clientes tem 80 milhões de linhas.",
+  "Para remover duplicatas, use DISTINCT ou ROW_NUMBER.",
+  "Qual foi o último cadastro que você preencheu?"
+ ],
+ "temas": [
+  "engenharia de dados",
+  "qualidade de dados",
+  "deduplicação"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 6.0,
+ "duracao_max": 15.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "Percentual ou quantos em cada 100, de 0 a 100",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 6,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "17%"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "O que o número mede",
+   "obrigatorio": true,
+   "max_car": 55,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "dos clientes aparecem duplicados no cadastro"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "Linha do dia a dia que explica o efeito",
+   "obrigatorio": false,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Mesmo nome, CPF digitado diferente: a mesma carta chega duas vezes."
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Chamada curta no alto",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Cadastro de uma loja (exemplo)"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {
+  "pontos": "tick",
+  "fim": "pop"
+ },
+ "notas": "Template percentual_grade. Dado do exemplo é ilustrativo."
+}

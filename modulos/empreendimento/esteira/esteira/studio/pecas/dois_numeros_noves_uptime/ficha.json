@@ -1,0 +1,122 @@
+{
+ "id": "dois_numeros_noves_uptime",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra quanto tempo fora do ar por ano cada nível de disponibilidade permite: 99% dá dias de queda, 99,99% dá minutos.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Com 99% de disponibilidade, o serviço pode ficar 3,65 dias fora do ar por ano.",
+  "Dois noves permitem 3 dias e meio de queda; quatro noves, só 52 minutos.",
+  "99,9% parece ótimo, mas são 8 horas e 45 minutos de queda por ano.",
+  "O contrato promete 99,99%: isso é menos de uma hora de indisponibilidade no ano.",
+  "Subir de três para cinco noves reduz a queda de 8 horas para 5 minutos."
+ ],
+ "exemplos_nao": [
+  "O monitoramento envia um alerta no Slack a cada falha.",
+  "Nosso servidor roda em duas zonas de disponibilidade.",
+  "A taxa de erro subiu para 2% depois do deploy."
+ ],
+ "temas": [
+  "programacao",
+  "infraestrutura",
+  "sre"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero_a",
+   "tipo": "numero",
+   "descricao": "queda permitida por ano no nível baixo",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 14,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "3,65 dias"
+  },
+  {
+   "nome": "numero_b",
+   "tipo": "numero",
+   "descricao": "queda permitida por ano no nível alto",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 14,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "52 min"
+  },
+  {
+   "nome": "rotulo_a",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "99% de uptime"
+  },
+  {
+   "nome": "rotulo_b",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "99,99% de uptime"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fora do ar por ano"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero_a",
+  "numero_b"
+ ],
+ "sfx": {
+  "numero_a": "tick",
+  "numero_b": "ding"
+ },
+ "notas": ""
+}

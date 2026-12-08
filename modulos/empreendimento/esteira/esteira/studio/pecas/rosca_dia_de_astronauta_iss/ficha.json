@@ -1,0 +1,110 @@
+{
+ "id": "rosca_dia_de_astronauta_iss",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra como um astronauta divide as 24 horas do dia na ISS através de um gráfico de rosca dinâmico com o total no centro.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "Um astronauta na ISS dorme cerca de 8 horas e meia por dia.",
+  "Das 24 horas do dia na estação, só umas 6 e meia são de trabalho científico.",
+  "Todo dia na ISS tem mais de duas horas de exercício para o corpo não perder músculo.",
+  "Um dia de astronauta: sono, ciência, manutenção, exercício e refeições.",
+  "Na estação, o dia de 24 horas tem uma agenda apertada, minuto a minuto."
+ ],
+ "exemplos_nao": [
+  "A ISS dá uma volta na Terra a cada 90 minutos.",
+  "A estação orbita a 400 km de altitude.",
+  "Já passaram mais de 270 pessoas pela ISS."
+ ],
+ "temas": [
+  "espaço",
+  "iss",
+  "astronautas"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "atividade e horas",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 6,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Dormir",
+     "valor": "8,5"
+    },
+    {
+     "rotulo": "Ciência",
+     "valor": "6,5"
+    },
+    {
+     "rotulo": "Manutenção",
+     "valor": "3"
+    },
+    {
+     "rotulo": "Exercício",
+     "valor": "2,5"
+    },
+    {
+     "rotulo": "Refeições e lazer",
+     "valor": "3,5"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 8,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "24 h"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Um dia na ISS"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": ""
+}

@@ -1,0 +1,94 @@
+{
+ "id": "frase_ocupado_nao_produtivo",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Destaca a ideia de que estar ocupado não é o mesmo que ser produtivo, com uma palavra-herói gigante e o resto da frase pequeno.",
+ "intencoes": [
+  "citacao",
+  "destaque",
+  "alerta",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Estar ocupado não é o mesmo que ser produtivo.",
+  "Agenda cheia não é resultado.",
+  "Trabalhar muito e entregar pouco é só cansaço.",
+  "Quem confunde movimento com progresso corre sem sair do lugar.",
+  "Produtividade é o que muda depois que você terminou, e não o quanto você se mexeu."
+ ],
+ "exemplos_nao": [
+  "Em média, o brasileiro trabalha 39 horas por semana.",
+  "Como medir o seu rendimento por hora trabalhada?",
+  "Inscreva-se para ver mais dicas de carreira."
+ ],
+ "temas": [
+  "produtividade",
+  "trabalho"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "texto",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "use *asteriscos* na palavra-herói",
+   "obrigatorio": true,
+   "max_car": 110,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Estar *ocupado* não é o mesmo que ser produtivo."
+  },
+  {
+   "nome": "autor",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": ""
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "PRODUTIVIDADE"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {
+  "frase": "swoosh"
+ },
+ "notas": "Template frase."
+}

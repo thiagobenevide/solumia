@@ -1,0 +1,80 @@
+{
+ "id": "pergunta_orcamento_carbono",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Pergunta sobre prazo ou limite climático com destaque na palavra-chave e um ponto de interrogação gigante pulsante ao fundo.",
+ "intencoes": [
+  "pergunta",
+  "chamada",
+  "destaque"
+ ],
+ "exemplos_sim": [
+  "Quantos anos faltam para estourar o limite de 1,5 grau?",
+  "Quanto carbono ainda podemos lançar sem passar do limite?",
+  "Será que a meta de 2030 sai do papel?",
+  "Quem vai pagar a conta da transição energética?",
+  "Por que o mundo ainda queima tanto carvão?",
+  "Quanto tempo leva para uma floresta repor o que um voo emite?"
+ ],
+ "exemplos_nao": [
+  "O planeta já esquentou 1,2 grau desde 1900.",
+  "Passo 2: calcule suas emissões.",
+  "Os cinco maiores emissores do mundo são estes."
+ ],
+ "temas": [
+  "clima",
+  "metas",
+  "prazo"
+ ],
+ "neutra": true,
+ "tom": [
+  "urgente",
+  "dramatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pergunta",
+   "tipo": "texto",
+   "descricao": "Pergunta sobre prazo, limite ou responsabilidade climática",
+   "obrigatorio": true,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quantos anos faltam para estourar o limite de 1,5 grau?"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "Etiqueta curta acima, como o tema ou o ano",
+   "obrigatorio": false,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "CLIMA"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pergunta"
+ ],
+ "sfx": {},
+ "notas": ""
+}

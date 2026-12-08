@@ -1,0 +1,118 @@
+{
+ "id": "linha_vida_de_uma_requisicao",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra em milissegundos o caminho de uma requisição por gateway, autenticação, cache e banco, para dar noção de onde o tempo é gasto.",
+ "intencoes": [
+  "processo",
+  "dado_temporal",
+  "narrativa_passado"
+ ],
+ "exemplos_sim": [
+  "No instante zero o gateway recebe o pedido do app.",
+  "Com 12 milissegundos a autenticação já conferiu o token.",
+  "Aos 35 milissegundos o serviço pergunta ao cache se já tem a resposta.",
+  "Se o cache falha, o banco responde só aos 180 milissegundos.",
+  "Aos 210 milissegundos a resposta chega ao celular do usuário.",
+  "Veja onde o tempo vai, passo a passo, em uma única chamada."
+ ],
+ "exemplos_nao": [
+  "O sistema atende 40 mil requisições por segundo no pico.",
+  "O banco guarda 3 terabytes de pedidos.",
+  "Em 2015 a empresa migrou para a nuvem e em 2019 para microsserviços."
+ ],
+ "temas": [
+  "arquitetura de software",
+  "latência",
+  "gateway",
+  "cache"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 6.0,
+ "duracao_max": 16.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Marco de tempo em ms (rótulo) e o que acontece (valor), em ordem crescente.",
+   "obrigatorio": true,
+   "max_car": 10,
+   "max_valor": 40,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "0 ms",
+     "valor": "Gateway recebe o pedido"
+    },
+    {
+     "rotulo": "12 ms",
+     "valor": "Autenticação confere o token"
+    },
+    {
+     "rotulo": "35 ms",
+     "valor": "Cache é consultado"
+    },
+    {
+     "rotulo": "180 ms",
+     "valor": "Banco responde"
+    },
+    {
+     "rotulo": "210 ms",
+     "valor": "Resposta chega ao app"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 45,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "A vida de uma requisição em 210 ms"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Medição em ambiente de produção, p50"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "marco": "tick",
+  "final": "ding"
+ },
+ "notas": ""
+}

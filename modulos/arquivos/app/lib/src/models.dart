@@ -477,6 +477,13 @@ enum WorkKind {
   }
 }
 
+/// Leituras cards may keep the year as text ("2017").
+int? _intOrNull(Object? v) {
+  if (v is num) return v.toInt();
+  if (v is String) return int.tryParse(v.trim());
+  return null;
+}
+
 /// One work on the literature shelf: a readable file of Arquivos or a Leituras card without a file.
 class LiteratureItem {
   LiteratureItem({
@@ -489,6 +496,8 @@ class LiteratureItem {
     required this.authors,
     required this.year,
     required this.area,
+    required this.summary,
+    required this.notes,
     required this.readingStatus,
     required this.highlights,
     required this.ready,
@@ -502,10 +511,12 @@ class LiteratureItem {
     material: WorkKind.of(j['material'] as String?),
     subtype: j['subtipo'] as String? ?? '',
     authors: j['autores'] as String? ?? '',
-    year: (j['ano'] as num?)?.toInt(),
+    year: _intOrNull(j['ano']),
     area: j['area'] as String? ?? '',
+    summary: j['resumo'] as String? ?? '',
+    notes: j['notas'] as String? ?? '',
     readingStatus: j['status_leitura'] as String?,
-    highlights: (j['destaques'] as num?)?.toInt() ?? 0,
+    highlights: _intOrNull(j['destaques']) ?? 0,
     ready: j['status'] == 'pronto',
   );
 
@@ -520,6 +531,12 @@ class LiteratureItem {
   final String authors;
   final int? year;
   final String area;
+
+  /// 2–3 sentences written by Claude when it classifies.
+  final String summary;
+
+  /// The shelf's "Notas rápidas" (files only).
+  final String notes;
 
   /// `quero ler`, `lendo`, `lido` when there is a Leituras card.
   final String? readingStatus;

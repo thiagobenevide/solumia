@@ -1,0 +1,77 @@
+{
+ "id": "riscado_erros_dolar",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Erros comuns de quem lida com dólar e câmbio (viagem, compra, investimento), cada um riscado em sequência como o que não fazer.",
+ "intencoes": [
+  "lista",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "Não compre todo o dinheiro da viagem no dia do pico do dólar.",
+  "Evite trocar dinheiro no aeroporto.",
+  "Não invista em dólar só porque ouviu um palpite.",
+  "Não ignore o IOF na hora de pagar no cartão.",
+  "Não deixe para comprar a moeda na véspera da viagem."
+ ],
+ "exemplos_nao": [
+  "O dólar fechou a R$ 5,40.",
+  "O câmbio flutuante surgiu em 1999.",
+  "Entenda o que é câmbio.",
+  "Compre aos poucos e diversifique."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "urgente",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "Erros curtos, no infinitivo ou substantivo",
+   "obrigatorio": true,
+   "max_car": 46,
+   "max_valor": 16,
+   "min_itens": 2,
+   "max_itens": 4,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Trocar dinheiro no aeroporto",
+    "Comprar dólar no pico",
+    "Ignorar o IOF do cartão"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título curto",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "DEIXE DE FAZER"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": ""
+}

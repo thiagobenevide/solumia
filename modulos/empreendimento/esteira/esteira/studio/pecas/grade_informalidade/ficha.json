@@ -1,0 +1,108 @@
+{
+ "id": "grade_informalidade",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "A grade de 100 pontos acende em sincronia com o contador, criando um impacto visual direto sobre a proporção da informalidade.",
+ "intencoes": [
+  "numero",
+  "comparacao",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Perto de 4 em cada 10 trabalhadores no Brasil não têm carteira assinada.",
+  "38% da força de trabalho está na informalidade.",
+  "De cada 100 ocupados, 38 trabalham sem CNPJ nem carteira.",
+  "A informalidade chegou a 40% em alguns estados do Nordeste.",
+  "Só 6 em cada 10 trabalhadores têm emprego formal.",
+  "Em cada 100 pessoas trabalhando, mais de 30 não contribuem para o INSS."
+ ],
+ "exemplos_nao": [
+  "O desemprego caiu para o menor nível da série histórica.",
+  "O salário mínimo vai a R$ 1.518.",
+  "A informalidade é um problema antigo do país."
+ ],
+ "temas": [
+  "desemprego",
+  "mercado de trabalho"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "9:16",
+  "16:9"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "Percentual inteiro de 1 a 100",
+   "obrigatorio": true,
+   "max_car": 5,
+   "max_valor": 5,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "38%"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "O que o percentual mede",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "trabalham na informalidade"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "Apoio curto",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Sem carteira, sem INSS"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Frase de abertura",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "De cada 100 trabalhadores"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {
+  "ponto": "tick",
+  "numero": "ding"
+ },
+ "notas": "Conferir o percentual na PNAD Contínua do IBGE."
+}

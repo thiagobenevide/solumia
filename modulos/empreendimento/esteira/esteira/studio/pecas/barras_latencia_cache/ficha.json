@@ -1,0 +1,109 @@
+{
+ "id": "barras_latencia_cache",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "O gráfico destaca o abismo de latência entre o banco e o cache, usando uma barra vermelha gigante e um pulso ciano na barra ultra rápida.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "dado_temporal",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "Sem cache, a consulta de preços levava 840 milissegundos. Com Redis, 12.",
+  "O cache local responde em 35 milissegundos; o banco, em 840.",
+  "Buscar o produto direto no banco custava 620 ms; pelo cache cai para 8.",
+  "A página inicial passou de 1.200 ms para 90 ms depois que o catálogo foi para o cache.",
+  "Comparando as três opções: banco 840, cache em memória 35, Redis 12 milissegundos.",
+  "O cache é o atalho: o mesmo dado volta em 12 ms em vez de 840."
+ ],
+ "exemplos_nao": [
+  "Cache é uma memória rápida que guarda dados usados com frequência.",
+  "Vamos falar de invalidação de cache, o problema mais difícil da computação.",
+  "Em 2023 o time cresceu e passou a usar três fornecedores de nuvem."
+ ],
+ "temas": [
+  "cache",
+  "desempenho",
+  "latência"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Rótulo da opção e latência com unidade, do mais lento ao mais rápido",
+   "obrigatorio": true,
+   "max_car": 16,
+   "max_valor": 10,
+   "min_itens": 2,
+   "max_itens": 4,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Sem cache",
+     "valor": "840 ms"
+    },
+    {
+     "rotulo": "Cache local",
+     "valor": "35 ms"
+    },
+    {
+     "rotulo": "Redis",
+     "valor": "12 ms"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "O que está sendo medido",
+   "obrigatorio": false,
+   "max_car": 55,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Consulta de preços, tempo de resposta p95"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Origem da medição",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Teste de carga, catálogo de 2 milhões de itens"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "tick"
+ },
+ "notas": ""
+}

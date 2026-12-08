@@ -1,0 +1,147 @@
+{
+ "fundo_tela_cheia": "tela",
+ "elementos": [
+  {
+   "tipo": "caixa",
+   "nome": "Topo",
+   "regiao": "topo",
+   "filhos": [
+    {
+     "tipo": "texto",
+     "nome": "Titulo",
+     "conteudo": "{{titulo}}",
+     "nivel": "destaque",
+     "fonte": "fD",
+     "peso": 700,
+     "se": {
+      "encaixe": "titulo"
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "caixa",
+   "nome": "LadoA",
+   "regiao": "esquerda",
+   "disposicao": "coluna",
+   "pesos": [
+    2,
+    1
+   ],
+   "filhos": [
+    {
+     "tipo": "texto",
+     "nome": "NumeroA",
+     "conteudo": "{{numero_a}}",
+     "nivel": "numero",
+     "fonte": "fD",
+     "peso": 700,
+     "cor": "apoio",
+     "numero": true,
+     "tam": 0.15
+    },
+    {
+     "tipo": "texto",
+     "nome": "RotuloA",
+     "conteudo": "{{rotulo_a}}",
+     "nivel": "corpo",
+     "tam": 0.06
+    }
+   ]
+  },
+  {
+   "tipo": "caixa",
+   "nome": "LadoB",
+   "regiao": "direita",
+   "disposicao": "coluna",
+   "pesos": [
+    2,
+    1,
+    0.25
+   ],
+   "filhos": [
+    {
+     "tipo": "texto",
+     "nome": "NumeroB",
+     "conteudo": "{{numero_b}}",
+     "nivel": "numero",
+     "fonte": "fD",
+     "peso": 800,
+     "cor": "destaque",
+     "numero": true,
+     "tam": 0.35
+    },
+    {
+     "tipo": "texto",
+     "nome": "RotuloB",
+     "conteudo": "{{rotulo_b}}",
+     "nivel": "corpo",
+     "peso": 600,
+     "tam": 0.06
+    },
+    {
+     "nome": "LinhaB",
+     "tipo": "retangulo",
+     "h": 0.02,
+     "cor": "destaque",
+     "w": 0.3
+    }
+   ]
+  }
+ ],
+ "animacoes": [
+  {
+   "anim": "entrar",
+   "alvo": "Titulo",
+   "de": "aparecer",
+   "t": 0.0,
+   "dur": 0.5
+  },
+  {
+   "anim": "entrar",
+   "alvo": "NumeroA",
+   "de": "escala",
+   "t": 0.6,
+   "dur": 0.8
+  },
+  {
+   "anim": "contar",
+   "alvo": "NumeroA",
+   "t": 0.6,
+   "dur": "0.8v"
+  },
+  {
+   "anim": "entrar",
+   "alvo": "RotuloA",
+   "de": "aparecer",
+   "t": 0.7,
+   "dur": 0.5
+  },
+  {
+   "anim": "entrar",
+   "alvo": "NumeroB",
+   "de": "escala",
+   "t": 1.8,
+   "dur": 0.8
+  },
+  {
+   "anim": "contar",
+   "alvo": "NumeroB",
+   "t": 1.8,
+   "dur": "0.9v"
+  },
+  {
+   "anim": "entrar",
+   "alvo": "RotuloB",
+   "de": "aparecer",
+   "t": 1.8,
+   "dur": 0.5
+  },
+  {
+   "anim": "entrar",
+   "alvo": "LinhaB",
+   "de": "aparecer",
+   "t": 1.8
+  }
+ ]
+}

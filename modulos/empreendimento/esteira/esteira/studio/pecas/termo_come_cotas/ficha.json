@@ -1,0 +1,90 @@
+{
+ "id": "termo_come_cotas",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Define o come-cotas, a cobrança antecipada de imposto de renda sobre fundos em maio e novembro, respondendo por que o rendimento parece sumir.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Por que o rendimento do seu fundo parece menor duas vezes por ano? Culpa do come-cotas.",
+  "O come-cotas é o imposto que o fundo desconta sem você pedir.",
+  "Em maio e novembro, o fundo tira cotas do seu saldo para pagar o imposto de renda.",
+  "Você não vende nada, e mesmo assim o saldo de cotas diminui: é o come-cotas.",
+  "Esse desconto semestral é só uma antecipação do imposto, que depois é acertado no resgate."
+ ],
+ "exemplos_nao": [
+  "O CDB é um empréstimo que você faz ao banco.",
+  "A tributação regressiva reduz o imposto com o tempo.",
+  "Vendi minhas ações por 12 mil reais."
+ ],
+ "temas": [
+  "fundos",
+  "imposto de renda"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "o termo definido",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Come-cotas"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "definição em linguagem simples, com o dado-chave no fim",
+   "obrigatorio": true,
+   "max_car": 150,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Imposto de renda cobrado antecipado sobre o rendimento do fundo, tirando cotas do seu saldo em maio e novembro."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "a pergunta que o termo responde",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Por que o saldo do fundo encolhe duas vezes por ano?"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "definicao"
+ ],
+ "sfx": {
+  "definicao": "type"
+ },
+ "notas": "As alíquotas dependem da legislação vigente; o roteiro dita o que vale."
+}

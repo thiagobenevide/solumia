@@ -1,0 +1,94 @@
+{
+ "id": "termo_carbono_neutro",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Define em linguagem simples um termo de clima ou energia, como carbono neutro, com o termo grande, um traço e a definição logo abaixo.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Carbono neutro é emitir só o tanto de CO2 que se consegue remover ou compensar.",
+  "Matriz energética é o conjunto de todas as fontes de energia que um país usa.",
+  "Pegada de carbono é a soma dos gases de efeito estufa causados por uma pessoa, produto ou empresa.",
+  "NDC é a meta de emissões que cada país apresenta no Acordo de Paris.",
+  "Crédito de carbono é um certificado que representa uma tonelada de CO2 evitada ou removida.",
+  "Efeito estufa é o aquecimento natural causado por gases que retêm calor na atmosfera."
+ ],
+ "exemplos_nao": [
+  "O chuveiro elétrico gasta 5.500 watts.",
+  "Em 2015 foi assinado o Acordo de Paris.",
+  "Compare as emissões por setor."
+ ],
+ "temas": [
+  "conceitos",
+  "metas",
+  "clima"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "Chamada curta acima do termo.",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O que significa"
+  },
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "O termo definido.",
+   "obrigatorio": true,
+   "max_car": 26,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Carbono neutro"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "Definição em uma ou duas frases simples.",
+   "obrigatorio": true,
+   "max_car": 150,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Emitir só o tanto de CO2 que se consegue remover ou compensar, de modo que o saldo final seja zero."
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "termo"
+ ],
+ "sfx": {
+  "termo": "stamp",
+  "traco": "swoosh"
+ },
+ "notas": "A definição vem depois do termo, no estilo verbete."
+}

@@ -1,0 +1,91 @@
+{
+ "id": "frase_vira_tomada",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Uma frase forte sobre uma tecnologia que fica invisível quando se torna comum, com a palavra-chave destacada e autoria.",
+ "intencoes": [
+  "citacao",
+  "destaque",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Toda tecnologia parece mágica até virar tomada na parede.",
+  "A melhor IA é a que você para de notar.",
+  "Ninguém fala de eletricidade; fala do que ela faz.",
+  "Quando a ferramenta some, o resultado aparece.",
+  "A revolução termina quando ninguém mais a chama de revolução.",
+  "O que é novidade hoje será infraestrutura amanhã."
+ ],
+ "exemplos_nao": [
+  "Esta pesquisa foi feita em 2022.",
+  "Passo 1: abra o aplicativo.",
+  "Você usa IA?"
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "calma",
+  "dramatica"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "frase com uma palavra-chave entre *asteriscos*",
+   "obrigatorio": true,
+   "max_car": 110,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Toda tecnologia parece mágica até virar *tomada*."
+  },
+  {
+   "nome": "autor",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Ditado de engenharia"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Infraestrutura"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {
+  "frase": "swoosh"
+ },
+ "notas": "template frase"
+}

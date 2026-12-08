@@ -1,0 +1,127 @@
+{
+ "id": "dois_numeros_mes_vs_ano",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra que uma taxa mensal parece pequena, mas vira muito mais ao ano por causa dos juros compostos: 1% ao mês não é 12% ao ano.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "1% ao mês parece pouco, mas no ano vira 12,7%.",
+  "Uma taxa de 2% ao mês equivale a 26,8% ao ano, não a 24%.",
+  "Rende 0,8% ao mês, o que dá cerca de 10% ao ano.",
+  "A mesma dívida: 5% ao mês vira quase 80% ao ano.",
+  "O juro composto faz o mês enganar: 3% ao mês são 42,6% ao ano."
+ ],
+ "exemplos_nao": [
+  "A poupança rendeu 6,17% no ano passado, contra 4,6% do ano anterior.",
+  "Em 1994 a inflação era de 916% ao ano.",
+  "Com 72 dividido pela taxa, você sabe em quanto tempo o dinheiro dobra."
+ ],
+ "temas": [
+  "investimentos",
+  "juros compostos"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero_a",
+   "tipo": "numero",
+   "descricao": "Taxa mensal",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 10,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "1%"
+  },
+  {
+   "nome": "numero_b",
+   "tipo": "numero",
+   "descricao": "Taxa anual equivalente",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 10,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "12,7%"
+  },
+  {
+   "nome": "rotulo_a",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "ao mês"
+  },
+  {
+   "nome": "rotulo_b",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "ao ano, de verdade"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "JUROS COMPOSTOS"
+  }
+ ],
+ "botoes": [
+  {
+   "nome": "contagem",
+   "valores": [
+    "rapida",
+    "lenta"
+   ],
+   "padrao": "lenta",
+   "descricao": ""
+  }
+ ],
+ "batidas": [
+  "numero_a",
+  "numero_b"
+ ],
+ "sfx": {},
+ "notas": ""
+}

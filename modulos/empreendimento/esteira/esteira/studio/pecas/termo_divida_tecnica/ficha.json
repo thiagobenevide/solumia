@@ -1,0 +1,92 @@
+{
+ "id": "termo_divida_tecnica",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Define dívida técnica como o atalho que acelera hoje e cobra juros depois, deixando cada mudança futura mais lenta e mais cara.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Isso se chama dívida técnica: o atalho de hoje que você paga com juros amanhã.",
+  "Dívida técnica é a gambiarra que você deixou 'só por enquanto'.",
+  "Todo código com pressa cria dívida técnica, e ela cobra juros em cada nova funcionalidade.",
+  "Sabe aquele 'depois a gente arruma'? Esse é o nome dele: dívida técnica.",
+  "Quando mexer em qualquer coisa quebra três outras, é dívida técnica cobrando."
+ ],
+ "exemplos_nao": [
+  "A dívida pública brasileira chegou a 75% do PIB.",
+  "Quanto você deve no cartão de crédito?",
+  "Refatorar é reorganizar o código sem mudar o que ele faz."
+ ],
+ "temas": [
+  "engenharia de software",
+  "conceito",
+  "código"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "texto",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "o termo definido",
+   "obrigatorio": true,
+   "max_car": 26,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Dívida técnica"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "definição em linguagem simples",
+   "obrigatorio": true,
+   "max_car": 170,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O atalho que acelera hoje e cobra juros depois: cada gambiarra deixada no código deixa a próxima mudança mais lenta e mais cara."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "chamada curta acima do termo",
+   "obrigatorio": false,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Programação"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "termo"
+ ],
+ "sfx": {
+  "termo": "click"
+ },
+ "notas": "Template termo."
+}

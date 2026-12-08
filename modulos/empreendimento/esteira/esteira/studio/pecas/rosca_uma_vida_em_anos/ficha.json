@@ -1,0 +1,115 @@
+{
+ "id": "rosca_uma_vida_em_anos",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Divide uma vida de 80 anos em fatias de rosca: quanto dela vai em sono, trabalho, telas e comida.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "Numa vida de oitenta anos, cerca de 26 são passados dormindo.",
+  "A gente trabalha por volta de 13 anos ao longo da vida inteira.",
+  "Em média, quase uma década da vida vai embora olhando para telas.",
+  "Só comer toma uns quatro anos da sua vida.",
+  "Se você viver 80 anos, um terço será dormindo."
+ ],
+ "exemplos_nao": [
+  "Um adulto precisa dormir entre sete e nove horas por noite.",
+  "A expectativa de vida no Brasil chegou a 76 anos.",
+  "Em 1900, quase ninguém passava horas diante de telas."
+ ],
+ "temas": [
+  "tempo",
+  "corpo",
+  "vida"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Atividade e anos gastos nela",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 8,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Dormindo",
+     "valor": "26"
+    },
+    {
+     "rotulo": "Trabalhando",
+     "valor": "13"
+    },
+    {
+     "rotulo": "Em telas",
+     "valor": "9"
+    },
+    {
+     "rotulo": "Comendo",
+     "valor": "4"
+    },
+    {
+     "rotulo": "O resto",
+     "valor": "28"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "O total no furo",
+   "obrigatorio": false,
+   "max_car": 10,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "80 anos"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Para onde vai uma vida"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "pop",
+  "total": "tick"
+ },
+ "notas": ""
+}

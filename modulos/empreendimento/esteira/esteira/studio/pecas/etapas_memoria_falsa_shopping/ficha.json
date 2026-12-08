@@ -1,0 +1,101 @@
+{
+ "id": "etapas_memoria_falsa_shopping",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Explica em quatro etapas como uma lembrança falsa se instala e fecha com o resultado de Loftus: cerca de 1 em cada 4 pessoas lembrou de um evento que nunca ocorreu.",
+ "intencoes": [
+  "processo",
+  "lista",
+  "conceito",
+  "narrativa_passado"
+ ],
+ "exemplos_sim": [
+  "Dá para lembrar de algo que nunca aconteceu? Loftus fez isso em cerca de um quarto dos voluntários.",
+  "Primeiro alguém sugere o evento, depois você imagina, depois repete a cena, e no fim ela parece memória.",
+  "Na pesquisa do shopping, os participantes ouviram que tinham se perdido na infância, o que nunca ocorreu, e 1 em 4 lembrou.",
+  "Uma memória falsa se forma em etapas: sugestão, imaginação, repetição e confiança.",
+  "Quanto mais você conta uma cena, mais firme ela fica, mesmo sem ter existido.",
+  "Imaginar um evento várias vezes pode transformá-lo em lembrança."
+ ],
+ "exemplos_nao": [
+  "A memória falha com a idade.",
+  "Eu me lembro bem do que almocei ontem.",
+  "Elizabeth Loftus é professora na Califórnia."
+ ],
+ "temas": [
+  "psicologia",
+  "memória",
+  "testemunho"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 8.0,
+ "duracao_max": 16.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "Etapas curtas; a última traz o dado.",
+   "obrigatorio": true,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 4,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Alguém sugere um evento que nunca aconteceu",
+    "Você imagina a cena com detalhes",
+    "Contar e ouvir repete a cena até soar familiar",
+    "Cerca de 1 em 4 passou a lembrar de verdade"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "A pergunta.",
+   "obrigatorio": true,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Dá para lembrar do que nunca aconteceu?"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Fonte do estudo.",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Loftus e Pickrell, 1995"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {
+  "itens": "click"
+ },
+ "notas": "Loftus e Pickrell (1995): 6 de 24 participantes, cerca de 25%."
+}

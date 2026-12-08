@@ -1,0 +1,96 @@
+{
+ "id": "lista_checagens_qualidade",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Lista as checagens de qualidade que um pipeline deve fazer antes de publicar uma tabela, uma a uma, em ordem.",
+ "intencoes": [
+  "lista",
+  "processo",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Antes de publicar a tabela, o pipeline confere quatro coisas.",
+  "Primeiro: a chave primária não pode ter repetição.",
+  "Segundo: as datas precisam estar dentro do período esperado.",
+  "Terceiro: a coluna valor_total não pode ter nulos.",
+  "Quarto: a contagem de linhas tem que bater com a da origem.",
+  "Se qualquer checagem falhar, a carga para e avisa o time."
+ ],
+ "exemplos_nao": [
+  "O pipeline tem três estações: extrair, limpar e carregar.",
+  "Nunca publique dados sem testar, nem confie na fonte.",
+  "A carga rodou 38 minutos e processou 4,2 milhões de linhas."
+ ],
+ "temas": [
+  "engenharia de dados",
+  "qualidade de dados",
+  "testes"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "urgente"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "Uma checagem por item, curta, podendo citar nomes de coluna ou tabela.",
+   "obrigatorio": true,
+   "max_car": 48,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Chave primária sem repetição",
+    "Datas dentro do período esperado",
+    "valor_total sem nulos",
+    "Linhas carregadas = linhas da origem"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título curto no alto.",
+   "obrigatorio": false,
+   "max_car": 34,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Antes de publicar, confira"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Linha discreta de contexto.",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Testes de qualidade do pipeline"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": ""
+}

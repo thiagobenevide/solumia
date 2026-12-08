@@ -1,0 +1,87 @@
+{
+ "id": "capitulo_numero_revista",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Abre um novo capítulo do vídeo com número grande de revista, título e uma linha de apoio.",
+ "intencoes": [
+  "capitulo",
+  "transicao"
+ ],
+ "exemplos_sim": [
+  "Capítulo 1: a fundação.",
+  "Parte 2: o crescimento acelerado.",
+  "Agora, a queda: capítulo 3.",
+  "Capítulo 4: o que sobrou depois da falência.",
+  "Vamos ao capítulo 2: como a rival ganhou o mercado."
+ ],
+ "exemplos_nao": [
+  "A empresa faturou 3 bilhões em 2019.",
+  "Quem sobreviveu à crise?",
+  "Primeiro, abra a conta no banco."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "calma",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 2.0,
+ "duracao_max": 5.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "texto",
+   "descricao": "Número ou palavra do capítulo",
+   "obrigatorio": true,
+   "max_car": 6,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "02"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título do capítulo",
+   "obrigatorio": true,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O crescimento"
+  },
+  {
+   "nome": "subtitulo",
+   "tipo": "texto",
+   "descricao": "Linha de apoio",
+   "obrigatorio": false,
+   "max_car": 70,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Como a empresa dobrou de tamanho a cada ano"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "titulo"
+ ],
+ "sfx": {},
+ "notas": ""
+}

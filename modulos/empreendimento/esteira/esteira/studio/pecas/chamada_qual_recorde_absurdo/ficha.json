@@ -1,0 +1,77 @@
+{
+ "id": "chamada_qual_recorde_absurdo",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Chamada para o espectador comentar qual recorde ou curiosidade mais o surpreendeu, com a frase grande e um botão de ação que pulsa.",
+ "intencoes": [
+  "chamada"
+ ],
+ "exemplos_sim": [
+  "Qual desses recordes te deixou de queixo caído? Conta aí!",
+  "Você conhece um recorde ainda mais absurdo? Escreve nos comentários.",
+  "Quer que eu descubra o animal mais veloz do planeta? Comenta aqui.",
+  "Tem outra curiosidade de tamanho que você quer ver? Manda nos comentários.",
+  "Qual recorde você quer ver no próximo vídeo? Deixa aqui embaixo."
+ ],
+ "exemplos_nao": [
+  "Segundo a pesquisa, o recorde foi batido em 2009.",
+  "Primeiro, inscreva-se, depois ative o sininho e depois compartilhe com cinco amigos.",
+  "O guepardo corre a 110 quilômetros por hora."
+ ],
+ "temas": [
+  "recordes",
+  "engajamento",
+  "comentarios"
+ ],
+ "neutra": true,
+ "tom": [
+  "leve",
+  "urgente"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "pergunta ou convite curto ao espectador",
+   "obrigatorio": true,
+   "max_car": 80,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Qual recorde te deixou de queixo caído?"
+  },
+  {
+   "nome": "acao",
+   "tipo": "texto",
+   "descricao": "texto do botão, verbo no imperativo",
+   "obrigatorio": true,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Conta nos comentários"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {},
+ "notas": ""
+}

@@ -1,0 +1,107 @@
+{
+ "id": "numero_juros_do_financiamento",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Revela quanto se paga só de juros num financiamento longo: um número grande que conta e um traço que mede o tamanho dessa conta.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "Um financiamento de 300 mil reais em 30 anos, a 11,5% ao ano, custa 722 mil só de juros.",
+  "Você pega 300 mil emprestados e devolve mais de um milhão. Só de juros, são 722 mil reais.",
+  "No fim dos 360 meses, os juros do apartamento somam 722 mil reais, mais do que o dobro do imóvel.",
+  "Parece pouco por mês, mas em 20 anos esse empréstimo de 80 mil vira 190 mil de juros.",
+  "O banco recebe 722 mil reais de juros e você recebe um imóvel de 300 mil."
+ ],
+ "exemplos_nao": [
+  "A parcela de 2.840 reais cabe no seu orçamento? (pergunta, não é o número de juros)",
+  "Quanto mais longo o prazo, menor a parcela. (afirmação sem número)",
+  "O aluguel subiu 12% em um ano. (dado de outro assunto)"
+ ],
+ "temas": [
+  "financiamento",
+  "juros",
+  "imóvel"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "urgente"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 6.0,
+ "duracao_max": 12.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 14,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "R$ 722 mil"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 34,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "só de juros em 30 anos"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 80,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Financiamento de R$ 300 mil a 11,5% ao ano, em 360 parcelas"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 34,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O preço de financiar"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {
+  "numero": "riser"
+ },
+ "notas": ""
+}

@@ -1,0 +1,96 @@
+{
+ "id": "frase_diploma_porta",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Uma frase forte de carreira com a palavra-chave sublinhada por uma barra que surge conforme o ritmo da fala.",
+ "intencoes": [
+  "citacao",
+  "destaque",
+  "conceito",
+  "chamada"
+ ],
+ "exemplos_sim": [
+  "O diploma abre a porta; é a habilidade que te mantém dentro da sala.",
+  "Ninguém contrata o seu currículo, contrata o problema que você resolve.",
+  "Estudar muito não é o mesmo que ser valioso: valor é o que você entrega.",
+  "Salário não paga o seu esforço, paga a sua escassez.",
+  "Quem aprende a aprender nunca fica velho para o mercado.",
+  "O mercado não paga quem sabe tudo, paga quem resolve."
+ ],
+ "exemplos_nao": [
+  "Quantos anos de estudo você precisa para ser médico?",
+  "Pare de acreditar que só faculdade garante emprego.",
+  "Se inscreva no canal e comente sua profissão."
+ ],
+ "temas": [
+  "carreira",
+  "habilidade",
+  "diploma"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "baixa",
+ "peso": "texto",
+ "formatos": [
+  "9:16",
+  "16:9"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 7.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "A frase; use *palavra* para a palavra-chave",
+   "obrigatorio": true,
+   "max_car": 110,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O diploma abre a porta; a *habilidade* paga o aluguel."
+  },
+  {
+   "nome": "autor",
+   "tipo": "texto",
+   "descricao": "Autoria ou origem",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Ditado do mercado de trabalho"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 26,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Carreira"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {
+  "barra": "swoosh"
+ },
+ "notas": "Molde: frase."
+}

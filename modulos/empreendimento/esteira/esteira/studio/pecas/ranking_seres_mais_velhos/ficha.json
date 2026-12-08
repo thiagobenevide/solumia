@@ -1,0 +1,112 @@
+{
+ "id": "ranking_seres_mais_velhos",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Ordena seres vivos por idade, do mais velho ao menos velho, com a primeira barra gigante e a última, de 190 anos, quase invisível.",
+ "intencoes": [
+  "comparacao",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "Algumas esponjas de vidro vivem mais de 11 mil anos.",
+  "O pinheiro Matusalém tem cerca de 4.800 anos.",
+  "O tubarão-da-groenlândia pode passar de 400 anos.",
+  "A baleia-da-groenlândia chega a 200 anos; a tartaruga Jonathan tem 190.",
+  "Quem é o ser vivo mais velho do planeta? A esponja de vidro, de longe."
+ ],
+ "exemplos_nao": [
+  "A expectativa de vida do brasileiro é de 76 anos.",
+  "O cachorro vive em média 12 anos.",
+  "A árvore mais alta do mundo tem 115 metros."
+ ],
+ "temas": [
+  "curiosidades",
+  "natureza",
+  "recordes"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "ser vivo e idade, do maior para o menor",
+   "obrigatorio": true,
+   "max_car": 26,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Esponja-de-vidro",
+     "valor": "11 mil anos"
+    },
+    {
+     "rotulo": "Pinheiro Matusalém",
+     "valor": "4.800 anos"
+    },
+    {
+     "rotulo": "Tubarão-da-groenlândia",
+     "valor": "400 anos"
+    },
+    {
+     "rotulo": "Baleia-da-groenlândia",
+     "valor": "200 anos"
+    },
+    {
+     "rotulo": "Tartaruga Jonathan",
+     "valor": "190 anos"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Os seres vivos mais antigos"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Estimativas de idade máxima"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": ""
+}

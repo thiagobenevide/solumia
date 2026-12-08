@@ -1,0 +1,76 @@
+{
+ "id": "chamada_diario_decisoes",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Convida o espectador a registrar suas decisões e razões antes do resultado para combater o viés retrospectivo.",
+ "intencoes": [
+  "chamada"
+ ],
+ "exemplos_sim": [
+  "Da próxima vez, anote sua decisão antes de saber o resultado.",
+  "Escreva hoje o que você espera, e confira daqui a um mês.",
+  "Comece um diário de decisões ainda esta semana.",
+  "Registre a razão da sua escolha, antes que a memória a reescreva.",
+  "Teste isso: anote uma aposta e volte a ela depois."
+ ],
+ "exemplos_nao": [
+  "Se inscreva no canal e ative o sino.",
+  "O viés retrospectivo faz o passado parecer óbvio.",
+  "Qual foi a pior decisão da sua vida?"
+ ],
+ "temas": [
+  "decisao",
+  "habitos"
+ ],
+ "neutra": true,
+ "tom": [
+  "calma",
+  "didatica"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.5,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 80,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Anote a decisão antes de saber o resultado"
+  },
+  {
+   "nome": "acao",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 34,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Comece um diário de decisões"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {},
+ "notas": ""
+}

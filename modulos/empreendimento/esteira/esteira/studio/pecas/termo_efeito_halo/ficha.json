@@ -1,0 +1,88 @@
+{
+ "id": "termo_efeito_halo",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Define o efeito halo: uma característica positiva faz a gente supor que a pessoa é boa em todo o resto.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Efeito halo: quando um traço bom contamina o julgamento sobre todo o resto.",
+  "Por que achamos que pessoas bonitas são também mais competentes?",
+  "Efeito halo é julgar o todo por uma única boa impressão.",
+  "Na escola, a letra bonita rende nota melhor, mesmo com o mesmo conteúdo.",
+  "Esse nome, efeito halo, vem de Edward Thorndike, em 1920."
+ ],
+ "exemplos_nao": [
+  "Metade dos juízes votou a favor depois do almoço.",
+  "Dois grupos receberam o mesmo texto com assinaturas diferentes.",
+  "Aprenda a controlar o viés em três etapas."
+ ],
+ "temas": [
+  "psicologia",
+  "vieses",
+  "julgamento"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "O termo definido.",
+   "obrigatorio": true,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Efeito halo"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "Definição em linguagem simples.",
+   "obrigatorio": true,
+   "max_car": 170,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quando uma qualidade que vemos logo, como beleza ou simpatia, faz o cérebro supor que a pessoa também é boa em todo o resto."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "Contexto curto no alto.",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Viés cognitivo"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": ""
+}

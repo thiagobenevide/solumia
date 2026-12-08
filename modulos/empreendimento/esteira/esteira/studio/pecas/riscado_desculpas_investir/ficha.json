@@ -1,0 +1,85 @@
+{
+ "id": "riscado_desculpas_investir",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Lista as desculpas que adiam o começo dos investimentos, cada uma entrando e sendo riscada com um traço que mostra que ela não se sustenta.",
+ "intencoes": [
+  "lista",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "Pare de dizer que vai investir quando ganhar mais.",
+  "Não espere acabar a dívida toda para começar a guardar.",
+  "Esqueça o 'só vale a pena com muito dinheiro'.",
+  "Três desculpas que te mantêm parado: falta de tempo, falta de dinheiro e medo de perder.",
+  "Se você acha que investir é coisa de rico, isso já te custa dinheiro.",
+  "Chega de esperar o momento perfeito para começar."
+ ],
+ "exemplos_nao": [
+  "Os investimentos mais seguros são o Tesouro Selic e o CDB.",
+  "Comece com 50 reais por mês.",
+  "Quais são os passos para abrir uma conta na corretora?",
+  "Primeiro quite a dívida, depois invista."
+ ],
+ "temas": [
+  "investimentos",
+  "hábitos",
+  "educação financeira"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "urgente"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "desculpas curtas, na voz de quem adia",
+   "obrigatorio": true,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 2,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Quando eu ganhar mais",
+    "Quando acabar a dívida",
+    "Preciso entender tudo antes",
+    "Com 50 reais não adianta"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada acima da lista",
+   "obrigatorio": false,
+   "max_car": 34,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Desculpas para não investir"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "itens": "stamp"
+ },
+ "notas": "Template riscado."
+}

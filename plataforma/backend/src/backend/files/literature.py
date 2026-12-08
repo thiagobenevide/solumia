@@ -1,5 +1,6 @@
-"""Literature shelf: the readable files of Arquivos (PDF and documents) joined with the Leituras cards
-that have no file, each one classified as `artigo` (scientific article), `livro` or `outro`.
+"""Literature shelf: the readable files of Arquivos (PDF and documents) joined with the
+Leituras cards that have no file, each one classified as `artigo` (scientific article),
+`livro` or `outro`.
 
 Claude (Claude Code, `executar_json` on the worker) classifies in batches what is not classified yet
 (`POST /classificar`, `todos: true` redoes everything). Files keep it in `meta.json` (`material`,
@@ -29,20 +30,24 @@ logger = logging.getLogger("gateway.literatura")
 MATERIALS = ["artigo", "livro", "outro"]
 READABLE_TYPES = ("pdf", "documento")
 BATCH = 20
-LIMIT_START = 700  # characters of the first pages for Claude to recognize the work
+LIMIT_START = 1500  # characters of the first pages: Claude recognizes the work and summarizes it
 MODEL = "sonnet"
 
 SYSTEM = (
     "You are a librarian. For each item (a file or a reading card), decide what it is: "
-    "\"artigo\" = scientific article (journal or conference paper, preprint, thesis chapter published as a "
-    "paper, systematic review); \"livro\" = book or book chapter; \"outro\" = anything else (slides, "
-    "handout, report, standard, documentation, thesis or dissertation, spreadsheet, personal document). "
-    "Use the title, the file name and the start of the text. Answer in Brazilian Portuguese for the free "
-    "fields: `subtipo` (short: \"artigo de periódico\", \"anais de congresso\", \"preprint\", \"livro técnico\", "
-    "\"capítulo\", \"tese\", \"dissertação\", \"slides\", \"relatório\", \"norma\", \"apostila\", "
-    "\"documentação\"…), `autores` (\"Sobrenome, N.; Sobrenome, N.\" or \"\" if unknown), `ano` (integer or "
-    "null) and `area` (one short area such as \"Engenharia de software\", \"Finanças\", \"Saúde\"). "
-    "Never invent authors or years that are not in the text; leave them empty."
+    "\"artigo\" = scientific article (journal or conference paper, preprint, thesis chapter "
+    "published as a paper, systematic review); \"livro\" = book or book chapter; \"outro\" = "
+    "anything else (slides, handout, report, standard, documentation, thesis or dissertation,"
+    " spreadsheet, personal document). Use the title, the file name and the start of the "
+    "text. Answer in Brazilian Portuguese for the free fields: `subtipo` (short: \"artigo de "
+    "periódico\", \"anais de congresso\", \"preprint\", \"livro técnico\", \"capítulo\", \"tese\", "
+    "\"dissertação\", \"slides\", \"relatório\", \"norma\", \"apostila\", "
+    "\"documentação\"…), `autores` "
+    "(\"Sobrenome, N.; Sobrenome, N.\" or \"\" if unknown), `ano` (integer or null) and `area` "
+    "(one short area such as \"Engenharia de software\", \"Finanças\", \"Saúde\"). `resumo`: 2 to 3"
+    " sentences in Brazilian Portuguese saying what the work covers, from the text you see "
+    "(\"\" if there is no text). Never invent authors or years that are not in the text; leave "
+    "them empty."
 )
 
 SCHEMA: dict[str, Any] = {
@@ -59,8 +64,9 @@ SCHEMA: dict[str, Any] = {
                     "autores": {"type": "string"},
                     "ano": {"type": ["integer", "null"]},
                     "area": {"type": "string"},
+                    "resumo": {"type": "string"},
                 },
-                "required": ["id", "material", "subtipo", "autores", "ano", "area"],
+                "required": ["id", "material", "subtipo", "autores", "ano", "area", "resumo"],
             },
         }
     },
@@ -73,8 +79,8 @@ def _now() -> str:
 
 
 def _material_of_card(tipo: str) -> str | None:
-    """A card's `tipo` as a shelf material (old cards say "livro" by default, so it counts as unclassified
-    only when it has no `tipo_publicacao`)."""
+    """A card's `tipo` as a shelf material (old cards say "livro" by default, so it counts as
+    unclassified only when it has no `tipo_publicacao`)."""
     if tipo in MATERIALS:
         return tipo
     return None
@@ -93,6 +99,8 @@ def item_of_file(meta: dict[str, Any], card: dict[str, Any] | None) -> dict[str,
         "autores": meta.get("autores") or card.get("autor") or "",
         "ano": meta.get("ano") or card.get("ano"),
         "area": meta.get("area") or card.get("area") or "",
+        "resumo": meta.get("resumo") or "",
+        "notas": meta.get("notas") or "",
         "status_leitura": card.get("status"),
         "destaques": meta.get("destaques", 0),
         "pasta": meta.get("pasta", ""),
@@ -114,6 +122,8 @@ def item_of_card(card: dict[str, Any]) -> dict[str, Any]:
         "autores": card.get("autor") or "",
         "ano": card.get("ano"),
         "area": card.get("area") or "",
+        "resumo": "",
+        "notas": "",
         "status_leitura": card.get("status"),
         "destaques": 0,
         "pasta": "",
@@ -228,7 +238,7 @@ class Shelf:
         if item["origem"] == "arquivo":
             self.collection.edit(item["arquivo_id"], {
                 "material": r["material"], "subtipo": r["subtipo"], "autores": r["autores"],
-                "ano": r["ano"], "area": r["area"],
+                "ano": r["ano"], "area": r["area"], "resumo": r.get("resumo") or "",
             })
             return
         fields = {"tipo": r["material"], "tipo_publicacao": r["subtipo"] or r["material"]}

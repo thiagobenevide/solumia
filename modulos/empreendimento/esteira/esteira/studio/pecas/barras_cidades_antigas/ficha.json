@@ -1,0 +1,108 @@
+{
+ "id": "barras_cidades_antigas",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Compara a população das maiores cidades de uma mesma época em barras em pé, para ver quem era a metrópole do mundo.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "No ano 100, Roma tinha cerca de um milhão de habitantes, bem mais que qualquer rival.",
+  "Por volta do ano 800, Bagdá era a maior cidade do mundo, à frente de Constantinopla.",
+  "No século XII, Angkor e Constantinopla disputavam o título de maior cidade.",
+  "Em 1000, Córdoba tinha mais gente que qualquer cidade cristã da Europa.",
+  "Compare Atenas, Roma, Alexandria e Cartago no auge de cada uma."
+ ],
+ "exemplos_nao": [
+  "Roma foi fundada em 753 a.C., segundo a lenda.",
+  "As cidades medievais cresciam ao redor dos castelos.",
+  "Qual era a maior cidade do mundo?"
+ ],
+ "temas": [
+  "historia antiga",
+  "idade media"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "cidade e habitantes em milhares",
+   "obrigatorio": true,
+   "max_car": 14,
+   "max_valor": 10,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Roma",
+     "valor": "1000"
+    },
+    {
+     "rotulo": "Alexandria",
+     "valor": "500"
+    },
+    {
+     "rotulo": "Antioquia",
+     "valor": "250"
+    },
+    {
+     "rotulo": "Cartago",
+     "valor": "100"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Maiores cidades no ano 100 (mil hab.)"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Estimativas de historiadores"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "pares": "tick"
+ },
+ "notas": ""
+}

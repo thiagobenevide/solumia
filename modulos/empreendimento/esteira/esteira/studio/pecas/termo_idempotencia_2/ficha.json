@@ -1,0 +1,96 @@
+{
+ "id": "termo_idempotencia_2",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Define idempotência como a propriedade de uma operação que dá o mesmo resultado mesmo repetida várias vezes, como cobrar uma vez só num pagamento reenviado.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Idempotência: repetir a mesma chamada não muda o resultado além da primeira vez.",
+  "Se o cliente clicar duas vezes em pagar, a API idempotente cobra uma vez só.",
+  "Para integrar com o ERP sem duplicar notas, cada envio precisa ser idempotente.",
+  "Quando a fila entrega a mensagem duas vezes, o consumidor idempotente processa uma só.",
+  "O que é idempotência? É poder repetir uma operação sem medo de efeito duplicado.",
+  "Por isso o PUT é idempotente e o POST, em geral, não é."
+ ],
+ "exemplos_nao": [
+  "Latência é o tempo entre pedir e receber a resposta. (outro termo; só aceite se o termo é esse)",
+  "Em 2014 a empresa migrou para microsserviços. (marco histórico)",
+  "Cuidado com a cobrança duplicada! (alerta, não definição)",
+  "Veja os cinco passos para criar uma API. (lista de passos)"
+ ],
+ "temas": [
+  "arquitetura de software",
+  "APIs",
+  "filas",
+  "integração"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 11.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "o termo técnico",
+   "obrigatorio": true,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Idempotência"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "a definição em linguagem simples, com um exemplo do dia a dia",
+   "obrigatorio": true,
+   "max_car": 180,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Repetir a mesma operação dá o mesmo resultado que fazer uma vez. Clicou duas vezes em pagar? A cobrança sai uma só."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "chamada curta no alto",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Integração e filas"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "termo",
+  "definicao"
+ ],
+ "sfx": {
+  "termo": "stamp"
+ },
+ "notas": ""
+}

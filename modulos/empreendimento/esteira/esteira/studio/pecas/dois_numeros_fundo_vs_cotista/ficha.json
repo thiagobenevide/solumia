@@ -1,0 +1,121 @@
+{
+ "id": "dois_numeros_fundo_vs_cotista",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "O fundo rendeu um número, mas o cotista médio levou bem menos por entrar e sair na hora errada: esperado contra real.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "O fundo rendeu 10% ao ano, mas o investidor médio ficou com só 4%.",
+  "Na média, o ativo subiu 12%, só que quem comprava e vendia levou 5%.",
+  "O índice entregou 9% e o cotista, por causa do pânico, apenas 3%.",
+  "No papel o retorno era 8%; no bolso de quem mexia o tempo todo, 2%.",
+  "O fundo dobrou, mas a maioria dos cotistas nem chegou perto disso.",
+  "Quem ficou parado ganhou 11% ao ano; quem entrava e saía, 6%."
+ ],
+ "exemplos_nao": [
+  "O dólar foi de 5 para 6 reais em um ano.",
+  "Existem três tipos de risco em investimentos.",
+  "Comece a investir hoje e comente qual é o seu perfil.",
+  "A Selic fechou o ano em 10,5%."
+ ],
+ "temas": [
+  "investimentos",
+  "comportamento",
+  "risco e retorno"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero_a",
+   "tipo": "numero",
+   "descricao": "retorno do fundo ou do ativo (o esperado)",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 10,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "10%"
+  },
+  {
+   "nome": "numero_b",
+   "tipo": "numero",
+   "descricao": "retorno que o investidor médio realmente levou",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 10,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "4%"
+  },
+  {
+   "nome": "rotulo_a",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O fundo rendeu"
+  },
+  {
+   "nome": "rotulo_b",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O cotista levou"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Ao ano, em média"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero_a",
+  "numero_b"
+ ],
+ "sfx": {},
+ "notas": ""
+}

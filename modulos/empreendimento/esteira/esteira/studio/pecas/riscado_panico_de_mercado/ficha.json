@@ -1,0 +1,83 @@
+{
+ "id": "riscado_panico_de_mercado",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Lista o que não fazer quando o mercado entra em pânico: cada erro entra na tela e um traço o risca.",
+ "intencoes": [
+  "lista",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "Em crise, não venda tudo no fundo só porque deu medo.",
+  "Não compre a crédito para aproveitar a queda.",
+  "Não siga a dica do primo que ficou rico em 2021.",
+  "Não tire o dinheiro da reserva de emergência para investir.",
+  "Não olhe a carteira dez vezes por dia."
+ ],
+ "exemplos_nao": [
+  "Os passos para montar uma carteira diversificada.",
+  "Os motivos da crise de 2008.",
+  "O que fazer: guardar 6 meses de despesas."
+ ],
+ "temas": [
+  "crises",
+  "comportamento",
+  "finanças pessoais"
+ ],
+ "neutra": true,
+ "tom": [
+  "urgente",
+  "didatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "9:16",
+  "16:9"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "de 3 a 5 erros curtos, no infinitivo",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Vender tudo no fundo",
+    "Comprar a crédito na queda",
+    "Seguir a dica do primo",
+    "Mexer na reserva de emergência"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "o contexto dos erros",
+   "obrigatorio": false,
+   "max_car": 32,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "No pânico, não faça"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "itens": "stamp"
+ },
+ "notas": ""
+}

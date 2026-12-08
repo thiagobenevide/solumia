@@ -1,0 +1,109 @@
+{
+ "id": "barras_anos_ate_o_primeiro_milhao",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Compara em barras em pé quantos anos leva para juntar o primeiro milhão conforme o valor aportado por mês.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "dado_temporal",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "Com 500 reais por mês, o primeiro milhão leva uns 47 anos.",
+  "Se você aporta 1.000 por mês, são 35 anos até o primeiro milhão.",
+  "Dobrar o aporte para 2.000 reduz o prazo para 25 anos.",
+  "Com 5 mil por mês, o milhão chega em 12 anos.",
+  "Cada degrau no aporte encurta muito a espera do primeiro milhão."
+ ],
+ "exemplos_nao": [
+  "O primeiro milhão não garante felicidade.",
+  "Em 2020 a poupança rendeu menos que a inflação.",
+  "Vamos ver quanto sobra do seu salário."
+ ],
+ "temas": [
+  "juros_compostos",
+  "investimento"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "rótulo é o aporte mensal, valor é o número de anos",
+   "obrigatorio": true,
+   "max_car": 16,
+   "max_valor": 8,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "R$ 500",
+     "valor": "47"
+    },
+    {
+     "rotulo": "R$ 1.000",
+     "valor": "35"
+    },
+    {
+     "rotulo": "R$ 2.000",
+     "valor": "25"
+    },
+    {
+     "rotulo": "R$ 5.000",
+     "valor": "12"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "o que as barras medem",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "ANOS ATÉ R$ 1 MILHÃO, POR APORTE MENSAL"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "premissa de cálculo",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Simulação a 0,8% ao mês"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": "Barras mais baixas significam menos anos, ou seja, melhor."
+}

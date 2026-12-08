@@ -1,0 +1,107 @@
+{
+ "id": "rosca_volume_medalhao",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra como o volume armazenado se divide entre as camadas bronze, prata e ouro de um lakehouse, com o bruto ocupando mais da metade.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "Dos 120 terabytes do lakehouse, 55% ainda estão na camada bronze, os dados brutos.",
+  "A camada ouro, que alimenta os dashboards, é só 15% de tudo o que armazenamos.",
+  "Quanto mais refinado o dado, menos espaço ele ocupa: bronze, prata e ouro.",
+  "Na arquitetura medalhão o volume afunila: do bruto ao agregado sobra uma fração.",
+  "Olhando o espaço em disco por camada, o que o analista usa é a menor fatia."
+ ],
+ "exemplos_nao": [
+  "Bronze guarda o dado como chegou, prata limpa e ouro agrega.",
+  "O lakehouse combina o barato do data lake com o controle do warehouse.",
+  "O volume do bronze dobrou em um ano."
+ ],
+ "temas": [
+  "engenharia de dados",
+  "lakehouse",
+  "arquitetura medalhão"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Camadas e a porcentagem do volume de cada uma; soma 100.",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 6,
+   "min_itens": 3,
+   "max_itens": 4,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Bronze (bruto)",
+     "valor": "55"
+    },
+    {
+     "rotulo": "Prata (limpo)",
+     "valor": "30"
+    },
+    {
+     "rotulo": "Ouro (agregado)",
+     "valor": "15"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "Volume total no furo.",
+   "obrigatorio": false,
+   "max_car": 14,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "120 TB"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 44,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Volume por camada do lakehouse"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "fatia": "tick",
+  "destaque": "shimmer"
+ },
+ "notas": ""
+}

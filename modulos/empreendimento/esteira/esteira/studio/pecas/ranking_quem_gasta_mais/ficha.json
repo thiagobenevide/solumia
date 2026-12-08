@@ -1,0 +1,115 @@
+{
+ "id": "ranking_quem_gasta_mais",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Ordena os aparelhos da casa pela potência, do maior para o menor, com as barras entrando de baixo para cima para o maior aparecer por último.",
+ "intencoes": [
+  "comparacao",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "O chuveiro elétrico é o aparelho que mais pesa, com cerca de 5.500 watts.",
+  "O ar-condicionado vem logo atrás, em torno de mil watts ou mais.",
+  "O ferro de passar roupa também puxa muita potência por pouco tempo.",
+  "A geladeira gasta menos por vez, mas fica ligada o dia inteiro.",
+  "Uma lâmpada de LED usa apenas uma fração do que gasta uma lâmpada antiga.",
+  "Qual aparelho da sua casa puxa mais energia? Veja a lista em watts."
+ ],
+ "exemplos_nao": [
+  "Compare a emissão de três países.",
+  "A energia solar cresceu de 1 para 30 gigawatts.",
+  "Em 2015 foi assinado o Acordo de Paris."
+ ],
+ "temas": [
+  "consumo",
+  "economia"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 11.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "A pergunta que o ranking responde.",
+   "obrigatorio": false,
+   "max_car": 70,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Qual aparelho mais pesa na conta de luz?"
+  },
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Aparelho e potência em watts, do maior para o menor.",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 8,
+   "min_itens": 3,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Chuveiro elétrico",
+     "valor": "5500"
+    },
+    {
+     "rotulo": "Ar-condicionado",
+     "valor": "1400"
+    },
+    {
+     "rotulo": "Ferro de passar",
+     "valor": "1000"
+    },
+    {
+     "rotulo": "Geladeira",
+     "valor": "150"
+    },
+    {
+     "rotulo": "Lâmpada LED",
+     "valor": "9"
+    }
+   ]
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Fonte e unidade.",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Potência média em watts"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "barra": "tick",
+  "maior": "boom"
+ },
+ "notas": "Escala das barras é proporcional; a maior pode esmagar as outras, e isso é intencional."
+}

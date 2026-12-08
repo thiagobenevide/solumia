@@ -1,0 +1,109 @@
+{
+ "id": "geo_numero_bases_eua",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Responde quantas bases militares os Estados Unidos mantêm fora do próprio território: a pergunta fica no alto e o número só chega no fim.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "Quantas bases militares os Estados Unidos têm espalhadas fora de casa? Cerca de 750.",
+  "Nenhum outro país chega perto: são mais de 700 bases em dezenas de países.",
+  "Pense num império sem colônias: o número de bases americanas no exterior passa de 700.",
+  "A China tem pouquíssimas bases fora do país; os EUA têm quase 750.",
+  "Quer medir alcance militar? Conte as bases: 750 só fora do território americano.",
+  "Então, quantos pontos do mundo têm bandeira americana num quartel? Perto de 750."
+ ],
+ "exemplos_nao": [
+  "Os Estados Unidos gastam 900 bilhões de dólares por ano em defesa.",
+  "Em 1945 os americanos tinham bases na Alemanha e no Japão.",
+  "A OTAN tem 32 membros hoje.",
+  "A base de Ramstein fica na Alemanha e é a maior da Europa."
+ ],
+ "temas": [
+  "geopolítica",
+  "poder militar"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "quantidade de bases (pode ser aproximada)",
+   "obrigatorio": true,
+   "max_car": 8,
+   "max_valor": 8,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "750"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "a pergunta, que aparece primeiro",
+   "obrigatorio": true,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quantas bases os EUA têm fora de casa?"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "o que o número mede",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "bases militares no exterior"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "linha de apoio com o recorte",
+   "obrigatorio": false,
+   "max_car": 70,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Espalhadas por cerca de 80 países"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {
+  "numero": "riser",
+  "fim": "boom"
+ },
+ "notas": "Template numero. Usar valor aproximado dito pelo narrador; o contexto não pode inventar dados."
+}

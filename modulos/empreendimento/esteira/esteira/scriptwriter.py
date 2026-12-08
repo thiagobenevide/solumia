@@ -132,18 +132,27 @@ def sources_open(line, maximum=4):
         if doi.lower() in seen or len(sources) >= maximum:
             continue
         seen.add(doi.lower())
-        trace.step("pdf", f"{doi} · {w.get('title', '')[:90]}")
-        cod, out, _ = _article("baixar", doi)
-        if cod or not out.startswith("ok"):
-            continue
-        file = re.search(r"(Referências/Artigos/\S+\.pdf)", out).group(1)
-        ind = json.loads((_vault() / "Referências/Artigos/indice.json").read_text())
-        reg = next((v for v in ind.values() if v.get("arquivo") == file), {})
-        sources.append({"arquivo": file, "doi": doi, "titulo": reg.get("titulo") or w.get("title", ""),
-                       "autores": reg.get("autores", ""), "ano": reg.get("ano") or str(w.get("publication_year", "")),
-                       "revista": reg.get("revista", "")})
-        print(f"  fonte: {file.split('/')[-1]}")
+        source = open_source(w)
+        if source:
+            sources.append(source)
     return sources
+
+
+def open_source(w):
+    """Downloads the open PDF of an OpenAlex work into the vault: {arquivo, doi, ...} or None."""
+    doi = w["doi"].replace("https://doi.org/", "")
+    trace.step("pdf", f"{doi} · {w.get('title', '')[:90]}")
+    cod, out, _ = _article("baixar", doi)
+    if cod or not out.startswith("ok"):
+        return None
+    file = re.search(r"(Referências/Artigos/\S+\.pdf)", out).group(1)
+    ind = json.loads((_vault() / "Referências/Artigos/indice.json").read_text())
+    reg = next((v for v in ind.values() if v.get("arquivo") == file), {})
+    print(f"  fonte: {file.split('/')[-1]}")
+    return {"arquivo": file, "doi": doi, "titulo": reg.get("titulo") or w.get("title", ""),
+            "autores": reg.get("autores", ""),
+            "ano": reg.get("ano") or str(w.get("publication_year", "")),
+            "revista": reg.get("revista", "")}
 
 
 def label(f):
@@ -236,10 +245,18 @@ def _speech_ok(speech, facts_):
     return nums <= base
 
 
+def _kind_tag(fact):
+    """Research-pack facts say what they are: a limitation must not be told as a result."""
+    return f"[{fact['kind']}] " if fact.get("kind") else ""
+
+
 def write(line, facts_, channel):
     fmt = line["fmt"] if line["fmt"] in PARTS else "M"
     structure, total = PARTS[fmt], WORDS.get(fmt, 1650)
-    items = "\n".join(f"{x['id']}. {x['achado']} — {label(x['fonte'])}" for x in facts_) or "(nenhum)"
+    rows = []
+    for x in facts_:
+        rows.append(f"{x['id']}. {_kind_tag(x)}{x['achado']} — {label(x['fonte'])}")
+    items = "\n".join(rows) or "(nenhum)"
     parts, previous = [], ""
     for i, (name, funcao, frac) in enumerate(structure, 1):
         words = max(60, int(total * frac))
@@ -338,6 +355,8 @@ modo: dark
 
 def generate(target, until=None):
     """`canal:N` (ou `canal:N` + ate=M) → roteiros no vault. Pula os que já existem."""
+    from esteira import factcheck, research
+
     channel, _, n = target.partition(":")
     folder = _vault() / "Notas/Empreendimento/YouTube" / channel
     channel_note = next((p.stem for p in folder.glob("Canal *.md")), channel)
@@ -348,8 +367,10 @@ def generate(target, until=None):
         trace.node(f"roteiro:{channel}:{k}", "plano", f"vídeo {k} (lote {n}–{until or n})")
         line = line_of_plan(channel, k)
         print(f"{k:03d} · {line['titulo']} (Fmt {line['fmt']})")
-        sources = sources_open(line)
-        facts_ = facts(line, sources)
+        sources, facts_ = research.facts_for_line(line)
+        if len(facts_) < 2:  # older path: sentences with numbers from the first pages
+            sources = sources_open(line)
+            facts_ = facts(line, sources)
         print(f"  {len(sources)} fontes abertas, {len(facts_)} fatos conferidos no PDF")
         if len(facts_) < 2:  # sem prova em PDF aberto não há roteiro: o LLM inventaria
             print(f"  ✗ {k:03d} pulado: menos de 2 fatos de fontes abertas; precisa de pesquisa manual")
@@ -361,4 +382,7 @@ def generate(target, until=None):
         destination.write_text(md)
         trace.step("checar", destination.name)
         cod, out, _ = _article("checar", destination)
+        report = factcheck.run(destination)
+        factcheck.annotate(destination, report)
+        print(f"  fact-check: {report['blocking']} claim(s) without support (marked in the script)")
         print(f"  ✓ {destination.name} · {words} palavras · {out.strip().splitlines()[-1] if out.strip() else ''}")

@@ -1,0 +1,95 @@
+{
+ "id": "lista_o_que_move_o_cambio",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Lista os fatores que movem o câmbio em uma cascata decrescente inspirada na razão áurea.",
+ "intencoes": [
+  "lista",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "O dólar sobe e desce por quatro motivos: juros, contas públicas, exportações e humor lá fora.",
+  "Quando a Selic sobe, entra dólar no país e a moeda tende a cair.",
+  "A desconfiança com as contas do governo costuma empurrar o dólar para cima.",
+  "Se o mundo fica com medo, os investidores correm para o dólar.",
+  "O que faz o câmbio mexer: juros, risco fiscal, exportação e cenário global."
+ ],
+ "exemplos_nao": [
+  "O dólar fechou a 5,40 hoje.",
+  "Em 1994 o dólar valia um real.",
+  "Quem viaja para o exterior deve comprar dólar aos poucos."
+ ],
+ "temas": [
+  "câmbio",
+  "dólar"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 12.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "fatores, do mais importante ao menos importante",
+   "obrigatorio": true,
+   "max_car": 52,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Juros: Selic alta atrai dólar",
+    "Contas públicas: dúvida faz o dólar subir",
+    "Exportações: mais soja, mais dólar entrando",
+    "Mundo: medo global fortalece o dólar"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O que move o câmbio"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Resumo didático"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {},
+ "notas": "Template lista."
+}

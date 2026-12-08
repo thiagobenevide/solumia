@@ -92,6 +92,7 @@ class Options(BaseModel):
     daily_cap_usd: float | None = None
     operations: dict[str, Operation] = {}
     claude_fallback: bool = False
+    factory_claude_review: bool = False
 
 
 @router.post("/opcoes")
@@ -109,7 +110,8 @@ def save_options(corpo: Options):
             entry[kind] = getattr(chosen, kind) or None
         ops[k] = entry
     options.save(engine=corpo.engine, claude_model=corpo.claude_model or None, episode_cap_usd=corpo.episode_cap_usd,
-                 daily_cap_usd=corpo.daily_cap_usd, operations=ops, claude_fallback=corpo.claude_fallback)
+                 daily_cap_usd=corpo.daily_cap_usd, operations=ops, claude_fallback=corpo.claude_fallback,
+                 factory_claude_review=corpo.factory_claude_review)
     return read_options()
 
 

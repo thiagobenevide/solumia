@@ -1,0 +1,97 @@
+{
+ "id": "lista_o_que_o_investidor_pergunta",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Uma lista de perguntas que ganha foco conforme o investidor aprofunda o questionamento, destacando o último item.",
+ "intencoes": [
+  "lista",
+  "processo",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Antes de investir, o fundo quer saber: quem é o cliente, quanto ele paga e por que volta.",
+  "Três perguntas decidem a rodada: o mercado é grande, o time executa, o negócio escala?",
+  "O investidor pergunta quanto custa conquistar um cliente.",
+  "Ele também quer saber o que acontece se o fundador sair.",
+  "E a última pergunta é sempre: por que você, e por que agora?"
+ ],
+ "exemplos_nao": [
+  "A empresa levantou 10 milhões de reais.",
+  "O investidor ficou com 20% do negócio.",
+  "Os fundos de capital de risco surgiram nos anos 1970.",
+  "Veja o gráfico de captação por ano."
+ ],
+ "temas": [
+  "captacao",
+  "investidores",
+  "pitch"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "9:16",
+  "16:9"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "perguntas curtas, em ordem",
+   "obrigatorio": true,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Quem paga por isso?",
+    "Quanto custa trazer esse cliente?",
+    "Por que ele volta no mês seguinte?",
+    "Por que você, e por que agora?"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada no alto",
+   "obrigatorio": false,
+   "max_car": 45,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O que o investidor pergunta"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "origem opcional",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": ""
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "itens": "click"
+ },
+ "notas": ""
+}

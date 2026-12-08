@@ -1,0 +1,110 @@
+{
+ "id": "ranking_duracao_conflitos",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Ordena conflitos da era moderna pela duração em anos, do mais longo ao mais curto, para dar noção de tempo.",
+ "intencoes": [
+  "comparacao",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "A Guerra Fria durou cerca de 44 anos; o Vietnã, 20; as Guerras Napoleônicas, 12.",
+  "A Segunda Guerra durou seis anos; a Primeira, pouco mais de quatro.",
+  "Compare quanto tempo durou cada grande conflito do século XX.",
+  "Veja o tamanho do tempo: de 4 a 44 anos.",
+  "Quanto durou cada uma dessas guerras?"
+ ],
+ "exemplos_nao": [
+  "A Primeira Guerra começou em 1914.",
+  "Morreram milhões de pessoas na Segunda Guerra.",
+  "Compare os exércitos de cada país."
+ ],
+ "temas": [
+  "guerras",
+  "guerra fria",
+  "tempo"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 14.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título curto",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quanto durou cada conflito"
+  },
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Conflito e duração, já em ordem decrescente",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 12,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Guerra Fria",
+     "valor": "44 anos"
+    },
+    {
+     "rotulo": "Guerra do Vietnã",
+     "valor": "20 anos"
+    },
+    {
+     "rotulo": "Guerras Napoleônicas",
+     "valor": "12 anos"
+    },
+    {
+     "rotulo": "Segunda Guerra",
+     "valor": "6 anos"
+    },
+    {
+     "rotulo": "Primeira Guerra",
+     "valor": "4 anos"
+    }
+   ]
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Fonte discreta",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: historiografia consolidada"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": ""
+}

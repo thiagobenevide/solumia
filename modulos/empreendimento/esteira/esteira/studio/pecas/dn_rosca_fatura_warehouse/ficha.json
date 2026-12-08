@@ -1,0 +1,110 @@
+{
+ "id": "dn_rosca_fatura_warehouse",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra para onde vai a fatura mensal do data warehouse em fatias de rosca, com o total no furo e uma fatia surpresa de desperdício.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "De cada fatura de 38 mil reais, 41% vão para consultas de dashboard e 27% para o ETL noturno.",
+  "Olhando a fatura do warehouse: dashboards, cargas, consultas avulsas, armazenamento e cópias esquecidas.",
+  "Quase 1 real em cada 10 é de tabela temporária que ninguém apagou.",
+  "A conta do mês fechou em 38 mil, e olha como ela se divide.",
+  "Para onde vai o custo da nuvem de dados: a maior fatia é leitura, não armazenamento."
+ ],
+ "exemplos_nao": [
+  "O warehouse guarda dados estruturados e organizados para análise.",
+  "Antes eram 48 segundos, agora 0,3.",
+  "A varredura lê 412 gigas por consulta."
+ ],
+ "temas": [
+  "custo",
+  "nuvem",
+  "warehouse"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "urgente"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "categoria de custo e percentual, somando 100",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 6,
+   "min_itens": 3,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Dashboards",
+     "valor": "41"
+    },
+    {
+     "rotulo": "ETL noturno",
+     "valor": "27"
+    },
+    {
+     "rotulo": "Consultas avulsas",
+     "valor": "19"
+    },
+    {
+     "rotulo": "Armazenamento",
+     "valor": "9"
+    },
+    {
+     "rotulo": "Tabelas esquecidas",
+     "valor": "4"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "valor total no furo",
+   "obrigatorio": false,
+   "max_car": 14,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "R$ 38 mil"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "o que a rosca divide",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Para onde vai a fatura do warehouse"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": "Total e valores em fM."
+}

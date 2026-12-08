@@ -1,0 +1,92 @@
+{
+ "id": "numero_pib_trilhoes",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Dá a dimensão do PIB do Brasil em trilhões de reais: um número gigante que conta e um traço de marcas, uma por trilhão, que acendem junto.",
+ "intencoes": [
+  "numero",
+  "destaque"
+ ],
+ "exemplos_sim": [
+  "O PIB do Brasil passou de 11 trilhões de reais no ano passado.",
+  "Tudo o que o país produz em um ano soma quase 12 trilhões de reais.",
+  "A economia brasileira movimenta mais de 10 trilhões de reais por ano.",
+  "Só o Sudeste produz uns 6 trilhões de reais por ano.",
+  "O PIB brasileiro é hoje de 2,2 trilhões de dólares."
+ ],
+ "exemplos_nao": [
+  "O PIB cresceu 2,9% em 2024.",
+  "Em 1994 o PIB era bem menor do que o de hoje.",
+  "A Selic está em 15% ao ano."
+ ],
+ "temas": [
+  "pib",
+  "economia"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 7.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "valor com unidade, como R$ 11,7 trilhões",
+   "obrigatorio": true,
+   "max_car": 16,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "R$ 11,7 tri"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "o que o número mede, em poucas palavras",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "PIB do Brasil em 2024"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "uma linha de apoio",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Cada marca no traço vale 1 trilhão"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {
+  "numero": "tick"
+ },
+ "notas": "Template numero."
+}

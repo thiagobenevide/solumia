@@ -1,0 +1,120 @@
+{
+ "id": "dois_numeros_poupanca_inflacao",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "O rendimento da poupança ao lado da inflação, com a inflação em destaque para mostrar que o dinheiro perdeu valor.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "A poupança rendeu 6,2% e a inflação foi de 9,3%.",
+  "Seu dinheiro rendeu 5% enquanto os preços subiram 8%.",
+  "O CDI pagou 10% e o aluguel subiu 14%.",
+  "Você ganhou 4% de reajuste, mas a cesta básica subiu 11%.",
+  "A reserva rendeu 7% e os preços cresceram 5%."
+ ],
+ "exemplos_nao": [
+  "Em 2010 um carro custava 30 mil e hoje custa 90 mil.",
+  "Compare três investimentos pelo rendimento.",
+  "A inflação é o aumento geral dos preços."
+ ],
+ "temas": [
+  "inflacao",
+  "poupanca"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero_a",
+   "tipo": "numero",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 8,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "6,2%"
+  },
+  {
+   "nome": "numero_b",
+   "tipo": "numero",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 8,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "9,3%"
+  },
+  {
+   "nome": "rotulo_a",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "POUPANÇA"
+  },
+  {
+   "nome": "rotulo_b",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "INFLAÇÃO"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O que sobrou em 12 meses"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero_a",
+  "numero_b"
+ ],
+ "sfx": {
+  "numero_b": "stamp"
+ },
+ "notas": ""
+}

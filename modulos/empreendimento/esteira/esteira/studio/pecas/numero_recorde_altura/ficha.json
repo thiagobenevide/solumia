@@ -1,0 +1,117 @@
+{
+ "id": "numero_recorde_altura",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Um recorde de tamanho dito em número, com uma régua vertical que mede o quanto ele é gigante.",
+ "intencoes": [
+  "numero",
+  "destaque"
+ ],
+ "exemplos_sim": [
+  "O prédio mais alto do mundo, o Burj Khalifa, tem 828 metros.",
+  "A árvore mais alta já medida passa dos 115 metros.",
+  "A girafa mais alta registrada chegou a 5,8 metros.",
+  "O Everest tem quase 8.849 metros de altitude.",
+  "A ponte mais alta do mundo fica a 565 metros do chão.",
+  "O maior salto de bungee jump já feito foi de 220 metros."
+ ],
+ "exemplos_nao": [
+  "Em 2010 o prédio foi inaugurado em Dubai.",
+  "Metade dos brasileiros mora em cidades grandes.",
+  "Primeiro, meça a altura da parede."
+ ],
+ "temas": [
+  "recordes",
+  "curiosidades"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "9:16",
+  "16:9"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 7.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "O valor do recorde, com a unidade colada.",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 8,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "828 m"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "o prédio mais alto do mundo"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 70,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Mais de duas Torres Eiffel empilhadas"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "BURJ KHALIFA"
+  }
+ ],
+ "botoes": [
+  {
+   "nome": "contagem",
+   "valores": [
+    "rapida",
+    "lenta"
+   ],
+   "padrao": "rapida",
+   "descricao": ""
+  }
+ ],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {
+  "numero": "tick",
+  "fim": "ding"
+ },
+ "notas": "Em 9:16 o título fica no terço superior, o número ocupa o centro e a régua corre pela lateral."
+}

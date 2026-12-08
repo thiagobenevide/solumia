@@ -1,0 +1,96 @@
+{
+ "id": "lista_antes_de_automatizar",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Lista curta de perguntas que se faz antes de entregar uma tarefa à IA, cada item entrando com marcador que cresce.",
+ "intencoes": [
+  "lista",
+  "processo",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Antes de automatizar: a tarefa se repete? Tem regra clara? O erro é barato?",
+  "Três checagens: o dado é seu, o resultado é revisável, o prazo cabe.",
+  "Pergunte primeiro: quem confere, onde falha, quanto tempo poupa.",
+  "O que vale delegar: o repetitivo, o rascunho, a triagem.",
+  "Cuidados no uso: não cole senhas, não confie em números, revise sempre.",
+  "Itens do teste piloto: um processo, uma pessoa, uma semana."
+ ],
+ "exemplos_nao": [
+  "A IA vai substituir empregos.",
+  "Em 2024 a empresa adotou a ferramenta.",
+  "Você usa IA no trabalho?"
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 12.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 45,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "A tarefa se repete toda semana?",
+    "Existe uma regra clara de certo e errado?",
+    "Um erro custa pouco?",
+    "Alguém consegue revisar o resultado?"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Antes de automatizar"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": ""
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {
+  "itens": "click"
+ },
+ "notas": "template lista"
+}

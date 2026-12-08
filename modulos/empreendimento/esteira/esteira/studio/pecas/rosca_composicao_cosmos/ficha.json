@@ -1,0 +1,101 @@
+{
+ "id": "rosca_composicao_cosmos",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Uma rosca de fatias proporcionais mostra de que partes um todo é feito, com o total no furo e legenda ao lado.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "O universo é 68% energia escura, 27% matéria escura e 5% matéria comum.",
+  "A atmosfera tem 78% de nitrogênio, 21% de oxigênio e 1% de outros gases.",
+  "A massa do Sistema Solar é 99,86% Sol e 0,14% todo o resto.",
+  "O Sol é cerca de 73% hidrogênio, 25% hélio e 2% outros elementos.",
+  "A crosta terrestre é feita de oxigênio, silício, alumínio e ferro."
+ ],
+ "exemplos_nao": [
+  "Em 1905 Einstein publicou quatro artigos.",
+  "Qual é o próximo passo da pesquisa?",
+  "Siga o roteiro do experimento."
+ ],
+ "temas": [
+  "ciência",
+  "cosmologia"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.5,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 8,
+   "min_itens": 2,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Energia escura",
+     "valor": "68%"
+    },
+    {
+     "rotulo": "Matéria escura",
+     "valor": "27%"
+    },
+    {
+     "rotulo": "Matéria comum",
+     "valor": "5%"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 10,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "100%"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Do que o universo é feito"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": ""
+}

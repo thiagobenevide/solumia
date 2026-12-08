@@ -1,0 +1,106 @@
+{
+ "id": "marcos_plano_real",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Conta em quatro marcos como a inflação foi domada no Brasil, do descontrole de 1993 ao regime de metas de 1999, com o Real como virada.",
+ "intencoes": [
+  "narrativa_passado",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Em 1993 a inflação chegou a 2.477% no ano e os preços mudavam todo dia.",
+  "Em julho de 1994 o Real entrou em circulação.",
+  "Em 1995 a inflação já tinha caído para 22%.",
+  "Em 1999 o país adotou o regime de metas de inflação.",
+  "Da hiperinflação ao controle, foram menos de cinco anos."
+ ],
+ "exemplos_nao": [
+  "O café custa 18 reais por dia.",
+  "Quanto você precisa guardar por mês?",
+  "Os três passos para montar a reserva."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 6.0,
+ "duracao_max": 12.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "data (rótulo) e o que aconteceu (valor), em ordem cronológica",
+   "obrigatorio": true,
+   "max_car": 10,
+   "max_valor": 44,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "1993",
+     "valor": "Inflação de 2.477% no ano"
+    },
+    {
+     "rotulo": "Jul/1994",
+     "valor": "O Real entra em circulação"
+    },
+    {
+     "rotulo": "1995",
+     "valor": "Inflação cai para 22%"
+    },
+    {
+     "rotulo": "1999",
+     "valor": "Começam as metas de inflação"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada curta",
+   "obrigatorio": false,
+   "max_car": 44,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Como o Brasil domou a inflação"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "fonte dos dados",
+   "obrigatorio": false,
+   "max_car": 48,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: IBGE e Banco Central"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "click"
+ },
+ "notas": "Dados de inflação anual do IPCA."
+}

@@ -34,6 +34,7 @@ Usage:
 """
 
 import argparse
+import json
 import sys
 from pathlib import Path
 
@@ -207,20 +208,140 @@ def cmd_scripts(a):
             print(f"{r['canal']:15} {str(r['numero'] or '-') + r['short']:>5} {r['formato']:5} {r['status']:10} {r['titulo'][:66]}")
 
 
-def cmd_import(a):
+def _vault_script(target):
+    """Path of a vault script: the .md itself or "finlumia:3" (script number 3 of the channel)."""
     from esteira.sources import obsidian
+    md = Path(target)
+    if md.exists():
+        return md
+    channel, _, number = target.partition(":")
+    found = []
+    for r in obsidian.list_all(_sources_config()["vault"], channel):
+        if f"{r['numero']}{r['short']}" == number.lstrip("0"):
+            found.append(r)
+    if len(found) != 1:
+        raise SystemExit(f"script not found: {target} (use channel:number or the path of the .md)")
+    return Path(found[0]["caminho"])
+
+
+def cmd_import(a):
     from esteira.sources.importer import run_import
-    md = Path(a.script)
-    if not md.exists():  # "finlumia:3" → script number 3 of the channel
-        channel, _, number = a.script.partition(":")
-        found = []
-        for r in obsidian.list_all(_sources_config()["vault"], channel):
-            if f"{r['numero']}{r['short']}" == number.lstrip("0"):
-                found.append(r)
-        if len(found) != 1:
-            raise SystemExit(f"script not found: {a.script} (use channel:number or the path of the .md)")
-        md = Path(found[0]["caminho"])
-    run_import(md, a.audio, a.name, a.camera, a.mode)
+    run_import(_vault_script(a.script), a.audio, a.name, a.camera, a.mode)
+
+
+def cmd_factcheck(a):
+    from esteira import factcheck
+    if a.script == "gold-export":
+        print(f"  {factcheck.gold_export()} claims → {factcheck.GOLD}")
+        return
+    if a.script == "gold-score":
+        print(f"  {json.dumps(factcheck.gold_score())}")
+        return
+    md = _vault_script(a.script)
+    report = factcheck.run(md)
+    if a.annotate:
+        factcheck.annotate(md, report)
+    print(f"{report['title']}: {json.dumps(report['summary'], ensure_ascii=False)}")
+    print(f"report: {factcheck.OUTPUT / (Path(report['script']).stem + '.md')}")
+    if report["blocking"]:
+        raise SystemExit(f"{report['blocking']} claim(s) without support in the cited sources")
+
+
+def cmd_policy(a):
+    from esteira import policy
+    if a.target == "bench":
+        print(f"  {json.dumps(policy.bench())}")
+        return
+    if ":" not in a.target and folder_ep(a.target).is_dir():
+        report = policy.check_episode(resolve(a.target))
+    else:
+        md = _vault_script(a.target)
+        report = policy.check_script(md)
+        if a.annotate:
+            policy.annotate(md, report)
+    print(f"{report['name']}: {json.dumps(report['summary'])}")
+    print(f"report: {policy.OUTPUT / (report['name'] + '.md')}")
+    if report["summary"]["high"]:
+        raise SystemExit("high severity policy risk: fix before publishing")
+
+
+def cmd_audience(a):
+    from esteira import audience
+    seeds = []
+    for seed in a.seeds.split(","):
+        if seed.strip():
+            seeds.append(seed.strip())
+    audience.run(seeds, a.niche or "", a.channel or "")
+
+
+def cmd_ideas(a):
+    from esteira import ideas
+    ideas.run(a.audience, a.channel, a.top)
+
+
+def cmd_commands(a):
+    from esteira import voice_commands
+    project = resolve(a.project)
+    commands = voice_commands.resolve(project)
+    if not commands:
+        print("  no spoken command (\"IA, ...\") in this recording")
+    for command in commands:
+        print(voice_commands.describe(command))
+    if a.render:
+        voice_commands.render(project, commands)
+
+
+def cmd_scene3d(a):
+    from esteira import scene3d
+    scene3d.build(a.brief, a.pack or "", a.render, min(90.0, max(2.0, a.seconds)),
+                  reference=a.reference or "")
+
+
+def cmd_scene3d_assets(a):
+    from esteira import scene3d_assets
+    if a.action == "sync":
+        print(f"  {scene3d_assets.sync()} assets in {scene3d_assets.CATALOG}")
+        return
+    if a.action == "rig":
+        print(f"  rigged astronaut: {scene3d_assets.build_rig()}")
+        return
+    if a.action == "packs":
+        cmd_scene3d_packs(a.query)
+        return
+    for score, slug in scene3d_assets.search(" ".join(a.query), a.kind, top=5):
+        print(f"  {score:.2f}  {slug}")
+
+
+def cmd_blend_study(a):
+    from esteira import blend_study
+    done, waiting, failed = blend_study.study(a.folder, a.limit)
+    print(f"  {done} inspected, {waiting} waiting for free memory, {failed} failed")
+    print(f"  knowledge: {blend_study.KNOWLEDGE}")
+
+
+def cmd_scene3d_packs(words):
+    """packs [list] | packs install <name|niche|all>: asset packs (also installed on demand)."""
+    from esteira import scene3d_packs
+    if len(words) < 2 or words[0] != "install":
+        print("  packs: " + ", ".join(scene3d_packs.PACKS))
+        for niche, names in scene3d_packs.NICHES.items():
+            if niche != "all":
+                print(f"  {niche}: " + ", ".join(names))
+        print("  install: ./dark scene3d-assets packs install <pack|niche|all>")
+        return
+    names = scene3d_packs.NICHES.get(words[1], (words[1],))
+    for name in names:
+        print(f"  {name}: {scene3d_packs.install(name)} items ready")
+
+
+def cmd_fix(a):
+    from esteira import corrections
+    corrections.fix(resolve(a.project), a.request, a.dry_run)
+
+
+def cmd_research(a):
+    from esteira import research
+    research.build(a.topic, a.hook or "")
 
 
 def cmd_library(a):
@@ -229,8 +350,11 @@ def cmd_library(a):
         print(f"  {library.import_projects()} episode media files registered in the library")
     elif a.action == "describe":
         print(f"  {library.describe(a.n)} items described by the local vision model")
+    elif a.action == "moments":
+        from esteira import moments
+        print(f"  {moments.describe_all(a.n)} videos described moment by moment")
     elif a.action == "search":
-        for r in library.list_all(" ".join(a.terms), limite=a.n):
+        for r in library.list_all(" ".join(a.terms), limit=a.n):
             print(f"{r['id']:28} {r['tipo']:6} {r['orientacao']:8} {len(r['usos'])} uses  {', '.join(r['termos'])[:60]}")
     else:
         e = library.call_statistics()
@@ -345,7 +469,8 @@ def cmd_dataset(a):
         r = export.export(_csv(a.tasks))
         counts = []
         for task, x in r["tarefas"].items():
-            counts.append(f"{task} {x['sft']}+{x['val']} sft, {x['dpo']} dpo, {x['eval']} eval")
+            counts.append(f"{task} {x['sft']}+{x['val']} sft, {x.get('prata', 0)} silver, {x.get('reparo', 0)} repair, "
+                          f"{x['dpo']} dpo, {x['eval']} eval")
         print(f"  export in {r['pasta']}: " + ", ".join(counts))
         return
     if a.action == "translate":
@@ -360,7 +485,7 @@ def cmd_dataset(a):
         return
     if a.action == "train":
         from esteira.dataset import app_training
-        m = app_training.train(a.app, a.base, a.epochs, forcar=a.force)
+        m = app_training.train(a.app, a.base, a.epochs, forcar=a.force, silver=a.silver)
         print(f"  adapter {m['nome']} ({m['casos_treino']} cases, loss {m['perda']}); promote: "
               f"./dark dataset promote --app {a.app} --name {m['nome']}")
         return
@@ -371,7 +496,7 @@ def cmd_dataset(a):
         return
     for task, x in index.status().items():
         print(f"  {task:18} {x['total']:5} records · sft {x.get('sft', 0):4}/{x['minimo']:<5} · dpo {x.get('dpo_ruim', 0):4}"
-              f" · pending {x.get('pendente', 0):4}{'  READY' if x['pronta'] else ''}")
+              f" · silver {x.get('prata', 0):4} · pending {x.get('pendente', 0):4}{'  READY' if x['pronta'] else ''}")
 
 
 def cmd_studio_sample(a):
@@ -469,7 +594,8 @@ def main():
     s.set_defaults(f=cmd_script)
 
     s = sub.add_parser("library", help="downloaded, reusable media (statistics, search, import, describe)")
-    s.add_argument("action", nargs="?", default="stats", choices=["stats", "search", "import", "describe"])
+    s.add_argument("action", nargs="?", default="stats",
+                   choices=["stats", "search", "import", "describe", "moments"])
     s.add_argument("terms", nargs="*")
     s.add_argument("--n", type=int, default=20)
     s.set_defaults(f=cmd_library)
@@ -535,6 +661,8 @@ def main():
     s.add_argument("--base", default="unsloth/gemma-4-12b-it")
     s.add_argument("--epochs", type=float, default=2.0)
     s.add_argument("--force", action="store_true", help="trains below the minimum (smoke test)")
+    s.add_argument("--silver", action="store_true",
+                   help="also trains on gate-verified versions (silver) and repair pairs; they count for the minimum")
     s.add_argument("--name", help="adapter to promote (e.g. fc-v1)")
     s.add_argument("--n", type=int, help="gold cases in the promotion bench")
     s.set_defaults(f=cmd_dataset)
@@ -557,6 +685,66 @@ def main():
     s.add_argument("--camera", help="camera video (presenter mode; default: the most likely one next to the WAV)")
     s.add_argument("--mode", choices=["dark", "apresentador"], help="default: `modo:` of the script or of the profile")
     s.set_defaults(f=cmd_import)
+
+    s = sub.add_parser("factcheck", help="checks each claim of a script against its cited PDFs")
+    s.add_argument("script", help="channel:number, path of the .md, gold-export or gold-score")
+    s.add_argument("--annotate", action="store_true", help="writes the findings into the script")
+    s.set_defaults(f=cmd_factcheck)
+
+    s = sub.add_parser("policy", help="YouTube policy check of a script or an episode")
+    s.add_argument("target", help="episode (finlumia-004), channel:number, .md path or \"bench\"")
+    s.add_argument("--annotate", action="store_true", help="writes the findings into the script")
+    s.set_defaults(f=cmd_policy)
+
+    s = sub.add_parser("audience", help="demand map: real searches and comments grouped into pains")
+    s.add_argument("seeds", help="comma-separated seed terms, e.g. \"reserva de emergência,cdb\"")
+    s.add_argument("--niche",
+                   help="niche name for the prompts and the report (default: first seed)")
+    s.add_argument("--channel", help="also writes the note into the channel folder of the vault")
+    s.set_defaults(f=cmd_audience)
+
+    s = sub.add_parser("ideas", help="video ideas from a demand map, ranked by a local judge")
+    s.add_argument("audience", help="audience report: slug in cache/audience or path of the .json")
+    s.add_argument("--channel", required=True)
+    s.add_argument("--top", type=int, default=20)
+    s.set_defaults(f=cmd_ideas)
+
+    s = sub.add_parser("scene3d", help="3D explainer animation: storyboard, shots, Blender render")
+    s.add_argument("brief", nargs="?", default="",
+                   help="what the animation must show (empty with --reference: the LLM invents)")
+    s.add_argument("--reference",
+                   help="a studied .blend (or report id) whose construction to match")
+    s.add_argument("--seconds", type=float, default=8.0, help="length (up to 90 s, ~7.5 s a shot)")
+    s.add_argument("--pack", help="research pack slug (cache/research) whose facts it may show")
+    s.add_argument("--render", action="store_true", help="render stills, check them and the video")
+    s.set_defaults(f=cmd_scene3d)
+
+    s = sub.add_parser("commands", help='spoken "IA, ..." commands: read, time and render them')
+    s.add_argument("project")
+    s.add_argument("--render", action="store_true", help="make the 3D scenes asked for")
+    s.set_defaults(f=cmd_commands)
+
+    s = sub.add_parser("scene3d-assets", help="3D library (Poly Haven, NASA, Smithsonian, packs)")
+    s.add_argument("action", choices=["sync", "search", "rig", "packs"])
+    s.add_argument("query", nargs="*")
+    s.add_argument("--kind", choices=["texture", "hdri", "model"], default="texture")
+    s.set_defaults(f=cmd_scene3d_assets)
+
+    s = sub.add_parser("blend-study", help="reference .blend projects → structure reports")
+    s.add_argument("folder")
+    s.add_argument("--limit", type=int, default=0, help="stop after N new files")
+    s.set_defaults(f=cmd_blend_study)
+
+    s = sub.add_parser("fix", help="plain-language correction of the edit (local LLM → adjust)")
+    s.add_argument("project")
+    s.add_argument("request", help='e.g. "troca a imagem em 2:31 por algo sobre inflação"')
+    s.add_argument("--dry-run", action="store_true", help="shows the edits without applying")
+    s.set_defaults(f=cmd_fix)
+
+    s = sub.add_parser("research", help="research pack: questions, open papers, grounded findings")
+    s.add_argument("topic")
+    s.add_argument("--hook")
+    s.set_defaults(f=cmd_research)
 
     s = sub.add_parser("status", help="state of each stage (every project if omitted)")
     s.add_argument("project", nargs="?")

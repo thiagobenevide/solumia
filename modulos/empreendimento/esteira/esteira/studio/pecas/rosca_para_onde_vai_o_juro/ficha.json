@@ -1,0 +1,105 @@
+{
+ "id": "rosca_para_onde_vai_o_juro",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Uma rosca colorida mostra a divisão dos juros, com o total no centro e o lucro destacado no final.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "Do juro que você paga, uma boa parte cobre o calote dos outros clientes.",
+  "O spread bancário tem quatro partes: inadimplência, custos, impostos e lucro.",
+  "De cada 100 reais de juro, só uma parte vira lucro do banco.",
+  "Vamos abrir a taxa do cartão e ver do que ela é feita.",
+  "Parte do que você paga é o rombo de quem não pagou."
+ ],
+ "exemplos_nao": [
+  "O juro do cartão é de 450% ao ano.",
+  "Os bancos lucraram bilhões no último trimestre.",
+  "Compare as taxas de três bancos diferentes."
+ ],
+ "temas": [
+  "juros",
+  "bancos",
+  "crédito"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "fatias com valores que somam o total",
+   "obrigatorio": true,
+   "max_car": 26,
+   "max_valor": 6,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Calote de outros clientes",
+     "valor": "35"
+    },
+    {
+     "rotulo": "Custos do banco",
+     "valor": "25"
+    },
+    {
+     "rotulo": "Impostos",
+     "valor": "20"
+    },
+    {
+     "rotulo": "Lucro do banco",
+     "valor": "20"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 10,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "100%"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 44,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Do que é feito o juro do banco"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": ""
+}

@@ -1,0 +1,90 @@
+{
+ "id": "capitulo_ano_zero",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Abre um capítulo ou parte do vídeo com um ano ou número num bloco colorido, o título e uma linha de apoio.",
+ "intencoes": [
+  "capitulo",
+  "transicao"
+ ],
+ "exemplos_sim": [
+  "Agora, a parte mais tensa da história: 1945.",
+  "Parte 2: o mundo dividido em dois blocos.",
+  "Capítulo 3: o fim dos impérios coloniais.",
+  "Vamos para 1917, o ano que mudou a Rússia.",
+  "Parte 4: o que sobrou depois da queda do Muro."
+ ],
+ "exemplos_nao": [
+  "A guerra deixou 70 milhões de mortos.",
+  "O que você faria no lugar do arquiduque?",
+  "Se inscreva no canal para ver mais."
+ ],
+ "temas": [
+  "capitulos",
+  "historia moderna"
+ ],
+ "neutra": true,
+ "tom": [
+  "calma",
+  "dramatica"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 2.5,
+ "duracao_max": 6.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "texto",
+   "descricao": "ano ou número do capítulo",
+   "obrigatorio": true,
+   "max_car": 8,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "1945"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "título do capítulo",
+   "obrigatorio": true,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Ano zero"
+  },
+  {
+   "nome": "subtitulo",
+   "tipo": "texto",
+   "descricao": "linha de apoio",
+   "obrigatorio": false,
+   "max_car": 70,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Das ruínas de uma guerra, nasce outra ordem"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "titulo"
+ ],
+ "sfx": {},
+ "notas": ""
+}

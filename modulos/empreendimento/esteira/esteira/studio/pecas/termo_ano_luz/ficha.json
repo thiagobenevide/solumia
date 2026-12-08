@@ -1,0 +1,94 @@
+{
+ "id": "termo_ano_luz",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Explica um termo científico curioso em verbete: o termo grande, um traço que o sublinha e a definição em linguagem simples.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Ano-luz é a distância que a luz percorre em um ano: cerca de 9,5 trilhões de km.",
+  "Buraco negro é uma região onde a gravidade é tão forte que nem a luz escapa.",
+  "Googol é o número 1 seguido de 100 zeros.",
+  "Ponto de ebulição é a temperatura em que um líquido vira vapor.",
+  "Velocidade terminal é a velocidade máxima de uma queda, quando o ar a segura.",
+  "Antimatéria é a matéria com carga oposta à normal."
+ ],
+ "exemplos_nao": [
+  "Em 1905 Einstein publicou a teoria.",
+  "A luz chega rápido.",
+  "Veja quanto custa o produto."
+ ],
+ "temas": [
+  "ciencia",
+  "espaco"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "9:16",
+  "16:9"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Ano-luz"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 140,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "A distância que a luz percorre em um ano: cerca de 9,5 trilhões de quilômetros."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "VOCÊ SABIA?"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "termo",
+  "definicao"
+ ],
+ "sfx": {
+  "termo": "stamp",
+  "definicao": "type"
+ },
+ "notas": "Definição curta, em até quatro linhas no 9:16."
+}

@@ -1,0 +1,111 @@
+{
+ "id": "linha_ms_da_requisicao",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra em marcos de milissegundos onde o tempo de uma requisição lenta é gasto, do clique até a tela pronta, com o maior gargalo em destaque.",
+ "intencoes": [
+  "dado_temporal",
+  "processo",
+  "narrativa_passado"
+ ],
+ "exemplos_sim": [
+  "Dos 480 ms da página, 310 ms foram só esperando o banco de dados.",
+  "Aos 0 ms o usuário clica; aos 40 ms o DNS responde; aos 120 ms chega o primeiro byte.",
+  "A consulta sem índice levou 300 ms; com índice, caiu para 4 ms.",
+  "Do clique ao conteúdo na tela, cada etapa soma milissegundos até o total de meio segundo.",
+  "O renderizador só entra aos 410 ms, porque a API atrasou tudo antes."
+ ],
+ "exemplos_nao": [
+  "Em 2004 o AJAX começou a ser usado em larga escala.",
+  "A requisição passa por cliente, API e banco.",
+  "O servidor A tem 8 núcleos e o B tem 16."
+ ],
+ "temas": [
+  "programacao",
+  "desempenho",
+  "backend"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "urgente"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 6.0,
+ "duracao_max": 14.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "3 a 5 marcos: rotulo é o instante em ms, valor é o que acontece",
+   "obrigatorio": true,
+   "max_car": 14,
+   "max_valor": 38,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "0 ms",
+     "valor": "Clique no botão"
+    },
+    {
+     "rotulo": "40 ms",
+     "valor": "DNS resolvido"
+    },
+    {
+     "rotulo": "120 ms",
+     "valor": "API recebe o pedido"
+    },
+    {
+     "rotulo": "430 ms",
+     "valor": "Consulta sem índice termina"
+    },
+    {
+     "rotulo": "480 ms",
+     "valor": "Tela renderizada"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Onde os 480 ms foram parar"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Chrome DevTools, aba Network"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": "O rotulo é o tempo em ms e deve ser grande em fonte mono."
+}

@@ -1,0 +1,102 @@
+{
+ "id": "lista_conferir_fatura_cartao",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Checklist em ordem do que conferir na fatura do cartão antes de pagar: compras estranhas, parcelas futuras, tarifas e valor total.",
+ "intencoes": [
+  "lista",
+  "processo",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Antes de pagar a fatura, faça cinco conferências rápidas.",
+  "Primeiro, procure compras que você não reconhece.",
+  "Depois, some as parcelas que ainda vão cair nos próximos meses.",
+  "Olhe também anuidade, seguro e IOF que entraram sem você pedir.",
+  "Compare o total com o que sobra do salário e pague o valor cheio.",
+  "Esse é o roteiro que eu uso todo mês quando a fatura fecha."
+ ],
+ "exemplos_nao": [
+  "O cartão de crédito foi inventado nos Estados Unidos nos anos 1950.",
+  "O rotativo chegou a cobrar mais de 400% ao ano em 2022.",
+  "Se você pagar o mínimo, o saldo vira dívida com juros altíssimos."
+ ],
+ "temas": [
+  "cartao",
+  "fatura",
+  "checklist"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 6.0,
+ "duracao_max": 16.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "Conferências da fatura, em ordem, começando por um verbo no imperativo.",
+   "obrigatorio": true,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Procure compras que você não reconhece",
+    "Some as parcelas que ainda vão cair",
+    "Confira anuidade, seguro e IOF cobrados",
+    "Compare o total com o que sobra do salário",
+    "Pague o valor cheio, nunca só o mínimo"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Chamada curta do checklist.",
+   "obrigatorio": false,
+   "max_car": 32,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Antes de pagar a fatura"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Origem da orientação, discreta no rodapé.",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Banco Central do Brasil"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {
+  "item": "tick",
+  "final": "ding"
+ },
+ "notas": "Template lista. Diferente de riscado_cobrancas_da_fatura: aqui é checklist de conferência, não o que cancelar."
+}

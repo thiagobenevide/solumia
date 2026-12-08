@@ -1,0 +1,93 @@
+{
+ "id": "frase_cobertor_atmosfera",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Destaca a metáfora do efeito estufa como um cobertor que engrossa a cada tonelada de CO₂, com a palavra-chave sublinhada.",
+ "intencoes": [
+  "citacao",
+  "destaque",
+  "conceito",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "A atmosfera é um cobertor: cada tonelada de CO₂ o deixa mais grosso.",
+  "O planeta não está queimando, está sufocando debaixo do próprio cobertor.",
+  "O efeito estufa não é o vilão: o excesso dele é.",
+  "O CO₂ que emitimos hoje continua esquentando o planeta por séculos.",
+  "Sem efeito estufa, a Terra seria 33 graus mais fria."
+ ],
+ "exemplos_nao": [
+  "Em 2023, o planeta bateu o recorde de temperatura.",
+  "Reduza as emissões da sua casa.",
+  "Qual o tamanho da sua pegada de carbono?"
+ ],
+ "temas": [
+  "clima",
+  "efeito estufa"
+ ],
+ "neutra": true,
+ "tom": [
+  "calma",
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "baixa",
+ "peso": "texto",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "frase com a palavra-chave entre *asteriscos*",
+   "obrigatorio": true,
+   "max_car": 120,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "A atmosfera é um *cobertor*: cada tonelada de CO₂ o deixa mais grosso."
+  },
+  {
+   "nome": "autor",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Explicação do efeito estufa"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Efeito estufa"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {},
+ "notas": "frase herói; barra fica no terço"
+}

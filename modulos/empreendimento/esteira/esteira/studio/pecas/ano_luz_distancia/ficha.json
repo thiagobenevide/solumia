@@ -1,0 +1,92 @@
+{
+ "id": "ano_luz_distancia",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Define ano-luz em verbete: a dúvida tempo ou distância em cima, o termo grande e a definição, com o valor em quilômetros no fim.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Ano-luz é medida de tempo ou de distância? É distância.",
+  "Um ano-luz é a distância que a luz percorre em um ano.",
+  "Um ano-luz equivale a cerca de 9,5 trilhões de quilômetros.",
+  "A estrela mais próxima, Proxima Centauri, está a 4,2 anos-luz.",
+  "Quando se diz que uma estrela está a 100 anos-luz, é uma distância, não uma idade."
+ ],
+ "exemplos_nao": [
+  "A luz do Sol chega à Terra em 8 minutos.",
+  "O telescópio James Webb olha para galáxias muito antigas.",
+  "A Via Láctea tem 100 mil anos-luz de diâmetro."
+ ],
+ "temas": [
+  "ano_luz",
+  "unidades",
+  "distancias"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "texto",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "o termo definido",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Ano-luz"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "definição curta com o valor no fim",
+   "obrigatorio": true,
+   "max_car": 140,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Distância, não tempo: o quanto a luz viaja em um ano, cerca de *9,5 trilhões de km*."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "a pergunta do espectador",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Tempo ou distância?"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "termo"
+ ],
+ "sfx": {
+  "termo": "type"
+ },
+ "notas": "template termo"
+}

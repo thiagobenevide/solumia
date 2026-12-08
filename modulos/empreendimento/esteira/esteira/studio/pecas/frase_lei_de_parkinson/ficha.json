@@ -1,0 +1,93 @@
+{
+ "id": "frase_lei_de_parkinson",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "A lei de Parkinson: o trabalho se expande até preencher o tempo disponível para ele.",
+ "intencoes": [
+  "citacao",
+  "destaque",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "O trabalho se expande até preencher o tempo disponível.",
+  "Quanto mais prazo você dá a uma tarefa, mais ela demora.",
+  "Se você tem uma semana, a tarefa dura uma semana.",
+  "Dê menos tempo e o mesmo trabalho cabe.",
+  "A lei de Parkinson explica por que o prazo sobra e a entrega some."
+ ],
+ "exemplos_nao": [
+  "Parkinson é uma doença degenerativa.",
+  "Trabalhe mais horas.",
+  "O PIB cresceu 2% no trimestre."
+ ],
+ "temas": [
+  "produtividade",
+  "gestão do tempo"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 7.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O trabalho se *expande* até preencher o tempo disponível"
+  },
+  {
+   "nome": "autor",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "C. Northcote Parkinson"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Lei de Parkinson"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {
+  "frase": "swoosh"
+ },
+ "notas": ""
+}

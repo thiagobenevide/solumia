@@ -1,0 +1,117 @@
+{
+ "id": "dois_numeros_formiga_forte",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Dois números lado a lado mostram um fator absurdo: o ponto de partida (1) discreto e o múltiplo que o animal ou objeto alcança, enorme.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "Uma formiga carrega 50 vezes o próprio peso.",
+  "O besouro rinoceronte levanta 850 vezes o próprio peso.",
+  "Uma pulga salta 100 vezes a própria altura.",
+  "O coração do camarão-pistola estala a 100 km/h do tamanho de um dedo.",
+  "A teia de aranha é mais resistente que aço do mesmo diâmetro."
+ ],
+ "exemplos_nao": [
+  "A formiga, a abelha e o besouro são insetos sociais.",
+  "Em 2010 eram 12 e em 2020 foram 30.",
+  "Quanto você acha que uma formiga aguenta?"
+ ],
+ "temas": [
+  "animais",
+  "proporcoes",
+  "recordes"
+ ],
+ "neutra": true,
+ "tom": [
+  "leve",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 7.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero_a",
+   "tipo": "numero",
+   "descricao": "base de comparação, geralmente 1",
+   "obrigatorio": true,
+   "max_car": 6,
+   "max_valor": 6,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "1"
+  },
+  {
+   "nome": "numero_b",
+   "tipo": "numero",
+   "descricao": "o fator, que fica em destaque",
+   "obrigatorio": true,
+   "max_car": 8,
+   "max_valor": 8,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "50"
+  },
+  {
+   "nome": "rotulo_a",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "o peso dela"
+  },
+  {
+   "nome": "rotulo_b",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "vezes é o que ela carrega"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Força proporcional"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero_b"
+ ],
+ "sfx": {},
+ "notas": ""
+}

@@ -1,0 +1,109 @@
+{
+ "id": "geo_linha_controle_armas",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Percorre os marcos dos tratados de controle de armas nucleares, com a data em destaque, até o marco da saída de um tratado.",
+ "intencoes": [
+  "narrativa_passado",
+  "dado_temporal",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Em 1968 nasce o Tratado de Não Proliferação; em 1972, o SALT I; em 1987, o INF.",
+  "Primeiro vieram os limites, depois os cortes e, em 2019, os Estados Unidos saíram do tratado INF.",
+  "O controle de armas começou com a crise de 1962 e o telefone vermelho em 1963.",
+  "Em 1991 o START I reduziu os arsenais, e em 2002 vieram os cortes de Moscou.",
+  "Quatro tratados em cinquenta anos: o último deixou de valer em 2019."
+ ],
+ "exemplos_nao": [
+  "A bomba de Hiroshima foi lançada em 6 de agosto de 1945.",
+  "Quantas ogivas nucleares a Rússia tem hoje?",
+  "A crise dos mísseis de Cuba durou treze dias."
+ ],
+ "temas": [
+  "geopolitica",
+  "armas",
+  "historia"
+ ],
+ "neutra": true,
+ "tom": [
+  "calma",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "ano e o que o tratado fez",
+   "obrigatorio": true,
+   "max_car": 50,
+   "max_valor": 8,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "1968",
+     "valor": "Tratado de Não Proliferação"
+    },
+    {
+     "rotulo": "1972",
+     "valor": "SALT I limita os mísseis"
+    },
+    {
+     "rotulo": "1987",
+     "valor": "INF elimina mísseis de médio alcance"
+    },
+    {
+     "rotulo": "2019",
+     "valor": "EUA saem do INF"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Controle de armas nucleares"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: Arms Control Association"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": ""
+}

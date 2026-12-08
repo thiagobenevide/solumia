@@ -1,0 +1,108 @@
+{
+ "id": "grade_curriculos_que_viram_entrevist",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Uma grade de 100 pontos surge apagada, enquanto apenas os poucos que representam o sucesso acendem em destaque, enfatizando a escassez do processo.",
+ "intencoes": [
+  "numero",
+  "comparacao",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "De cada 100 currículos enviados sem ajuste, só uns 3 viram uma conversa com o recrutador.",
+  "Quem manda o mesmo PDF para tudo é barrado na triagem: são três entrevistas a cada cem tentativas.",
+  "Só 2 em cada 100 candidatos que ignoram as palavras-chave da vaga passam pelo filtro automático.",
+  "Em média, 97 dos 100 currículos nunca são abertos por uma pessoa.",
+  "A cada cem candidaturas em massa, quatro respostas: o resto é silêncio."
+ ],
+ "exemplos_nao": [
+  "Um anúncio de vaga júnior costuma receber mais de 200 candidaturas.",
+  "Cerca de 60% dos desenvolvedores brasileiros trabalham remotos ou híbridos.",
+  "O primeiro passo é ler a descrição da vaga com calma."
+ ],
+ "temas": [
+  "carreira",
+  "tecnologia",
+  "recrutamento"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 6.0,
+ "duracao_max": 11.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "quantos de cada 100 acendem, de 0 a 100",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 5,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "3%"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "o que acontece com os que acendem",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "chegam à entrevista"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "a condição do dado",
+   "obrigatorio": false,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "de cada 100 currículos enviados sem adaptar à vaga"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada curta",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O funil da triagem"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {
+  "ponto": "tick",
+  "fim": "ding"
+ },
+ "notas": "Funciona melhor com valores baixos (1 a 10), em que a grade quase toda apagada é a mensagem."
+}

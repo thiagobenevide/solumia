@@ -1,0 +1,123 @@
+{
+ "id": "dois_numeros_carrinho_mercado",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Compara o valor da mesma lista de compras do mercado em dois momentos, com o preço de hoje em destaque, para sentir a inflação no carrinho.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "narrativa_passado",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "A mesma lista de 30 itens custava 312 reais em 2021 e hoje custa 468.",
+  "Em 2019 eu saía do mercado com 200 reais; hoje o mesmo carrinho passa de 330.",
+  "O café, o arroz e o leite: antes 89 reais, agora 142.",
+  "Compare a feira de dois anos atrás com a de hoje: 150 contra 230 reais.",
+  "Aquela compra do mês que você fazia com 500 reais agora pede 740.",
+  "Mesma lista, mesmo mercado, só que 156 reais a mais."
+ ],
+ "exemplos_nao": [
+  "A inflação acumulada em 12 meses foi de 4,8%.",
+  "Compre em atacado para economizar.",
+  "O salário mínimo subiu para 1.518 reais.",
+  "Antes de ir ao mercado, faça uma lista e siga ela."
+ ],
+ "temas": [
+  "inflação",
+  "mercado",
+  "custo de vida",
+  "cesta básica"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero_a",
+   "tipo": "numero",
+   "descricao": "valor antes, com R$",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 14,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "R$ 312"
+  },
+  {
+   "nome": "numero_b",
+   "tipo": "numero",
+   "descricao": "valor hoje, com R$",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 14,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "R$ 468"
+  },
+  {
+   "nome": "rotulo_a",
+   "tipo": "texto",
+   "descricao": "quando era",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "a lista em 2021"
+  },
+  {
+   "nome": "rotulo_b",
+   "tipo": "texto",
+   "descricao": "quando é",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "a mesma lista hoje"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "o que está sendo comparado",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O carrinho do mês"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero_a",
+  "numero_b"
+ ],
+ "sfx": {},
+ "notas": "Template dois_numeros. Diferente de poupança vs. inflação: aqui é a mesma lista de compras."
+}

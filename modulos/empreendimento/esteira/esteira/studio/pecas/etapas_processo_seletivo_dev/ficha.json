@@ -1,0 +1,98 @@
+{
+ "id": "etapas_processo_seletivo_dev",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "As cinco etapas de um processo seletivo de desenvolvedor, da triagem do currículo à proposta, para o candidato saber o que vem a seguir.",
+ "intencoes": [
+  "processo",
+  "lista",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Primeiro vem a triagem: alguém do RH ou o recrutador lê seu currículo por uns segundos.",
+  "Passou? Aí vem o teste técnico, que pode ser um desafio de código para fazer em casa.",
+  "Depois, a entrevista técnica: você explica o que fez e resolve um problema ao vivo.",
+  "A entrevista comportamental quer saber como você trabalha em equipe e lida com conflito.",
+  "Se tudo der certo, chega a proposta, e é aqui que você negocia."
+ ],
+ "exemplos_nao": [
+  "Currículo bom tem uma página e destaca resultados, não só tecnologias.",
+  "Nesta empresa, 8 de cada 10 candidatos caem na etapa do teste técnico.",
+  "Quando eu fui contratado, o processo todo levou quase dois meses."
+ ],
+ "temas": [
+  "carreira",
+  "tecnologia",
+  "entrevista"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 9.0,
+ "duracao_max": 20.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "nome curto de cada etapa, na ordem em que acontecem",
+   "obrigatorio": true,
+   "max_car": 34,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Triagem do currículo",
+    "Teste técnico",
+    "Entrevista técnica",
+    "Entrevista comportamental",
+    "Proposta e negociação"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "título da sequência",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Do currículo à proposta"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "nota de que o processo varia por empresa",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O desenho varia de empresa para empresa"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {},
+ "notas": "Template etapas. Máximo de 5 cartões para caber legível no 9:16."
+}

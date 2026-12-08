@@ -1,0 +1,107 @@
+{
+ "id": "numero_obra_catedral_colonia",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Revela quantos anos uma obra monumental medieval levou para ficar pronta: o número conta devagar e um traço de régua se estende para medir a espera.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "A Catedral de Colônia começou em 1248 e só foi terminada em 1880: 632 anos de obra.",
+  "Quanto tempo você acha que levou para erguer uma catedral gótica? Mais de seis séculos.",
+  "A construção da Sagrada Família já passa de 140 anos e ainda não acabou.",
+  "Os pedreiros que lançaram a primeira pedra nunca viram a obra pronta, nem os netos deles.",
+  "A catedral de Milão levou quase 600 anos para ganhar sua fachada final."
+ ],
+ "exemplos_nao": [
+  "A catedral tem duas torres de 157 metros de altura.",
+  "Colônia foi bombardeada mais de 250 vezes na Segunda Guerra.",
+  "Em 1880 o imperador Guilherme I esteve na cerimônia."
+ ],
+ "temas": [
+  "idade media",
+  "arquitetura",
+  "tempo"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 12.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "Quantidade de anos da obra",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 8,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "632"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 48,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "anos para terminar a Catedral de Colônia"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 80,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Começou em 1248. Ficou pronta em 1880."
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quanto tempo leva para erguer uma catedral?"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {
+  "numero": "tick"
+ },
+ "notas": "Template numero. O traço mede a duração; o contexto com as duas datas entra por último."
+}

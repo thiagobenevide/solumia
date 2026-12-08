@@ -60,6 +60,8 @@ class FilesApi {
   Future<ShelfOrganizing> organizingState() async =>
       ShelfOrganizing.fromJson(await _api.get('api/arquivos/literatura/classificar'));
 
+  Future<void> saveShelfNotes(String fileId, String notes) => _api.patch('api/arquivos/$fileId', {'notas': notes});
+
   /// The person corrects the class Claude chose.
   Future<void> setMaterial(String fileId, WorkKind m) => _api.patch('api/arquivos/$fileId', {'material': m.key});
 

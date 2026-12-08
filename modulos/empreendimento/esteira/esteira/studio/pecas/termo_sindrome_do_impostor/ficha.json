@@ -1,0 +1,92 @@
+{
+ "id": "termo_sindrome_do_impostor",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Define síndrome do impostor: a sensação de não merecer o cargo e de que logo vão descobrir que você não é tão bom.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Síndrome do impostor é achar que não merece estar onde está.",
+  "Já se sentiu uma fraude mesmo sendo promovido? Isso tem nome.",
+  "É comum em quem entra num cargo novo: o medo de ser descoberto.",
+  "Mesmo com resultado, a pessoa atribui o sucesso à sorte.",
+  "A síndrome do impostor afeta profissionais de todos os níveis."
+ ],
+ "exemplos_nao": [
+  "Existem muitos impostores no mercado.",
+  "O salário de um gerente é alto.",
+  "Fingir que sabe é a chave da carreira."
+ ],
+ "temas": [
+  "carreira",
+  "saúde mental",
+  "psicologia"
+ ],
+ "neutra": true,
+ "tom": [
+  "calma",
+  "didatica"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Síndrome do impostor"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 150,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "A sensação de não merecer o próprio sucesso, atribuindo-o à sorte e temendo ser descoberto."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Psicologia do trabalho"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "termo"
+ ],
+ "sfx": {
+  "termo": "type"
+ },
+ "notas": ""
+}

@@ -1,0 +1,94 @@
+{
+ "id": "frase_lei_de_amara_ia",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Destaca a frase que explica por que a IA decepciona no curto prazo e surpreende no longo prazo: superestimamos o curto e subestimamos o longo.",
+ "intencoes": [
+  "citacao",
+  "destaque",
+  "conceito",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "Superestimamos o efeito de uma tecnologia no curto prazo e subestimamos no longo prazo.",
+  "Todo mundo acha que a IA muda tudo amanhã e ninguém imagina o que ela muda em dez anos.",
+  "No primeiro ano, a IA entrega menos do que se promete. Em dez, entrega mais do que se imagina.",
+  "A euforia erra o prazo, não a direção.",
+  "A internet também parecia exagero em 1999, e depois passou do que se imaginou."
+ ],
+ "exemplos_nao": [
+  "O custo da computação caiu 90% em dois anos.",
+  "Quatro mitos sobre IA que você deve parar de repetir.",
+  "Qual a sua opinião sobre IA? Comente aqui embaixo.",
+  "Pense antes de entregar uma tarefa a uma máquina."
+ ],
+ "temas": [
+  "tecnologia",
+  "ia",
+  "hype"
+ ],
+ "neutra": true,
+ "tom": [
+  "calma",
+  "dramatica"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 12.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "A frase; use *palavra* para marcar a expressão que recebe o destaque",
+   "obrigatorio": true,
+   "max_car": 160,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Superestimamos o efeito de uma tecnologia no *curto prazo* e subestimamos no *longo prazo*."
+  },
+  {
+   "nome": "autor",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Roy Amara, a lei de Amara"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Esperado × real"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {},
+ "notas": ""
+}

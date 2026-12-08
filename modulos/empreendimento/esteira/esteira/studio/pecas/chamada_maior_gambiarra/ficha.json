@@ -1,0 +1,77 @@
+{
+ "id": "chamada_maior_gambiarra",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Convida o espectador a contar nos comentários qual é a maior gambiarra que roda em produção na empresa dele.",
+ "intencoes": [
+  "chamada"
+ ],
+ "exemplos_sim": [
+  "Qual a maior gambiarra que roda em produção na sua empresa? Conta nos comentários.",
+  "Todo time tem aquele script que ninguém tem coragem de mexer: qual é o seu?",
+  "Me diga qual o sistema temporário que já tem dez anos de idade.",
+  "Quer rir junto? Comente a pior gambiarra que você já encontrou.",
+  "Se você já ouviu 'não mexe nisso, funciona', conta aqui embaixo.",
+  "Deixe nos comentários o código mais assustador que você já herdou."
+ ],
+ "exemplos_nao": [
+  "Se inscreva no canal para ver novos vídeos toda semana.",
+  "Baixe a planilha de salários no link da descrição.",
+  "Veja o vídeo completo sobre carreira no nosso curso."
+ ],
+ "temas": [
+  "engajamento",
+  "humor",
+  "rotina"
+ ],
+ "neutra": true,
+ "tom": [
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "A pergunta ao espectador",
+   "obrigatorio": true,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Qual a maior gambiarra rodando em produção na sua empresa?"
+  },
+  {
+   "nome": "acao",
+   "tipo": "texto",
+   "descricao": "Texto do botão",
+   "obrigatorio": true,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Conta nos comentários"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "acao": "pop"
+ },
+ "notas": "Template chamada."
+}

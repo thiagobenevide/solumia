@@ -1,0 +1,108 @@
+{
+ "id": "rosca_quem_tem_reserva",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Como as pessoas se dividem pelo tempo que aguentam sem renda, de quem não tem reserva até quem tem seis meses ou mais.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "Metade dos brasileiros não tem nenhuma reserva.",
+  "Só 2 em cada 10 aguentam três meses sem salário.",
+  "Veja quanto tempo cada grupo sobrevive sem renda.",
+  "A maioria tem reserva para menos de um mês.",
+  "Apenas uma pequena fatia tem os seis meses recomendados."
+ ],
+ "exemplos_nao": [
+  "Em 2020 a Selic caiu para 2%.",
+  "Primeiro passo: separe 10% do salário.",
+  "Quanto custa o seu café por ano?"
+ ],
+ "temas": [
+  "reserva_de_emergencia"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 6,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Nenhuma reserva",
+     "valor": "48"
+    },
+    {
+     "rotulo": "Até 1 mês",
+     "valor": "27"
+    },
+    {
+     "rotulo": "1 a 5 meses",
+     "valor": "17"
+    },
+    {
+     "rotulo": "6 meses ou mais",
+     "valor": "8"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 8,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "100%"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 45,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quanto tempo você aguenta sem salário"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "total": "pop"
+ },
+ "notas": ""
+}

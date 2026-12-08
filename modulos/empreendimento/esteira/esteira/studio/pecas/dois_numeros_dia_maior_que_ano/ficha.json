@@ -1,0 +1,119 @@
+{
+ "id": "dois_numeros_dia_maior_que_ano",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Contrapõe a duração do dia de Vênus à do seu ano: o dia dura mais que o ano, e o segundo número vira a revelação.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Em Vênus, um dia dura 243 dias terrestres e um ano, só 225.",
+  "Vênus gira tão devagar que o dia é mais longo que o ano.",
+  "Em Vênus, o Sol nasce e se põe menos de duas vezes por ano.",
+  "Um dia em Vênus: 243 dias. Um ano em Vênus: 225 dias.",
+  "Imagine um planeta em que o dia acaba depois do ano."
+ ],
+ "exemplos_nao": [
+  "Vênus é o planeta mais quente do Sistema Solar, com 465 graus.",
+  "Mercúrio completa uma volta ao redor do Sol em 88 dias.",
+  "Em Marte, um dia dura 24 horas e 37 minutos."
+ ],
+ "temas": [
+  "curiosidades",
+  "espaco",
+  "recordes"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero_a",
+   "tipo": "numero",
+   "descricao": "primeiro valor, o discreto",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 8,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "243"
+  },
+  {
+   "nome": "numero_b",
+   "tipo": "numero",
+   "descricao": "segundo valor, o em destaque",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 8,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "225"
+  },
+  {
+   "nome": "rotulo_a",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "um dia em Vênus"
+  },
+  {
+   "nome": "rotulo_b",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "um ano em Vênus"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 34,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Em dias terrestres"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero_a",
+  "numero_b"
+ ],
+ "sfx": {},
+ "notas": ""
+}

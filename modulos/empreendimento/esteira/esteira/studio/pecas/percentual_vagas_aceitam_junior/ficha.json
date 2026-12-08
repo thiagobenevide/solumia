@@ -1,0 +1,105 @@
+{
+ "id": "percentual_vagas_aceitam_junior",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Uma grade de 100 pontos ilustra visualmente a escassez de vagas para juniores, com o número crescendo em sincronia com o acendimento rítmico dos pontos.",
+ "intencoes": [
+  "numero",
+  "comparacao",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "De cada 100 vagas de tecnologia, só 12 aceitam júnior.",
+  "Apenas 12% das vagas abertas são para quem está começando.",
+  "Das vagas de dev, menos de uma em cada oito aceita quem não tem experiência.",
+  "O resto pede pleno ou sênior, e é por isso que entrar é difícil.",
+  "Em 2021 eram 25 em cada 100; hoje são só 12."
+ ],
+ "exemplos_nao": [
+  "Um júnior ganha em média R$ 5 mil por mês.",
+  "Como montar um currículo para a primeira vaga em tecnologia.",
+  "O tempo médio para conseguir o primeiro emprego é de 8 meses."
+ ],
+ "temas": [
+  "júnior",
+  "primeiro emprego",
+  "mercado de trabalho"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "Quantas das 100 vagas aceitam júnior",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 6,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "12%"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "O que o número mede",
+   "obrigatorio": true,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "das vagas aceitam quem está começando"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "Linha de apoio",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O resto pede pleno ou sênior"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título curto",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Vagas de tecnologia abertas"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {},
+ "notas": "Dado de exemplo."
+}

@@ -1,0 +1,99 @@
+{
+ "id": "rosca_aporte_vs_juro",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra de quanto do patrimônio final veio do dinheiro depositado e quanto veio do rendimento dos juros compostos.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "Do total de 1 milhão, só 36% saiu do seu bolso; 64% foi juro sobre juro.",
+  "Em trinta anos, mais da metade do saldo é rendimento, não aporte.",
+  "Dos 380 mil acumulados, 120 mil foram depósitos e 260 mil foram juros.",
+  "No começo o aporte pesa mais; depois o juro assume o patrimônio.",
+  "Quanto mais tempo, maior a fatia dos juros no total que você tem."
+ ],
+ "exemplos_nao": [
+  "Esse banco cobra 14% ao mês no cartão.",
+  "Se inscreva e ative o sininho.",
+  "Em 1964 a inflação chegou a 90%."
+ ],
+ "temas": [
+  "juros_compostos",
+  "investimento"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "fatias do total; o valor é o percentual",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 6,
+   "min_itens": 2,
+   "max_itens": 3,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "O que você depositou",
+     "valor": "36"
+    },
+    {
+     "rotulo": "Juros sobre juros",
+     "valor": "64"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "total no furo",
+   "obrigatorio": false,
+   "max_car": 14,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "R$ 1 milhão"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "DE ONDE VEM O SEU PATRIMÔNIO"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": "Rosca de traço fino, fatias com pouco espaço entre si."
+}

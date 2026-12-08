@@ -1,0 +1,111 @@
+{
+ "id": "barras_solar_no_mundo",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "As barras crescem em ritmo acelerado, culminando em um salto visual da última barra para enfatizar o crescimento exponencial da energia solar.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "dado_temporal",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "A capacidade solar do mundo foi de 230 gigawatts em 2015 para mais de 1.500 em 2023.",
+  "Em oito anos, o mundo multiplicou a energia solar instalada por mais de seis.",
+  "Cada ano a solar bate um recorde: 2015, 2018, 2021, 2023 e cada vez mais alto.",
+  "A solar levou décadas para chegar ao primeiro terawatt e poucos anos para passar dele.",
+  "O ritmo de instalação solar não para de acelerar."
+ ],
+ "exemplos_nao": [
+  "O sol é uma estrela de tamanho médio.",
+  "Um painel doméstico produz de 3 a 5 kW.",
+  "A solar já é a fonte mais barata do Brasil."
+ ],
+ "temas": [
+  "energia solar",
+  "capacidade instalada"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "9:16",
+  "16:9"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "ano e valor em gigawatts",
+   "obrigatorio": true,
+   "max_car": 10,
+   "max_valor": 10,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "2015",
+     "valor": "230"
+    },
+    {
+     "rotulo": "2018",
+     "valor": "510"
+    },
+    {
+     "rotulo": "2021",
+     "valor": "940"
+    },
+    {
+     "rotulo": "2023",
+     "valor": "1.600"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "o que as barras medem",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Solar instalada no mundo, em GW"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "origem do dado",
+   "obrigatorio": false,
+   "max_car": 32,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: IRENA"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "barra": "pop"
+ },
+ "notas": ""
+}

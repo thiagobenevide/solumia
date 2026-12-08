@@ -1,0 +1,111 @@
+{
+ "id": "ranking_filas_acumulando",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Ordena as filas de mensagens pelo número de mensagens acumuladas, para mostrar onde está o gargalo do processamento assíncrono.",
+ "intencoes": [
+  "comparacao",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "A fila de notas fiscais acumulava 48.200 mensagens, quase dez vezes mais que a de e-mails.",
+  "Na segunda de manhã havia 48 mil notas na fila, 12 mil pedidos e só 900 e-mails.",
+  "Das filas do sistema, a de integração com o ERP é a que mais acumula: 48.200 mensagens.",
+  "Estoque tem 3.100 mensagens paradas; faturamento, 12.400; ERP, 48.200.",
+  "Ordenando as filas por backlog, a do ERP lidera e as outras parecem vazias perto dela.",
+  "O consumidor do ERP processa menos do que chega, e a fila só cresce."
+ ],
+ "exemplos_nao": [
+  "Uma fila guarda mensagens até que alguém consuma.",
+  "O Kafka foi criado no LinkedIn em 2011.",
+  "A empresa atende 3 milhões de clientes por mês."
+ ],
+ "temas": [
+  "filas",
+  "mensageria",
+  "gargalo"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "urgente"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Nome da fila e mensagens acumuladas, da maior para a menor",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 14,
+   "min_itens": 3,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Integração ERP",
+     "valor": "48.200"
+    },
+    {
+     "rotulo": "Faturamento",
+     "valor": "12.400"
+    },
+    {
+     "rotulo": "Estoque",
+     "valor": "3.100"
+    },
+    {
+     "rotulo": "E-mails",
+     "valor": "900"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Chamada no alto",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Mensagens paradas por fila"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Momento da medição",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Painel do broker, segunda, 9h"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "tick"
+ },
+ "notas": ""
+}

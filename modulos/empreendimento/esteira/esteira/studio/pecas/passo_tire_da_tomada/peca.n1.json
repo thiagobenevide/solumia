@@ -1,0 +1,124 @@
+{
+ "fundo_tela_cheia": "tela",
+ "elementos": [
+  {
+   "tipo": "caixa",
+   "nome": "Centro",
+   "regiao": "centro",
+   "disposicao": "fluxo",
+   "pesos": [
+    0.4,
+    1.0
+   ],
+   "espaco": 0.05,
+   "alinhar": "centro",
+   "filhos": [
+    {
+     "tipo": "caixa",
+     "nome": "Marcador",
+     "disposicao": "camadas",
+     "filhos": [
+      {
+       "tipo": "elipse",
+       "nome": "Circulo",
+       "d": 0.3,
+       "cor": "destaque",
+       "vertical": {
+        "d": 0.26
+       },
+       "contorno": 0.05
+      },
+      {
+       "tipo": "texto",
+       "nome": "Numero",
+       "conteudo": "{{numero}}",
+       "nivel": "numero",
+       "fonte": "fD",
+       "peso": 800,
+       "cor": "fundo",
+       "alinhar": "centro",
+       "tam": 0.3
+      }
+     ]
+    },
+    {
+     "tipo": "caixa",
+     "nome": "Texto",
+     "disposicao": "coluna",
+     "pesos": [
+      0.45,
+      2,
+      0.25
+     ],
+     "espaco": 0.015,
+     "alinhar": "centro",
+     "filhos": [
+      {
+       "tipo": "texto",
+       "nome": "Kicker",
+       "conteudo": "Passo",
+       "nivel": "rotulo",
+       "cor": "destaque",
+       "peso": 700,
+       "caps": true,
+       "tracking": 120
+      },
+      {
+       "tipo": "texto",
+       "nome": "Frase",
+       "conteudo": "{{frase}}",
+       "nivel": "titulo",
+       "fonte": "fD",
+       "peso": 700,
+       "tam": 0.065,
+       "cor": "texto"
+      },
+      {
+       "nome": "Traco",
+       "tipo": "retangulo",
+       "h": 0.02,
+       "cor": "destaque",
+       "w": 0.3
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "animacoes": [
+  {
+   "anim": "entrar",
+   "alvo": "Circulo",
+   "de": "aparecer",
+   "t": 0.0,
+   "dur": "0.6v"
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Numero",
+   "de": "aparecer",
+   "t": 0.3,
+   "dur": "0.3v"
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Kicker",
+   "de": "aparecer",
+   "t": 0.5,
+   "dur": "0.3v"
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Frase",
+   "de": "esq",
+   "t": 0.5,
+   "dur": "0.8v"
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Traco",
+   "de": "aparecer",
+   "t": 1.3
+  }
+ ]
+}

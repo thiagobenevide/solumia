@@ -1,0 +1,97 @@
+{
+ "id": "lista_o_que_quebra_na_versao",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Lista o que mudou de incompatível em uma nova versão de uma biblioteca ou API, para o desenvolvedor saber o que ajustar na migração.",
+ "intencoes": [
+  "lista",
+  "processo",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Na versão 3, o endpoint /v1/usuarios foi removido e agora tudo vai por /v2/users.",
+  "O método fetchAll passou a retornar uma Promise em vez de callback.",
+  "A configuração agora é em YAML, e o arquivo .ini deixou de ser lido.",
+  "O suporte ao Node 16 acabou, então o mínimo é o Node 20.",
+  "Os tokens antigos deixam de valer, e é preciso gerar novos.",
+  "Antes de atualizar, confira o que quebra: são cinco mudanças."
+ ],
+ "exemplos_nao": [
+  "Rode npm update para atualizar as dependências.",
+  "A versão 3 ficou duas vezes mais rápida que a 2.",
+  "Por que as bibliotecas mudam tanto de versão?"
+ ],
+ "temas": [
+  "programacao",
+  "versionamento",
+  "apis"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "urgente"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 6.0,
+ "duracao_max": 15.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "Cada mudança incompatível, em uma linha curta, com o que saiu e o que entrou.",
+   "obrigatorio": true,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Removido: /v1/usuarios (use /v2/users)",
+    "fetchAll agora retorna Promise",
+    "Configuração em YAML, sem .ini",
+    "Node 20 é o mínimo",
+    "Tokens antigos deixam de valer"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O que quebra na v3.0"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Guia de migração oficial"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": "Itens em monoespaço quando tiverem código; manter texto curto."
+}

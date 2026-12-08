@@ -1,0 +1,119 @@
+{
+ "id": "dois_numeros_lenda_registro",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Contrapõe o número que a lenda ou o cronista contou ao número que os registros e a arqueologia sustentam, com o real em destaque.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "narrativa_passado"
+ ],
+ "exemplos_sim": [
+  "Heródoto fala em 2 milhões de soldados persas, mas os historiadores calculam uns 200 mil.",
+  "A lenda diz que 300 espartanos seguraram o exército inteiro, só que havia milhares de aliados ao lado deles.",
+  "Os cronistas juravam que Átila tinha 500 mil guerreiros; a estimativa atual não passa de 50 mil.",
+  "Dizem que a Biblioteca de Alexandria guardava 700 mil rolos, mas os estudiosos falam em 40 mil.",
+  "Os relatos medievais contam 100 mil mortos na batalha, e os achados apontam umas 10 mil pessoas."
+ ],
+ "exemplos_nao": [
+  "Em 1800 o Brasil tinha 3 milhões de habitantes e hoje tem mais de 200 milhões.",
+  "Eu paguei 50 reais no livro e ele agora custa 80.",
+  "Roma teve 7 reis e depois virou república."
+ ],
+ "temas": [
+  "historia antiga",
+  "mitos",
+  "exercitos"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero_a",
+   "tipo": "numero",
+   "descricao": "número da lenda ou do cronista (o esperado)",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "2 milhões"
+  },
+  {
+   "nome": "numero_b",
+   "tipo": "numero",
+   "descricao": "número sustentado pelos registros (o real)",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "200 mil"
+  },
+  {
+   "nome": "rotulo_a",
+   "tipo": "texto",
+   "descricao": "quem afirma o primeiro número",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Segundo Heródoto"
+  },
+  {
+   "nome": "rotulo_b",
+   "tipo": "texto",
+   "descricao": "quem sustenta o segundo número",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Estimativa atual"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "o que está sendo contado",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Soldados persas na invasão da Grécia"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero_a",
+  "numero_b"
+ ],
+ "sfx": {},
+ "notas": ""
+}

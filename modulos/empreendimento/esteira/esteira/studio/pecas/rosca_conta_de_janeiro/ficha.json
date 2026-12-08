@@ -1,0 +1,116 @@
+{
+ "id": "rosca_conta_de_janeiro",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra de que contas é feito o susto de janeiro, em fatias de rosca que somam o total no furo, para lembrar que as despesas do começo do ano são previsíveis.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "Janeiro chega com IPVA, IPTU, material escolar e matrícula: quase 6 mil reais.",
+  "O 13º já tem destino: seguro, IPVA e a volta às aulas.",
+  "Dessas despesas de janeiro, o IPVA é a maior fatia.",
+  "Quando janeiro chega, a conta fixa de uma família com filho na escola passa de 5 mil.",
+  "Todo ano as mesmas contas aparecem em janeiro e todo ano a gente se assusta.",
+  "Veja como o dinheiro do 13º some: um terço vai para o carro."
+ ],
+ "exemplos_nao": [
+  "O 13º salário é pago em duas parcelas, em novembro e dezembro.",
+  "Em janeiro de 2020 o dólar fechou a 4 reais.",
+  "Compare os planos de seguro de carro antes de renovar.",
+  "Guarde 10% do salário todo mês."
+ ],
+ "temas": [
+  "janeiro",
+  "13º salário",
+  "despesas sazonais",
+  "planejamento"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "cada conta de janeiro e o valor em reais",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 10,
+   "min_itens": 3,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "IPVA",
+     "valor": "1800"
+    },
+    {
+     "rotulo": "Matrícula",
+     "valor": "1400"
+    },
+    {
+     "rotulo": "IPTU",
+     "valor": "1100"
+    },
+    {
+     "rotulo": "Material escolar",
+     "valor": "900"
+    },
+    {
+     "rotulo": "Seguro do carro",
+     "valor": "700"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "soma das contas, no furo",
+   "obrigatorio": false,
+   "max_car": 14,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "R$ 5.900"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "A conta que chega em janeiro"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares",
+  "total"
+ ],
+ "sfx": {},
+ "notas": "Template rosca."
+}

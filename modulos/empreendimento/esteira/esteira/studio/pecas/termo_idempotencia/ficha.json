@@ -1,0 +1,93 @@
+{
+ "id": "termo_idempotencia",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Define idempotência como rodar o mesmo processo várias vezes e chegar sempre ao mesmo resultado, com o exemplo do botão do elevador.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Idempotência é rodar o pipeline duas vezes e o resultado ser o mesmo, sem linhas duplicadas.",
+  "É como apertar o botão do elevador cinco vezes: ele vem uma vez só.",
+  "Se a carga falhou no meio, um processo idempotente pode ser refeito sem medo.",
+  "O termo parece difícil, mas a ideia é simples: repetir não muda o resultado.",
+  "Sem isso, reprocessar a base de ontem duplica todas as vendas.",
+  "Quem dá reprocessamento sem medo agradece à idempotência."
+ ],
+ "exemplos_nao": [
+  "Idempotência é um conceito de matemática do século XIX.",
+  "Agora vamos ver como configurar o agendador do pipeline.",
+  "Quantas linhas essa tabela tem depois da carga?"
+ ],
+ "temas": [
+  "engenharia de dados",
+  "pipeline",
+  "conceitos"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 6.0,
+ "duracao_max": 16.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "O termo técnico",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Idempotência"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "Definição em linguagem simples, com uma comparação do dia a dia",
+   "obrigatorio": true,
+   "max_car": 150,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Rodar o mesmo processo de novo e chegar ao mesmo resultado, como apertar o botão do elevador cinco vezes: ele só vem uma vez."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "Chamada curta acima do termo",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O que salva o reprocessamento"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "termo"
+ ],
+ "sfx": {
+  "traco": "swoosh"
+ },
+ "notas": "Template termo."
+}

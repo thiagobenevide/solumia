@@ -1,0 +1,98 @@
+{
+ "id": "lista_negociar_alem_do_salario",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Lista itens negociáveis além do salário com um efeito de foco que percorre a lista, destacando um item por vez antes de revelar o pacote completo.",
+ "intencoes": [
+  "lista",
+  "processo",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Além do salário, negocie bônus, home office, férias extras e verba para cursos.",
+  "Quando a empresa não sobe o salário, peça outras coisas: horário flexível, plano de saúde melhor, ajuda de estudo.",
+  "Uma proposta tem mais cinco itens negociáveis do que só o valor mensal.",
+  "Na hora da oferta, olhe o pacote: bônus anual, benefícios, jornada, carreira e treinamento.",
+  "Se o teto salarial está fechado, abra outra frente de negociação."
+ ],
+ "exemplos_nao": [
+  "Nunca aceite a primeira oferta sem pensar.",
+  "O salário médio de um analista é de R$ 5.000.",
+  "Quanto você precisa ganhar para viver bem?"
+ ],
+ "temas": [
+  "negociacao",
+  "salario",
+  "carreira"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "itens curtos, sem verbo",
+   "obrigatorio": true,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Bônus anual",
+    "Dias extras de folga",
+    "Trabalho remoto",
+    "Verba para cursos",
+    "Data de revisão do salário"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "NEGOCIE ALÉM DO SALÁRIO"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": ""
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "itens": "pop"
+ },
+ "notas": "Template lista."
+}

@@ -1,0 +1,92 @@
+{
+ "id": "frase_invalidar_cache",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Destaca o aviso clássico de que invalidar cache e nomear coisas são as partes difíceis da computação, lembrando que cache sem estratégia de invalidação vira bug.",
+ "intencoes": [
+  "citacao",
+  "alerta",
+  "destaque",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Como diz a frase famosa: só há duas coisas difíceis em computação, invalidar cache e dar nome às coisas.",
+  "Colocar cache é fácil, o difícil é saber quando jogar o dado fora.",
+  "Cache errado não derruba o sistema, ele serve dado velho em silêncio.",
+  "Cache é um atalho, mas todo atalho cobra um preço: a invalidação.",
+  "Quem coloca cache sem plano de invalidação cria um bug que ninguém reproduz."
+ ],
+ "exemplos_nao": [
+  "Cache guarda o resultado de consultas caras para responder mais rápido.",
+  "Com Redis, o tempo de resposta caiu 80%.",
+  "Qual estratégia de cache você usaria nesse caso?"
+ ],
+ "temas": [
+  "arquitetura de software",
+  "cache"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "baixa",
+ "peso": "texto",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 120,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Só há duas coisas difíceis em computação: invalidar cache e dar nome às coisas."
+  },
+  {
+   "nome": "autor",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Phil Karlton"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Cache não é de graça"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {},
+ "notas": ""
+}

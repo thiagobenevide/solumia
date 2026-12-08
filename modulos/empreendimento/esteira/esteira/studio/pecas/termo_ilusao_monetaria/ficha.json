@@ -1,0 +1,95 @@
+{
+ "id": "termo_ilusao_monetaria",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Define ilusão monetária: achar que ganha mais só porque o número do salário subiu, sem ver que os preços subiram junto ou mais.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Ilusão monetária é achar que está ganhando mais só porque o número do salário subiu.",
+  "O termo ilusão monetária explica por que um aumento de 5% com inflação de 6% parece ganho, mas é perda.",
+  "Chamamos de ilusão monetária olhar o valor nominal e esquecer o poder de compra.",
+  "Quando seu salário vai de 3 mil para 3.150 e tudo sobe 7%, isso é ilusão monetária.",
+  "Esse viés tem nome: ilusão monetária.",
+  "O número maior no contracheque nem sempre significa mais dinheiro de verdade."
+ ],
+ "exemplos_nao": [
+  "A inflação de março foi de 0,16%.",
+  "Quanto você precisa guardar por mês?",
+  "O dólar subiu e o petróleo também.",
+  "Veja a comparação entre poupança e CDB."
+ ],
+ "temas": [
+  "inflação",
+  "salário",
+  "economia comportamental"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "o termo definido",
+   "obrigatorio": true,
+   "max_car": 32,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Ilusão monetária"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "definição em linguagem simples",
+   "obrigatorio": true,
+   "max_car": 160,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Achar que ganha mais só porque o número do salário subiu, sem ver que os preços subiram junto ou mais."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "chamada curta no alto",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Armadilha da inflação"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "termo",
+  "definicao"
+ ],
+ "sfx": {
+  "termo": "stamp"
+ },
+ "notas": ""
+}

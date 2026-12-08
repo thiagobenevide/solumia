@@ -49,11 +49,13 @@ def test_claude_classifies_pending(api: TestClient) -> None:
     async def fake(req: dict[str, Any]) -> dict[str, Any]:
         assert "livro" in req["prompt"]
         return {"itens": [{"id": a["id"], "material": "livro", "subtipo": "livro técnico",
-                           "autores": "Kleppmann, M.", "ano": 2017, "area": "Dados"}]}
+                           "autores": "Kleppmann, M.", "ano": 2017, "area": "Dados",
+                           "resumo": "Sistemas de dados."}]}
 
     rewrite.executar_json = fake
     rewrite.disponivel = lambda: ""
-    with api:  # one event loop for the whole block: the background task keeps running between requests
+    # one event loop for the whole block: the background task keeps running between requests
+    with api:
         r = api.post("/api/arquivos/literatura/classificar", json={})
         assert r.status_code == 202, r.text
         for _ in range(50):
@@ -62,3 +64,6 @@ def test_claude_classifies_pending(api: TestClient) -> None:
             time.sleep(0.05)
         item = _items(api)[a["id"]]
     assert item["material"] == "livro" and item["autores"] == "Kleppmann, M."
+    assert item["resumo"] == "Sistemas de dados."
+    r = api.patch(f"/api/arquivos/{a['id']}", json={"notas": "ler cap. 5"})
+    assert r.status_code == 200 and _items(api)[a["id"]]["notas"] == "ler cap. 5"

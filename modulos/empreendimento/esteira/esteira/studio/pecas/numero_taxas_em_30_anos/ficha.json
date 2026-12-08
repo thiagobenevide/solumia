@@ -1,0 +1,109 @@
+{
+ "id": "numero_taxas_em_30_anos",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra o valor total pago só em taxa de administração ao longo de décadas: um número gigante que conta e um traço de marcas, uma por ano.",
+ "intencoes": [
+  "numero",
+  "alerta",
+  "destaque",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Uma taxa de 2% ao ano parece pouco, mas em trinta anos ela leva cerca de R$ 340 mil do seu bolso.",
+  "Aportando mil reais por mês, você entrega mais de trezentos mil reais em taxa de administração.",
+  "Cada ano com taxa alta deixa uma marca: no fim, são R$ 340.000 pagos ao gestor.",
+  "A taxa que você nunca viu no extrato soma R$ 340 mil em três décadas.",
+  "Um fundo caro cobra, só de administração, o equivalente a um apartamento pequeno em trinta anos."
+ ],
+ "exemplos_nao": [
+  "Taxa de administração de 0,5% é o padrão dos ETFs.",
+  "Quanto você paga de taxa hoje?",
+  "Em 2020 a Selic chegou a 2% ao ano."
+ ],
+ "temas": [
+  "financas",
+  "fundos",
+  "taxas"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "total pago em taxas, em reais",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "R$ 340.000"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "o que o número mede",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "pagos só de taxa de administração"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "premissa da conta",
+   "obrigatorio": false,
+   "max_car": 70,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "R$ 1.000 por mês, 30 anos, taxa de 2% ao ano"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada curta",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O custo de 30 anos"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {
+  "numero": "tick",
+  "final": "stamp"
+ },
+ "notas": ""
+}

@@ -1,0 +1,108 @@
+{
+ "id": "numero_gpu_preco_de_carro",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Uma única GPU de datacenter custa tanto quanto um carro popular: o valor em dólares conta até o fim e um traço de régua mede o tamanho da conta.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "Cada placa dessas, uma só, custa uns 30 mil dólares.",
+  "Uma GPU de ponta sai pelo preço de um carro zero.",
+  "E um datacenter inteiro compra dezenas de milhares delas.",
+  "Só o chip custa 40 mil dólares, sem contar a energia.",
+  "Montar um cluster de treino começa em milhões, e cada placa vale uma casa pequena."
+ ],
+ "exemplos_nao": [
+  "A GPU foi inventada para jogos nos anos 90.",
+  "O mercado de chips cresceu bastante nos últimos anos.",
+  "Quanto custa treinar um modelo inteiro?"
+ ],
+ "temas": [
+  "tecnologia",
+  "ia",
+  "custo de computação"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 7.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "valor da GPU, com unidade ou sufixo",
+   "obrigatorio": true,
+   "max_car": 14,
+   "max_valor": 14,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "30 mil"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "o que o número mede",
+   "obrigatorio": true,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "dólares por uma única GPU de datacenter"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "linha de contexto que amplia a escala",
+   "obrigatorio": false,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "e um datacenter compra dezenas de milhares"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada curta no alto",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O PREÇO DE UM CHIP"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {
+  "numero": "tick",
+  "traco": "whoosh"
+ },
+ "notas": ""
+}

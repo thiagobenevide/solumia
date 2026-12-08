@@ -1,0 +1,108 @@
+{
+ "id": "geo_linha_transicao_demografica",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Marcos de população no tempo: de um pico a uma queda ou de uma explosão a uma estagnação, com o último marco, o do contraste, em destaque.",
+ "intencoes": [
+  "dado_temporal",
+  "narrativa_passado"
+ ],
+ "exemplos_sim": [
+  "Em 1960 a China tinha 660 milhões de pessoas, em 2000 chegou a 1,26 bilhão, em 2022 atingiu o pico e hoje começa a encolher.",
+  "O Japão passou de 70 milhões em 1950 para 128 milhões em 2010, e hoje perde 500 mil por ano.",
+  "A Nigéria tinha 45 milhões em 1960, 120 milhões em 2000 e 220 milhões hoje, com projeção de 400 milhões em 2050.",
+  "A população da Rússia chegou a 148 milhões em 1991, e hoje perdeu 4 milhões.",
+  "A Índia passou a China em 2023 e deve chegar a 1,7 bilhão em 2060."
+ ],
+ "exemplos_nao": [
+  "Hoje a China tem 1,4 bilhão de habitantes.",
+  "Compare o PIB dos dois países.",
+  "Cinco etapas do acordo comercial."
+ ],
+ "temas": [
+  "geopolitica",
+  "populacao",
+  "demografia"
+ ],
+ "neutra": true,
+ "tom": [
+  "calma",
+  "dramatica"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Rótulo é o ano; valor é o evento ou a população naquele marco.",
+   "obrigatorio": true,
+   "max_car": 10,
+   "max_valor": 40,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "1960",
+     "valor": "660 milhões"
+    },
+    {
+     "rotulo": "2000",
+     "valor": "1,26 bilhão"
+    },
+    {
+     "rotulo": "2022",
+     "valor": "Pico: 1,43 bilhão"
+    },
+    {
+     "rotulo": "2024",
+     "valor": "Começa a encolher"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "População da China"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: ONU"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": "Template linha_do_tempo. Difere de geo_alianca_marcos por falar de população."
+}

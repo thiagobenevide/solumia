@@ -1,0 +1,112 @@
+{
+ "id": "rosca_reservas_mundiais",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra de que moedas é feita a reserva dos bancos centrais do mundo, em fatias proporcionais, com o dólar dominando a rosca.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "Perto de 58% das reservas dos bancos centrais do mundo estão em dólar.",
+  "O euro responde por cerca de 20% das reservas globais.",
+  "O iene e a libra dividem uma fatia pequena, de uns 5% cada.",
+  "O yuan, apesar da segunda maior economia, tem só cerca de 2% das reservas.",
+  "Veja de que moedas os países guardam o seu dinheiro de segurança."
+ ],
+ "exemplos_nao": [
+  "O dólar fechou a R$ 5,30 hoje.",
+  "Contar a história do padrão-ouro.",
+  "Qual moeda vai valer mais no ano que vem?"
+ ],
+ "temas": [
+  "moedas",
+  "dólar",
+  "reservas internacionais"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "9:16",
+  "16:9"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "de 3 a 5 moedas: nome e participação em %",
+   "obrigatorio": true,
+   "max_car": 14,
+   "max_valor": 8,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Dólar",
+     "valor": "58%"
+    },
+    {
+     "rotulo": "Euro",
+     "valor": "20%"
+    },
+    {
+     "rotulo": "Iene",
+     "valor": "6%"
+    },
+    {
+     "rotulo": "Libra",
+     "valor": "5%"
+    },
+    {
+     "rotulo": "Outras",
+     "valor": "11%"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "o total no furo",
+   "obrigatorio": false,
+   "max_car": 14,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "US$ 12 tri"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "o que a rosca mostra",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Reservas dos bancos centrais"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "pares": "swoosh"
+ },
+ "notas": ""
+}

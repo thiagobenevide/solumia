@@ -1,0 +1,108 @@
+{
+ "id": "ranking_horas_para_aprender",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Ordena habilidades pelo tempo estimado de estudo para atingir o básico, da que leva mais tempo para a que leva menos.",
+ "intencoes": [
+  "comparacao",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "Aprender um idioma leva mais horas do que aprender planilhas.",
+  "Quantas horas para dominar o básico de cada habilidade.",
+  "Programação exige 300 horas; Excel, 40.",
+  "Veja quais habilidades pedem mais tempo de estudo.",
+  "Do idioma ao Excel: o tempo de estudo até o nível básico."
+ ],
+ "exemplos_nao": [
+  "Estude uma hora por dia.",
+  "O salário de programador é 8 mil.",
+  "Em 2020, 40% aprendeu inglês."
+ ],
+ "temas": [
+  "habilidades",
+  "estudo",
+  "carreira"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Habilidade e horas",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 8,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Inglês",
+     "valor": "600 h"
+    },
+    {
+     "rotulo": "Programação",
+     "valor": "300 h"
+    },
+    {
+     "rotulo": "Design",
+     "valor": "150 h"
+    },
+    {
+     "rotulo": "Excel",
+     "valor": "40 h"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Horas até o básico"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Estimativa média"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "pares": "swoosh"
+ },
+ "notas": ""
+}

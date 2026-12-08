@@ -1,0 +1,88 @@
+{
+ "id": "riscado_curriculo_dev",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Lista o que tirar do currículo de quem busca vaga em tecnologia, cada frase riscada, para evitar erros comuns que afastam recrutadores.",
+ "intencoes": [
+  "lista",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "Tire do currículo o 'objetivo: crescer profissionalmente', que não diz nada.",
+  "Pacote Office não é diferencial para vaga de dev.",
+  "Curso de oito horas listado como formação enfraquece o currículo.",
+  "Não escreva 'conhecimentos em informática'; diga as tecnologias que você usa.",
+  "Nada de barras de nível de habilidade com 80% em Python.",
+  "Remova o e-mail antigo e a foto 3x4: o recrutador não pede.",
+  "Currículo de duas páginas para júnior é quase sempre exagero."
+ ],
+ "exemplos_nao": [
+  "O currículo ideal tem uma página, projetos e links para o GitHub.",
+  "Liste projetos com o resultado que eles geraram.",
+  "Um bom currículo conta o que você entregou."
+ ],
+ "temas": [
+  "carreira",
+  "tecnologia",
+  "curriculo"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "urgente"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "Frases ou hábitos a cortar do currículo",
+   "obrigatorio": true,
+   "max_car": 44,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Objetivo: crescer profissionalmente",
+    "Conhecimentos em pacote Office",
+    "Barra de nível: Python 80%",
+    "Curso de 8 horas como formação"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Chamada acima da lista",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Tire do currículo de dev"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {
+  "traco": "swoosh",
+  "item": "tick"
+ },
+ "notas": "Frases curtas, de preferência de uma linha."
+}

@@ -1,0 +1,120 @@
+{
+ "id": "dois_numeros_estimativa_dev",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Contrapõe o tempo que o programador estimou para uma tarefa ao tempo que ela realmente levou, com o segundo número em destaque como a revelação.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "narrativa_passado"
+ ],
+ "exemplos_sim": [
+  "Eu disse que levava 2 horas, levou 3 dias.",
+  "Estimei meia hora para trocar um botão de cor e gastei 2 dias.",
+  "A tarefa 'rápida' era de 1 hora no papel e virou 2 semanas.",
+  "Prometi entregar em 2 dias, entreguei em 11.",
+  "O chefe pediu prazo, eu falei 4 horas. Foram 3 dias de dor de cabeça."
+ ],
+ "exemplos_nao": [
+  "Metade dos projetos de software estoura o prazo.",
+  "Quanto tempo você leva para fazer uma tarefa simples?",
+  "Em 2010 eram 5 linguagens populares e hoje são 12."
+ ],
+ "temas": [
+  "programação",
+  "estimativa",
+  "prazo"
+ ],
+ "neutra": true,
+ "tom": [
+  "leve",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 7.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero_a",
+   "tipo": "numero",
+   "descricao": "tempo estimado, com unidade",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 8,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "2 h"
+  },
+  {
+   "nome": "numero_b",
+   "tipo": "numero",
+   "descricao": "tempo real, com unidade",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 8,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "3 dias"
+  },
+  {
+   "nome": "rotulo_a",
+   "tipo": "texto",
+   "descricao": "o que o primeiro mede",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "o que eu prometi"
+  },
+  {
+   "nome": "rotulo_b",
+   "tipo": "texto",
+   "descricao": "o que o segundo mede",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "o que levou de verdade"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada curta no alto",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "A tarefa rápida"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero_b"
+ ],
+ "sfx": {
+  "numero_b": "boom"
+ },
+ "notas": "Template dois_numeros. Os dois valores devem trazer unidade de tempo."
+}

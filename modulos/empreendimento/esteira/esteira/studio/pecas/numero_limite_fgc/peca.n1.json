@@ -1,0 +1,168 @@
+{
+ "fundo_tela_cheia": "tela",
+ "elementos": [
+  {
+   "tipo": "caixa",
+   "nome": "Topo",
+   "regiao": "topo",
+   "filhos": [
+    {
+     "tipo": "texto",
+     "nome": "Titulo",
+     "conteudo": "{{titulo}}",
+     "nivel": "destaque",
+     "fonte": "fD",
+     "peso": 700,
+     "se": {
+      "encaixe": "titulo"
+     },
+     "tam": 0.065
+    }
+   ]
+  },
+  {
+   "tipo": "caixa",
+   "nome": "Centro",
+   "regiao": "centro",
+   "disposicao": "coluna",
+   "pesos": [
+    3.0,
+    0.1,
+    1.0,
+    0.25,
+    0.25,
+    0.25
+   ],
+   "espaco": 0.015,
+   "filhos": [
+    {
+     "tipo": "texto",
+     "nome": "Numero",
+     "conteudo": "{{numero}}",
+     "nivel": "numero",
+     "fonte": "fD",
+     "peso": 800,
+     "cor": "destaque",
+     "numero": true,
+     "tam": 0.35,
+     "alinhar": "centro"
+    },
+    {
+     "tipo": "retangulo",
+     "nome": "Traco",
+     "w": 0.35,
+     "h": 0.008,
+     "cor": "destaque"
+    },
+    {
+     "tipo": "texto",
+     "nome": "Rotulo",
+     "conteudo": "{{rotulo}}",
+     "nivel": "destaque",
+     "peso": 600
+    },
+    {
+     "nome": "Regua",
+     "tipo": "retangulo",
+     "h": 0.005,
+     "cor": "destaque",
+     "w": 0.3
+    },
+    {
+     "nome": "Tique",
+     "tipo": "retangulo",
+     "w": 0.005,
+     "h": 0.03,
+     "cor": "destaque"
+    },
+    {
+     "nome": "ReguaApoio",
+     "tipo": "retangulo",
+     "h": 0.005,
+     "cor": "apoio",
+     "w": 0.3
+    }
+   ]
+  },
+  {
+   "tipo": "caixa",
+   "nome": "Base",
+   "regiao": "base",
+   "filhos": [
+    {
+     "tipo": "texto",
+     "nome": "Contexto",
+     "conteudo": "{{contexto}}",
+     "nivel": "corpo",
+     "se": {
+      "encaixe": "contexto"
+     }
+    }
+   ]
+  }
+ ],
+ "animacoes": [
+  {
+   "anim": "entrar",
+   "alvo": "Titulo",
+   "de": "esq",
+   "t": 0.0,
+   "dur": 0.5
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Numero",
+   "de": "escala",
+   "t": 0.1,
+   "dur": 0.8
+  },
+  {
+   "anim": "contar",
+   "alvo": "Numero",
+   "t": 0.1,
+   "dur": "1.1v"
+  },
+  {
+   "anim": "tracar",
+   "alvo": "Traco",
+   "t": 0.6,
+   "dur": "0.6v"
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Rotulo",
+   "de": "baixo",
+   "t": 0.7,
+   "dur": "0.5v"
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Contexto",
+   "de": "aparecer",
+   "t": 1.0,
+   "dur": "0.6v"
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Regua",
+   "de": "esq",
+   "t": 0.6,
+   "dur": 0.8
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Tique",
+   "de": "aparecer",
+   "t": 1.2,
+   "dur": 0.3
+  },
+  {
+   "anim": "entrar",
+   "alvo": "ReguaApoio",
+   "de": "esq",
+   "t": 1.2,
+   "dur": 0.8
+  }
+ ],
+ "botao_velocidade": "contagem"
+}

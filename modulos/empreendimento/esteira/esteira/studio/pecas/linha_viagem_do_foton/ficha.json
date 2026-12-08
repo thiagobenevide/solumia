@@ -1,0 +1,112 @@
+{
+ "id": "linha_viagem_do_foton",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Conta em marcos de tempo a viagem de um fóton, do núcleo do Sol até a Terra: dezenas de milhares de anos para sair e só oito minutos para chegar.",
+ "intencoes": [
+  "processo",
+  "dado_temporal",
+  "narrativa_passado"
+ ],
+ "exemplos_sim": [
+  "A luz que aquece sua pele hoje nasceu no núcleo do Sol há dezenas de milhares de anos.",
+  "Um fóton gerado na fusão leva de 10 mil a mais de 100 mil anos para atravessar o interior do Sol.",
+  "Depois que ele escapa da superfície, a viagem até a Terra leva só oito minutos e vinte segundos.",
+  "No núcleo, a luz esbarra em partículas bilhões de vezes e anda em zigue-zague, por isso demora tanto para sair.",
+  "Da fusão no centro até seus olhos, a luz do Sol passa por três etapas: o núcleo, o interior denso e o espaço livre.",
+  "Mais de 99,9% do tempo da viagem acontece dentro do Sol, e não no espaço entre ele e nós."
+ ],
+ "exemplos_nao": [
+  "A luz da Lua leva cerca de 1,3 segundo para chegar à Terra. (é distância até um destino; já existe peça de linha do tempo da luz até cada lugar)",
+  "O Sol vai virar uma gigante vermelha em cerca de 5 bilhões de anos. (futuro do Sol, não viagem da luz)",
+  "A luz de Andrômeda leva 2,5 milhões de anos para chegar. (um único dado; use número ou termo)"
+ ],
+ "temas": [
+  "astronomia",
+  "sol",
+  "luz"
+ ],
+ "neutra": true,
+ "tom": [
+  "calma",
+  "didatica"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 8.0,
+ "duracao_max": 20.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Marcos em ordem: rotulo é o tempo ou o lugar em destaque; valor é o que acontece naquele marco.",
+   "obrigatorio": true,
+   "max_car": 18,
+   "max_valor": 50,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Núcleo",
+     "valor": "A fusão libera o fóton"
+    },
+    {
+     "rotulo": "~100 mil anos",
+     "valor": "Zigue-zague pelo interior denso"
+    },
+    {
+     "rotulo": "Superfície",
+     "valor": "Escapa e viaja livre"
+    },
+    {
+     "rotulo": "8 min 20 s",
+     "valor": "Chega à Terra"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Chamada curta no alto.",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "A viagem de um raio de sol"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Fonte ou nota de estimativa, discreta.",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "estimativas variam de 10 mil a 170 mil anos"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "tick"
+ },
+ "notas": "A estimativa do tempo de saída do fóton varia muito entre estudos; manter 'cerca de' no texto e a nota de fonte."
+}

@@ -1,0 +1,90 @@
+{
+ "id": "termo_selic_2",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Define a Selic como a taxa básica de juros do país, o preço do dinheiro que move rendimentos e financiamentos.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Selic é a taxa básica de juros da economia brasileira.",
+  "A Selic é o preço do dinheiro, definido pelo Copom.",
+  "Quando a Selic sobe, o crédito fica mais caro e a renda fixa rende mais.",
+  "Selic: taxa que serve de base para todos os outros juros.",
+  "Entenda o que é a Selic antes de escolher onde investir."
+ ],
+ "exemplos_nao": [
+  "Seu dinheiro rendeu 6% e a inflação foi de 9%.",
+  "Passo 1: abra uma conta.",
+  "Compare o CDB com a poupança."
+ ],
+ "temas": [
+  "juros"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 18,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "SELIC"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 150,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "A taxa básica de juros do país: o preço do dinheiro que serve de base para empréstimos e investimentos."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "TERMO DO MERCADO"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "termo"
+ ],
+ "sfx": {
+  "termo": "type"
+ },
+ "notas": ""
+}

@@ -1,0 +1,97 @@
+{
+ "id": "anel_comercio_suez",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra que fatia do comércio ou do fluxo mundial passa por um ponto crítico, num anel que se preenche até a porcentagem.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "comparacao"
+ ],
+ "exemplos_sim": [
+  "Cerca de 12% do comércio mundial passa pelo Canal de Suez.",
+  "Um quinto do petróleo do mundo passa pelo Estreito de Ormuz.",
+  "Cerca de 25% do comércio marítimo passa pelo Estreito de Malaca.",
+  "Quase 40% do comércio global de mercadorias vai de navio por poucos portos.",
+  "A China responde por cerca de 30% da produção industrial do mundo.",
+  "O dólar aparece em cerca de 88% das trocas de moedas."
+ ],
+ "exemplos_nao": [
+  "O canal de Suez foi aberto em 1869.",
+  "Em 2021 um navio encalhou e parou o canal por seis dias.",
+  "Compare quatro rotas marítimas num gráfico de barras."
+ ],
+ "temas": [
+  "comercio",
+  "logistica"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "percentual",
+   "tipo": "pares",
+   "descricao": "rótulo do que o número mede e o valor em %",
+   "obrigatorio": true,
+   "max_car": 50,
+   "max_valor": 8,
+   "min_itens": 1,
+   "max_itens": 1,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "do comércio mundial passa pelo Canal de Suez",
+     "valor": "12%"
+    }
+   ]
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: OMC"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Um gargalo mundial"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "percentual"
+ ],
+ "sfx": {},
+ "notas": ""
+}

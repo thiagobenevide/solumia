@@ -1,0 +1,116 @@
+{
+ "id": "barras_idade_de_quem_usa_ia",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "As barras crescem em cinza para mostrar a escada de uso e, após uma pausa, apenas a barra de destaque ganha cor e pulso para enfatizar o líder.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "dado_temporal",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "Entre 18 e 24 anos, 7 em cada 10 já usam IA toda semana. Acima de 65, só 1 em cada 10.",
+  "O uso cai a cada faixa: 70% entre jovens, 52% aos 35, 31% aos 50 e 12% aos 65.",
+  "Quem tem de 25 a 34 anos lidera o uso de assistentes de IA no trabalho, com 64%.",
+  "Os mais jovens usam 6 vezes mais que os idosos.",
+  "Por faixa de idade, o uso foi de 18% a 71%, e a diferença é enorme.",
+  "A adoção entre os mais velhos dobrou em um ano, mas ainda é a menor."
+ ],
+ "exemplos_nao": [
+  "O número de usuários passou de 1 milhão para 100 milhões em dois meses.",
+  "Veja a evolução do preço da GPU de 2018 a 2024.",
+  "A IA vai mudar tudo, queira você ou não.",
+  "Os três países que mais usam IA são Índia, EUA e Brasil."
+ ],
+ "temas": [
+  "tecnologia",
+  "ia",
+  "usuarios"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 11.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Faixa de idade e percentual de uso",
+   "obrigatorio": true,
+   "max_car": 14,
+   "max_valor": 8,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "18–24",
+     "valor": "71%"
+    },
+    {
+     "rotulo": "25–34",
+     "valor": "64%"
+    },
+    {
+     "rotulo": "35–49",
+     "valor": "43%"
+    },
+    {
+     "rotulo": "50–64",
+     "valor": "27%"
+    },
+    {
+     "rotulo": "65+",
+     "valor": "12%"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quem usa IA toda semana"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: pesquisa de adoção, 2025"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": ""
+}

@@ -1,0 +1,109 @@
+{
+ "id": "barras_dividend_yield_setores",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Compara o dividend yield médio por setor da bolsa, para mostrar onde os dividendos costumam ser mais generosos.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "Elétricas e bancos costumam pagar mais dividendos: veja o yield médio de cada setor.",
+  "Qual setor da bolsa paga mais? Saneamento, energia, bancos e tecnologia lado a lado.",
+  "O dividend yield muda muito de setor para setor: tecnologia paga quase nada.",
+  "Comparando o yield dos setores, as empresas maduras lideram.",
+  "Quanto cada setor devolve de dividendo por ano em relação ao preço da ação."
+ ],
+ "exemplos_nao": [
+  "O dividendo é pago em datas definidas pela empresa.",
+  "Empresa que paga dividendo alto sempre é boa compra.",
+  "Em 2020 a Selic caiu para 2% ao ano."
+ ],
+ "temas": [
+  "investimentos",
+  "dividendos"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 16,
+   "max_valor": 8,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Energia",
+     "valor": "7,2%"
+    },
+    {
+     "rotulo": "Bancos",
+     "valor": "6,5%"
+    },
+    {
+     "rotulo": "Saneamento",
+     "valor": "5,1%"
+    },
+    {
+     "rotulo": "Varejo",
+     "valor": "2,3%"
+    },
+    {
+     "rotulo": "Tecnologia",
+     "valor": "0,8%"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Dividend yield médio por setor"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: levantamento próprio"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": ""
+}

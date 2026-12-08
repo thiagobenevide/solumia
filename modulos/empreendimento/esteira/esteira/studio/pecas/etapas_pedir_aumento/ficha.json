@@ -1,0 +1,100 @@
+{
+ "id": "etapas_pedir_aumento",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra em até quatro etapas como se prepara e se faz um pedido de aumento, da lista de entregas até o número dito em voz alta.",
+ "intencoes": [
+  "processo",
+  "lista",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Para pedir aumento: liste suas entregas, pesquise o mercado, marque a conversa e peça um número.",
+  "Primeiro você junta provas do que entregou, depois descobre quanto o mercado paga.",
+  "Passo a passo: prepare, pesquise, agende e proponha um valor.",
+  "Quem pede aumento sem dado ouve não; quem leva três resultados ouve talvez.",
+  "Antes da reunião, anote quanto dinheiro você economizou ou gerou para a empresa.",
+  "O pedido tem uma ordem: evidência, referência de mercado, conversa e número."
+ ],
+ "exemplos_nao": [
+  "Hoje o primeiro passo é abrir uma conta de reserva.",
+  "Mito: trabalhar mais horas garante promoção.",
+  "Pós-graduados ganham 5 vezes mais."
+ ],
+ "temas": [
+  "carreira",
+  "salário",
+  "negociação"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "urgente"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "9:16",
+  "16:9"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 11.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "Cada etapa em frase curta de ação",
+   "obrigatorio": true,
+   "max_car": 34,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 4,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Liste o que você entregou",
+    "Pesquise o salário do mercado",
+    "Marque uma conversa",
+    "Diga o número que quer"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 34,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Como pedir aumento"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": ""
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {
+  "cartao": "pop"
+ },
+ "notas": "Molde: etapas. Cartões empilhados no 9:16."
+}

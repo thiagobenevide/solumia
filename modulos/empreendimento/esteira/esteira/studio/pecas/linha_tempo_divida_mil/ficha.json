@@ -1,0 +1,110 @@
+{
+ "id": "linha_tempo_divida_mil",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "O que acontece com uma dívida de mil reais que ninguém paga, em marcos de tempo com o valor devido em cada um.",
+ "intencoes": [
+  "narrativa_passado",
+  "dado_temporal",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Dia 1: devia 1.000. Seis meses depois: 1.900. Um ano: 3.500.",
+  "Mil reais no cartão viram 3.400 em doze meses sem pagar.",
+  "Mês 0 você deve mil, mês 3 deve 1.400, mês 12 deve mais de 3 mil.",
+  "Veja como uma parcela atrasada cresce mês a mês.",
+  "A dívida de 800 reais dobrou em apenas seis meses."
+ ],
+ "exemplos_nao": [
+  "Em 1994 foi criado o Plano Real.",
+  "Compare três cartões pela taxa.",
+  "Quanto vale cem reais de hoje em dez anos?"
+ ],
+ "temas": [
+  "divida",
+  "juros_compostos"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 30,
+   "max_valor": 12,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Hoje",
+     "valor": "R$ 1.000"
+    },
+    {
+     "rotulo": "Após 3 meses",
+     "valor": "R$ 1.480"
+    },
+    {
+     "rotulo": "Após 6 meses",
+     "valor": "R$ 2.200"
+    },
+    {
+     "rotulo": "Após 1 ano",
+     "valor": "R$ 4.800"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 45,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Uma dívida que ninguém pagou"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 45,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Simulação com juros do rotativo"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "tick"
+ },
+ "notas": ""
+}

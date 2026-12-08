@@ -1,0 +1,91 @@
+{
+ "id": "capitulo_potencia_de_dez",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Uma transição de escala onde o número flutua com zoom e o título surge com um traço que revela uma régua detalhada.",
+ "intencoes": [
+  "capitulo",
+  "transicao"
+ ],
+ "exemplos_sim": [
+  "Agora, uma escala de cada vez: começamos em 1 metro, o tamanho de uma pessoa.",
+  "Vamos descer até 1 nanômetro, onde ficam as moléculas.",
+  "A próxima parada: 1 milímetro, o tamanho de uma formiga.",
+  "Subindo mais: 1 ano-luz, a distância que a luz percorre em um ano.",
+  "Chegamos ao núcleo do átomo, na escala de 1 fentômetro."
+ ],
+ "exemplos_nao": [
+  "Antes de continuar, curta o vídeo.",
+  "Capítulo 3 de 5.",
+  "Rutherford propôs o modelo nuclear em 1911."
+ ],
+ "temas": [
+  "escalas",
+  "átomo ao universo",
+  "capítulo"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "texto",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 6.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "texto",
+   "descricao": "A medida curta da escala, com unidade.",
+   "obrigatorio": true,
+   "max_car": 9,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "1 nm"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Nome da escala.",
+   "obrigatorio": true,
+   "max_car": 32,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O mundo das moléculas"
+  },
+  {
+   "nome": "subtitulo",
+   "tipo": "texto",
+   "descricao": "Apoio curto.",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Um fio de DNA tem 2 nm de largura"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "numero": "whoosh"
+ },
+ "notas": "A direção do movimento conta a viagem: descer para o pequeno, subir para o grande."
+}

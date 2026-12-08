@@ -1,0 +1,112 @@
+{
+ "id": "linha_incidente_deploy",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Conta em marcos de horário o que aconteceu num incidente de produção, do deploy ao alerta, ao rollback e à normalização.",
+ "intencoes": [
+  "narrativa_passado",
+  "dado_temporal",
+  "processo",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "Às 14h02 saiu o deploy; sete minutos depois, os erros 500 subiram a 38%.",
+  "Foi assim o incidente: deploy, alerta, rollback e normalização em 19 minutos.",
+  "A queda começou na sexta, às 17h40, e só terminou às 18h25.",
+  "Linha do tempo do post-mortem: o problema entrou às 14h02 e só foi notado às 14h09.",
+  "O banco travou às 3h12; o plantão acordou às 3h20 e resolveu às 4h05."
+ ],
+ "exemplos_nao": [
+  "Rollback é voltar para a versão anterior do sistema.",
+  "O deploy contínuo roda os testes antes de publicar.",
+  "A empresa tem quatro times de plataforma e cinco de produto."
+ ],
+ "temas": [
+  "programacao",
+  "devops",
+  "incidente"
+ ],
+ "neutra": true,
+ "tom": [
+  "urgente",
+  "dramatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 6.0,
+ "duracao_max": 14.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Horário (rótulo) e o que aconteceu (valor), em ordem.",
+   "obrigatorio": true,
+   "max_car": 12,
+   "max_valor": 44,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "14:02",
+     "valor": "Deploy da v2.8 vai para produção"
+    },
+    {
+     "rotulo": "14:09",
+     "valor": "Alerta: erros 500 chegam a 38%"
+    },
+    {
+     "rotulo": "14:17",
+     "valor": "Time decide fazer rollback"
+    },
+    {
+     "rotulo": "14:21",
+     "valor": "v2.7 de volta, erros zeram"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Nome do incidente.",
+   "obrigatorio": false,
+   "max_car": 34,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Incidente do checkout"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Origem do registro.",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "post-mortem de 12/11"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "tick"
+ },
+ "notas": "Horários em fonte técnica."
+}

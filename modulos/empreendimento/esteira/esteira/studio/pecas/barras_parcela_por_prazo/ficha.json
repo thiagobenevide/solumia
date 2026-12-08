@@ -1,0 +1,113 @@
+{
+ "id": "barras_parcela_por_prazo",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Compara o valor da parcela de um mesmo empréstimo em vários prazos, em barras em pé que descem à medida que o prazo cresce.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "Em 12 meses a parcela é R$ 1.950; em 60 meses cai para R$ 646.",
+  "Alongar o prazo faz a parcela caber no bolso, mas olha o que acontece com o total.",
+  "O mesmo empréstimo de vinte mil reais tem parcela de R$ 850 em 36 meses e R$ 719 em 48.",
+  "A parcela despenca quando o prazo dobra: de R$ 1.114 em 24 meses para R$ 646 em 60.",
+  "O banco te mostra a parcela menor porque ela esconde o prazo e os juros."
+ ],
+ "exemplos_nao": [
+  "No total, você pagaria R$ 38.760 em cinco anos.",
+  "Qual prazo você escolheria?",
+  "A taxa de 2,5% ao mês equivale a 34% ao ano."
+ ],
+ "temas": [
+  "financas",
+  "credito",
+  "financiamento"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "prazo e valor da parcela, do menor para o maior prazo",
+   "obrigatorio": true,
+   "max_car": 12,
+   "max_valor": 12,
+   "min_itens": 3,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "12 meses",
+     "valor": "R$ 1.950"
+    },
+    {
+     "rotulo": "24 meses",
+     "valor": "R$ 1.114"
+    },
+    {
+     "rotulo": "36 meses",
+     "valor": "R$ 850"
+    },
+    {
+     "rotulo": "48 meses",
+     "valor": "R$ 719"
+    },
+    {
+     "rotulo": "60 meses",
+     "valor": "R$ 646"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "A parcela cai. A conta sobe."
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "premissas da simulação",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Simulação: R$ 20 mil a 2,5% ao mês"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "barras": "pop"
+ },
+ "notas": ""
+}

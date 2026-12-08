@@ -874,6 +874,7 @@ def thumbnail_library(mid: str):
 
 from esteira.web.api import router as _api  # noqa: E402  (no fim: a API usa os auxiliares acima)
 from esteira.web.api_editor import router as _api_editor  # noqa: E402
+from esteira.web.api_research import router as _api_research  # noqa: E402
 from esteira.web.api_studio import router as _api_estudio  # noqa: E402
 from esteira.web.api_system import router as _api_sistema  # noqa: E402
 from fastapi.middleware.cors import CORSMiddleware  # noqa: E402
@@ -882,5 +883,6 @@ app.add_middleware(CORSMiddleware, allow_origin_regex=r"https?://(localhost|127\
                    allow_methods=["*"], allow_headers=["*"])
 app.include_router(_api)
 app.include_router(_api_editor)
+app.include_router(_api_research)
 app.include_router(_api_estudio)
 app.include_router(_api_sistema)

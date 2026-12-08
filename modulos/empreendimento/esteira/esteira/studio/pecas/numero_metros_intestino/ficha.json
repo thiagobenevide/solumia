@@ -1,0 +1,104 @@
+{
+ "id": "numero_metros_intestino",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "O número gigante conta enquanto uma régua se desenha, destacando a medida com um tique final em cor de destaque.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "O intestino delgado de um adulto tem cerca de sete metros de comprimento.",
+  "Se você esticasse os vasos sanguíneos de uma pessoa, dariam mais de 90 mil quilômetros.",
+  "Os pulmões têm uma superfície de troca de ar de uns 70 metros quadrados.",
+  "Em média, o coração bombeia cinco litros de sangue por minuto.",
+  "Uma célula da pele leva em torno de 28 dias para chegar à superfície.",
+  "O corpo adulto tem 206 ossos."
+ ],
+ "exemplos_nao": [
+  "O Brasil tem 215 milhões de habitantes.",
+  "Eu comecei a treinar há dois anos e meio.",
+  "Entre 2010 e 2020 a taxa caiu de 12 para 8 por cento."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "calma",
+  "didatica"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "valor medido, com a unidade se vier junto",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 14,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "7 metros"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "o que o número mede, curto",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "de intestino delgado"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "uma linha de apoio",
+   "obrigatorio": false,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Esticado, passa da altura de um prédio de dois andares."
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada miúda no topo",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Digestão"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {
+  "numero": "tick"
+ },
+ "notas": ""
+}

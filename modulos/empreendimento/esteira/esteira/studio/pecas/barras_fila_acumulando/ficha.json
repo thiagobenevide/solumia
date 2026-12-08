@@ -1,0 +1,115 @@
+{
+ "id": "barras_fila_acumulando",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra o acúmulo de mensagens com barras crescentes e destaque vermelho para o gargalo, permitindo visualizar o estouro do limite de capacidade.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "dado_temporal",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "Às 14h a fila tinha 200 mensagens; às 15h, 3 mil; às 16h, 48 mil, porque o consumidor não deu conta.",
+  "Durante a Black Friday, a fila de pedidos foi de 1,2 mil para 85 mil mensagens em quatro horas.",
+  "Veja o backlog da fila de e-mails: 500 no começo da manhã, 9 mil ao meio-dia, 62 mil à noite.",
+  "O consumidor processa 100 por segundo, mas chegam 300. A fila só cresce, minuto a minuto.",
+  "Sincronizando com o ERP, a fila de notas fiscais acumulou 4 mil, 12 mil e 30 mil mensagens nos três dias de instabilidade.",
+  "Depois de dobrarmos os consumidores, a fila caiu de 40 mil para 15 mil, 3 mil e zero."
+ ],
+ "exemplos_nao": [
+  "Uma fila é uma estrutura primeiro a entrar, primeiro a sair. (conceito)",
+  "Escolha entre Kafka, RabbitMQ e SQS conforme o caso. (lista de nomes, sem valores)",
+  "Nossa fila tem 99% de entrega garantida. (um percentual só)",
+  "A latência média caiu de 480 para 12 ms. (dois números, melhor dois_numeros)"
+ ],
+ "temas": [
+  "arquitetura de software",
+  "filas",
+  "mensageria",
+  "gargalo"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "urgente"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "de três a seis momentos com o total de mensagens na fila, valores crescentes ou o que o dado mostrar",
+   "obrigatorio": true,
+   "max_car": 14,
+   "max_valor": 9,
+   "min_itens": 3,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "14h",
+     "valor": "200"
+    },
+    {
+     "rotulo": "15h",
+     "valor": "3000"
+    },
+    {
+     "rotulo": "16h",
+     "valor": "12000"
+    },
+    {
+     "rotulo": "17h",
+     "valor": "48000"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "qual fila e o que se mede",
+   "obrigatorio": false,
+   "max_car": 45,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Mensagens na fila de pedidos"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "origem do dado, discreta",
+   "obrigatorio": false,
+   "max_car": 35,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Painel do broker"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "tick"
+ },
+ "notas": ""
+}

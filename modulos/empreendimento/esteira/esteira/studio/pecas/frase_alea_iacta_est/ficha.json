@@ -1,0 +1,95 @@
+{
+ "id": "frase_alea_iacta_est",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Uma citação dramática onde o kicker prepara o terreno, a frase surge com impacto e uma linha de destaque sublinha a resposta antes da autoria aparecer.",
+ "intencoes": [
+  "citacao",
+  "destaque",
+  "pergunta",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "O que César disse ao cruzar o Rubicão? A sorte está lançada.",
+  "Em janeiro de 49 a.C., ao atravessar o rio com suas legiões, César teria dito: a sorte está lançada.",
+  "Cruzar o Rubicão era crime: general nenhum podia entrar na Itália armado.",
+  "Daí vem a expressão: passar o Rubicão é tomar uma decisão sem volta.",
+  "Alea iacta est, em latim: os dados foram lançados."
+ ],
+ "exemplos_nao": [
+  "O Rubicão é um rio do norte da Itália.",
+  "César foi assassinado nos idos de março de 44 a.C.",
+  "Pompeu fugiu para o Egito depois de perder a batalha."
+ ],
+ "temas": [
+  "roma",
+  "republica",
+  "frases celebres"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 11.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "A frase citada; palavras entre asteriscos recebem destaque",
+   "obrigatorio": true,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "A sorte está lançada."
+  },
+  {
+   "nome": "autor",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Júlio César, 49 a.C."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O que César disse ao cruzar o Rubicão?"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {
+  "frase": "stamp"
+ },
+ "notas": "Template frase. A frase é atribuída a César por Suetônio; dizer 'teria dito' na narração."
+}

@@ -1,0 +1,80 @@
+{
+ "id": "passo_aporte_todo_mes",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Apresenta um passo do método de investir no longo prazo: aportar todo mês um valor fixo, sem tentar acertar o preço.",
+ "intencoes": [
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Passo um: aporte todo mês o mesmo valor, sem olhar a cotação.",
+  "Passo dois: reinvista os dividendos em vez de gastar.",
+  "Passo três: revise a carteira uma vez por ano, não por dia.",
+  "O primeiro passo é automatizar o aporte no dia em que cai o salário.",
+  "Etapa final: deixe o tempo trabalhar e não mexa no que está funcionando."
+ ],
+ "exemplos_nao": [
+  "Em 2008 a bolsa caiu 50% (fato histórico).",
+  "Quatro passos levam do aporte ao resgate (visão geral de várias etapas).",
+  "A Selic está em 14,75% (número)."
+ ],
+ "temas": [
+  "investimentos",
+  "longo prazo",
+  "método"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "Número do passo",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 2,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "1"
+  },
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Aporte todo mês, sem olhar a cotação"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {
+  "circulo": "pop",
+  "frase": "whoosh"
+ },
+ "notas": ""
+}

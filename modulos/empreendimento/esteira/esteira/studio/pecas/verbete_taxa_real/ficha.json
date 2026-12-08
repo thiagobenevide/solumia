@@ -1,0 +1,93 @@
+{
+ "id": "verbete_taxa_real",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Define um termo de finanças pessoais, como taxa real, em verbete com o termo grande, o traço que sublinha e uma definição curta.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Taxa real é o rendimento descontada a inflação.",
+  "Selic é a taxa básica de juros da economia brasileira.",
+  "Liquidez é a facilidade de transformar um investimento em dinheiro.",
+  "CDI é a taxa de referência que acompanha a Selic nos investimentos de renda fixa.",
+  "Reserva de emergência é o dinheiro guardado para imprevistos, de fácil resgate.",
+  "Amortização é o pagamento que realmente diminui o valor da dívida."
+ ],
+ "exemplos_nao": [
+  "Em 2022 o Brasil teve uma inflação de 5,8%.",
+  "Vamos montar uma planilha de gastos hoje.",
+  "Mil reais a 1% ao mês viram 1.127 em um ano."
+ ],
+ "temas": [
+  "termos",
+  "investimento",
+  "inflacao"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "texto",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "O termo definido.",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Taxa real"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "Definição em uma frase clara.",
+   "obrigatorio": true,
+   "max_car": 110,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O que o dinheiro rende de verdade: a taxa menos a inflação."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "Etiqueta pequena acima do termo.",
+   "obrigatorio": false,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Você precisa saber"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "termo"
+ ],
+ "sfx": {
+  "termo": "click"
+ },
+ "notas": "Base: template termo."
+}

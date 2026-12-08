@@ -1,0 +1,82 @@
+{
+ "id": "pergunta_placebo_cobaia",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Pergunta provocadora que abre o tema do efeito placebo e do grupo de controle: e se o remédio funcionar só porque a pessoa acredita nele?",
+ "intencoes": [
+  "pergunta",
+  "chamada",
+  "destaque"
+ ],
+ "exemplos_sim": [
+  "E se o remédio funcionar só porque você acredita que ele funciona?",
+  "Como saber se um tratamento cura de verdade ou se foi só impressão?",
+  "Por que cientistas dão pílulas de açúcar a metade dos voluntários?",
+  "Será que a sua melhora veio do remédio ou da sua cabeça?",
+  "O que acontece quando a pessoa melhora tomando um remédio falso?",
+  "Como separar o que cura do que só parece curar?"
+ ],
+ "exemplos_nao": [
+  "O placebo foi descrito formalmente na medicina em 1955.",
+  "Qual a dose recomendada de dipirona para adultos?",
+  "Deixe nos comentários o seu remédio caseiro favorito."
+ ],
+ "temas": [
+  "saúde",
+  "método científico",
+  "psicologia"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "texto",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 2.5,
+ "duracao_max": 7.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pergunta",
+   "tipo": "texto",
+   "descricao": "A pergunta completa.",
+   "obrigatorio": true,
+   "max_car": 100,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "E se o remédio funcionar só porque você acredita nele?"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "Chamada curta no alto.",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Efeito placebo"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pergunta"
+ ],
+ "sfx": {
+  "pergunta": "pop"
+ },
+ "notas": "Boa para abrir quadro de teste cego."
+}

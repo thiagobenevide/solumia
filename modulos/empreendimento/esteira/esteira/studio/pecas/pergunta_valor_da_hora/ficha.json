@@ -1,0 +1,79 @@
+{
+ "id": "pergunta_valor_da_hora",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Pergunta ao espectador quanto vale uma hora do próprio trabalho, para abrir a conta de quanto tempo de vida cada compra ou dívida custa.",
+ "intencoes": [
+  "pergunta",
+  "chamada",
+  "destaque"
+ ],
+ "exemplos_sim": [
+  "Quanto vale uma hora do seu trabalho?",
+  "Quantas horas de trabalho custa esse celular parcelado?",
+  "Você sabe quanto ganha por hora?",
+  "Quantas horas por mês você trabalha só para pagar juros?",
+  "Quanto da sua vida cabe numa parcela?"
+ ],
+ "exemplos_nao": [
+  "Uma hora de trabalho vale 25 reais.",
+  "Calcule o seu salário por hora dividindo por 160.",
+  "Em média, o brasileiro trabalha 40 horas por semana."
+ ],
+ "temas": [
+  "salário",
+  "tempo",
+  "consumo"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 2.5,
+ "duracao_max": 7.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pergunta",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 80,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quanto vale uma *hora* do seu trabalho?"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Faça a conta"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pergunta"
+ ],
+ "sfx": {},
+ "notas": ""
+}

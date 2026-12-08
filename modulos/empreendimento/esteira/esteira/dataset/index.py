@@ -61,7 +61,7 @@ def status() -> dict:
     reindex()
     with closing(_db()) as db:
         lines = db.execute("SELECT tarefa, uso, COUNT(*) n FROM registros GROUP BY tarefa, uso").fetchall()
-    output = {t: {"total": 0, "sft": 0, "dpo_ruim": 0, "pendente": 0, "descartar": 0, "minimo": m}
+    output = {t: {"total": 0, "sft": 0, "prata": 0, "dpo_ruim": 0, "pendente": 0, "descartar": 0, "minimo": m}
              for t, m in MINIMUM.items()}
     for x in lines:
         s = output.setdefault(x["tarefa"], {"total": 0, "minimo": 0})

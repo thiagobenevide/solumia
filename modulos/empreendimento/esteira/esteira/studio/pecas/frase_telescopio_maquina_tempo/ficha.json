@@ -1,0 +1,96 @@
+{
+ "id": "frase_telescopio_maquina_tempo",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Frase forte de que olhar longe no espaço é olhar para trás no tempo, com a palavra-chave grifada por uma barra dourada.",
+ "intencoes": [
+  "citacao",
+  "destaque",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Quanto mais longe o telescópio olha, mais cedo no tempo ele vê.",
+  "Toda imagem do céu é uma fotografia do passado.",
+  "A luz do Sol que você sente agora saiu de lá há oito minutos.",
+  "Olhar longe no espaço é olhar para trás no tempo.",
+  "O Webb não vê o universo de hoje: vê o universo ainda criança.",
+  "Quando você vê Betelgeuse, vê uma luz que partiu há quase seiscentos anos."
+ ],
+ "exemplos_nao": [
+  "Quanto tempo a luz leva para chegar da Lua até aqui?",
+  "O espelho do Webb tem seis metros e meio de diâmetro.",
+  "Inscreva-se para ver o próximo vídeo sobre buracos negros.",
+  "A luz viaja a trezentos mil quilômetros por segundo."
+ ],
+ "temas": [
+  "astronomia",
+  "luz",
+  "tempo"
+ ],
+ "neutra": true,
+ "tom": [
+  "calma",
+  "dramatica"
+ ],
+ "energia": "baixa",
+ "peso": "texto",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "A frase, com a palavra-chave entre asteriscos para o grifo.",
+   "obrigatorio": true,
+   "max_car": 110,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quanto mais longe o telescópio olha, *mais cedo* no tempo ele vê."
+  },
+  {
+   "nome": "autor",
+   "tipo": "texto",
+   "descricao": "Autoria ou origem, embaixo.",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Princípio básico da astronomia"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "Chamada curta em cima.",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "A luz demora para chegar"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {
+  "barra": "swoosh"
+ },
+ "notas": ""
+}

@@ -1,0 +1,95 @@
+{
+ "id": "etapas_juramento_feudal",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Explica em etapas sequenciais como funcionava um processo medieval ou antigo, como o laço entre senhor e vassalo.",
+ "intencoes": [
+  "processo",
+  "lista",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Primeiro o vassalo jurava fidelidade, depois recebia o feudo e, em troca, servia na guerra.",
+  "Para virar cavaleiro, o jovem era pajem, depois escudeiro e só então armado cavaleiro.",
+  "O caminho de um escravo romano até a liberdade passava por quatro etapas.",
+  "Os soldados romanos se alistavam, treinavam, marchavam e se aposentavam com terras.",
+  "A construção de uma catedral começava no projeto, seguia pela fundação, pelas paredes e terminava na torre."
+ ],
+ "exemplos_nao": [
+  "O feudalismo surgiu após a queda de Roma.",
+  "Por que os senhores precisavam de vassalos?",
+  "O servo não podia sair da terra."
+ ],
+ "temas": [
+  "idade media"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 45,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 4,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "O vassalo jura fidelidade",
+    "O senhor entrega o feudo",
+    "O vassalo presta serviço militar",
+    "O senhor oferece proteção"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Como funcionava o laço feudal"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Europa medieval, séculos IX–XII"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "itens": "click"
+ },
+ "notas": ""
+}

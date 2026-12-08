@@ -1,0 +1,115 @@
+{
+ "id": "linha_calendario_cosmico",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Comprime a história do universo em um ano de calendário, em marcos que se aproximam do fim e mostram o quanto a humanidade é recente.",
+ "intencoes": [
+  "dado_temporal",
+  "narrativa_passado",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Se o universo tivesse um ano, o Big Bang seria 1º de janeiro e os humanos só chegariam às 22h30 de 31 de dezembro.",
+  "Se a Terra tivesse um dia de 24 horas, as plantas só apareceriam no fim da tarde.",
+  "Se a história da vida coubesse num relógio de 12 horas, os humanos surgiriam no último segundo.",
+  "Se todo o tempo de existência da Terra fosse uma ponte de um quilômetro, a humanidade seria o último milímetro.",
+  "Se a idade do universo fosse um livro de mil páginas, a história escrita ocuparia a última linha."
+ ],
+ "exemplos_nao": [
+  "Em 1543, Copérnico publicou o heliocentrismo.",
+  "O universo tem 13,8 bilhões de anos.",
+  "A cronologia dos eventos é complexa."
+ ],
+ "temas": [
+  "ciencia",
+  "escalas",
+  "cosmologia"
+ ],
+ "neutra": true,
+ "tom": [
+  "calma",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 8.0,
+ "duracao_max": 22.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Data (valor) e evento (rótulo) na escala do calendário, em ordem do mais antigo para o mais novo. O último é o dado-chave.",
+   "obrigatorio": true,
+   "max_car": 30,
+   "max_valor": 22,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Big Bang",
+     "valor": "1º de janeiro"
+    },
+    {
+     "rotulo": "Nasce o Sistema Solar",
+     "valor": "início de setembro"
+    },
+    {
+     "rotulo": "Extinção dos dinossauros",
+     "valor": "30 de dezembro"
+    },
+    {
+     "rotulo": "Surgem os humanos",
+     "valor": "31 dez, 22h30"
+    },
+    {
+     "rotulo": "Toda a história escrita",
+     "valor": "31 dez, 23h59m50s"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "A pergunta que a linha responde.",
+   "obrigatorio": false,
+   "max_car": 65,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "E se o universo inteiro coubesse em um ano?"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Origem da analogia.",
+   "obrigatorio": false,
+   "max_car": 45,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Analogia: Carl Sagan, Cosmos (1980)"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "tick"
+ },
+ "notas": "Datas escritas na escala do calendário, não em anos reais."
+}

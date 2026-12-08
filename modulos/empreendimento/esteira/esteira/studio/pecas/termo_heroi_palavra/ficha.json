@@ -1,0 +1,90 @@
+{
+ "id": "termo_heroi_palavra",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Define um termo de investimento com a palavra gigante em peso 800 e a definição em peso 400 logo abaixo, como um verbete moderno.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Liquidez é a rapidez com que você transforma o investimento em dinheiro.",
+  "Volatilidade é o quanto o preço sobe e desce no caminho.",
+  "Diversificar é não colocar todos os ovos na mesma cesta.",
+  "Rentabilidade é quanto o dinheiro rendeu em um período.",
+  "Marcação a mercado é o preço do título no dia, não na data final.",
+  "Dividend yield mostra quanto a ação paga em relação ao seu preço."
+ ],
+ "exemplos_nao": [
+  "Em 2008 a bolsa caiu 40% em poucos meses.",
+  "Primeiro defina sua meta, depois escolha o investimento.",
+  "Você acha que vale a pena arriscar?"
+ ],
+ "temas": [
+  "investimentos",
+  "conceitos"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "o termo técnico, uma ou duas palavras",
+   "obrigatorio": true,
+   "max_car": 18,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Liquidez"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "definição em linguagem simples, uma ou duas frases curtas",
+   "obrigatorio": true,
+   "max_car": 130,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Rapidez com que você transforma o investimento em dinheiro na conta, sem perder valor."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "rótulo pequeno em caixa alta acima do termo",
+   "obrigatorio": false,
+   "max_car": 22,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "CONCEITO"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "termo"
+ ],
+ "sfx": {},
+ "notas": ""
+}

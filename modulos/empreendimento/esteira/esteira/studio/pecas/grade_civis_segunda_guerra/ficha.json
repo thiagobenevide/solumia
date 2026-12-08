@@ -1,0 +1,107 @@
+{
+ "id": "grade_civis_segunda_guerra",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Uma grade de 100 pontos acende gradualmente para revelar o percentual de civis, seguido pelo número impactante e informações de contexto.",
+ "intencoes": [
+  "numero",
+  "comparacao",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Na Segunda Guerra, a maior parte de quem morreu nem usava farda: cerca de 6 em cada 10 eram civis.",
+  "De cada 100 mortos na Segunda Guerra, algo como 60 eram civis.",
+  "Na Primeira Guerra os civis eram minoria entre os mortos; na Segunda, passaram a maioria.",
+  "Bombardeios, fome e campos de extermínio fizeram dos civis o grosso das vítimas.",
+  "Quem mais morreu na guerra? Não foram os soldados."
+ ],
+ "exemplos_nao": [
+  "A Segunda Guerra começou em 1939 com a invasão da Polônia.",
+  "A União Soviética teve o maior número de mortos.",
+  "Os Aliados venceram em 1945."
+ ],
+ "temas": [
+  "segunda guerra",
+  "civis",
+  "vítimas"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "Percentual de civis, de 0 a 100",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 3,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "60"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "O que os pontos acesos representam",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "dos mortos eram civis"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "Ressalva sobre estimativa",
+   "obrigatorio": false,
+   "max_car": 80,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Estimativa: 70 a 85 milhões de mortos no total"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Pergunta de abertura",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quem mais morreu na guerra?"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {
+  "numero": "tick"
+ },
+ "notas": "Pergunta contra a intuição: o espectador chuta soldados."
+}

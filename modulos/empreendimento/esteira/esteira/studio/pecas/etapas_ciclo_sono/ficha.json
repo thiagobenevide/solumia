@@ -1,0 +1,95 @@
+{
+ "id": "etapas_ciclo_sono",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Explica em etapas as fases de um ciclo do sono, do sono leve ao REM, uma depois da outra.",
+ "intencoes": [
+  "processo",
+  "lista",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Uma noite de sono se repete em ciclos: sono leve, sono profundo e depois o REM.",
+  "No primeiro estágio, você cochila e o corpo começa a relaxar; no segundo, o coração desacelera.",
+  "O sono profundo é quando o corpo se recupera e a memória é fixada.",
+  "Cada ciclo dura uns 90 minutos, e a gente passa por quatro ou cinco por noite.",
+  "A vacina passa por três fases de teste em humanos antes de ser aprovada."
+ ],
+ "exemplos_nao": [
+  "O sono é importante para a saúde.",
+  "Dormiu mal ontem?",
+  "Oito horas é o número mágico."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "cada etapa com nome e frase curta, no formato 'Nome: explicação'",
+   "obrigatorio": true,
+   "max_car": 70,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Sono leve: o corpo relaxa e o cochilo começa",
+    "Sono mais fundo: o coração desacelera",
+    "Sono profundo: o corpo se repara",
+    "REM: o cérebro sonha e organiza memórias"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada miúda",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Um ciclo de sono"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "origem",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Sociedade Brasileira do Sono"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {
+  "itens": "click"
+ },
+ "notas": ""
+}

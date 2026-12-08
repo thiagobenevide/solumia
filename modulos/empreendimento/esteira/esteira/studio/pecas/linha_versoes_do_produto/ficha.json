@@ -1,0 +1,112 @@
+{
+ "id": "linha_versoes_do_produto",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra a evolução de um software em marcos de versão: cada release com data, o que mudou e o salto de escala da última.",
+ "intencoes": [
+  "narrativa_passado",
+  "dado_temporal",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Em março de 2019 a versão 0.1 foi ao ar com 40 usuários e só o login funcionando.",
+  "A 1.0 chegou em novembro com pagamentos e o aplicativo mobile.",
+  "Em 2021 a gente reescreveu a API inteira em Go e é aqui que a v2 nasce.",
+  "A v3, em maio de 2023, trouxe multi-tenant e passou de 50 mil usuários.",
+  "Hoje, na v4, o editor já sugere código com IA e a base passa de 2 milhões de usuários.",
+  "Olha o caminho do React: da versão 16 com hooks até o React 19 com Server Components."
+ ],
+ "exemplos_nao": [
+  "A v2 quebrou a compatibilidade com a v1 em três pontos.",
+  "Instale a versão mais recente com npm install.",
+  "Cada release passa por revisão, testes e deploy, nessa ordem."
+ ],
+ "temas": [
+  "programacao",
+  "software",
+  "historia_do_produto"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 6.0,
+ "duracao_max": 14.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "rotulo = o que mudou na versão; valor = versão e data curta, que vira o destaque do marco.",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "MVP no ar, só login",
+     "valor": "v0.1 · mar/2019"
+    },
+    {
+     "rotulo": "Pagamentos e app mobile",
+     "valor": "v1.0 · nov/2019"
+    },
+    {
+     "rotulo": "API reescrita em Go",
+     "valor": "v2.0 · set/2021"
+    },
+    {
+     "rotulo": "Multi-tenant, 50 mil usuários",
+     "valor": "v3.0 · mai/2023"
+    },
+    {
+     "rotulo": "IA no editor, 2 milhões",
+     "valor": "v4.0 · out/2025"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Cinco versões em seis anos"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Histórico de releases do repositório"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": "Rascunho de lote 'crescimento e mudança no tempo'; dados de exemplo fictícios."
+}

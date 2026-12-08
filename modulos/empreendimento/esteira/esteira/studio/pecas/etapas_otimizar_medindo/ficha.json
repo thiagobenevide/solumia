@@ -1,0 +1,98 @@
+{
+ "id": "etapas_otimizar_medindo",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Explica em etapas o ciclo de otimizar código com método: medir, achar o gargalo, mudar uma coisa e medir de novo, com o ganho no fim.",
+ "intencoes": [
+  "processo",
+  "lista",
+  "conceito",
+  "narrativa_passado"
+ ],
+ "exemplos_sim": [
+  "Otimizar sem medir é chute: meça, ache o gargalo, mude uma coisa e meça outra vez.",
+  "Rodamos o profiler, vimos que 70% do tempo era uma consulta, criamos um índice e o tempo caiu de 300 para 4 ms.",
+  "O ciclo de performance tem quatro passos, e o primeiro é sempre medir.",
+  "Primeiro o benchmark, depois o gargalo, depois a correção, depois a prova de que melhorou.",
+  "A API estava lenta: perfilamos, achamos o N+1, trocamos por um join e confirmamos com o teste de carga."
+ ],
+ "exemplos_nao": [
+  "Compare o tempo de resposta das duas linguagens em barras.",
+  "O deploy às 14h02 causou o incidente.",
+  "Nunca otimize antes de o código funcionar."
+ ],
+ "temas": [
+  "programacao",
+  "desempenho",
+  "metodo"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 7.0,
+ "duracao_max": 15.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "3 a 5 etapas do ciclo; a última pode trazer o resultado com número",
+   "obrigatorio": true,
+   "max_car": 55,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Meça com o profiler antes de tudo",
+    "Ache o gargalo: 70% do tempo na consulta",
+    "Mude uma coisa só: crie o índice",
+    "Meça de novo: 300 ms viram 4 ms"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O ciclo de otimização"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Teste de carga local, 1.000 requisições"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {},
+ "notas": "A última etapa costuma ter número em destaque, em fonte mono."
+}

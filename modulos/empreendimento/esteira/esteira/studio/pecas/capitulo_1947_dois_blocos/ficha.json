@@ -1,0 +1,88 @@
+{
+ "id": "capitulo_1947_dois_blocos",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Abre o capítulo sobre o início da Guerra Fria, com o ano 1947 num bloco que se parte em dois, como o mundo.",
+ "intencoes": [
+  "capitulo",
+  "transicao"
+ ],
+ "exemplos_sim": [
+  "1947: o mundo escolhe um lado.",
+  "Capítulo 3: a Guerra Fria começa.",
+  "Parte 2: dois blocos, uma divisão.",
+  "1947, o ano em que a Europa se dividiu em duas.",
+  "Agora, o começo da Guerra Fria."
+ ],
+ "exemplos_nao": [
+  "A Doutrina Truman foi anunciada em março de 1947.",
+  "Quantos países entraram na OTAN?",
+  "Gostou? Se inscreva no canal."
+ ],
+ "temas": [
+  "guerra fria",
+  "capítulo"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 7.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "texto",
+   "descricao": "Ano ou número do capítulo",
+   "obrigatorio": true,
+   "max_car": 8,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "1947"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título do capítulo",
+   "obrigatorio": true,
+   "max_car": 45,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O mundo escolhe um lado"
+  },
+  {
+   "nome": "subtitulo",
+   "tipo": "texto",
+   "descricao": "Linha de apoio",
+   "obrigatorio": false,
+   "max_car": 70,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Doutrina Truman e Plano Marshall"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": ""
+}

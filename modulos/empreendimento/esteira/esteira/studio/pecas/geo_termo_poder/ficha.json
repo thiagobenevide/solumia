@@ -1,0 +1,92 @@
+{
+ "id": "geo_termo_poder",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Define um termo de geopolítica em verbete: termo grande, traço que o sublinha e a definição em linguagem simples.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Soft power é a capacidade de influenciar sem usar força.",
+  "Geopolítica é o estudo de como a geografia afeta o poder dos países.",
+  "Dependência energética é quando um país precisa importar o que consome.",
+  "Buffer state: um país que fica entre duas potências rivais.",
+  "Embargo é a proibição de comerciar com um país.",
+  "Hegemonia é a posição de um país que domina os demais."
+ ],
+ "exemplos_nao": [
+  "A Otan foi criada em 1949.",
+  "Quanto custa o barril hoje?",
+  "A China é o segundo maior consumidor."
+ ],
+ "temas": [
+  "geopolitica",
+  "conceitos"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "Termo em destaque",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Soft power"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "Definição em até duas frases",
+   "obrigatorio": true,
+   "max_car": 160,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "A capacidade de influenciar outros países pela cultura e pela imagem, sem usar força."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "RELAÇÕES INTERNACIONAIS"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "termo"
+ ],
+ "sfx": {
+  "termo": "type"
+ },
+ "notas": ""
+}

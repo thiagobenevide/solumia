@@ -1,0 +1,99 @@
+{
+ "id": "etapas_requisicao_http",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra em quatro etapas o caminho de uma requisição HTTP, do cliente à API e ao banco, e a resposta que volta.",
+ "intencoes": [
+  "processo",
+  "lista",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Quando você abre um pedido, o navegador manda um GET para a API, a API consulta o banco e devolve um JSON.",
+  "O caminho de uma requisição: cliente, servidor de aplicação e banco de dados.",
+  "Primeiro o cliente envia o token, depois a API valida e só então busca no banco.",
+  "Do clique até a tela atualizada, a requisição passa por quatro etapas.",
+  "Entender o fluxo ajuda a achar onde está o gargalo: no cliente, na API ou no banco."
+ ],
+ "exemplos_nao": [
+  "Um status 404 significa que o recurso não foi encontrado.",
+  "O REST usa os verbos GET, POST, PUT e DELETE.",
+  "O banco de dados processou 9 mil consultas por segundo no teste."
+ ],
+ "temas": [
+  "programacao",
+  "http",
+  "api",
+  "backend"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 6.0,
+ "duracao_max": 14.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "As etapas na ordem, cada uma uma frase curta com o ator no começo.",
+   "obrigatorio": true,
+   "max_car": 44,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 4,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Cliente envia GET /pedidos/42",
+    "API valida o token JWT",
+    "Banco busca o pedido em 12 ms",
+    "API devolve 200 com o JSON"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Nome do fluxo.",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O caminho de uma requisição"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Observação curta no pé.",
+   "obrigatorio": false,
+   "max_car": 44,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "exemplo simplificado, sem cache"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {
+  "itens": "click"
+ },
+ "notas": "Escolher este template quando a fala percorre o fluxo; para só uma requisição isolada, usar frase."
+}

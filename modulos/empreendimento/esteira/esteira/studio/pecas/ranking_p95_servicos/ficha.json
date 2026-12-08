@@ -1,0 +1,109 @@
+{
+ "id": "ranking_p95_servicos",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Ordena os serviços de um sistema pelo tempo de resposta p95, do mais lento ao mais rápido, deixando o gargalo em evidência.",
+ "intencoes": [
+  "comparacao",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "O checkout leva 1.840 milissegundos no p95, quase o dobro do segundo mais lento.",
+  "Ranking dos serviços mais lentos: checkout, estoque, pagamentos, catálogo e busca.",
+  "Quando a gente ordena por p95, o gargalo salta aos olhos: o estoque.",
+  "Dos cinco serviços que medimos, só o de busca responde em menos de 200 milissegundos.",
+  "Na sexta de promoção, o serviço de pagamentos foi o terceiro mais lento da cadeia.",
+  "Se você tem que otimizar um só, comece pelo primeiro da lista."
+ ],
+ "exemplos_nao": [
+  "O p95 é o tempo abaixo do qual ficam 95% das requisições.",
+  "O serviço de estoque caiu às 14h e voltou em dez minutos.",
+  "Cada microsserviço tem seu próprio banco de dados."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Serviço e p95 em ms, do maior para o menor.",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 9,
+   "min_itens": 3,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Checkout",
+     "valor": "1.840 ms"
+    },
+    {
+     "rotulo": "Estoque",
+     "valor": "920 ms"
+    },
+    {
+     "rotulo": "Pagamentos",
+     "valor": "640 ms"
+    },
+    {
+     "rotulo": "Catálogo",
+     "valor": "310 ms"
+    },
+    {
+     "rotulo": "Busca",
+     "valor": "180 ms"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Tempo de resposta p95 por serviço"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Métricas de produção, últimos 7 dias"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": ""
+}

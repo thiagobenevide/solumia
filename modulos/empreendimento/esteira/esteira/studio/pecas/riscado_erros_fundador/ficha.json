@@ -1,0 +1,80 @@
+{
+ "id": "riscado_erros_fundador",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Lista o que não fazer ao tocar uma empresa: cada erro entra e um traço o risca.",
+ "intencoes": [
+  "lista",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "Não misture o dinheiro da empresa com o seu.",
+  "Não cresça mais rápido do que o caixa aguenta.",
+  "Não contrate antes de validar o produto.",
+  "Não dependa de um único cliente.",
+  "Não ignore a concorrência só porque ela é pequena."
+ ],
+ "exemplos_nao": [
+  "Em 2018 a empresa faturou 2 bilhões de reais.",
+  "Qual foi o primeiro funcionário da empresa?",
+  "Etapa 1: registrar o CNPJ."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "urgente"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "O que não fazer, começando por verbo ou substantivo",
+   "obrigatorio": true,
+   "max_car": 46,
+   "max_valor": 16,
+   "min_itens": 2,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Misturar contas pessoais e da empresa",
+    "Crescer mais rápido que o caixa",
+    "Depender de um cliente só"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título pequeno",
+   "obrigatorio": false,
+   "max_car": 32,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O que quebra empresas"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {
+  "itens": "stamp"
+ },
+ "notas": ""
+}

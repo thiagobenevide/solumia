@@ -1,0 +1,108 @@
+{
+ "id": "ranking_peso_da_pasta",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "O ranking mostra o contraste entre o tamanho das dependências e o código escrito, destacando o pequeno volume do trabalho do desenvolvedor.",
+ "intencoes": [
+  "comparacao",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "Olha o que pesa na pasta do projeto: node_modules com 480 MB e o seu código com 2.",
+  "Sabe onde está o espaço do disco? Dependências, histórico do Git, build e, lá no fim, o seu código.",
+  "Meu projeto tem 2 MB de código e 480 MB de node_modules.",
+  "O código que você escreveu é a menor parte da pasta.",
+  "Por que o projeto 'simples' ocupa meio giga? Veja o ranking das pastas."
+ ],
+ "exemplos_nao": [
+  "O node_modules guarda as dependências instaladas pelo npm.",
+  "Qual é o tamanho do seu disco?",
+  "O disco SSD é mais rápido que o HD."
+ ],
+ "temas": [
+  "dependências",
+  "npm",
+  "dia a dia do dev"
+ ],
+ "neutra": true,
+ "tom": [
+  "leve",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 12.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "de 3 a 5 itens, do maior para o menor; rotulo = nome da pasta, valor = tamanho com unidade",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 9,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "node_modules",
+     "valor": "480 MB"
+    },
+    {
+     "rotulo": ".git",
+     "valor": "95 MB"
+    },
+    {
+     "rotulo": "build",
+     "valor": "38 MB"
+    },
+    {
+     "rotulo": "seu código",
+     "valor": "2 MB"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada curta no alto",
+   "obrigatorio": false,
+   "max_car": 45,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O que pesa na pasta do projeto"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "rodapé opcional",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "ordem de grandeza de um projeto web médio"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "pares": "swoosh"
+ },
+ "notas": "Template ranking. Rótulos em fonte técnica por serem nomes de pastas."
+}

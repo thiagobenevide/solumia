@@ -1,0 +1,111 @@
+{
+ "id": "geo_ranking_fronteiras",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Ordena países pelo número de vizinhos por terra, mostrando a intensidade das fronteiras através de segmentos que acendem como carimbos.",
+ "intencoes": [
+  "comparacao",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "China e Rússia têm 14 vizinhos cada, mais que qualquer outro país do planeta.",
+  "O Brasil faz fronteira com dez países, só perde para China e Rússia.",
+  "Quanto mais vizinhos, mais frentes para defender: a Alemanha tem nove.",
+  "A Rússia divide fronteira com quatorze países, de Noruega à Coreia do Norte.",
+  "Países-ilha como Japão e Austrália não têm nenhuma fronteira terrestre."
+ ],
+ "exemplos_nao": [
+  "A fronteira entre Brasil e Argentina é marcada pelo rio Uruguai.",
+  "Quantos quilômetros tem a fronteira dos Estados Unidos com o México?",
+  "O Muro de Berlim caiu em 1989."
+ ],
+ "temas": [
+  "geopolitica",
+  "fronteiras"
+ ],
+ "neutra": true,
+ "tom": [
+  "calma",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "país e número de vizinhos por terra",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 10,
+   "min_itens": 3,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "China",
+     "valor": "14"
+    },
+    {
+     "rotulo": "Rússia",
+     "valor": "14"
+    },
+    {
+     "rotulo": "Brasil",
+     "valor": "10"
+    },
+    {
+     "rotulo": "Alemanha",
+     "valor": "9"
+    },
+    {
+     "rotulo": "Sérvia",
+     "valor": "8"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Vizinhos por terra"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: CIA World Factbook"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": ""
+}

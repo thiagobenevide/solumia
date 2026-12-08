@@ -1,0 +1,92 @@
+{
+ "id": "frase_tempo_vale_mais",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Uma frase forte de que o tempo investido pesa mais do que o valor guardado, com uma palavra gigante em destaque.",
+ "intencoes": [
+  "citacao",
+  "destaque",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "No juro composto, o tempo vale mais que o dinheiro.",
+  "Quem começa cedo com pouco vence quem começa tarde com muito.",
+  "O melhor momento para investir foi ontem, o segundo melhor é hoje.",
+  "Não é quanto você ganha, é quanto você guarda.",
+  "Dívida cara é o único investimento com retorno garantido de quitar."
+ ],
+ "exemplos_nao": [
+  "Em 2008 a taxa era de 13%.",
+  "Quanto você guarda por mês?",
+  "Guardando 300 por mês você chega a 150 mil."
+ ],
+ "temas": [
+  "juros_compostos"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 110,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "No juro composto, o *tempo* vale mais que o dinheiro."
+  },
+  {
+   "nome": "autor",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Regra dos investidores"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "JUROS COMPOSTOS"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {
+  "frase": "swoosh"
+ },
+ "notas": ""
+}

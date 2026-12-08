@@ -1,0 +1,77 @@
+{
+ "id": "passo_leia_o_medidor",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Um passo de método para medir antes de cortar o consumo ou as emissões: número do passo em círculo e a frase do que medir.",
+ "intencoes": [
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Passo 1: anote a leitura do medidor hoje e daqui a sete dias.",
+  "Passo 1: some os kWh das últimas seis contas.",
+  "Passo 2: descubra qual aparelho mais pesa na conta.",
+  "Passo 1: meça o quanto você roda de carro por semana.",
+  "Passo 3: compare o seu consumo com a média do bairro.",
+  "Passo 2: calcule os gramas de CO₂ por quilômetro."
+ ],
+ "exemplos_nao": [
+  "A conta de luz subiu 18% neste ano.",
+  "Pare de achar que ligar o ventilador gasta pouco.",
+  "Se inscreva no canal."
+ ],
+ "temas": [
+  "consumo",
+  "medição"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "texto",
+   "descricao": "Número do passo",
+   "obrigatorio": true,
+   "max_car": 3,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "1"
+  },
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "O que medir ou calcular",
+   "obrigatorio": true,
+   "max_car": 80,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Anote a leitura do medidor hoje e daqui a sete dias."
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {},
+ "notas": ""
+}

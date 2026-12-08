@@ -1,0 +1,119 @@
+{
+ "id": "dois_numeros_muralha_canhao",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Contrapõe o tempo de resistência à rapidez da queda, destacando a desproporção com o segundo número em escala monumental.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "narrativa_passado",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "As muralhas de Constantinopla resistiram por mais de 1.000 anos, e caíram em 53 dias de canhão.",
+  "Os castelos levaram séculos para aperfeiçoar as muralhas, a pólvora as derrubou em semanas.",
+  "Roma levou 500 anos para erguer o império e a queda do lado ocidental durou poucas décadas.",
+  "Uma catedral gótica levava 100 anos para ficar pronta, e um incêndio a destruiu numa noite.",
+  "A Grande Muralha levou séculos para ser construída, e Gengis Khan atravessou em poucos anos.",
+  "Cartago resistiu por 3 anos ao cerco e foi arrasada em 6 dias."
+ ],
+ "exemplos_nao": [
+  "Constantinopla foi fundada em 330 por Constantino.",
+  "Maomé II tinha 21 anos quando conquistou a cidade.",
+  "Foi um dos maiores cercos da história."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero_a",
+   "tipo": "numero",
+   "descricao": "O primeiro valor, o que durou.",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 8,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "1.100"
+  },
+  {
+   "nome": "numero_b",
+   "tipo": "numero",
+   "descricao": "O segundo valor, o que derrubou.",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 8,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "53"
+  },
+  {
+   "nome": "rotulo_a",
+   "tipo": "texto",
+   "descricao": "Unidade e o que mede o primeiro.",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "anos de muralhas de pé"
+  },
+  {
+   "nome": "rotulo_b",
+   "tipo": "texto",
+   "descricao": "Unidade e o que mede o segundo.",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "dias de canhão"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Chamada curta, opcional.",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Constantinopla, 1453"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero_a",
+  "numero_b"
+ ],
+ "sfx": {
+  "numero_b": "stamp"
+ },
+ "notas": "Template dois_numeros."
+}

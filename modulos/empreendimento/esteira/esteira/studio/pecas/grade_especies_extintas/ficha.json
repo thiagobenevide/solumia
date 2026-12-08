@@ -1,0 +1,105 @@
+{
+ "id": "grade_especies_extintas",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Uma grade de 100 pontos mostra a extinção em massa, destacando o único sobrevivente com um pulso final.",
+ "intencoes": [
+  "numero",
+  "comparacao",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Estima-se que 99% das espécies que já viveram na Terra foram extintas.",
+  "De cada 100 espécies que já existiram, só uma ainda está por aqui.",
+  "Quase tudo o que já viveu no planeta desapareceu.",
+  "A extinção não é exceção: é a regra da vida na Terra.",
+  "Noventa e nove por cento de todas as espécies já saíram de cena."
+ ],
+ "exemplos_nao": [
+  "O dodô foi extinto no século XVII por causa da caça e de espécies invasoras.",
+  "Hoje cerca de 28% das espécies avaliadas estão ameaçadas.",
+  "O asteroide que caiu há 66 milhões de anos matou os dinossauros."
+ ],
+ "temas": [
+  "curiosidades",
+  "natureza",
+  "proporcao"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "percentual de 0 a 100, sem o símbolo",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 6,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "99"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "o que o percentual mede",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "das espécies já sumiram"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 70,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Estimativa para todas as que já viveram"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Extinção"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {},
+ "notas": ""
+}

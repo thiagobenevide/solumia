@@ -1,0 +1,77 @@
+{
+ "id": "chamada_menor_ou_maior",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Chamada para o espectador votar nos comentários se o próximo vídeo vai para o muito pequeno (átomo) ou para o muito grande (universo).",
+ "intencoes": [
+  "chamada"
+ ],
+ "exemplos_sim": [
+  "No próximo vídeo, vamos para o menor ou para o maior? Vote nos comentários.",
+  "Quer descer até o átomo ou subir até o universo? Diga nos comentários.",
+  "Escolha a direção do próximo zoom: menor ou maior.",
+  "Você decide: o próximo vídeo vai para dentro do átomo ou para fora da galáxia?",
+  "Comente MENOR ou MAIOR e a mais votada vira o próximo vídeo."
+ ],
+ "exemplos_nao": [
+  "Se inscreva no canal e ative o sininho.",
+  "O universo observável tem 93 bilhões de anos-luz de diâmetro.",
+  "Mande o link deste vídeo para um amigo."
+ ],
+ "temas": [
+  "engajamento",
+  "escalas",
+  "ciência"
+ ],
+ "neutra": true,
+ "tom": [
+  "leve",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "texto",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "A pergunta que abre a votação.",
+   "obrigatorio": true,
+   "max_car": 80,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Próximo zoom: para dentro do átomo ou para fora da galáxia?"
+  },
+  {
+   "nome": "acao",
+   "tipo": "texto",
+   "descricao": "O texto do botão.",
+   "obrigatorio": true,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Vote: MENOR ou MAIOR"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "acao": "click"
+ },
+ "notas": "Pede um comentário concreto, não só 'curta'."
+}

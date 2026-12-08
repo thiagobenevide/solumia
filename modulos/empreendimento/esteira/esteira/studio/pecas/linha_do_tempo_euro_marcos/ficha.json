@@ -1,0 +1,109 @@
+{
+ "id": "linha_do_tempo_euro_marcos",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Uma linha do tempo dinâmica onde os marcos diminuem progressivamente, guiados por um trilho que percorre a história até o evento final.",
+ "intencoes": [
+  "narrativa_passado",
+  "dado_temporal",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "1999 o euro nasce, 2002 as notas chegam ao bolso, 2010 a Grécia pede socorro e 2012 o BCE promete salvar a moeda.",
+  "1944 Bretton Woods, 1971 fim do padrão-ouro, 1985 Acordo do Plaza, 2008 crise global.",
+  "1929 quebra da bolsa, 1933 bancos fecham, 1939 a guerra acaba com o desemprego.",
+  "1994 nasce o Real, 1999 câmbio flutua, 2002 dólar a quase 4 reais.",
+  "1997 crise asiática, 1998 calote da Rússia, 2001 crise na Argentina.",
+  "2007 sinais da crise, 2008 Lehman quebra, 2009 recuperação lenta."
+ ],
+ "exemplos_nao": [
+  "O euro vale mais que o dólar neste momento.",
+  "Compare o PIB dos países da zona do euro.",
+  "Primeiro faça isso, depois aquilo, depois aquilo outro."
+ ],
+ "temas": [
+  "moedas",
+  "europa"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "rótulo é a data; valor é o evento",
+   "obrigatorio": true,
+   "max_car": 10,
+   "max_valor": 40,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "1999",
+     "valor": "Euro nasce nos bancos"
+    },
+    {
+     "rotulo": "2002",
+     "valor": "Notas e moedas chegam"
+    },
+    {
+     "rotulo": "2010",
+     "valor": "Grécia pede socorro"
+    },
+    {
+     "rotulo": "2012",
+     "valor": "BCE promete salvar o euro"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "A história do euro"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: Banco Central Europeu"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": ""
+}

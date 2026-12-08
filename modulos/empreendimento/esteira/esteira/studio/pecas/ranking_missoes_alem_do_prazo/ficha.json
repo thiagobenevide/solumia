@@ -1,0 +1,117 @@
+{
+ "id": "ranking_missoes_alem_do_prazo",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Ordena missões espaciais pelos anos de operação, da mais longa à mais curta, para mostrar quanto passaram do prazo planejado.",
+ "intencoes": [
+  "comparacao",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "A Voyager 1 foi planejada para cinco anos e já passa de quarenta e nove.",
+  "O Hubble está em órbita há mais de trinta e seis anos, quase o dobro do que se esperava.",
+  "A Cassini orbitou Saturno por treze anos e voou vinte no total.",
+  "O Opportunity devia durar noventa dias em Marte e rodou catorze anos.",
+  "O Spirit também foi pensado para três meses e funcionou por seis anos.",
+  "Entre as missões espaciais, ninguém dura mais do que a Voyager."
+ ],
+ "exemplos_nao": [
+  "O Hubble orbita a 540 quilômetros de altitude.",
+  "A Voyager 1 está a um dia-luz do Sol.",
+  "A Cassini mergulhou na atmosfera de Saturno em 2017.",
+  "Qual foi a missão que mais durou?"
+ ],
+ "temas": [
+  "astronomia",
+  "missoes_espaciais",
+  "longevidade"
+ ],
+ "neutra": true,
+ "tom": [
+  "calma",
+  "didatica"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 6.0,
+ "duracao_max": 12.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Nome da missão (rótulo) e anos de operação (valor), do maior para o menor.",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 12,
+   "min_itens": 3,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Voyager 1",
+     "valor": "49 anos"
+    },
+    {
+     "rotulo": "Hubble",
+     "valor": "36 anos"
+    },
+    {
+     "rotulo": "Cassini",
+     "valor": "20 anos"
+    },
+    {
+     "rotulo": "Opportunity",
+     "valor": "14 anos"
+    },
+    {
+     "rotulo": "Spirit",
+     "valor": "6 anos"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título curto no topo.",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Missões que passaram do prazo"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Origem dos dados.",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "NASA"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "barra": "swoosh",
+  "lider": "shimmer"
+ },
+ "notas": ""
+}

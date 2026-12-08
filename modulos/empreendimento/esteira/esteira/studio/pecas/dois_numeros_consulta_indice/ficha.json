@@ -1,0 +1,122 @@
+{
+ "id": "dois_numeros_consulta_indice",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Compara o tempo de uma mesma consulta SQL sem índice e com índice: o primeiro número discreto, o segundo bem menor e em destaque como revelação.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "narrativa_passado",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Sem índice, essa consulta levava 42 segundos; com índice, 0,3 segundo.",
+  "Antes do índice composto o relatório demorava 3 minutos, agora abre em 4 segundos.",
+  "A busca por CPF passou de 18 segundos para 12 milissegundos.",
+  "Era um full scan de 80 milhões de linhas; com o índice, ele vai direto na linha certa.",
+  "O JOIN levava 9 segundos e caiu para menos de 1 depois de indexar a chave."
+ ],
+ "exemplos_nao": [
+  "Um índice é uma estrutura que organiza os valores de uma coluna.",
+  "Esse pipeline processa 480 milhões de eventos por dia.",
+  "O formato Parquet ocupa 24 GB e o JSON ocupa 138 GB."
+ ],
+ "temas": [
+  "SQL",
+  "índice",
+  "desempenho"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero_a",
+   "tipo": "numero",
+   "descricao": "Tempo antes (sem índice).",
+   "obrigatorio": true,
+   "max_car": 12,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "42 s"
+  },
+  {
+   "nome": "numero_b",
+   "tipo": "numero",
+   "descricao": "Tempo depois (com índice), o destaque.",
+   "obrigatorio": true,
+   "max_car": 12,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "0,3 s"
+  },
+  {
+   "nome": "rotulo_a",
+   "tipo": "texto",
+   "descricao": "O que o primeiro número mede.",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "sem índice"
+  },
+  {
+   "nome": "rotulo_b",
+   "tipo": "texto",
+   "descricao": "O que o segundo número mede.",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "com índice"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Contexto da consulta, em caixa alta.",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "SELECT EM 80 MILHÕES DE LINHAS"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero_a",
+  "numero_b"
+ ],
+ "sfx": {
+  "numero_b": "stamp"
+ },
+ "notas": ""
+}

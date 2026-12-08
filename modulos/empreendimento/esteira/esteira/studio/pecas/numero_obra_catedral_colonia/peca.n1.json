@@ -1,0 +1,147 @@
+{
+ "fundo_tela_cheia": "tela",
+ "elementos": [
+  {
+   "tipo": "caixa",
+   "nome": "Topo",
+   "regiao": "topo",
+   "filhos": [
+    {
+     "tipo": "texto",
+     "nome": "Titulo",
+     "conteudo": "{{titulo}}",
+     "nivel": "corpo",
+     "fonte": "fD",
+     "peso": 400,
+     "se": {
+      "encaixe": "titulo"
+     },
+     "caps": true,
+     "tam": 0.045
+    }
+   ]
+  },
+  {
+   "tipo": "caixa",
+   "nome": "Centro",
+   "regiao": "centro",
+   "disposicao": "coluna",
+   "pesos": [
+    1.0,
+    0.1,
+    0.8,
+    0.25
+   ],
+   "espaco": 0.015,
+   "filhos": [
+    {
+     "tipo": "texto",
+     "nome": "Numero",
+     "conteudo": "{{numero}}",
+     "nivel": "numero",
+     "fonte": "fD",
+     "peso": 800,
+     "cor": "destaque",
+     "numero": true,
+     "tam": 0.25
+    },
+    {
+     "tipo": "retangulo",
+     "nome": "Traco",
+     "w": 0.35,
+     "h": 0.008,
+     "cor": "destaque"
+    },
+    {
+     "tipo": "texto",
+     "nome": "Rotulo",
+     "conteudo": "{{rotulo}}",
+     "nivel": "destaque",
+     "peso": 600,
+     "se": {
+      "encaixe": "rotulo"
+     }
+    },
+    {
+     "nome": "Marca",
+     "tipo": "elipse",
+     "d": 0.02,
+     "cor": "destaque",
+     "contorno": 1.0,
+     "fatia": true
+    }
+   ]
+  },
+  {
+   "tipo": "caixa",
+   "nome": "Base",
+   "regiao": "base",
+   "filhos": [
+    {
+     "tipo": "texto",
+     "nome": "Contexto",
+     "conteudo": "{{contexto}}",
+     "nivel": "corpo",
+     "se": {
+      "encaixe": "contexto"
+     }
+    }
+   ]
+  }
+ ],
+ "animacoes": [
+  {
+   "anim": "entrar",
+   "alvo": "Titulo",
+   "de": "aparecer",
+   "t": 0.0,
+   "dur": 0.7
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Numero",
+   "de": "escala",
+   "t": 0.9,
+   "dur": "2.7v"
+  },
+  {
+   "anim": "contar",
+   "alvo": "Numero",
+   "t": 0.9,
+   "dur": "1.1v"
+  },
+  {
+   "anim": "tracar",
+   "alvo": "Traco",
+   "t": 0.6,
+   "dur": "0.6v"
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Rotulo",
+   "de": "baixo",
+   "t": 1.8,
+   "dur": 0.5
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Contexto",
+   "de": "baixo",
+   "t": 1.8,
+   "dur": 0.6
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Traco",
+   "de": "escala",
+   "t": 0.9,
+   "dur": "2.7v"
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Marca",
+   "de": "aparecer",
+   "t": 1.0
+  }
+ ]
+}

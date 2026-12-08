@@ -1,0 +1,95 @@
+{
+ "id": "lista_vazamentos_do_salario",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Lista os gastos pequenos e invisíveis que drenam o salário (assinaturas esquecidas, tarifas, juros do cartão), um item após o outro.",
+ "intencoes": [
+  "lista",
+  "processo",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Assinatura esquecida, tarifa de conta e juro do mínimo: os três vazamentos do seu salário.",
+  "O dinheiro não some, ele escorre: olhe esses cinco vazamentos.",
+  "Tem gasto que você nem lembra que paga todo mês.",
+  "Os vazamentos mais comuns são pequenos, mas todo mês.",
+  "Antes de investir, feche esses ralos."
+ ],
+ "exemplos_nao": [
+  "Meu salário caiu 20% depois do desconto do imposto.",
+  "Gaste menos do que ganha.",
+  "Em 2023 o gasto médio com assinaturas foi de 150 reais."
+ ],
+ "temas": [
+  "salário",
+  "gastos"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "vazamentos, um por item",
+   "obrigatorio": true,
+   "max_car": 48,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Assinaturas que você nem usa",
+    "Tarifa de conta e anuidade",
+    "Juros do pagamento mínimo",
+    "Seguro que ninguém pediu",
+    "Compra por impulso no app"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 44,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Por onde o salário escorre"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Revise o extrato dos últimos 3 meses"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": ""
+}

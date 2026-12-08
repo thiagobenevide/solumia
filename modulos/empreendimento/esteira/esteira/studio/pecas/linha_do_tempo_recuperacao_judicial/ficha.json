@@ -1,0 +1,106 @@
+{
+ "id": "linha_do_tempo_recuperacao_judicial",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra em marcos de prazo o que acontece depois que uma empresa pede recuperação judicial, do pedido à assembleia de credores.",
+ "intencoes": [
+  "processo",
+  "dado_temporal",
+  "narrativa_passado"
+ ],
+ "exemplos_sim": [
+  "Dia 0: a empresa pede recuperação. Dia 180: acaba a proteção contra os credores.",
+  "Depois do pedido, a empresa tem 60 dias para entregar o plano de pagamento.",
+  "Primeiro vem o pedido, depois o prazo do plano e por fim a assembleia dos credores.",
+  "Em seis meses, os credores decidem se aceitam ou não o plano.",
+  "O relógio começa no pedido e termina na votação do plano."
+ ],
+ "exemplos_nao": [
+  "A empresa quebrou em 2016 e demitiu 3 mil pessoas.",
+  "Falência e recuperação são coisas diferentes.",
+  "A dívida era de 5 bilhões de reais.",
+  "O fundador pediu desculpas ao mercado."
+ ],
+ "temas": [
+  "falencia",
+  "recuperacao_judicial",
+  "prazos"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "9:16",
+  "16:9"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "rótulo é o prazo; valor é o evento",
+   "obrigatorio": true,
+   "max_car": 14,
+   "max_valor": 50,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Dia 0",
+     "valor": "Pedido de recuperação"
+    },
+    {
+     "rotulo": "Dia 60",
+     "valor": "Plano entregue"
+    },
+    {
+     "rotulo": "Dia 180",
+     "valor": "Fim da proteção"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada no alto",
+   "obrigatorio": false,
+   "max_car": 45,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Recuperação judicial"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "origem das regras",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Lei 11.101/2005"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "pares": "tick"
+ },
+ "notas": ""
+}

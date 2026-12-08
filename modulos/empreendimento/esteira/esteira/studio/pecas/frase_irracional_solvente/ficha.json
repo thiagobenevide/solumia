@@ -1,0 +1,94 @@
+{
+ "id": "frase_irracional_solvente",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Destaca a frase de mercado de que ele pode ficar irracional por mais tempo do que você aguenta ficar solvente, com a palavra-chave sublinhada.",
+ "intencoes": [
+  "citacao",
+  "destaque",
+  "alerta",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "O mercado pode ficar irracional por mais tempo do que você consegue ficar solvente.",
+  "Quem aposta contra uma bolha pode estar certo e, mesmo assim, quebrar antes dela estourar.",
+  "Estar certo cedo demais é a mesma coisa que estar errado.",
+  "Na bolha da internet, muita gente acertou o diagnóstico e perdeu tudo antes da queda.",
+  "Vender a descoberto numa bolha é apostar que o dinheiro vai durar mais que a loucura."
+ ],
+ "exemplos_nao": [
+  "O mercado fechou em alta de 1,2% nesta terça.",
+  "Diversifique seus investimentos.",
+  "A bolha das tulipas aconteceu na Holanda do século 17.",
+  "O Ibovespa é o principal índice da bolsa brasileira."
+ ],
+ "temas": [
+  "bolhas",
+  "mercado",
+  "risco"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "use *asteriscos* nas palavras de destaque",
+   "obrigatorio": true,
+   "max_car": 120,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O mercado pode ficar *irracional* por mais tempo do que você consegue ficar *solvente*."
+  },
+  {
+   "nome": "autor",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Atribuída a John Maynard Keynes"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "REGRA DE SOBREVIVÊNCIA"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {},
+ "notas": ""
+}

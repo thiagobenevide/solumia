@@ -1,0 +1,93 @@
+{
+ "id": "frase_celebre_antiga",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Destaca uma frase célebre atribuída a um personagem antigo ou medieval, com o local e a data como chamada e o autor embaixo.",
+ "intencoes": [
+  "citacao",
+  "destaque",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "A sorte está lançada, teria dito Júlio César ao cruzar o Rubicão.",
+  "Vim, vi, venci, escreveu César depois da vitória em Zela.",
+  "Só sei que nada sei, dizia Sócrates.",
+  "Paris bem vale uma missa, teria dito Henrique IV da França.",
+  "Todos os caminhos levam a Roma, diz o ditado herdado da Antiguidade."
+ ],
+ "exemplos_nao": [
+  "Júlio César nasceu em 100 a.C.",
+  "Quem disse que a sorte estava lançada?",
+  "Roma tinha uma estrada para cada província."
+ ],
+ "temas": [
+  "historia antiga",
+  "idade media"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "texto",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 7.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "A sorte está lançada."
+  },
+  {
+   "nome": "autor",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Júlio César"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Rio Rubicão, 49 a.C."
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {
+  "frase": "stamp"
+ },
+ "notas": ""
+}

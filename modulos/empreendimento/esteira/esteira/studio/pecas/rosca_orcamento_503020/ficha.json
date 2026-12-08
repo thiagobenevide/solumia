@@ -1,0 +1,107 @@
+{
+ "id": "rosca_orcamento_503020",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra como um salário se divide em essenciais, desejos e futuro, com o total no furo e a fatia do futuro em destaque.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "Pela regra 50-30-20, metade do salário vai para o essencial.",
+  "Dos 4 mil que você ganha, 800 deveriam ir para o seu futuro.",
+  "Divida o salário assim: 50% contas, 30% lazer e 20% investimento.",
+  "Moradia, mercado e transporte consomem 60% da renda dessa família.",
+  "Dos 3 mil de renda, 2 mil vão para dívidas e só 1 mil sobra."
+ ],
+ "exemplos_nao": [
+  "O orçamento mensal precisa ser revisado todo mês.",
+  "Em 2020 o dólar chegou a passar de cinco reais.",
+  "Você já parou para pensar quanto gasta no mercado?"
+ ],
+ "temas": [
+  "orcamento",
+  "salario",
+  "investimentos"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "De 2 a 5 fatias: rotulo da categoria e valor percentual ou em reais, que somam o total.",
+   "obrigatorio": true,
+   "max_car": 20,
+   "max_valor": 8,
+   "min_itens": 2,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Essenciais",
+     "valor": "50"
+    },
+    {
+     "rotulo": "Desejos",
+     "valor": "30"
+    },
+    {
+     "rotulo": "Futuro",
+     "valor": "20"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "O total que a rosca representa, no furo.",
+   "obrigatorio": false,
+   "max_car": 12,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "R$ 4.000"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título curto no alto.",
+   "obrigatorio": false,
+   "max_car": 34,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Para onde vai o salário"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "fatia": "pop",
+  "fim": "ding"
+ },
+ "notas": "Rosca grande no terço esquerdo; a legenda ocupa a coluna menor."
+}

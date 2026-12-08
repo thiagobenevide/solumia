@@ -1,0 +1,109 @@
+{
+ "id": "linha_escala_de_volume",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Percorre as ordens de grandeza do volume de dados (GB, TB, PB) e mostra qual ferramenta ou arquitetura cada degrau exige, com o volume em destaque em cada marco.",
+ "intencoes": [
+  "dado_temporal",
+  "processo",
+  "narrativa_passado"
+ ],
+ "exemplos_sim": [
+  "Até 1 GB, uma planilha ou o notebook resolvem; com 1 TB, já precisa de um banco de verdade.",
+  "Com 100 TB, o warehouse sozinho não aguenta e entra o data lake.",
+  "Cada salto de mil vezes no volume muda a ferramenta certa.",
+  "Passando de 1 PB, você está falando de cluster, particionamento e custo de armazenamento.",
+  "Veja como a escolha da tecnologia muda conforme o tamanho dos dados cresce."
+ ],
+ "exemplos_nao": [
+  "Um data lake guarda dados brutos em qualquer formato.",
+  "O mesmo arquivo ocupa 24 GB em Parquet.",
+  "23 de cada 100 linhas chegam com problema."
+ ],
+ "temas": [
+  "escala",
+  "arquitetura",
+  "big data"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Volume (em destaque, como a data) e o que ele exige.",
+   "obrigatorio": true,
+   "max_car": 60,
+   "max_valor": 10,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "cabe numa planilha e no notebook",
+     "valor": "1 GB"
+    },
+    {
+     "rotulo": "um PostgreSQL bem indexado dá conta",
+     "valor": "1 TB"
+    },
+    {
+     "rotulo": "pede warehouse e particionamento",
+     "valor": "100 TB"
+    },
+    {
+     "rotulo": "cluster, data lake e custo sob controle",
+     "valor": "1 PB"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título em caixa alta.",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "QUANTO DADO, QUAL FERRAMENTA"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Observação sobre os limites.",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "ordens de grandeza aproximadas"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "pares": "tick"
+ },
+ "notas": ""
+}

@@ -1,0 +1,91 @@
+{
+ "id": "frase_paga_juros_planejou",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Uma frase de impacto sobre o preço de não planejar o dinheiro, com a palavra-chave sublinhada por uma barra.",
+ "intencoes": [
+  "destaque",
+  "alerta",
+  "conceito",
+  "citacao"
+ ],
+ "exemplos_sim": [
+  "Quem não planeja acaba pagando juros para quem planejou.",
+  "O juro não perdoa quem deixa para depois.",
+  "Sem planejamento, você trabalha para o banco.",
+  "Dívida sem plano é só uma conta que cresce.",
+  "Quem não controla o dinheiro vira cliente fiel do cartão."
+ ],
+ "exemplos_nao": [
+  "Aos 25 anos, 500 por mês viram 1,6 milhão.",
+  "A parcela de 300 vira 7.200.",
+  "Quanto você ganha por mês?"
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 7.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "frase de impacto; a palavra entre asteriscos é a que a barra sublinha",
+   "obrigatorio": true,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quem não *planeja* paga juros para quem planejou."
+  },
+  {
+   "nome": "autor",
+   "tipo": "texto",
+   "descricao": "autoria ou fonte, se houver",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Educação financeira"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "chamada curta no alto",
+   "obrigatorio": false,
+   "max_car": 22,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Dívida"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {
+  "frase": "stamp"
+ },
+ "notas": "Palavra-chave entre asteriscos."
+}

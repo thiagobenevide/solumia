@@ -1,0 +1,100 @@
+{
+ "id": "lista_habilidades_que_pagam",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Lista de habilidades com marcadores que crescem e itens que entram em sequência com destaque no último elemento.",
+ "intencoes": [
+  "lista",
+  "processo",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "As habilidades que mais valorizam o salário: comunicação, dados, inglês e negociação.",
+  "Se você só aprender três coisas, aprenda a escrever bem, ler números e falar em público.",
+  "O mercado paga mais por quem sabe usar dados, explicar ideias e liderar gente.",
+  "Quatro habilidades que o diploma não ensina e o chefe procura.",
+  "Quem une uma habilidade técnica a uma de comunicação ganha mais.",
+  "O que sobe seu valor: dominar uma ferramenta, ensinar o que sabe e resolver problemas sozinho."
+ ],
+ "exemplos_nao": [
+  "Não acredite que é preciso um MBA para ter sucesso.",
+  "Em 2020 o salário de TI subiu 12%.",
+  "Quanto você ganharia com mais cinco anos de estudo?"
+ ],
+ "temas": [
+  "carreira",
+  "habilidades",
+  "salário"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "9:16",
+  "16:9"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "Habilidades, em ordem de importância ou da mais simples à mais rara",
+   "obrigatorio": true,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Escrever com clareza",
+    "Ler e usar dados",
+    "Falar em público",
+    "Negociar"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 34,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O que o mercado paga"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: Fórum Econômico Mundial"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {
+  "item": "tick"
+ },
+ "notas": "Molde: lista. Para o que fazer, não para o que deixar de fazer."
+}

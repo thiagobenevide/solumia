@@ -1,0 +1,91 @@
+{
+ "id": "capitulo_contagem_2050",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Abertura de capítulo com o ano em destaque num bloco colorido e o título acompanhado de apoio e um traço decorativo.",
+ "intencoes": [
+  "capitulo",
+  "transicao"
+ ],
+ "exemplos_sim": [
+  "Agora, a meta de 2030: o que cada país prometeu.",
+  "Capítulo 3: o caminho até o 2050 de emissão zero.",
+  "Vamos ao que mudou desde 2015.",
+  "Parte 2: quem ainda está longe da meta.",
+  "Próximo bloco: o que acontece em 2035 se nada mudar."
+ ],
+ "exemplos_nao": [
+  "Em 2030 o Brasil quer cortar 53% das emissões.",
+  "Calcule sua pegada.",
+  "Só 12% da energia vem do carvão."
+ ],
+ "temas": [
+  "metas",
+  "clima",
+  "capítulo"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "texto",
+   "descricao": "Ano-meta ou número do capítulo",
+   "obrigatorio": true,
+   "max_car": 6,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "2050"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título do capítulo",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O prazo do carbono zero"
+  },
+  {
+   "nome": "subtitulo",
+   "tipo": "texto",
+   "descricao": "Apoio curto",
+   "obrigatorio": false,
+   "max_car": 70,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O que cada país prometeu e o quanto cumpriu"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "titulo"
+ ],
+ "sfx": {},
+ "notas": ""
+}

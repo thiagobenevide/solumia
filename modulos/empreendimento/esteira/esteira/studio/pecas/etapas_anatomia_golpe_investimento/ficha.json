@@ -1,0 +1,100 @@
+{
+ "id": "etapas_anatomia_golpe_investimento",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra em etapas como um golpe de falso investimento prende a vítima: promessa, saque de teste, aporte maior, taxa para liberar e sumiço.",
+ "intencoes": [
+  "processo",
+  "lista",
+  "conceito",
+  "narrativa_passado"
+ ],
+ "exemplos_sim": [
+  "O golpe do investimento milagroso segue quase sempre o mesmo roteiro.",
+  "Primeiro vem a promessa de dobrar o dinheiro em um mês.",
+  "Aí deixam você sacar um valor pequeno, só para criar confiança.",
+  "Animado, você aplica uma quantia muito maior.",
+  "Na hora de sacar, pedem uma taxa para liberar o saldo, e a taxa nunca acaba.",
+  "Quando você percebe, o perfil, o site e o grupo já saíram do ar.",
+  "Conhecer o roteiro é a melhor forma de não cair."
+ ],
+ "exemplos_nao": [
+  "Para investir em renda fixa, escolha o prazo e o emissor.",
+  "O dinheiro foi parar na conta de um laranja, segundo a polícia.",
+  "Uma ação pode subir ou cair no mesmo dia."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "urgente"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 8.0,
+ "duracao_max": 20.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "Etapas do golpe em ordem, cada uma curta, com o nome da etapa e uma explicação mínima.",
+   "obrigatorio": true,
+   "max_car": 55,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Promessa: dobre o dinheiro em 30 dias",
+    "Teste: um pequeno saque cai na conta",
+    "Aposta: você aplica um valor bem maior",
+    "Trava: pedem taxa para liberar o saldo",
+    "Sumiço: perfil e site saem do ar"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Chamada no alto.",
+   "obrigatorio": false,
+   "max_car": 45,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O roteiro do golpe do investimento"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Origem da informação, discreta.",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: CVM, alertas ao investidor"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {
+  "cartao": "click",
+  "ultimo": "glitch"
+ },
+ "notas": "Template etapas. Diferente de etapas_golpe_do_pix (que é o que fazer depois): aqui é como o golpe funciona."
+}

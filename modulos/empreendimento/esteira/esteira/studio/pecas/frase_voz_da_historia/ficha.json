@@ -1,0 +1,91 @@
+{
+ "id": "frase_voz_da_historia",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Destaca uma frase famosa com aspas de fundo, barra de destaque dinâmica e autoria elegante no rodapé.",
+ "intencoes": [
+  "citacao",
+  "destaque",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Júlio César disse: vim, vi, venci.",
+  "Cleópatra teria respondido que não seria levada em triunfo por Roma.",
+  "Carlos Magno dizia que ter outra língua é ter outra alma.",
+  "Marco Aurélio escreveu que a vida de um homem é o que seus pensamentos fazem dela.",
+  "Alexandre, o Grande, teria chorado por não ter mais mundos para conquistar.",
+  "Atribui-se a Leônidas a resposta: venham buscá-las."
+ ],
+ "exemplos_nao": [
+  "César cruzou o Rubicão em 49 a.C. e iniciou a guerra civil.",
+  "Essa frase é usada até hoje em campanhas militares.",
+  "Muitos historiadores duvidam que ele realmente tenha dito isso."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "texto",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "A frase, no máximo duas linhas",
+   "obrigatorio": true,
+   "max_car": 110,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Vim, vi, *venci*."
+  },
+  {
+   "nome": "autor",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Júlio César, 47 a.C."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Atribuída a"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {
+  "frase": "swoosh"
+ },
+ "notas": ""
+}

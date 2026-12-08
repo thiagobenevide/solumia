@@ -1,0 +1,97 @@
+{
+ "id": "rosca_retorno_dividendo_ou_preco",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra de onde vem o retorno total de uma ação: parte da valorização do preço e parte dos dividendos pagos em dinheiro.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "Do retorno total de uma ação, quase metade veio dos dividendos.",
+  "Em 20 anos, 40% do ganho foi dividendo e 60% valorização do preço.",
+  "O retorno tem duas fontes: a ação que sobe e o dinheiro que cai na conta.",
+  "Reinvestir proventos responde por boa parte do resultado de longo prazo.",
+  "Dessa carteira, 3 de cada 10 reais de ganho vieram de dividendos."
+ ],
+ "exemplos_nao": [
+  "Dividir o salário em essenciais, desejos e futuro.",
+  "A inflação de 2022 foi de 5,79%.",
+  "Quanto você precisa guardar para se aposentar?"
+ ],
+ "temas": [
+  "dividendos",
+  "retorno",
+  "ações"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "rotulo = fonte do retorno, valor = percentual da fatia",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 6,
+   "min_itens": 2,
+   "max_itens": 3,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Valorização",
+     "valor": "60"
+    },
+    {
+     "rotulo": "Dividendos",
+     "valor": "40"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 10,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "10% a.a."
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 45,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "De onde vem o retorno"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": ""
+}

@@ -1,0 +1,96 @@
+{
+ "id": "lista_perguntas_antes_de_investir",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Lista curta de perguntas que decidem entre renda fixa e variável: objetivo, prazo e necessidade de liquidez.",
+ "intencoes": [
+  "lista",
+  "processo",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Antes de escolher, pergunte: para quê, por quanto tempo e se pode precisar antes.",
+  "Três perguntas definem seu investimento: objetivo, prazo e quanto de risco aguenta.",
+  "Para a reserva, liquidez e segurança; para a aposentadoria, prazo e crescimento.",
+  "Cheque o prazo, o risco e a liquidez antes de aplicar um real.",
+  "Escolher bem começa por saber quando você vai precisar do dinheiro."
+ ],
+ "exemplos_nao": [
+  "Em 2008 a bolsa caiu 50% (fato, não lista).",
+  "A Selic está em 14,75% (um número).",
+  "Primeiro abra a conta, depois transfira o dinheiro e por fim compre (sequência de ação, melhor etapas)."
+ ],
+ "temas": [
+  "investimentos",
+  "perfil"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 48,
+   "max_valor": 16,
+   "min_itens": 2,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Para quê é esse dinheiro?",
+    "Em quanto tempo vou precisar?",
+    "Aguento ver ele cair 20%?"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 45,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Antes de investir, pergunte"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": ""
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "item": "pop",
+  "final": "click"
+ },
+ "notas": ""
+}

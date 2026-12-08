@@ -1,0 +1,113 @@
+{
+ "id": "rosca_semana_engenheiro_dados",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra em fatias de rosca como o engenheiro de dados divide a semana de trabalho, com a limpeza e o conserto de pipelines tomando a maior parte.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "Numa semana de 40 horas, quase metade vai para limpar e preparar dado.",
+  "Veja para onde vai o tempo de quem cuida de pipelines.",
+  "O que sobra para construir coisa nova? Só uma fatia pequena.",
+  "Tem mais tempo de conserto de job quebrado do que de modelagem.",
+  "Pense nas 40 horas da semana do time: a maior parte é manutenção.",
+  "Esse é o retrato do tempo de uma equipe de dados, fatia por fatia."
+ ],
+ "exemplos_nao": [
+  "Limpar o dado ainda é a etapa mais demorada do pipeline.",
+  "A consulta caiu de 38 para 0,04 segundo.",
+  "Qual é a sua rotina de dados?"
+ ],
+ "temas": [
+  "engenharia de dados",
+  "rotina",
+  "produtividade"
+ ],
+ "neutra": true,
+ "tom": [
+  "calma",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "rótulo da atividade e o valor em horas ou percentual, do maior para o menor",
+   "obrigatorio": true,
+   "max_car": 28,
+   "max_valor": 8,
+   "min_itens": 3,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Limpar e preparar dado",
+     "valor": "18"
+    },
+    {
+     "rotulo": "Consertar pipelines",
+     "valor": "9"
+    },
+    {
+     "rotulo": "Reuniões e pedidos",
+     "valor": "6"
+    },
+    {
+     "rotulo": "Modelar dados novos",
+     "valor": "5"
+    },
+    {
+     "rotulo": "Documentar",
+     "valor": "2"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 16,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "40 h"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Uma semana de engenharia de dados"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": ""
+}

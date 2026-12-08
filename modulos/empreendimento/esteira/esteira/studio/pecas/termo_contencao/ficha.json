@@ -1,0 +1,88 @@
+{
+ "id": "termo_contencao",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Define um termo histórico em verbete: o termo grande, um traço e a definição em linguagem simples, com contexto de época no alto.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "A política de contenção foi a estratégia dos Estados Unidos para impedir que o comunismo se espalhasse.",
+  "Chamamos de doutrina Truman o compromisso americano de apoiar países ameaçados pelo comunismo.",
+  "Realpolitik é a política baseada em interesses práticos, não em ideais.",
+  "O não alinhamento foi a posição dos países que não escolheram nem os Estados Unidos nem a União Soviética.",
+  "Descolonização é o processo pelo qual as colônias se tornaram países independentes."
+ ],
+ "exemplos_nao": [
+  "O Plano Marshall destinou 13 bilhões de dólares à reconstrução da Europa.",
+  "Truman anunciou a doutrina em março de 1947.",
+  "Você sabe o que foi a Guerra Fria?"
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "O termo definido.",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Contenção"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "Definição em uma ou duas frases simples.",
+   "obrigatorio": true,
+   "max_car": 160,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Estratégia dos EUA na Guerra Fria: não derrubar o comunismo onde já existia, mas impedir que ele se espalhasse para outros países."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 32,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Doutrina Truman, 1947"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "termo"
+ ],
+ "sfx": {
+  "termo": "click"
+ },
+ "notas": "Base: termo."
+}

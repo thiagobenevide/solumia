@@ -1,0 +1,78 @@
+{
+ "id": "chamada_testar_mito",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Convida o espectador a comentar qual mito de ciência quer ver testado no próximo vídeo, com botão que pulsa.",
+ "intencoes": [
+  "chamada"
+ ],
+ "exemplos_sim": [
+  "Qual mito de ciência você quer ver testado no próximo vídeo?",
+  "Que pergunta sobre o universo você quer ver respondida? Deixe aqui.",
+  "Quer que eu teste essa hipótese na prática? Diga nos comentários.",
+  "Qual descoberta você acha que merece um vídeo só dela?",
+  "Conhece um experimento famoso que deu errado? Conta pra gente."
+ ],
+ "exemplos_nao": [
+  "Obrigado por assistir até aqui.",
+  "Neste vídeo vamos testar um mito.",
+  "Em 1887, Michelson e Morley fizeram um experimento."
+ ],
+ "temas": [
+  "ciencia",
+  "engajamento"
+ ],
+ "neutra": true,
+ "tom": [
+  "leve",
+  "didatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 8.0,
+ "tela_cheia": false,
+ "rosto": "precisa_area_livre",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "Pergunta ao espectador sobre o que ele quer ver.",
+   "obrigatorio": true,
+   "max_car": 80,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Qual mito de ciência você quer ver testado?"
+  },
+  {
+   "nome": "acao",
+   "tipo": "texto",
+   "descricao": "Texto do botão, verbo no imperativo.",
+   "obrigatorio": true,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Diga nos comentários"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "acao"
+ ],
+ "sfx": {
+  "acao": "pop"
+ },
+ "notas": "Por cima da mídia, na faixa de baixo."
+}

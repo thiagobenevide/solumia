@@ -1,0 +1,92 @@
+{
+ "id": "termo_idempotencia_3",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Define idempotência em verbete: repetir a mesma operação várias vezes dá o mesmo resultado de fazê-la uma só vez, algo essencial em APIs e pagamentos.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Idempotência: repetir a operação dá o mesmo resultado que fazer uma vez só.",
+  "Por isso um PUT pode ser repetido sem problema, mas um POST pode criar dois pedidos.",
+  "Se a rede cair e o app tentar de novo, o pagamento só pode sair uma vez: isso é idempotência.",
+  "Um termo que você precisa conhecer em APIs: idempotência.",
+  "Chamamos de idempotente a operação que pode ser repetida sem efeito colateral extra."
+ ],
+ "exemplos_nao": [
+  "O verbo DELETE remove o recurso indicado na URL.",
+  "Nosso serviço de pagamentos processa 3 mil transações por minuto.",
+  "Primeiro configure a chave, depois envie a requisição e por fim confira o status."
+ ],
+ "temas": [
+  "programacao",
+  "api",
+  "conceito"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 11.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "O termo técnico, curto.",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Idempotência"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "Definição em linguagem simples, de uma a duas frases.",
+   "obrigatorio": true,
+   "max_car": 170,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Uma operação é idempotente quando repeti-la dá o mesmo resultado de fazê-la uma vez. Por isso o app pode tentar de novo sem cobrar duas vezes."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "Rótulo da área, em caixa alta.",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "CONCEITO DE API"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "termo"
+ ],
+ "sfx": {
+  "termo": "type"
+ },
+ "notas": "Termo longo quebra no 9:16."
+}

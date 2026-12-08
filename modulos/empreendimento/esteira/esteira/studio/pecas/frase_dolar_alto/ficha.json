@@ -1,0 +1,88 @@
+{
+ "id": "frase_dolar_alto",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Frase dramática com destaque dinâmico na palavra-chave e elementos de apoio que guiam o olhar para a autoria.",
+ "intencoes": [
+  "citacao",
+  "destaque",
+  "alerta",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Dólar alto não é só problema de quem viaja: é o preço do seu mercado.",
+  "Inflação é o imposto que ninguém aprovou.",
+  "Juro alto é o remédio amargo contra a inflação.",
+  "Quem não entende de câmbio paga a conta sem saber.",
+  "O PIB cresce, mas o bolso precisa sentir."
+ ],
+ "exemplos_nao": [
+  "Quanto custa o dólar hoje?",
+  "Passo 2: compare os preços.",
+  "A taxa de desemprego é de 5,6%.",
+  "Capítulo 1: introdução."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "urgente"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "A frase, com a palavra-chave entre asteriscos",
+   "obrigatorio": true,
+   "max_car": 110,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Dólar alto não é só problema de quem viaja: é o *preço do seu mercado*."
+  },
+  {
+   "nome": "autor",
+   "tipo": "texto",
+   "descricao": "Autoria ou fonte da frase",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Milton Friedman"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "Chamada curta em cima",
+   "obrigatorio": false,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "CÂMBIO NO BOLSO"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": ""
+}

@@ -1,0 +1,113 @@
+{
+ "id": "barras_prender_a_respiracao",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Compara quantos minutos diferentes animais seguram a respiração, com o humano campeão de apneia ao lado do pinguim e o zífio no topo.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "O recorde humano de apneia é de 24 minutos, um a mais que o pinguim-imperador.",
+  "O zífio-de-cuvier chega a ficar mais de três horas sem respirar.",
+  "A foca-elefante segura o fôlego por duas horas.",
+  "O cachalote mergulha 90 minutos sem subir para respirar.",
+  "Quanto tempo cada bicho aguenta sem ar? Do pinguim ao zífio, a diferença é enorme."
+ ],
+ "exemplos_nao": [
+  "O pulmão humano tem cerca de seis litros de capacidade.",
+  "A baleia-azul pode chegar a 30 metros de comprimento.",
+  "Respirar pelo nariz filtra e aquece o ar."
+ ],
+ "temas": [
+  "curiosidades",
+  "animais",
+  "recordes"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "animal e tempo, em ordem crescente; a unidade vai no valor",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 14,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Pinguim-imperador",
+     "valor": "23 min"
+    },
+    {
+     "rotulo": "Humano (recorde)",
+     "valor": "24 min"
+    },
+    {
+     "rotulo": "Cachalote",
+     "valor": "90 min"
+    },
+    {
+     "rotulo": "Foca-elefante",
+     "valor": "120 min"
+    },
+    {
+     "rotulo": "Zífio-de-cuvier",
+     "valor": "222 min"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quanto tempo sem respirar"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Registros de mergulho e apneia estática"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": ""
+}

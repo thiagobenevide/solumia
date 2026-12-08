@@ -1,0 +1,99 @@
+{
+ "id": "etapas_ataque_especulativo",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Explica em etapas como um ataque especulativo derruba uma moeda, da aposta contra ela ao banco central sem reservas, como na libra de 1992.",
+ "intencoes": [
+  "processo",
+  "lista",
+  "conceito",
+  "narrativa_passado"
+ ],
+ "exemplos_sim": [
+  "Primeiro, os investidores apostam contra a moeda, vendendo-a em grande volume.",
+  "Segundo, o banco central compra a moeda com as reservas para segurar o preço.",
+  "Terceiro, as reservas esgotam e os juros disparam numa tentativa desesperada.",
+  "Por fim, o governo desiste de defender o câmbio e a moeda desvaloriza.",
+  "Foi assim que a libra esterlina saiu do sistema europeu em 16 de setembro de 1992."
+ ],
+ "exemplos_nao": [
+  "A libra esterlina é a moeda do Reino Unido.",
+  "O Banco Central brasileiro usa o regime de metas de inflação.",
+  "Câmbio fixo e câmbio flutuante são dois regimes diferentes.",
+  "Um dólar valia 5 reais em 2020."
+ ],
+ "temas": [
+  "câmbio",
+  "ataque especulativo",
+  "libra"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 4,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Investidores vendem a moeda em massa",
+    "O banco central gasta reservas para defendê-la",
+    "Os juros disparam e a economia sufoca",
+    "O governo desiste e a moeda despenca"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "COMO SE DERRUBA UMA MOEDA"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Libra esterlina, 1992"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {},
+ "notas": ""
+}

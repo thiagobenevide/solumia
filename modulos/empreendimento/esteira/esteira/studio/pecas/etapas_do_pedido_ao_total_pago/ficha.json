@@ -1,0 +1,101 @@
+{
+ "id": "etapas_do_pedido_ao_total_pago",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra em etapas como um empréstimo cresce do valor pedido até o total pago: juros, IOF e seguro entram na conta e o CET revela o custo real.",
+ "intencoes": [
+  "processo",
+  "lista",
+  "conceito",
+  "narrativa_passado"
+ ],
+ "exemplos_sim": [
+  "Você pede dez mil reais, mas não é esse valor que você paga de volta.",
+  "Primeiro o banco soma os juros de cada mês sobre o saldo devedor.",
+  "Depois entram o IOF e o seguro prestamista, que quase ninguém pede.",
+  "Tudo isso junto vira o CET, o custo efetivo total do empréstimo.",
+  "No fim, os dez mil viram quatorze mil, trezentos e oitenta reais.",
+  "Na simulação, olhe a última linha: o total que você vai pagar.",
+  "A parcela cabe no bolso, mas o caminho até o total é onde o dinheiro some."
+ ],
+ "exemplos_nao": [
+  "A Selic subiu e o crédito ficou mais caro no país.",
+  "Uma lista de bancos que oferecem empréstimo pessoal.",
+  "Quanto de renda deve ficar comprometida com parcelas."
+ ],
+ "temas": [
+  "emprestimo",
+  "juros",
+  "cet"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 8.0,
+ "duracao_max": 14.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "3 a 5 etapas, da quantia pedida ao total pago, a última com o valor final",
+   "obrigatorio": true,
+   "max_car": 44,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Você pede R$ 10 mil",
+    "Juros mensais somam em cima do saldo",
+    "IOF e seguro entram na conta",
+    "O CET mostra o custo real",
+    "Total pago: R$ 14.380"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada no alto",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Do pedido ao total pago"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "origem do exemplo",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Simulação: 24 parcelas, 3,5% ao mês"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {},
+ "notas": ""
+}

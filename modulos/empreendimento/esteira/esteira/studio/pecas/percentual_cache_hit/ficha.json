@@ -1,0 +1,108 @@
+{
+ "id": "percentual_cache_hit",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra a taxa de acerto do cache: de cada 100 leituras, quantas são respondidas pelo cache e quantas ainda chegam ao banco.",
+ "intencoes": [
+  "numero",
+  "comparacao",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Em cada 100 leituras, 94 são respondidas pelo cache e só 6 chegam ao banco.",
+  "Nosso cache hit rate é de 87%: 13 em cada 100 pedidos ainda vão ao banco.",
+  "Depois de ajustar o TTL, a taxa de acerto subiu para 96%.",
+  "Só 40% das requisições acertam o cache; o resto bate direto no banco.",
+  "De cada 100 consultas ao Redis, 99 voltam com o dado pronto."
+ ],
+ "exemplos_nao": [
+  "O Redis guarda os dados em memória.",
+  "O TTL padrão é de 5 minutos.",
+  "A resposta do cache leva menos de 1 ms."
+ ],
+ "temas": [
+  "programacao",
+  "cache",
+  "backend"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "percentual de acertos, de 0 a 100",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 8,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "94%"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "das leituras vêm do cache"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 70,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "só 6 em cada 100 chegam ao banco"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Cache hit rate"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {
+  "ponto": "tick",
+  "fim": "pop"
+ },
+ "notas": ""
+}

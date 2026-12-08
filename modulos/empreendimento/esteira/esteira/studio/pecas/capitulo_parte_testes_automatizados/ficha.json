@@ -1,0 +1,88 @@
+{
+ "id": "capitulo_parte_testes_automatizados",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Abre um capítulo de um vídeo de programação com o número da parte em bloco colorido, o título e uma linha de apoio.",
+ "intencoes": [
+  "capitulo",
+  "transicao"
+ ],
+ "exemplos_sim": [
+  "Parte dois: testes automatizados.",
+  "Agora vamos ao capítulo três, que é o deploy contínuo.",
+  "Capítulo um: o que acontece quando você aperta Enter no navegador.",
+  "Na próxima parte, a gente entra no banco de dados.",
+  "Parte quatro: monitoramento e alertas."
+ ],
+ "exemplos_nao": [
+  "O teste falhou na linha 42.",
+  "Se inscreva no canal e ative o sininho.",
+  "São cinco etapas: build, teste, lint, deploy e verificação."
+ ],
+ "temas": [
+  "programacao",
+  "capitulo"
+ ],
+ "neutra": true,
+ "tom": [
+  "calma",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 2.5,
+ "duracao_max": 6.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "número do capítulo, no bloco",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 3,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "02"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "nome do capítulo",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Testes automatizados"
+  },
+  {
+   "nome": "subtitulo",
+   "tipo": "texto",
+   "descricao": "linha de apoio",
+   "obrigatorio": false,
+   "max_car": 80,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Como garantir que o código continua funcionando"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": "Rótulo em fonte mono; título em fonte de destaque."
+}

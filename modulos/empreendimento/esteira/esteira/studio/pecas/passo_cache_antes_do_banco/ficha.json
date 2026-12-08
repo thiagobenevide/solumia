@@ -1,0 +1,80 @@
+{
+ "id": "passo_cache_antes_do_banco",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Apresenta o passo de método de pensar em cache: perguntar primeiro ao cache e só ir ao banco se o dado não estiver lá.",
+ "intencoes": [
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Passo um: antes de ir ao banco, pergunte ao cache.",
+  "O primeiro passo do cache aside é checar se o dado já está guardado em memória.",
+  "Regra número um: o banco é o último lugar a ser consultado, não o primeiro.",
+  "Passo dois: se o cache não tem, busque no banco e guarde o resultado para a próxima.",
+  "Passo três: defina por quanto tempo o dado fica no cache antes de expirar."
+ ],
+ "exemplos_nao": [
+  "O cache reduziu a latência de 180 para 4 milissegundos.",
+  "Existem três tipos de cache: de navegador, de borda e de aplicação.",
+  "Você já se perguntou por que o site abre rápido na segunda visita?"
+ ],
+ "temas": [
+  "arquitetura de software",
+  "cache",
+  "desempenho"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "Número do passo.",
+   "obrigatorio": true,
+   "max_car": 3,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "1"
+  },
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "Ação do passo, no imperativo.",
+   "obrigatorio": true,
+   "max_car": 80,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Pergunte ao cache antes de ir ao banco de dados"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {
+  "circulo": "pop",
+  "frase": "tick"
+ },
+ "notas": ""
+}

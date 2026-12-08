@@ -1,0 +1,75 @@
+{
+ "id": "passo_leia_a_lamina",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Ensina um passo do método de escolher um fundo: ler a lâmina e conferir a taxa de administração antes de aplicar.",
+ "intencoes": [
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Passo 1: antes de aplicar num fundo, abra a lâmina e confira a taxa de administração.",
+  "Passo 2: veja quanto o fundo rendeu em cinco anos, não só no último mês.",
+  "Passo 3: compare o fundo com o CDI ou o Ibovespa, a régua dele.",
+  "Passo 4: confira o prazo para resgatar o dinheiro.",
+  "Primeiro passo: descubra quem é o gestor e há quanto tempo ele cuida do fundo."
+ ],
+ "exemplos_nao": [
+  "Os fundos de investimento reúnem o dinheiro de vários cotistas.",
+  "Em média, fundos ativos perdem para o índice no longo prazo.",
+  "Os três riscos principais são mercado, crédito e liquidez."
+ ],
+ "temas": [
+  "investimentos",
+  "fundos"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "Número do passo",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 3,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "1"
+  },
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "Ação do passo em uma frase",
+   "obrigatorio": true,
+   "max_car": 100,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Abra a lâmina do fundo e confira a taxa de administração."
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {},
+ "notas": ""
+}

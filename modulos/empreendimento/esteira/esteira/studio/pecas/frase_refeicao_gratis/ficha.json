@@ -1,0 +1,91 @@
+{
+ "id": "frase_refeicao_gratis",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "A peça adota um estilo editorial minimalista, usando tipografia serifada e espaços vazios para destacar a ideia da 'refeição grátis' com elegância.",
+ "intencoes": [
+  "citacao",
+  "destaque",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Diversificar é a única refeição grátis do mercado.",
+  "Não coloque todos os ovos na mesma cesta: espalhar reduz o risco sem cortar o retorno.",
+  "Quem diversifica troca o sonho de acertar tudo pela chance de não errar tudo.",
+  "A diversificação é o único almoço grátis das finanças, segundo Markowitz.",
+  "Ativos diferentes caem em dias diferentes, e é isso que protege sua carteira."
+ ],
+ "exemplos_nao": [
+  "Em 2008 a bolsa caiu 41% e o dólar subiu 30%.",
+  "Existem quatro tipos de risco: de mercado, de crédito, de liquidez e de inflação.",
+  "Qual percentual da carteira você deixaria em ações?"
+ ],
+ "temas": [
+  "investimentos",
+  "risco"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "Frase; a palavra entre asteriscos recebe a barra",
+   "obrigatorio": true,
+   "max_car": 120,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Diversificar é a única *refeição grátis* do mercado."
+  },
+  {
+   "nome": "autor",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Ideia de Harry Markowitz"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "CARTEIRA"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {},
+ "notas": ""
+}

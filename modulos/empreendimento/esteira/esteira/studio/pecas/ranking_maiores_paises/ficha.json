@@ -1,0 +1,115 @@
+{
+ "id": "ranking_maiores_paises",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Ordena de três a cinco recordistas do maior para o menor em barras deitadas, para sentir o tamanho de cada um.",
+ "intencoes": [
+  "comparacao",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "Maiores países: Rússia 17, Canadá 10, EUA 9,8, China 9,6, Brasil 8,5 milhões de km².",
+  "Os animais mais pesados: baleia-azul 150, baleia-fin 70, elefante 6 toneladas.",
+  "Os rios mais longos: Nilo 6.650, Amazonas 6.400, Yangtzé 6.300 km.",
+  "Os maiores oceanos: Pacífico 165, Atlântico 106, Índico 70 milhões de km².",
+  "Os maiores desertos: Antártida 14, Saara 9, Ártico 14 milhões de km².",
+  "Os países mais populosos: Índia, China, EUA."
+ ],
+ "exemplos_nao": [
+  "O Brasil era menor há 200 anos.",
+  "Compare dois valores lado a lado.",
+  "Primeiro vem a Rússia, depois o resto."
+ ],
+ "temas": [
+  "geografia",
+  "recordes"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "9:16",
+  "16:9"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 16,
+   "max_valor": 12,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Rússia",
+     "valor": "17,1 mi km²"
+    },
+    {
+     "rotulo": "Canadá",
+     "valor": "10 mi km²"
+    },
+    {
+     "rotulo": "EUA",
+     "valor": "9,8 mi km²"
+    },
+    {
+     "rotulo": "China",
+     "valor": "9,6 mi km²"
+    },
+    {
+     "rotulo": "Brasil",
+     "valor": "8,5 mi km²"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 32,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "OS MAIORES PAÍSES"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: ONU"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "swoosh",
+  "fim": "ding"
+ },
+ "notas": "O valor usa a mesma unidade em todas as linhas."
+}

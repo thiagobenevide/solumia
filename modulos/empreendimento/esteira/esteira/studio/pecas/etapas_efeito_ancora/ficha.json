@@ -1,0 +1,96 @@
+{
+ "id": "etapas_efeito_ancora",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra em três ou quatro etapas como um número jogado antes da decisão puxa a resposta final, o efeito de ancoragem.",
+ "intencoes": [
+  "processo",
+  "conceito",
+  "narrativa_passado"
+ ],
+ "exemplos_sim": [
+  "Primeiro você vê um preço alto, depois ajusta pouco, e fecha perto da âncora.",
+  "Passo um: aparece um número aleatório. Passo dois: a mente se agarra a ele. Passo três: a estimativa nasce torta.",
+  "Foi assim no experimento da roda da fortuna: girou 10, estimaram 25; girou 65, estimaram 45.",
+  "O vendedor mostra o preço cheio, depois o desconto, e a sua conta já foi.",
+  "Veja como o erro se monta, etapa por etapa."
+ ],
+ "exemplos_nao": [
+  "Das 40 pessoas, 26 obedeceram.",
+  "A frase mais conhecida de Kahneman é esta.",
+  "Se inscreva e ative o sino."
+ ],
+ "temas": [
+  "psicologia",
+  "ancoragem",
+  "decisao"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 12.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "Três ou quatro etapas, frases curtas.",
+   "obrigatorio": true,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 4,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Um número aleatório aparece",
+    "A mente se agarra a ele",
+    "Ajusta pouco para cima ou para baixo",
+    "A resposta final fica perto da âncora"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título curto.",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Como a âncora funciona"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Fonte discreta.",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Tversky e Kahneman, 1974"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {},
+ "notas": "O cartão final, o resultado enviesado, é o único com cor de destaque."
+}

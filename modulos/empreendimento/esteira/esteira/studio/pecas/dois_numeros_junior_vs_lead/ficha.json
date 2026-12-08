@@ -1,0 +1,117 @@
+{
+ "id": "dois_numeros_junior_vs_lead",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Contrapõe o salário de quem começa ao de quem lidera uma equipe: dois valores lado a lado, o segundo em destaque, com a razão entre eles.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Um júnior começa em torno de 4.800 reais por mês, e um tech lead chega perto de 17.500.",
+  "Do primeiro emprego à liderança técnica, o salário mensal pode multiplicar por três ou quatro.",
+  "Estagiário de tecnologia ganha cerca de 2.200 reais; um sênior passa dos 13 mil.",
+  "Quem era júnior em 2018 com 3 mil reais hoje, como líder, está na casa dos 15 mil.",
+  "O pleno fecha em 8.500 reais por mês, e o gerente de engenharia, em 22 mil."
+ ],
+ "exemplos_nao": [
+  "Dos candidatos, só 12% passam na triagem.",
+  "Os cargos são júnior, pleno, sênior e tech lead.",
+  "Você deve negociar o salário com calma."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero_a",
+   "tipo": "numero",
+   "descricao": "valor de partida, mais discreto",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 12,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "R$ 4.800"
+  },
+  {
+   "nome": "numero_b",
+   "tipo": "numero",
+   "descricao": "valor de chegada, em destaque",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 12,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "R$ 17.500"
+  },
+  {
+   "nome": "rotulo_a",
+   "tipo": "texto",
+   "descricao": "cargo ou momento do primeiro valor",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Júnior"
+  },
+  {
+   "nome": "rotulo_b",
+   "tipo": "texto",
+   "descricao": "cargo ou momento do segundo valor",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Tech lead"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "o que está sendo medido",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Salário mensal médio, CLT"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero_a",
+  "numero_b"
+ ],
+ "sfx": {
+  "numero_b": "ding"
+ },
+ "notas": ""
+}

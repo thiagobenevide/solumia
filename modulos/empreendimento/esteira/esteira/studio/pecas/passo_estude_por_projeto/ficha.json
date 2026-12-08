@@ -1,0 +1,76 @@
+{
+ "id": "passo_estude_por_projeto",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Um passo prático de método de estudo ou de carreira, com o número do passo num círculo e a frase de ação ao lado.",
+ "intencoes": [
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Passo 1: escolha uma habilidade que o mercado paga bem.",
+  "Passo 2: monte um projeto pequeno para provar o que aprendeu.",
+  "Passo 3: mostre o resultado a pessoas da área.",
+  "Passo 4: peça um retorno e refine o trabalho.",
+  "Passo 5: repita até virar referência."
+ ],
+ "exemplos_nao": [
+  "Por que as pessoas desistem de estudar?",
+  "Os cursos de tecnologia pagam mais.",
+  "Comente qual passo você já faz."
+ ],
+ "temas": [
+  "método",
+  "estudo"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "Número do passo",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 3,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "2"
+  },
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "Ação do passo, em imperativo",
+   "obrigatorio": true,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Monte um projeto pequeno para provar o que aprendeu."
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {},
+ "notas": ""
+}

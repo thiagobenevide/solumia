@@ -1,0 +1,79 @@
+{
+ "id": "passo_conta_do_seculo",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Ensina a regra para converter o número romano de um século nos anos que ele cobre: o século XV vai de 1401 a 1500, sempre um número a mais que as centenas.",
+ "intencoes": [
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Em que anos fica o século XV? De 1401 a 1500.",
+  "A regra é simples: o número do século é sempre um a mais que as centenas do ano.",
+  "O ano 1492 pertence ao século XV, não ao XIV.",
+  "O século I vai do ano 1 ao 100; o século V, do ano 401 ao 500.",
+  "Por isso a queda de Roma, em 476, foi no século V."
+ ],
+ "exemplos_nao": [
+  "O Renascimento teve seu auge no século XV na Itália.",
+  "Os numerais romanos usam as letras I, V, X, L, C, D e M.",
+  "O calendário gregoriano foi adotado em 1582."
+ ],
+ "temas": [
+  "metodo",
+  "cronologia",
+  "historia"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 11.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "texto",
+   "descricao": "Número do passo ou o século em romano, dentro do círculo",
+   "obrigatorio": true,
+   "max_car": 4,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "XV"
+  },
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "Regra em uma frase; o intervalo final em destaque",
+   "obrigatorio": true,
+   "max_car": 110,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Século XV? Pense em 14 e some um: vai de 1401 a *1500*."
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {
+  "numero": "pop"
+ },
+ "notas": "Template passo. O círculo carrega o século em romano, não um número de passo."
+}

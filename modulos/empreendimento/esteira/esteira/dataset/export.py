@@ -139,11 +139,11 @@ def mark_gold(task: str, ids: list[str]) -> None:
 
 # ---------- exportação ----------
 
-def _pairs(task: str) -> list[tuple[dict, dict]]:
+def _pairs(task: str, usage: str = "sft") -> list[tuple[dict, dict]]:
     """(contexto, resposta) de cada registro bom; a montagem vira trechos."""
     out = []
     for r in R.records(task):
-        if r["uso"] != "sft":
+        if r["uso"] != usage:
             continue
         resp = answer(r)
         if resp is None:
@@ -165,12 +165,27 @@ def cases_eval(task: str) -> list[dict]:
     return cases
 
 
+def _side(task: str, usage: str) -> str | None:
+    """Pair side of a record. In execution-checked tasks a gate-verified version beats a failed one of the same
+    piece (the execution reward of GRPO-style training, as a preference pair)."""
+    if usage == "sft":
+        return "bom"
+    if usage == "dpo_ruim":
+        return "ruim"
+    if task == "thumb_compor" and usage == "pendente":
+        return "ruim"
+    if task in R.SILVER_TASKS and usage == "prata":
+        return "bom"
+    if task in R.SILVER_TASKS and usage == "descartar":
+        return "ruim"
+    return None
+
+
 def _dpo(task: str) -> list[dict]:
     """Pares do mesmo grupo: bom × ruim. Nas thumbs, a escolhida × as outras candidatas do mesmo episódio."""
     by_choice: dict[str, dict[str, list]] = {}
     for r in R.records(task):
-        side = ("bom" if r["uso"] == "sft" else "ruim" if r["uso"] == "dpo_ruim"
-                else "ruim" if task == "thumb_compor" and r["uso"] == "pendente" else None)
+        side = _side(task, r["uso"])
         if side:
             by_choice.setdefault(r["grupo"], {"bom": [], "ruim": []})[side].append(r)
     output = []
@@ -183,6 +198,46 @@ def _dpo(task: str) -> list[dict]:
                 output.append({"grupo": b["grupo"], "prompt": prompt(task, context_model(b)),
                               "chosen": json.dumps(rb, ensure_ascii=False), "rejected": json.dumps(rm, ensure_ascii=False)})
     return output
+
+
+REPAIR_INSTRUCTION = ("A versão anterior abaixo foi reprovada pelo portão com estes erros. Corrija só o que "
+                      "os erros apontam e responda com o documento N1 completo corrigido.")
+
+
+def _repairs(task: str) -> list[dict]:
+    """Repair examples (renderer-in-the-loop): failed version + gate errors → the child version that passed.
+    The local model learns to fix its own mistakes, which is what most rounds of the factory ask of it."""
+    records = list(R.records(task))
+    by_id = {}
+    for r in records:
+        by_id[r["id"]] = r
+    output = []
+    for r in records:
+        parent = by_id.get(r.get("pai") or "")
+        if r["uso"] not in ("sft", "prata") or parent is None or parent["uso"] != "descartar":
+            continue
+        fixed, previous = answer(r), answer(parent)
+        if fixed is None or previous is None or fixed == previous:
+            continue
+        errors = (parent.get("portao") or {}).get("erros") or []
+        user = (f"{prompt(task, context_model(r))}\n\n{REPAIR_INSTRUCTION}\n"
+                f"<versao_anterior>{json.dumps(previous, ensure_ascii=False)}</versao_anterior>\n"
+                f"<erros>{json.dumps(errors, ensure_ascii=False)}</erros>")
+        output.append({"id": r["id"], "tarefa": task, "grupo": r["grupo"], "messages": [
+            {"role": "system", "content": _system(task)}, {"role": "user", "content": user},
+            {"role": "assistant", "content": json.dumps(fixed, ensure_ascii=False)}]})
+    return output
+
+
+def _silver(task: str) -> list[dict]:
+    if task not in R.SILVER_TASKS:
+        return []
+    lines = []
+    for r, cx, resp in _pairs(task, "prata"):
+        lines.append({"id": r["id"], "tarefa": task, "grupo": r["grupo"], "messages": [
+            {"role": "system", "content": _system(task)}, {"role": "user", "content": prompt(task, cx)},
+            {"role": "assistant", "content": json.dumps(resp, ensure_ascii=False)}]})
+    return lines
 
 
 def export(tasks=None) -> dict:
@@ -204,14 +259,16 @@ def export(tasks=None) -> dict:
                 {"role": "assistant", "content": json.dumps(resp, ensure_ascii=False)}]}
             sft["val" if _fraction(r["grupo"]) < VALIDATION else "train"].append(line)
         dpo = _dpo(t)
+        silver, repairs = _silver(t), _repairs(t)
         for name, lines in (("sft/" + t + ".train.jsonl", sft["train"]), ("sft/" + t + ".val.jsonl", sft["val"]),
-                             ("dpo/" + t + ".jsonl", dpo), ("eval/" + t + ".jsonl", evaluation)):
+                             ("dpo/" + t + ".jsonl", dpo), ("eval/" + t + ".jsonl", evaluation),
+                             ("prata/" + t + ".jsonl", silver), ("reparo/" + t + ".jsonl", repairs)):
             file = destination / name
             file.parent.mkdir(parents=True, exist_ok=True)
             file.write_text("".join(json.dumps(x, ensure_ascii=False) + "\n" for x in lines))
             files.append(file)
         summary["tarefas"][t] = {"sft": len(sft["train"]), "val": len(sft["val"]), "dpo": len(dpo),
-                                "eval": len(evaluation)}
+                                "eval": len(evaluation), "prata": len(silver), "reparo": len(repairs)}
     summary["manifesto"] = {str(a.relative_to(destination)): hashlib.sha256(a.read_bytes()).hexdigest() for a in files}
     (destination / "manifesto.json").write_text(json.dumps(summary, ensure_ascii=False, indent=1))
     return summary

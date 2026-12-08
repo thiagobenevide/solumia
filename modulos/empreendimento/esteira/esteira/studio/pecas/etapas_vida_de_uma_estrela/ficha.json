@@ -1,0 +1,99 @@
+{
+ "id": "etapas_vida_de_uma_estrela",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Apresenta o ciclo de vida estelar através de cartões sequenciais com discos que mudam de tamanho e cor conforme a fase da estrela.",
+ "intencoes": [
+  "processo",
+  "lista",
+  "conceito",
+  "narrativa_passado"
+ ],
+ "exemplos_sim": [
+  "Uma estrela nasce numa nuvem de gás, brilha por bilhões de anos, incha até virar gigante vermelha e então morre.",
+  "Primeiro, o gás se junta. Depois, o núcleo acende. Mais tarde, a estrela incha. No fim, ela se apaga.",
+  "O Sol vai passar por quatro fases: nascimento, vida estável, gigante vermelha e anã branca.",
+  "Estrelas muito grandes terminam de outro jeito: explodem em supernova.",
+  "Em cinco etapas, o ciclo de uma estrela, do gás à anã branca."
+ ],
+ "exemplos_nao": [
+  "Netuno está a 4,5 bilhões de km do Sol.",
+  "O Sol é uma estrela, não um planeta.",
+  "Em 1990, o Hubble foi lançado ao espaço."
+ ],
+ "temas": [
+  "astronomia",
+  "estrelas",
+  "ciclo de vida"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "Fases em ordem, cada uma com nome e uma ideia curta",
+   "obrigatorio": true,
+   "max_car": 48,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Nuvem de gás que se junta",
+    "Núcleo acende: nasce a estrela",
+    "Bilhões de anos estável",
+    "Incha e vira gigante vermelha",
+    "Vira anã branca"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título",
+   "obrigatorio": false,
+   "max_car": 45,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "A vida de uma estrela como o Sol"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Fonte",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: ESA"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "cartao": "pop"
+ },
+ "notas": ""
+}

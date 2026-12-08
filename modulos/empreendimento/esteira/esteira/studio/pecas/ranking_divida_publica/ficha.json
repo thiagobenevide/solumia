@@ -1,0 +1,112 @@
+{
+ "id": "ranking_divida_publica",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Ordena países pela dívida pública em relação ao PIB, do maior para o menor, em barras deitadas com o valor ao lado do rótulo.",
+ "intencoes": [
+  "comparacao",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "O Japão tem a maior dívida pública entre as grandes economias: perto de 250% do PIB.",
+  "A Grécia passou de 180% do PIB na crise de 2010.",
+  "A dívida dos Estados Unidos já passa de 120% do PIB.",
+  "A Itália deve cerca de 135% do que produz num ano.",
+  "Ranking da dívida pública em relação ao PIB."
+ ],
+ "exemplos_nao": [
+  "O país X deve US$ 3 bilhões ao FMI.",
+  "Explique o que é dívida pública.",
+  "Evolução da dívida do Brasil ao longo de 30 anos."
+ ],
+ "temas": [
+  "dívida pública",
+  "comparação entre países",
+  "crises"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "9:16",
+  "16:9"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "de 3 a 5 países: nome e dívida em % do PIB, em ordem decrescente",
+   "obrigatorio": true,
+   "max_car": 16,
+   "max_valor": 8,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Japão",
+     "valor": "250%"
+    },
+    {
+     "rotulo": "Grécia",
+     "valor": "160%"
+    },
+    {
+     "rotulo": "Itália",
+     "valor": "135%"
+    },
+    {
+     "rotulo": "EUA",
+     "valor": "120%"
+    },
+    {
+     "rotulo": "Brasil",
+     "valor": "87%"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "o que o ranking mede",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Dívida pública (% do PIB)"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "origem e ano do dado",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: FMI, 2024"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "pares": "swoosh"
+ },
+ "notas": "Os valores do exemplo são ilustrativos; no vídeo use os números do roteiro."
+}

@@ -1,0 +1,82 @@
+{
+ "id": "riscado_mitos_renovaveis",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Risca, um por um, mitos comuns sobre energia solar e eólica que a realidade desmente.",
+ "intencoes": [
+  "lista",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "Painel solar não funciona em dia nublado.",
+  "Energia eólica mata mais aves que os prédios.",
+  "Energia limpa é sempre mais cara.",
+  "A bateria do carro elétrico não é reciclável.",
+  "Se o vento parar, o país fica sem luz."
+ ],
+ "exemplos_nao": [
+  "Instale painéis solares no telhado.",
+  "Veja quanto sua casa gasta de energia.",
+  "As renováveis cresceram 15% em 2023."
+ ],
+ "temas": [
+  "renováveis",
+  "mitos"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "texto",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "mitos escritos como afirmação",
+   "obrigatorio": true,
+   "max_car": 52,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Painel solar não funciona em dia nublado",
+    "Energia limpa é sempre mais cara",
+    "Se o vento parar, o país fica sem luz",
+    "Carro elétrico só troca poluição de lugar"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Mitos das renováveis"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {},
+ "notas": "lista ~62% da altura"
+}

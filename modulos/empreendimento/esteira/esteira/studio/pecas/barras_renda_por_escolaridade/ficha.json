@@ -1,0 +1,114 @@
+{
+ "id": "barras_renda_por_escolaridade",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra a renda média subindo degrau a degrau conforme o nível de escolaridade, de quem não terminou o ensino até quem tem pós-graduação.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "dado_temporal",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "Quem tem ensino médio ganha o dobro de quem parou no fundamental, e quem tem superior ganha o dobro de novo.",
+  "A renda sobe a cada degrau de escolaridade: fundamental, médio, superior e pós.",
+  "Cada nível de estudo a mais empurra o salário médio para cima.",
+  "Olha a escada: 1,8 mil, 2,7 mil, 5,4 mil e 8,9 mil por mês.",
+  "A maior diferença de renda está entre o ensino médio e o superior.",
+  "Pós-graduados ganham quase cinco vezes mais que quem tem só o fundamental."
+ ],
+ "exemplos_nao": [
+  "Os cinco maiores salários por profissão no Brasil.",
+  "Em 2010 a renda média era 2 mil, em 2020 era 3 mil.",
+  "Passo um: pesquise o salário da vaga."
+ ],
+ "temas": [
+  "educação",
+  "salário",
+  "escolaridade"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "9:16",
+  "16:9"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Nível de estudo (rótulo) e renda média (valor), do menor para o maior nível",
+   "obrigatorio": true,
+   "max_car": 13,
+   "max_valor": 10,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Fundamental",
+     "valor": "R$ 1,8 mil"
+    },
+    {
+     "rotulo": "Médio",
+     "valor": "R$ 2,7 mil"
+    },
+    {
+     "rotulo": "Superior",
+     "valor": "R$ 5,4 mil"
+    },
+    {
+     "rotulo": "Pós",
+     "valor": "R$ 8,9 mil"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 38,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Renda média por escolaridade"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: PNAD Contínua"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "barra": "tick",
+  "destaque": "pop"
+ },
+ "notas": "Molde: barras. Diferente de ranking_salario_profissoes: aqui a ordem é por nível de estudo, formando uma escada."
+}

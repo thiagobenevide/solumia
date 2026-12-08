@@ -1,0 +1,108 @@
+{
+ "id": "numero_litro_gasolina",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "A pergunta cria expectativa antes do número contar de forma dramática, medido por um traço que cresce como uma régua.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "Cada litro de gasolina queimado joga cerca de 2,3 quilos de CO2 no ar.",
+  "Um hambúrguer de carne bovina pode carregar vários quilos de CO2 equivalente em toda a cadeia.",
+  "Uma tonelada de CO2 equivale a rodar milhares de quilômetros de carro.",
+  "O Brasil emitiu bilhões de toneladas de gases de efeito estufa em um ano.",
+  "Uma árvore adulta absorve apenas algumas dezenas de quilos de CO2 por ano.",
+  "Um voo longo emite mais de uma tonelada de CO2 por passageiro."
+ ],
+ "exemplos_nao": [
+  "Compare as emissões do carro, do ônibus e do trem.",
+  "Em 2015 o mundo assinou o Acordo de Paris.",
+  "E aí, você sabe quanto polui?"
+ ],
+ "temas": [
+  "emissoes",
+  "transporte"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "A pergunta que o número responde.",
+   "obrigatorio": false,
+   "max_car": 70,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quanto CO2 sai de 1 litro de gasolina?"
+  },
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "O valor com unidade opcional.",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 10,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "2,3"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "O que o número mede.",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "kg de CO2 por litro"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "Uma linha de apoio.",
+   "obrigatorio": false,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Só na queima, sem contar a extração."
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {
+  "numero": "tick",
+  "fim": "stamp"
+ },
+ "notas": "Valores do exemplo são aproximados; a IA local deve usar o número dito."
+}

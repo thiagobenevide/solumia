@@ -1,0 +1,114 @@
+{
+ "id": "linha_falha_em_cascata_erp",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "A falha se espalha em cascata, acelerando o caos até o colapso total do checkout.",
+ "intencoes": [
+  "narrativa_passado",
+  "dado_temporal",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Às 10h00 o ERP começou a responder devagar; 10h05, os timeouts; 10h12, a fila encheu; 10h20, o checkout caiu.",
+  "Passo a passo da falha: 0 s, o ERP lento; 5 s, a thread fica presa; 30 s, o pool esgota; 2 min, o gateway devolve erro 503.",
+  "Na sexta, a integração com o ERP travou e em 20 minutos a loja inteira estava fora do ar.",
+  "Veja como a falha se espalhou: banco lento, serviço travado, fila acumulando, cliente sem resposta.",
+  "Quando o sistema externo demora, cada chamada segura uma conexão, e logo não sobra nenhuma.",
+  "O circuit breaker abriu aos 45 segundos, mas já era tarde para a fila de pedidos."
+ ],
+ "exemplos_nao": [
+  "O monólito virou módulos em 2018 e serviços em 2021. (história da migração, não falha)",
+  "O ERP processa 3 mil notas por hora. (um número só)",
+  "Com cache, a latência caiu de 480 para 12 ms. (dois números)",
+  "Como evitar falha em cascata? (pergunta)"
+ ],
+ "temas": [
+  "arquitetura de software",
+  "integração com ERP",
+  "resiliência",
+  "gargalo"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "urgente"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 6.0,
+ "duracao_max": 12.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "de três a cinco marcos, cada um com o instante (rótulo) e o que acontece (valor); o último é o mais grave",
+   "obrigatorio": true,
+   "max_car": 10,
+   "max_valor": 38,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "0 s",
+     "valor": "ERP responde devagar"
+    },
+    {
+     "rotulo": "5 s",
+     "valor": "Chamadas presas esperando"
+    },
+    {
+     "rotulo": "30 s",
+     "valor": "Conexões do serviço esgotadas"
+    },
+    {
+     "rotulo": "2 min",
+     "valor": "Checkout fora do ar"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "o incidente contado",
+   "obrigatorio": false,
+   "max_car": 45,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Como o ERP derrubou o checkout"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "origem opcional",
+   "obrigatorio": false,
+   "max_car": 35,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Pós-mortem interno"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "tick"
+ },
+ "notas": ""
+}

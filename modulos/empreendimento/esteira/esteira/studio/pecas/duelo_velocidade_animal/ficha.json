@@ -1,0 +1,122 @@
+{
+ "id": "duelo_velocidade_animal",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Dois números de velocidade ou tamanho frente a frente, o do bicho ou recorde em destaque contra o humano.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "O guepardo chega a 110 km/h; o humano mais rápido, 44.",
+  "O falcão-peregrino mergulha a 389 km/h; um carro de rua, 180.",
+  "A baleia-azul pesa 150 toneladas; um elefante, 6.",
+  "O coração do colibri bate 1.200 vezes por minuto; o seu, 70.",
+  "O cabelo cresce 1 cm por mês; a unha, 3 mm.",
+  "A luz do Sol leva 8 minutos até nós; o som levaria 14 anos."
+ ],
+ "exemplos_nao": [
+  "Antes eram 10 reais, agora são 20.",
+  "O guepardo é um animal muito rápido.",
+  "Compare os dois números e conclua."
+ ],
+ "temas": [
+  "animais",
+  "recordes",
+  "velocidade"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "leve"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "9:16",
+  "16:9"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero_a",
+   "tipo": "numero",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 8,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "44 km/h"
+  },
+  {
+   "nome": "numero_b",
+   "tipo": "numero",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 8,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "110 km/h"
+  },
+  {
+   "nome": "rotulo_a",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Usain Bolt"
+  },
+  {
+   "nome": "rotulo_b",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Guepardo"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "QUEM CORRE MAIS?"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero_a",
+  "numero_b"
+ ],
+ "sfx": {
+  "numero_b": "boom",
+  "numero_a": "tick"
+ },
+ "notas": "As unidades devem ser as mesmas nos dois números."
+}

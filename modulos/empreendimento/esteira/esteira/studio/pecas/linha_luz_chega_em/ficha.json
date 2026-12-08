@@ -1,0 +1,111 @@
+{
+ "id": "linha_luz_chega_em",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra em quanto tempo a luz chega a cada destino do espaço, de 1 segundo até a Lua a anos até a estrela mais próxima, para dar escala ao universo.",
+ "intencoes": [
+  "dado_temporal",
+  "narrativa_passado",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "A luz leva 1 segundo para chegar da Lua até a gente.",
+  "Do Sol até aqui são 8 minutos de luz.",
+  "A luz de Netuno demora uns 4 horas para chegar aqui.",
+  "A estrela mais próxima, Próxima Centauri, fica a 4 anos de luz.",
+  "Quando você olha para o Sol, vê como ele era 8 minutos atrás."
+ ],
+ "exemplos_nao": [
+  "O ano-luz mede distância, não tempo.",
+  "Em 1676 Rømer estimou a velocidade da luz.",
+  "A luz viaja a 300 mil quilômetros por segundo."
+ ],
+ "temas": [
+  "astronomia",
+  "escalas",
+  "ciência"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "9:16",
+  "16:9"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "rótulo = tempo da luz; valor = destino",
+   "obrigatorio": true,
+   "max_car": 14,
+   "max_valor": 28,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "1 segundo",
+     "valor": "Lua"
+    },
+    {
+     "rotulo": "8 minutos",
+     "valor": "Sol"
+    },
+    {
+     "rotulo": "4 horas",
+     "valor": "Netuno"
+    },
+    {
+     "rotulo": "4 anos",
+     "valor": "Próxima Centauri"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "A luz chega em..."
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: NASA"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "tick"
+ },
+ "notas": "A data é o tempo da luz, não uma data de calendário."
+}

@@ -1,0 +1,116 @@
+{
+ "id": "barras_reinados_longos",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Compara a duração do reinado de governantes da Antiguidade e da Idade Média em barras em pé, deixando para o fim o recordista de longevidade no trono.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "dado_temporal",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "Quem reinou por mais tempo na Antiguidade? O faraó Pepi II, com cerca de 90 anos no trono.",
+  "Augusto governou Roma por 41 anos; Carlos Magno, por 46; Ramsés II, por 66.",
+  "Ramsés II passou seis décadas no poder e ainda ficou pequeno perto de Pepi II.",
+  "Justiniano reformou o Império Bizantino em 38 anos de reinado.",
+  "Segundo a tradição, Pepi II subiu ao trono com seis anos de idade e ficou quase um século."
+ ],
+ "exemplos_nao": [
+  "Ramsés II teve mais de 100 filhos, segundo as inscrições.",
+  "Carlos Magno foi coroado imperador no Natal do ano 800.",
+  "Augusto transformou a República em Império."
+ ],
+ "temas": [
+  "faraos",
+  "imperadores",
+  "longevidade"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 7.0,
+ "duracao_max": 15.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Anos de reinado, do menor para o maior; o último é a revelação",
+   "obrigatorio": true,
+   "max_car": 18,
+   "max_valor": 6,
+   "min_itens": 3,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Justiniano",
+     "valor": "38"
+    },
+    {
+     "rotulo": "Augusto",
+     "valor": "41"
+    },
+    {
+     "rotulo": "Carlos Magno",
+     "valor": "46"
+    },
+    {
+     "rotulo": "Ramsés II",
+     "valor": "66"
+    },
+    {
+     "rotulo": "Pepi II",
+     "valor": "90"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quem reinou por mais tempo na Antiguidade?"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 70,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Anos de reinado segundo cronologias tradicionais"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "pop"
+ },
+ "notas": "Template barras. Reinado de Pepi II é tradição, não consenso; usar 'cerca de' na fala."
+}

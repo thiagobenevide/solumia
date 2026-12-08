@@ -1,0 +1,94 @@
+{
+ "id": "frase_ainda_nao_sei",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Valoriza a dúvida honesta como motor das descobertas através de um foco visual que destaca a incerteza científica.",
+ "intencoes": [
+  "destaque",
+  "citacao",
+  "conceito",
+  "chamada"
+ ],
+ "exemplos_sim": [
+  "Em ciência, 'não sei ainda' é a melhor frase que existe.",
+  "Quem diz 'ainda não sabemos' está começando uma pesquisa.",
+  "A dúvida honesta vale mais que uma certeza inventada.",
+  "O pesquisador que não duvida de si mesmo não está pesquisando.",
+  "Toda descoberta começa com uma resposta que não existia."
+ ],
+ "exemplos_nao": [
+  "Einstein disse que a imaginação é mais importante que o conhecimento.",
+  "Cuidado com quem promete cura para tudo.",
+  "O método científico tem cinco etapas."
+ ],
+ "temas": [
+  "método científico",
+  "dúvida"
+ ],
+ "neutra": true,
+ "tom": [
+  "calma",
+  "didatica"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "9:16",
+  "16:9"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 80,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "A frase mais científica que existe: *ainda não sei*."
+  },
+  {
+   "nome": "autor",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Ciência, todo dia"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Três palavras"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {
+  "frase": "swoosh"
+ },
+ "notas": "A palavra-chave vai entre asteriscos."
+}

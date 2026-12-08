@@ -1,0 +1,106 @@
+{
+ "id": "barras_elementos_corpo",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Gráfico tipográfico minimalista com hastes finas, onde apenas a maior barra recebe destaque colorido sobre uma linha de base elegante.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "O corpo humano é 65% oxigênio, 18% carbono, 10% hidrogênio e 3% nitrogênio.",
+  "A gravidade em Marte é 38% da da Terra; na Lua, 17%.",
+  "Os planetas têm de 0 a 146 luas: Mercúrio 0, Terra 1, Marte 2, Saturno 146.",
+  "Cada fóton de luz visível tem energia diferente: vermelho, verde e azul.",
+  "Proporção de gases no ar: nitrogênio 78%, oxigênio 21%, outros 1%."
+ ],
+ "exemplos_nao": [
+  "Em 1953 foi descoberta a estrutura do DNA.",
+  "Pare e pense em qual hipótese testar.",
+  "Vale a pena ler o artigo inteiro."
+ ],
+ "temas": [
+  "ciência",
+  "química"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.5,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 16,
+   "max_valor": 8,
+   "min_itens": 2,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Oxigênio",
+     "valor": "65%"
+    },
+    {
+     "rotulo": "Carbono",
+     "valor": "18%"
+    },
+    {
+     "rotulo": "Hidrogênio",
+     "valor": "10%"
+    },
+    {
+     "rotulo": "Nitrogênio",
+     "valor": "3%"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "De que somos feitos"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: NIH"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": ""
+}

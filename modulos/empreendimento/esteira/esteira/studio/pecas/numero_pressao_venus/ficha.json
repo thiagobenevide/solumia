@@ -1,0 +1,108 @@
+{
+ "id": "numero_pressao_venus",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "A pressão esmagadora de Vênus é visualizada por uma régua que cresce conforme o número escala até 92 vezes a da Terra.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "Na superfície de Vênus, a pressão é de 92 vezes a da Terra.",
+  "A atmosfera de Vênus é tão pesada que pisar lá seria como estar a quase 900 metros no fundo do mar.",
+  "As sondas soviéticas Venera sobreviveram na superfície venusiana por pouco mais de uma hora, esmagadas pela pressão e pelo calor.",
+  "Aqui embaixo vivemos com 1 atmosfera. Em Vênus são 92.",
+  "A pressão em Marte é menos de um centésimo da nossa; em Vênus, é 92 vezes maior.",
+  "Esmagar um submarino de pesquisa é fácil; em Vênus, só a pressão do ar já faria isso."
+ ],
+ "exemplos_nao": [
+  "A temperatura em Vênus passa de 460 graus. (é temperatura, não pressão; peça de número com outra unidade e outro rótulo)",
+  "Vênus é o planeta mais quente do Sistema Solar. (afirmação sem número a contar; use frase)",
+  "Vênus gira ao contrário dos outros planetas. (conceito, sem número)"
+ ],
+ "temas": [
+  "astronomia",
+  "vênus",
+  "planetas"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "O número herói que conta até o valor.",
+   "obrigatorio": true,
+   "max_car": 8,
+   "max_valor": 8,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "92"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "O que o número mede, junto da unidade.",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "vezes a pressão da Terra"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "Comparação concreta que ajuda a sentir o número.",
+   "obrigatorio": false,
+   "max_car": 80,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Como estar a 900 m de profundidade no oceano"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Chamada curta no alto.",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Superfície de Vênus"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {
+  "numero": "riser"
+ },
+ "notas": "A pressão de 92 bar é a média na superfície venusiana; a equivalência com cerca de 900 m de profundidade é aproximada."
+}

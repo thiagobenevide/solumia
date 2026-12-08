@@ -1,0 +1,111 @@
+{
+ "id": "salario_ao_longo_do_mes",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Acompanha o caminho de um salário ao longo do mês, em marcos de data e evento, até a sobra no fim.",
+ "intencoes": [
+  "narrativa_passado",
+  "dado_temporal",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Dia 5 o salário cai, dia 10 vão aluguel e contas, dia 20 chega a fatura e no dia 30 não sobra nada.",
+  "No começo do mês você se sente rico; na terceira semana, a conta já passou da metade.",
+  "Dia 1 você recebe 3 mil, dia 15 já gastou 2 mil, e dia 30 está no vermelho.",
+  "O dinheiro do mês vai embora em quatro paradas: aluguel, mercado, cartão e imprevistos.",
+  "O 13º chega em dezembro, mas em janeiro já foi embora: IPVA, matrícula e IPTU."
+ ],
+ "exemplos_nao": [
+  "Em 1994 o Plano Real trouxe a nova moeda.",
+  "A taxa de juros do cheque especial é de 8% ao mês.",
+  "Como montar uma reserva de emergência?"
+ ],
+ "temas": [
+  "salario",
+  "orcamento",
+  "gastos"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 12.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "data (rótulo) e o que acontece com o dinheiro (valor), em ordem",
+   "obrigatorio": true,
+   "max_car": 12,
+   "max_valor": 40,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Dia 5",
+     "valor": "Salário cai na conta"
+    },
+    {
+     "rotulo": "Dia 10",
+     "valor": "Aluguel e contas saem"
+    },
+    {
+     "rotulo": "Dia 20",
+     "valor": "Fatura do cartão vence"
+    },
+    {
+     "rotulo": "Dia 30",
+     "valor": "Sobra quase nada"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "tema da sequência",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "A vida de um salário"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "observação curta, se houver",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Exemplo para salário de R$ 3.000"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "tick"
+ },
+ "notas": "Template linha_do_tempo. Data de dia do mês, não de ano."
+}

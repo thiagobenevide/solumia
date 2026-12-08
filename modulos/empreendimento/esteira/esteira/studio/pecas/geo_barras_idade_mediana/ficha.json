@@ -1,0 +1,112 @@
+{
+ "id": "geo_barras_idade_mediana",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Compara a idade mediana de três ou quatro países em barras em pé, para mostrar populações jovens contra envelhecidas.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "A idade mediana do Níger é 15 anos; a do Japão passa dos 48.",
+  "No Brasil, metade da população tem menos de 34 anos, e o número só sobe.",
+  "A Índia ainda é jovem, com mediana perto de 28 anos, enquanto a China já passou dos 39.",
+  "Um país de 15 anos de mediana e outro de 49 vivem desafios opostos.",
+  "A Itália tem a população mais velha da Europa, com mediana acima de 48 anos."
+ ],
+ "exemplos_nao": [
+  "A população do Japão caiu quase um milhão em cinco anos.",
+  "Em 2050 o mundo terá quase dez bilhões de pessoas.",
+  "O Brasil tem 215 milhões de habitantes."
+ ],
+ "temas": [
+  "geopolitica",
+  "demografia"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "país e idade mediana em anos",
+   "obrigatorio": true,
+   "max_car": 16,
+   "max_valor": 10,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Níger",
+     "valor": "15"
+    },
+    {
+     "rotulo": "Índia",
+     "valor": "28"
+    },
+    {
+     "rotulo": "Brasil",
+     "valor": "34"
+    },
+    {
+     "rotulo": "China",
+     "valor": "39"
+    },
+    {
+     "rotulo": "Japão",
+     "valor": "49"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Idade mediana, em anos"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: ONU, 2024"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": ""
+}

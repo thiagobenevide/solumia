@@ -1,0 +1,103 @@
+{
+ "id": "barras_mesma_cirurgia_enquadre",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra que a mesma estatística dita de dois jeitos muda a escolha: 18% preferem radioterapia com '90% sobrevivem' e 44% com '10% morrem'.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "Noventa por cento sobrevivem ou dez por cento morrem: é a mesma coisa, mas a escolha muda.",
+  "No experimento de McNeil e Tversky, só 18% preferiram radioterapia quando ouviram sobre sobrevivência, contra 44% quando ouviram sobre mortalidade.",
+  "Trocar só as palavras fez a preferência pela radioterapia mais que dobrar.",
+  "Isso é o efeito de enquadramento: a forma de contar o risco altera a decisão.",
+  "Mesmo entre médicos, dizer 'morrem' em vez de 'sobrevivem' mudou a escolha.",
+  "A estatística era igual nos dois grupos; só a frase era diferente."
+ ],
+ "exemplos_nao": [
+  "Uma cirurgia de apêndice dura cerca de uma hora.",
+  "Eu prefiro tratamentos sem efeito colateral.",
+  "A chance de chover amanhã é de 70%."
+ ],
+ "temas": [
+  "psicologia",
+  "enquadramento",
+  "decisão em saúde"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 6.0,
+ "duracao_max": 13.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Como foi dito e o percentual que escolheu a opção; o maior valor vem por último.",
+   "obrigatorio": true,
+   "max_car": 34,
+   "max_valor": 3,
+   "min_itens": 2,
+   "max_itens": 3,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Dito como '90% sobrevivem'",
+     "valor": "18"
+    },
+    {
+     "rotulo": "Dito como '10% morrem'",
+     "valor": "44"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "A pergunta.",
+   "obrigatorio": true,
+   "max_car": 80,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Muda a escolha só por trocar as palavras da mesma estatística?"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Fonte e método.",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "McNeil, Pauker, Sox e Tversky, 1982"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "pop"
+ },
+ "notas": "Os percentuais são aproximados e referem-se à preferência pela radioterapia no experimento de 1982."
+}

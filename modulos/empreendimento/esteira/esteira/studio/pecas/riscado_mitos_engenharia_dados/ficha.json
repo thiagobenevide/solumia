@@ -1,0 +1,87 @@
+{
+ "id": "riscado_mitos_engenharia_dados",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Desmente, um por um, mitos comuns de engenharia de dados (data lake sem governança, SELECT * inofensivo, pipeline que rodou está certo), cada um riscado na tela.",
+ "intencoes": [
+  "lista",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "Vamos riscar cinco mitos que ainda derrubam pipeline em produção.",
+  "Primeiro mito: data lake não precisa de modelagem, é só jogar tudo lá dentro.",
+  "Segundo mito: SELECT asterisco é inofensivo, a consulta só devolve o que preciso.",
+  "Terceiro: se o job terminou com sucesso, os dados estão certos. Spoiler: não estão.",
+  "E o clássico: criar índice em toda coluna deixa tudo mais rápido.",
+  "Pare de acreditar que mais dados sempre significa melhores decisões."
+ ],
+ "exemplos_nao": [
+  "Para montar a tabela de fatos, primeiro separe as dimensões.",
+  "O índice reduziu a consulta de 38 segundos para 40 milissegundos.",
+  "Um data lake guarda arquivos brutos; o warehouse guarda tabelas modeladas."
+ ],
+ "temas": [
+  "engenharia de dados",
+  "mitos",
+  "pipelines"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "urgente"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 14.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "Cada mito escrito como a pessoa acredita nele, afirmativo e curto",
+   "obrigatorio": true,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Data lake dispensa modelagem",
+    "SELECT * é inofensivo",
+    "Rodou com sucesso, então está certo",
+    "Índice em toda coluna acelera tudo",
+    "Mais dados sempre é melhor"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Mitos de engenharia de dados"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {
+  "itens": "stamp"
+ },
+ "notas": "Texto dos itens em fonte de texto; termos técnicos como SELECT * na fonte técnica."
+}

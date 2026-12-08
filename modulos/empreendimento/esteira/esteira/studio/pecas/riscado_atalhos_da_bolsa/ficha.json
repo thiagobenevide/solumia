@@ -1,0 +1,84 @@
+{
+ "id": "riscado_atalhos_da_bolsa",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Lista de atalhos arriscados da renda variável, como seguir dica quente e concentrar tudo numa só ação, cada um riscado na tela.",
+ "intencoes": [
+  "lista",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "Esqueça a dica quente, a ação única e o dinheiro da reserva na bolsa.",
+  "Não coloque tudo em uma só empresa, não use dinheiro emprestado e não siga a dica do vizinho.",
+  "Três atalhos que quebram carteira: day trade sem estudo, alavancagem e dica de rede social.",
+  "Evite apostar o aluguel, comprar no topo e vender no susto.",
+  "Pare de olhar a cotação toda hora e de trocar de ativo a cada notícia."
+ ],
+ "exemplos_nao": [
+  "A bolsa caiu 40% em 2008 (fato, sem lista).",
+  "Aplique todo mês um valor fixo (o que fazer, não o que evitar).",
+  "A Selic está em 14,75% (número)."
+ ],
+ "temas": [
+  "investimentos",
+  "risco",
+  "erros"
+ ],
+ "neutra": true,
+ "tom": [
+  "urgente",
+  "didatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 42,
+   "max_valor": 16,
+   "min_itens": 2,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Seguir dica quente",
+    "Colocar tudo numa só ação",
+    "Investir dinheiro emprestado",
+    "Vender no susto"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 45,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Atalhos que quebram carteira"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "traco": "stamp",
+  "final": "click"
+ },
+ "notas": ""
+}

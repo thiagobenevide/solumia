@@ -1,0 +1,111 @@
+{
+ "id": "geo_barras_reatores_construcao",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra quais países mais constroem reatores nucleares neste momento, em barras em pé que crescem, com a China como revelação final.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "Quem está construindo mais reatores nucleares hoje? A China, de longe.",
+  "A Índia constrói seis reatores, a Turquia quatro e a China, mais de trinta.",
+  "Na corrida do átomo, um país tem quase tantos reatores em obras quanto todos os outros juntos: a China.",
+  "Quantos reatores estão em construção no mundo, por país? Olhe a última barra.",
+  "Rússia e Turquia constroem quatro cada; a China passa de trinta.",
+  "Enquanto o Ocidente debate energia nuclear, a China está erguendo mais de trinta reatores."
+ ],
+ "exemplos_nao": [
+  "A França gera cerca de 65% da eletricidade com energia nuclear.",
+  "Chernobyl explodiu em 1986.",
+  "O urânio é enriquecido em centrífugas.",
+  "A Alemanha desligou seus últimos reatores em 2023."
+ ],
+ "temas": [
+  "geopolítica",
+  "energia nuclear"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 12.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "país e número de reatores em construção, do menor para o maior",
+   "obrigatorio": true,
+   "max_car": 14,
+   "max_valor": 6,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Rússia",
+     "valor": "4"
+    },
+    {
+     "rotulo": "Turquia",
+     "valor": "4"
+    },
+    {
+     "rotulo": "Índia",
+     "valor": "6"
+    },
+    {
+     "rotulo": "China",
+     "valor": "30"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "pergunta que abre",
+   "obrigatorio": false,
+   "max_car": 55,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quem constrói mais reatores hoje?"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "fonte do dado",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: AIEA, números aproximados"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "barra": "tick",
+  "ultima": "boom"
+ },
+ "notas": "Template barras. Ordenar do menor para o maior para a revelação ficar no fim."
+}

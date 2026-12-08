@@ -1,0 +1,94 @@
+{
+ "id": "frase_risco_muda_de_lugar",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "A peça enfatiza a resposta com um ritmo de fala, destacando a palavra-chave e sua barra de apoio no final para fixar o conceito de que o risco apenas muda de lugar.",
+ "intencoes": [
+  "citacao",
+  "conceito",
+  "pergunta",
+  "destaque"
+ ],
+ "exemplos_sim": [
+  "Existe investimento sem risco? Não: o risco só muda de lugar.",
+  "Na renda fixa o risco é perder para a inflação; na bolsa é ver o preço cair.",
+  "Quem foge de todo risco acaba correndo o de não chegar aonde queria.",
+  "Todo investimento tem risco: só varia qual deles você aceita correr.",
+  "A pergunta certa não é se há risco, mas qual risco eu aceito."
+ ],
+ "exemplos_nao": [
+  "A poupança é segura porque tem garantia do FGC.",
+  "Quanto você precisa guardar por mês?",
+  "Se inscreva no canal para o próximo vídeo."
+ ],
+ "temas": [
+  "risco e retorno",
+  "renda fixa"
+ ],
+ "neutra": true,
+ "tom": [
+  "calma",
+  "didatica"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 7.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "a resposta; use *palavra* para a palavra destacada",
+   "obrigatorio": true,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Todo investimento tem risco. O que muda é *qual*."
+  },
+  {
+   "nome": "autor",
+   "tipo": "texto",
+   "descricao": "autoria ou princípio",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Princípio básico de finanças"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "a pergunta que a frase responde",
+   "obrigatorio": false,
+   "max_car": 45,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Existe investimento sem risco?"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {
+  "frase": "swoosh"
+ },
+ "notas": "A palavra-chave marcada com * deve ser a que fecha a resposta."
+}

@@ -1,0 +1,82 @@
+{
+ "id": "pergunta_conta_bilhao",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Uma pergunta de curiosidade que abre um recorde ou uma conta absurda, em destaque no centro com um grande ponto de interrogação pulsando.",
+ "intencoes": [
+  "pergunta",
+  "chamada",
+  "destaque"
+ ],
+ "exemplos_sim": [
+  "Quanto tempo você levaria para contar até um bilhão?",
+  "Qual é o animal que dorme só 2 horas por dia?",
+  "Você sabe por que o céu é azul e o pôr do sol é vermelho?",
+  "Quantas vezes seu coração bate numa vida inteira?",
+  "Qual é o lugar mais seco do planeta?",
+  "E se a Terra parasse de girar por um segundo?"
+ ],
+ "exemplos_nao": [
+  "Segundo estudos, o coração bate 3 bilhões de vezes.",
+  "Inscreva-se no canal.",
+  "A resposta é 31 anos."
+ ],
+ "temas": [
+  "curiosidades",
+  "gancho"
+ ],
+ "neutra": true,
+ "tom": [
+  "leve",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "9:16",
+  "16:9"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 7.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pergunta",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quanto tempo você levaria para contar até um bilhão?"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "CHUTE AÍ"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pergunta"
+ ],
+ "sfx": {
+  "pergunta": "pop",
+  "fim": "riser"
+ },
+ "notas": "Bom para gancho de Shorts nos primeiros segundos."
+}

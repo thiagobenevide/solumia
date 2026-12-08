@@ -1,0 +1,104 @@
+{
+ "id": "grade_endividados_a_cada_100",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra quantas famílias de cada 100 estão endividadas, numa grade de 100 pontos em que os N primeiros acendem ao lado do número.",
+ "intencoes": [
+  "numero",
+  "comparacao",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Quase oito em cada dez famílias brasileiras estão com alguma dívida.",
+  "De cada 100 pessoas, 30 estão com o nome sujo.",
+  "Setenta e oito por cento das famílias devem no cartão.",
+  "Se você pegar 100 brasileiros, 4 em cada 10 não fecham o mês no azul.",
+  "Em cada 100 reais de renda, 29 já vão para dívidas."
+ ],
+ "exemplos_nao": [
+  "O endividamento subiu de 60% para 78% em dez anos.",
+  "O Brasil tem 215 milhões de habitantes.",
+  "A taxa de juros do cartão chega a 450% ao ano."
+ ],
+ "temas": [
+  "dívida",
+  "endividamento"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "percentual de 1 a 100",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 8,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "78%"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "das famílias estão endividadas"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 70,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "cartão, carnê e financiamento juntos"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quem deve no Brasil"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {},
+ "notas": ""
+}

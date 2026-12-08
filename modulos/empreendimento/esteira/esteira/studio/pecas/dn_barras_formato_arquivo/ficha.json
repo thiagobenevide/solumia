@@ -1,0 +1,107 @@
+{
+ "id": "dn_barras_formato_arquivo",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Compara o tempo da mesma consulta em formatos de arquivo diferentes (CSV, JSON, Avro, Parquet), com barras em pé que mostram o formato colunar vencendo.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "A mesma consulta em 50 milhões de linhas: 94 segundos em CSV, 71 em JSON, 22 em Avro e 6 em Parquet.",
+  "Trocar CSV por Parquet derrubou o tempo de leitura de 94 para 6 segundos.",
+  "Comparando formatos: o CSV lê linha por linha, o Parquet lê só as colunas pedidas.",
+  "No benchmark do time, o Parquet foi quinze vezes mais rápido que o CSV.",
+  "Olha o tempo por formato: quanto mais colunar, menor a barra."
+ ],
+ "exemplos_nao": [
+  "O Parquet comprime melhor porque guarda os valores de cada coluna juntos.",
+  "O CSV foi criado nos anos 1970 e ainda é muito usado para troca de dados.",
+  "Antes do índice a consulta levava 48 segundos."
+ ],
+ "temas": [
+  "formatos de arquivo",
+  "parquet",
+  "desempenho"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "formato e tempo da mesma consulta, do mais lento ao mais rápido",
+   "obrigatorio": true,
+   "max_car": 14,
+   "max_valor": 8,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "CSV",
+     "valor": "94 s"
+    },
+    {
+     "rotulo": "JSON",
+     "valor": "71 s"
+    },
+    {
+     "rotulo": "Avro",
+     "valor": "22 s"
+    },
+    {
+     "rotulo": "Parquet",
+     "valor": "6 s"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "o que foi medido",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Mesma consulta, quatro formatos"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "origem do benchmark",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Benchmark interno, 50 milhões de linhas"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": "Rótulos e valores em fM."
+}

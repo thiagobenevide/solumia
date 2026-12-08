@@ -551,12 +551,15 @@ def direct(project, style, profile=None, formats=None):
     bls = blocks(spans, _speeches(project), profile)
     ms_by_block = [moments(b, spans, profile) for b in bls]
     everything = [m for ms in ms_by_block for m in ms]
+    from esteira import voice_commands  # B-roll and graphics asked for by voice while recording
+    voice_commands.steer_moments(everything, voice_commands.load(project), cut.new(project))
     vet_f = _vectors_cards(cards)
     vet_m = E.vectors([m["texto"] for m in everything], E.QUERY) if vet_f is not None else None
     if vet_f is None:
         events.warning("direção: sem o modelo de embeddings; candidatas por palavras em comum")
     vet_by = {id(m): (vet_m[k] if vet_m else None) for k, m in enumerate(everything)}
-    scenes, used, chosen, decisoes = [], {}, [], {"local": 0, "regra": 0, "voce": 0, "gatilho": 0, "midia": 0}
+    decisoes = {"local": 0, "regra": 0, "voce": 0, "gatilho": 0, "midia": 0, "voz": 0}
+    scenes, used, chosen = [], {}, []
     before = ""
     for b, ms in zip(bls, ms_by_block, strict=True):
         events.progress(b["i"] + 1, len(bls), f"bloco {b['i'] + 1}: {b['texto'][:50]}")
@@ -564,7 +567,7 @@ def direct(project, style, profile=None, formats=None):
         before = b["texto"]
         trats = treat(readings, style.modo)
         for m, lt, tr in zip(ms, readings, trats, strict=True):
-            if tr == "camera_cheia":
+            if m.get("voz") == "broll" or (tr == "camera_cheia" and m.get("voz") != "graphic"):
                 decisoes["midia"] += 1
                 continue
             fixed = _fixed(m, marks, gat, by_id)
@@ -580,6 +583,7 @@ def direct(project, style, profile=None, formats=None):
                 continue
             f, reason, by_choice = choose(m, lt, tr, cands)
             by_choice = fixed[1] if fixed else by_choice
+            by_choice = "voz" if m.get("voz") == "graphic" else by_choice
             order = [f] + [x for _, x in cands + reserve if x.id != f.id]
             filled = None
             for target in order[:3]:
@@ -597,7 +601,7 @@ def direct(project, style, profile=None, formats=None):
             enc, bot = filled
             dur = min(m["fim"] - m["ini"] + 0.3, f.duracao_max, profile.peca_s[1])
             t = max(0.0, m["ini"] - 0.08)
-            if dur < max(f.duracao_min, profile.peca_s[0]) * 0.8:
+            if dur < max(f.duracao_min, profile.peca_s[0]) * 0.8 and m.get("voz") != "graphic":
                 decisoes["midia"] += 1
                 continue
             bat = beats(f, enc, m, words_d)

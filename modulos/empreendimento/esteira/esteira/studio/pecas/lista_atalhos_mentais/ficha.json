@@ -1,0 +1,97 @@
+{
+ "id": "lista_atalhos_mentais",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Apresenta uma lista curta de atalhos mentais ou vieses, com um marcador que cresce e uma frase simples para cada um.",
+ "intencoes": [
+  "lista",
+  "conceito",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Três atalhos que enganam: ancoragem, disponibilidade e representatividade.",
+  "O cérebro economiza energia de quatro jeitos, e todos têm um custo.",
+  "Ancoragem: o primeiro número que você vê contamina o resto.",
+  "Disponibilidade: o que vem fácil à memória parece mais frequente.",
+  "Esses são os vieses que mais aparecem em decisão de compra."
+ ],
+ "exemplos_nao": [
+  "Antes eram 34 dias, depois foram 55.",
+  "Deixe de fazer isso se quiser decidir melhor.",
+  "O experimento aconteceu em 1951."
+ ],
+ "temas": [
+  "psicologia",
+  "vieses",
+  "atalhos mentais"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 14.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "Três a cinco atalhos, nome do viés e frase curta.",
+   "obrigatorio": true,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Ancoragem: o primeiro número manda",
+    "Disponibilidade: lembrar parece ser comum",
+    "Representatividade: parece, logo é",
+    "Aversão à perda: perder dói em dobro"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título curto.",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Atalhos que enganam"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Fonte discreta.",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Tversky e Kahneman, 1974"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {},
+ "notas": "O item que está sendo falado acende, os anteriores caem para inativo."
+}

@@ -1,0 +1,78 @@
+{
+ "id": "pergunta_vale_diploma",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Pergunta provocadora sobre se o investimento em estudar compensa, com a palavra-chave em destaque e um ponto de interrogação gigante pulsando atrás.",
+ "intencoes": [
+  "pergunta",
+  "chamada",
+  "destaque"
+ ],
+ "exemplos_sim": [
+  "Será que o diploma ainda vale o que custa?",
+  "Quanto tempo de estudo faz o seu salário dobrar?",
+  "Mais um curso resolve ou você só está adiando?",
+  "Por que quem estuda menos às vezes ganha mais?",
+  "Você sabe quanto vale uma hora do seu trabalho?"
+ ],
+ "exemplos_nao": [
+  "O diploma aumenta o salário em média 140%.",
+  "Em 2019 a faculdade custava menos.",
+  "Inscreva-se no canal para ver mais."
+ ],
+ "temas": [
+  "educação",
+  "carreira"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 2.5,
+ "duracao_max": 6.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pergunta",
+   "tipo": "texto",
+   "descricao": "Pergunta completa, uma só frase",
+   "obrigatorio": true,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Será que o diploma ainda vale o que custa?"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "Chamada curta acima da pergunta",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Carreira em xeque"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pergunta"
+ ],
+ "sfx": {},
+ "notas": ""
+}

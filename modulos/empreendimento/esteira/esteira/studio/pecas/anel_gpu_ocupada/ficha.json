@@ -1,0 +1,96 @@
+{
+ "id": "anel_gpu_ocupada",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra a ocupação da GPU através de anéis que se preenchem proporcionalmente, mudando para a cor de alerta quando o limite de 85% é atingido.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "comparacao"
+ ],
+ "exemplos_sim": [
+  "As GPUs do cluster operam com 92% de ocupação.",
+  "Só 35% do poder de computação sobra para novos clientes.",
+  "A fila de espera já usa 88% da capacidade.",
+  "Os data centers estão com 97% das vagas tomadas.",
+  "O servidor passa 40% do tempo parado esperando dados.",
+  "Apenas 12% do chip fica ocioso durante o treino."
+ ],
+ "exemplos_nao": [
+  "Os servidores ficam em grandes prédios.",
+  "Em 2020 foram construídos mais data centers.",
+  "Quanto custa uma GPU?"
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 7.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "percentual",
+   "tipo": "pares",
+   "descricao": "rótulo e valor (0–100) de cada anel",
+   "obrigatorio": true,
+   "max_car": 28,
+   "max_valor": 5,
+   "min_itens": 1,
+   "max_itens": 3,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "GPUs em uso",
+     "valor": "92"
+    }
+   ]
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: relatório do provedor"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Capacidade tomada"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "percentual"
+ ],
+ "sfx": {
+  "percentual": "swoosh"
+ },
+ "notas": "template anel"
+}

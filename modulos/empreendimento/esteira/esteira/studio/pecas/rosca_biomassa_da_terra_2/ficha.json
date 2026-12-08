@@ -1,0 +1,114 @@
+{
+ "id": "rosca_biomassa_da_terra_2",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra quem pesa mais entre os seres vivos da Terra, numa rosca em que as plantas dominam quase tudo e os animais quase não aparecem.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "Se você pesasse toda a vida da Terra, 82% seria planta.",
+  "Bactérias somam cerca de 13% da biomassa do planeta.",
+  "Os animais inteiros mal chegam a meio por cento do peso da vida.",
+  "Os humanos, somados, pesam menos que os fungos.",
+  "A vida na Terra é basicamente planta, o resto é detalhe."
+ ],
+ "exemplos_nao": [
+  "Há cerca de 8,7 milhões de espécies na Terra.",
+  "O DNA das plantas tem fotossíntese em comum com as algas.",
+  "A Terra tem 4,5 bilhões de anos."
+ ],
+ "temas": [
+  "biologia",
+  "escalas",
+  "ciência"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "9:16",
+  "16:9"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 8,
+   "min_itens": 3,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Plantas",
+     "valor": "82"
+    },
+    {
+     "rotulo": "Bactérias",
+     "valor": "13"
+    },
+    {
+     "rotulo": "Fungos",
+     "valor": "2"
+    },
+    {
+     "rotulo": "Outros",
+     "valor": "2,6"
+    },
+    {
+     "rotulo": "Animais",
+     "valor": "0,4"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 14,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "toda a vida"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quem pesa mais na Terra"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "swoosh"
+ },
+ "notas": "A última fatia, quase invisível, é o clímax."
+}

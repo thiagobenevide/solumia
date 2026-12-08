@@ -1,0 +1,107 @@
+{
+ "id": "numero_anos_para_empatar",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Quantos anos quem comprou no topo esperou para o dinheiro voltar ao valor de antes: a espera é medida num traço com marcas e o número conta por último.",
+ "intencoes": [
+  "numero",
+  "dado_temporal",
+  "destaque"
+ ],
+ "exemplos_sim": [
+  "Quem comprou ações no auge da bolha da internet esperou mais de dez anos só para ficar no zero a zero.",
+  "Se você investiu no topo de 2008, quanto tempo levou para recuperar o que pagou?",
+  "Depois de uma queda grande, o dinheiro não volta na semana seguinte: pode levar anos.",
+  "Essa é a conta que ninguém faz antes de comprar caro: quanto tempo eu aguento esperar?",
+  "Entre o pico e a recuperação, passaram-se anos de paciência."
+ ],
+ "exemplos_nao": [
+  "O Ibovespa fechou em alta de 1,2% hoje.",
+  "Você deve investir todo mês, sem falta.",
+  "Um fundo cobra 2% de taxa de administração por ano."
+ ],
+ "temas": [
+  "risco",
+  "longo prazo",
+  "renda variável"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 7.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "quantidade de anos de espera",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 6,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "7"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "o que o número mede",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "anos para voltar ao zero a zero"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "uma linha de contexto sobre o pico e a recuperação",
+   "obrigatorio": false,
+   "max_car": 80,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "do topo de 2008 até recuperar o valor pago"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "a pergunta que o número responde",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quanto tempo a espera durou?"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {
+  "numero": "ding"
+ },
+ "notas": "A pergunta aparece primeiro; o número só conta depois que o traço termina de se desenhar."
+}

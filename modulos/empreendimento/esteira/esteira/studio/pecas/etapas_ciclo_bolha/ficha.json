@@ -1,0 +1,98 @@
+{
+ "id": "etapas_ciclo_bolha",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Explica as fases que uma bolha percorre, do deslocamento à euforia, ao pânico e à ruína, em cartões empilhados.",
+ "intencoes": [
+  "processo",
+  "lista",
+  "conceito",
+  "narrativa_passado"
+ ],
+ "exemplos_sim": [
+  "Toda bolha passa por quatro fases: novidade, euforia, pico e pânico.",
+  "Primeiro vem uma inovação que muda as expectativas, depois o dinheiro entra.",
+  "Na euforia, o preço sobe e ninguém quer ficar de fora.",
+  "No pânico, todos tentam vender ao mesmo tempo e o preço despenca.",
+  "Hyman Minsky descreveu esse ciclo de crédito e quebra."
+ ],
+ "exemplos_nao": [
+  "Passo a passo para abrir uma conta na corretora.",
+  "Os cinco maiores crashes da história.",
+  "A bolha das tulipas começou em 1634 e acabou em 1637."
+ ],
+ "temas": [
+  "bolhas",
+  "Minsky",
+  "ciclos de crédito"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "9:16",
+  "16:9"
+ ],
+ "duracao_min": 6.0,
+ "duracao_max": 12.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "de 3 a 5 fases, cada uma com nome curto",
+   "obrigatorio": true,
+   "max_car": 42,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Novidade: algo promete mudar tudo",
+    "Euforia: o preço sobe e todos entram",
+    "Pico: ninguém mais acha que cai",
+    "Pânico: todos vendem ao mesmo tempo"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "o processo explicado",
+   "obrigatorio": false,
+   "max_car": 32,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O ciclo de uma bolha"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "origem opcional",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Modelo de Minsky"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "itens": "click"
+ },
+ "notas": ""
+}

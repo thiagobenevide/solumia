@@ -1,0 +1,107 @@
+{
+ "id": "numero_regua_escala",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Um número de escala científica com uma régua fina que se desenha e mostra o que ele mede.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Um átomo de hidrogênio tem cerca de 0,1 nanômetro de diâmetro.",
+  "A luz do Sol leva 8 minutos para chegar até nós.",
+  "Um fio de cabelo mede em torno de 70 mil nanômetros.",
+  "O DNA de uma única célula, esticado, passaria de 2 metros.",
+  "A Terra tem 4,5 bilhões de anos.",
+  "O LHC tem 27 quilômetros de circunferência."
+ ],
+ "exemplos_nao": [
+  "A pesquisa foi publicada em 2019 por uma equipe francesa.",
+  "Cerca de 40% dos entrevistados concordaram.",
+  "Primeiro você mede, depois você anota."
+ ],
+ "temas": [
+  "ciência",
+  "escalas"
+ ],
+ "neutra": true,
+ "tom": [
+  "calma",
+  "didatica"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 2.5,
+ "duracao_max": 7.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "Número com unidade curta",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 14,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "0,1 nm"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "O que o número mede",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "diâmetro de um átomo de hidrogênio"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "Comparação do cotidiano",
+   "obrigatorio": false,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Cabem 700 mil deles na espessura de um fio de cabelo."
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Escala atômica"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {
+  "numero": "tick"
+ },
+ "notas": ""
+}

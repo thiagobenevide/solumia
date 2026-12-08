@@ -1,0 +1,91 @@
+{
+ "id": "capitulo_fixa_ou_variavel",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Abre um capítulo do vídeo sobre investimentos, com o número do bloco e o título (renda fixa, renda variável, dividendos).",
+ "intencoes": [
+  "capitulo",
+  "transicao"
+ ],
+ "exemplos_sim": [
+  "Agora vamos falar de renda variável, onde o retorno não é prometido.",
+  "Primeiro bloco: renda fixa, o terreno do previsível.",
+  "Capítulo três: dividendos, o dinheiro que cai na conta.",
+  "Vamos à parte que mais assusta: o risco.",
+  "Depois de entender o risco, vamos ao longo prazo."
+ ],
+ "exemplos_nao": [
+  "Comente qual é o seu perfil de investidor.",
+  "A Selic fechou o ano em 10,5%.",
+  "Você sabe quanto rende a poupança?"
+ ],
+ "temas": [
+  "renda variável",
+  "renda fixa",
+  "capítulo"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 3,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "02"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Renda variável"
+  },
+  {
+   "nome": "subtitulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "onde o retorno não é prometido"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "titulo"
+ ],
+ "sfx": {},
+ "notas": ""
+}

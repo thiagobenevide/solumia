@@ -1,0 +1,116 @@
+{
+ "id": "rosca_vagas_por_area_ti",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra como as vagas abertas de tecnologia se dividem entre as áreas (desenvolvimento, dados, infra, segurança), para o espectador ver onde está o mercado.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "De cada 100 vagas de TI abertas hoje, 38 são de desenvolvimento.",
+  "Dados e IA já respondem por 17% das vagas, quase o mesmo que infraestrutura.",
+  "Segurança ainda é uma fatia pequena das vagas, só 7%.",
+  "Se você quer saber onde estão as oportunidades, olhe como as vagas se dividem por área.",
+  "Desenvolvimento domina, mas mais de 60% das vagas estão em outras áreas."
+ ],
+ "exemplos_nao": [
+  "Em 2015 havia 12% de vagas de dados e hoje há 17%.",
+  "Backend paga mais do que frontend na maioria das empresas.",
+  "As cinco linguagens mais pedidas nas vagas são Java, JavaScript, Python, TypeScript e C#."
+ ],
+ "temas": [
+  "carreira",
+  "tecnologia",
+  "mercado de trabalho"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Áreas e a porcentagem das vagas; a soma deve fechar perto de 100",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 4,
+   "min_itens": 3,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Desenvolvimento",
+     "valor": "38"
+    },
+    {
+     "rotulo": "Dados e IA",
+     "valor": "17"
+    },
+    {
+     "rotulo": "Infra e DevOps",
+     "valor": "16"
+    },
+    {
+     "rotulo": "Suporte e redes",
+     "valor": "13"
+    },
+    {
+     "rotulo": "Produto e design",
+     "valor": "9"
+    },
+    {
+     "rotulo": "Segurança",
+     "valor": "7"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "O que o furo representa",
+   "obrigatorio": false,
+   "max_car": 20,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "100% das vagas"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título curto com a fonte, se houver",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Vagas abertas de TI por área"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": "Dados de exemplo; a IA local deve usar os números do roteiro."
+}

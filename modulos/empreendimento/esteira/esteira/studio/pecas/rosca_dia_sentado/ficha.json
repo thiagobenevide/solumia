@@ -1,0 +1,108 @@
+{
+ "id": "rosca_dia_sentado",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Divide as 24 horas do dia em fatias de rosca, destacando o tempo sentado para mostrar o impacto do sedentarismo.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "Das 24 horas do seu dia, cerca de 9 você passa sentado.",
+  "Um adulto de escritório dorme 7 horas, fica 9 sentado e anda só 2.",
+  "O dia tem 24 horas e quase metade das horas acordadas é sentado.",
+  "Olha como o dia se divide: sono, cadeira, sofá e pouco movimento.",
+  "Do tempo acordado, só 3 horas por dia são em pé e andando."
+ ],
+ "exemplos_nao": [
+  "Levante a cada hora para alongar as pernas.",
+  "A cada 100 pessoas, 47 são sedentárias.",
+  "A coluna sofre com a postura ruim em frente ao computador."
+ ],
+ "temas": [
+  "saude",
+  "sedentarismo",
+  "habitos"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "atividade e horas; devem somar o total",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 5,
+   "min_itens": 2,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Sentado",
+     "valor": "9"
+    },
+    {
+     "rotulo": "Dormindo",
+     "valor": "7"
+    },
+    {
+     "rotulo": "Em pé e andando",
+     "valor": "5"
+    },
+    {
+     "rotulo": "Deitado acordado",
+     "valor": "3"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "total no furo",
+   "obrigatorio": false,
+   "max_car": 8,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "24 h"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada curta",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Seu dia"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "pares": "swoosh"
+ },
+ "notas": ""
+}

@@ -1,0 +1,106 @@
+{
+ "id": "anel_cache_hit_camadas",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Compara a taxa de acerto de cache de cada camada em anéis que se preenchem sequencialmente, destacando a eficiência de cada nível.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "comparacao"
+ ],
+ "exemplos_sim": [
+  "O cache do navegador acerta 62% das vezes, a CDN 91% e o Redis 97%.",
+  "Só 3 em cada 100 requisições chegam ao banco, o resto é cache.",
+  "Depois do ajuste de TTL, o hit rate foi de 54 para 93 por cento.",
+  "A CDN serve 91% dos arquivos sem tocar no nosso servidor.",
+  "Cada camada de cache segura uma parte do tráfego antes de ele chegar na origem."
+ ],
+ "exemplos_nao": [
+  "Cache é uma memória rápida para guardar resultados.",
+  "O TTL padrão da chave era de 300 segundos.",
+  "O Redis roda em memória e suporta vários tipos de dados."
+ ],
+ "temas": [
+  "programacao",
+  "cache",
+  "desempenho"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "percentual",
+   "tipo": "pares",
+   "descricao": "camada e taxa de acerto, número de 0 a 100",
+   "obrigatorio": true,
+   "max_car": 20,
+   "max_valor": 5,
+   "min_itens": 2,
+   "max_itens": 3,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Navegador",
+     "valor": "62"
+    },
+    {
+     "rotulo": "CDN",
+     "valor": "91"
+    },
+    {
+     "rotulo": "Redis",
+     "valor": "97"
+    }
+   ]
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Taxa de acerto nos últimos 30 dias"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Cache hit por camada"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "percentual"
+ ],
+ "sfx": {
+  "percentual": "ding"
+ },
+ "notas": ""
+}

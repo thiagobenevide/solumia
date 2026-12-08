@@ -1,0 +1,98 @@
+{
+ "id": "etapas_efeito_rebote_custo",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Explica em etapas por que a IA ficar mais barata não reduz a conta: o custo cai, o uso explode e o gasto total sobe.",
+ "intencoes": [
+  "processo",
+  "lista",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "O custo por resposta cai, mais gente usa, cada pessoa usa mais e a conta total sobe.",
+  "Fica mais barato rodar o modelo, então as empresas colocam IA em tudo, e a conta de computação cresce.",
+  "É o efeito rebote: eficiência barateia, o uso dispara e o consumo total aumenta.",
+  "Primeiro o preço despenca, depois nascem mil usos novos, e no fim o datacenter precisa de mais energia.",
+  "Cada ganho de eficiência vira mais pedidos, não menos gasto."
+ ],
+ "exemplos_nao": [
+  "Em 2023 o preço era 30 dólares e hoje é 0,50.",
+  "Quatro passos para escrever um bom prompt.",
+  "Quantos usuários o produto tinha em cada ano.",
+  "Veja o ranking das empresas que mais gastam com chips."
+ ],
+ "temas": [
+  "tecnologia",
+  "ia",
+  "custo"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 6.0,
+ "duracao_max": 13.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "Etapas curtas na ordem; a última é o desfecho que surpreende",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 4,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "O custo por uso cai",
+    "Mais gente passa a usar",
+    "Cada um usa mais vezes",
+    "A conta total sobe"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O efeito rebote da IA"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Efeito Jevons"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {},
+ "notas": ""
+}

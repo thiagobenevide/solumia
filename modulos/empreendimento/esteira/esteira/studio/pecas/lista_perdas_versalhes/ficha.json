@@ -1,0 +1,99 @@
+{
+ "id": "lista_perdas_versalhes",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Lista as perdas alemãs do Tratado de Versalhes, culminando no impacto visual das reparações financeiras.",
+ "intencoes": [
+  "lista",
+  "processo",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "O que a Alemanha perdeu em Versalhes? Um oitavo do território, todas as colônias e o direito a um exército grande.",
+  "O tratado limitou o exército alemão a 100 mil homens e proibiu tanques e aviação militar.",
+  "A Alsácia-Lorena voltou para a França e o corredor polonês cortou a Alemanha ao meio.",
+  "E a conta: 132 bilhões de marcos-ouro em reparações.",
+  "Para os alemães, o tratado foi um ditado, não uma negociação."
+ ],
+ "exemplos_nao": [
+  "A Primeira Guerra terminou em novembro de 1918.",
+  "A Liga das Nações foi criada depois da guerra.",
+  "Woodrow Wilson propôs os Quatorze Pontos."
+ ],
+ "temas": [
+  "versalhes",
+  "primeira guerra",
+  "alemanha"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 7.0,
+ "duracao_max": 14.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "Perdas em ordem; a última é a conta",
+   "obrigatorio": true,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Cerca de 13% do território",
+    "Todas as colônias",
+    "Exército limitado a 100 mil homens",
+    "Reparações de 132 bilhões de marcos-ouro"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Pergunta",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O que a Alemanha perdeu em Versalhes?"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Fonte",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Tratado de Versalhes, 1919"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {
+  "itens": "stamp"
+ },
+ "notas": "O último item deve trazer o número para ser a revelação."
+}

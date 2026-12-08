@@ -1,0 +1,114 @@
+{
+ "id": "barras_sono_dos_bichos",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Compara o sono dos animais com uma linha de 24h, destacando o campeão com um pulso visual e cores contrastantes.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "O coala dorme cerca de 20 horas por dia.",
+  "Um gato dorme em média 14 horas, e uma girafa só duas.",
+  "O cavalo dorme umas três horas, quase sempre em pé.",
+  "Um humano adulto precisa de oito horas de sono.",
+  "O morcego marrom passa 19 horas por dia dormindo.",
+  "A preguiça dorme cerca de 15 horas, não 20 como se dizia."
+ ],
+ "exemplos_nao": [
+  "Dormir pouco aumenta o risco de doenças do coração.",
+  "Em 1900 as pessoas dormiam nove horas e hoje seis e meia.",
+  "Quantas horas você acha que um coala dorme?"
+ ],
+ "temas": [
+  "animais",
+  "sono",
+  "curiosidades"
+ ],
+ "neutra": true,
+ "tom": [
+  "leve",
+  "didatica"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "animal e horas de sono por dia, do maior para o menor",
+   "obrigatorio": true,
+   "max_car": 16,
+   "max_valor": 6,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Coala",
+     "valor": "20"
+    },
+    {
+     "rotulo": "Gato",
+     "valor": "14"
+    },
+    {
+     "rotulo": "Humano",
+     "valor": "8"
+    },
+    {
+     "rotulo": "Cavalo",
+     "valor": "3"
+    },
+    {
+     "rotulo": "Girafa",
+     "valor": "2"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Horas de sono por dia"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: estudos de comportamento animal"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": ""
+}

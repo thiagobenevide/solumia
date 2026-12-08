@@ -1,0 +1,76 @@
+{
+ "id": "chamada_qual_seu_perfil",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Convida o espectador a comentar o próprio perfil de investidor (conservador, moderado ou arrojado), com um botão que pulsa.",
+ "intencoes": [
+  "chamada"
+ ],
+ "exemplos_sim": [
+  "Qual é o seu perfil de investidor? Conta nos comentários.",
+  "Você é mais renda fixa ou mais renda variável? Responde aqui embaixo.",
+  "Comente quanto da sua carteira está em ações hoje.",
+  "Diga nos comentários qual foi o seu maior susto na bolsa.",
+  "Escolha: dormir tranquilo ou buscar mais retorno?"
+ ],
+ "exemplos_nao": [
+  "O Tesouro IPCA protege da inflação.",
+  "Quanto vale R$ 100 daqui a 20 anos?",
+  "Se inscreva e ative o sininho."
+ ],
+ "temas": [
+  "perfil do investidor",
+  "engajamento"
+ ],
+ "neutra": true,
+ "tom": [
+  "leve",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 70,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Você é *conservador*, moderado ou arrojado?"
+  },
+  {
+   "nome": "acao",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 32,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Comente seu perfil"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {},
+ "notas": ""
+}

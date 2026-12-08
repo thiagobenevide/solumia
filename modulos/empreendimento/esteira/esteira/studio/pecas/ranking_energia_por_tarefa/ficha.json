@@ -1,0 +1,108 @@
+{
+ "id": "ranking_energia_por_tarefa",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "O ranking destaca a enorme disparidade de consumo entre tarefas de IA e buscas comuns através de barras deitadas com escala desproporcional.",
+ "intencoes": [
+  "comparacao",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "Gerar um vídeo gasta muito mais energia que uma busca comum.",
+  "Uma imagem de IA consome bem mais que uma resposta de texto.",
+  "Uma resposta curta de chat gasta dez vezes uma busca na web.",
+  "Cada tarefa pesa de um jeito na conta de luz do datacenter.",
+  "A busca tradicional é a mais leve de todas as tarefas."
+ ],
+ "exemplos_nao": [
+  "O consumo total de energia dos datacenters vai dobrar.",
+  "A fatia de energia da refrigeração é de 35%.",
+  "Quanto custa cada resposta da IA?"
+ ],
+ "temas": [
+  "energia",
+  "custo de computação",
+  "ia"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "tarefa e energia estimada, do maior para o menor",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 10,
+   "min_itens": 3,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Vídeo curto",
+     "valor": "90 Wh"
+    },
+    {
+     "rotulo": "Imagem",
+     "valor": "3 Wh"
+    },
+    {
+     "rotulo": "Resposta de chat",
+     "valor": "0,3 Wh"
+    },
+    {
+     "rotulo": "Busca na web",
+     "valor": "0,03 Wh"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "o que se mede",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "ENERGIA GASTA POR TAREFA"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "origem das estimativas",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Valores aproximados, estimativas públicas"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "pares": "swoosh"
+ },
+ "notas": ""
+}

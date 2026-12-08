@@ -1,0 +1,1896 @@
+{
+ "1 filter a simple speed based low pass filter for noisy input in interactive systems": {},
+ "3d gaussian splatting for real time radiance field rendering": {
+  "arxiv": "2308.04079",
+  "file": "animation-3d/3D Gaussian Splatting for Real-Time Radiance Field Rendering.pdf",
+  "page": "https://arxiv.org/abs/2308.04079",
+  "pdf_url": "https://arxiv.org/pdf/2308.04079",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "3D Gaussian Splatting for Real-Time Radiance Field Rendering",
+  "year": "2023"
+ },
+ "3d gpt procedural 3d modeling with large language models": {
+  "arxiv": "2310.12945",
+  "file": "animation-3d/3D-GPT - Procedural 3D Modeling with Large Language Models.pdf",
+  "page": "https://arxiv.org/abs/2310.12945",
+  "pdf_url": "https://arxiv.org/pdf/2310.12945",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "3D-GPT: Procedural 3D Modeling with Large Language Models",
+  "year": "2023"
+ },
+ "3d ken burns effect from a single image": {
+  "arxiv": "1909.05483",
+  "file": "asset-database/3D Ken Burns Effect from a Single Image.pdf",
+  "page": "https://arxiv.org/abs/1909.05483",
+  "pdf_url": "https://arxiv.org/pdf/1909.05483",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "3D Ken Burns Effect from a Single Image",
+  "year": "2019"
+ },
+ "agentic vbench can ai agents complete real world post production tasks": {
+  "doi": "https://doi.org/10.48550/arxiv.2605.27705",
+  "file": "video-editing/AgenticVBench - Can AI Agents Complete Real-World Post-Production Tasks.pdf",
+  "page": "https://doi.org/10.48550/arxiv.2605.27705",
+  "pdf_url": "https://arxiv.org/pdf/2605.27705",
+  "resolved": true,
+  "source": "openalex",
+  "title": "AgenticVBench: Can AI Agents Complete Real-World Post-Production Tasks?",
+  "year": "2026"
+ },
+ "an adaptive multi layer low latency transmission scheme for h264 based screen sharing system": {
+  "doi": "https://doi.org/10.1109/iscas.2014.6865594",
+  "page": "https://doi.org/10.1109/iscas.2014.6865594",
+  "pdf_url": "",
+  "resolved": true,
+  "source": "openalex",
+  "title": "An adaptive multi-layer low-latency transmission scheme for H.264 based screen sharing system",
+  "year": "2014"
+ },
+ "an overview of core coding tools in the av1 video codec": {
+  "doi": "https://doi.org/10.1109/pcs.2018.8456249",
+  "page": "https://doi.org/10.1109/pcs.2018.8456249",
+  "pdf_url": "",
+  "resolved": true,
+  "source": "openalex",
+  "title": "An Overview of Core Coding Tools in the AV1 Video Codec",
+  "year": "2018"
+ },
+ "analysis and design of the google congestion control for web real time communication webrtc": {
+  "doi": "https://doi.org/10.1145/2910017.2910605",
+  "page": "https://doi.org/10.1145/2910017.2910605",
+  "pdf_url": "",
+  "resolved": true,
+  "source": "openalex",
+  "title": "Analysis and design of the google congestion control for web real-time communication (WebRTC)",
+  "year": "2016"
+ },
+ "anim director a large multimodal model powered agent for controllable animation video generation": {
+  "doi": "https://doi.org/10.1145/3680528.3687688",
+  "page": "https://doi.org/10.1145/3680528.3687688",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3680528.3687688",
+  "resolved": true,
+  "source": "openalex",
+  "title": "Anim-Director: A Large Multimodal Model Powered Agent for Controllable Animation Video Generation",
+  "year": "2024"
+ },
+ "animaker multi agent animated storytelling with mcts driven clip generation": {
+  "arxiv": "2506.10540",
+  "file": "narration-to-animation/AniMaker - Multi-Agent Animated Storytelling with MCTS-Driven Clip Generation.pdf",
+  "page": "https://arxiv.org/abs/2506.10540",
+  "pdf_url": "https://arxiv.org/pdf/2506.10540",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "AniMaker: Multi-Agent Animated Storytelling with MCTS-Driven Clip Generation",
+  "year": "2025"
+ },
+ "animate anyone consistent and controllable image to video synthesis for character animation": {
+  "arxiv": "2311.17117",
+  "file": "animation-3d/Animate Anyone - Consistent and Controllable Image-to-Video Synthesis for Character Animation.pdf",
+  "page": "https://arxiv.org/abs/2311.17117",
+  "pdf_url": "https://arxiv.org/pdf/2311.17117",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "Animate Anyone: Consistent and Controllable Image-to-Video Synthesis for Character Animation",
+  "year": "2023"
+ },
+ "art or artifice large language models and the false promise of creativity": {
+  "doi": "https://doi.org/10.1145/3613904.3642731",
+  "file": "ideation/Art or Artifice Large Language Models and the False Promise of Creativity.pdf",
+  "page": "https://doi.org/10.1145/3613904.3642731",
+  "pdf_url": "https://arxiv.org/pdf/2309.14556",
+  "resolved": true,
+  "source": "openalex",
+  "title": "Art or Artifice? Large Language Models and the False Promise of Creativity",
+  "year": "2024"
+ },
+ "assisting in writing wikipedia like articles from scratch with large language models": {
+  "arxiv": "2402.14207",
+  "file": "scientific-retrieval/Assisting in Writing Wikipedia-like Articles From Scratch with Large Language Models.pdf",
+  "page": "https://arxiv.org/abs/2402.14207",
+  "pdf_url": "https://arxiv.org/pdf/2402.14207",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "Assisting in Writing Wikipedia-like Articles From Scratch with Large Language Models",
+  "year": "2024"
+ },
+ "augmented chironomia for presenting data to remote audiences": {
+  "arxiv": "2208.04451",
+  "file": "narration-to-animation/Augmented Chironomia for Presenting Data to Remote Audiences.pdf",
+  "page": "https://arxiv.org/abs/2208.04451",
+  "pdf_url": "https://arxiv.org/pdf/2208.04451",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "Augmented Chironomia for Presenting Data to Remote Audiences",
+  "year": "2022"
+ },
+ "augmented conversation with embedded speech driven on the fly referencing in ar": {
+  "arxiv": "2405.18537",
+  "file": "narration-to-animation/Augmented Conversation with Embedded Speech-Driven On-the-Fly Referencing in AR.pdf",
+  "page": "https://arxiv.org/abs/2405.18537",
+  "pdf_url": "https://arxiv.org/pdf/2405.18537",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "Augmented Conversation with Embedded Speech-Driven On-the-Fly Referencing in AR",
+  "year": "2024"
+ },
+ "automatikz text guided synthesis of scientific vector graphics with tikz": {
+  "arxiv": "2310.00367",
+  "file": "vector-graphics/AutomaTikZ - Text-Guided Synthesis of Scientific Vector Graphics with TikZ.pdf",
+  "page": "https://arxiv.org/abs/2310.00367",
+  "pdf_url": "https://arxiv.org/pdf/2310.00367",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "AutomaTikZ: Text-Guided Synthesis of Scientific Vector Graphics with TikZ",
+  "year": "2023"
+ },
+ "awq activation aware weight quantization for llm compression and acceleration": {
+  "arxiv": "2306.00978",
+  "file": "local-inference/AWQ - Activation-aware Weight Quantization for LLM Compression and Acceleration.pdf",
+  "page": "https://arxiv.org/abs/2306.00978",
+  "pdf_url": "https://arxiv.org/pdf/2306.00978",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration",
+  "year": "2023"
+ },
+ "b script transcript based b roll video editing with recommendations": {
+  "arxiv": "1902.11216",
+  "file": "video-editing/B-Script - Transcript-based B-roll Video Editing with Recommendations.pdf",
+  "page": "https://arxiv.org/abs/1902.11216",
+  "pdf_url": "https://arxiv.org/pdf/1902.11216",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "B-Script: Transcript-based B-roll Video Editing with Recommendations",
+  "year": "2019"
+ },
+ "bertopic neural topic modeling with a class based tf idf procedure": {
+  "arxiv": "2203.05794",
+  "file": "audience-research/BERTopic - Neural topic modeling with a class-based TF-IDF procedure.pdf",
+  "page": "https://arxiv.org/abs/2203.05794",
+  "pdf_url": "https://arxiv.org/pdf/2203.05794",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "BERTopic: Neural topic modeling with a class-based TF-IDF procedure",
+  "year": "2022"
+ },
+ "blenderalchemy editing 3d graphics with vision language models": {
+  "doi": "https://doi.org/10.1007/978-3-031-73024-5_18",
+  "file": "animation-3d/BlenderAlchemy - Editing 3D Graphics with Vision-Language Models.pdf",
+  "page": "https://doi.org/10.1007/978-3-031-73024-5_18",
+  "pdf_url": "https://arxiv.org/pdf/2404.17672",
+  "resolved": true,
+  "source": "openalex",
+  "title": "BlenderAlchemy: Editing 3D Graphics with Vision-Language Models",
+  "year": "2024"
+ },
+ "blendergym benchmarking foundational model systems for graphics editing": {
+  "doi": "https://doi.org/10.1109/cvpr52734.2025.01731",
+  "page": "https://doi.org/10.1109/cvpr52734.2025.01731",
+  "pdf_url": "",
+  "resolved": true,
+  "source": "openalex",
+  "title": "BlenderGym: Benchmarking Foundational Model Systems for Graphics Editing",
+  "year": "2025"
+ },
+ "blenderllm training large language models for computer aided design with self improvement": {
+  "arxiv": "2412.14203",
+  "file": "asset-database/BlenderLLM - Training Large Language Models for Computer-Aided Design with Self-improvement.pdf",
+  "page": "https://arxiv.org/abs/2412.14203",
+  "pdf_url": "https://arxiv.org/pdf/2412.14203",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "BlenderLLM: Training Large Language Models for Computer-Aided Design with Self-improvement",
+  "year": "2024"
+ },
+ "can large language models understand symbolic graphics programs": {
+  "arxiv": "2408.08313",
+  "file": "vector-graphics/Can Large Language Models Understand Symbolic Graphics Programs.pdf",
+  "page": "https://arxiv.org/abs/2408.08313",
+  "pdf_url": "https://arxiv.org/pdf/2408.08313",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "Can Large Language Models Understand Symbolic Graphics Programs?",
+  "year": "2024"
+ },
+ "can llms generate novel research ideas a large scale human study with 100 nlp researchers": {
+  "arxiv": "2409.04109",
+  "file": "ideation/Can LLMs Generate Novel Research Ideas A Large-Scale Human Study with 100+ NLP Researchers.pdf",
+  "page": "https://arxiv.org/abs/2409.04109",
+  "pdf_url": "https://arxiv.org/pdf/2409.04109",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "Can LLMs Generate Novel Research Ideas? A Large-Scale Human Study with 100+ NLP Researchers",
+  "year": "2024"
+ },
+ "chain of verification reduces hallucination in large language models": {
+  "arxiv": "2309.11495",
+  "file": "factual-scriptwriting/Chain-of-Verification Reduces Hallucination in Large Language Models.pdf",
+  "page": "https://arxiv.org/abs/2309.11495",
+  "pdf_url": "https://arxiv.org/pdf/2309.11495",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "Chain-of-Verification Reduces Hallucination in Large Language Models",
+  "year": "2023"
+ },
+ "chat2svg vector graphics generation with large language models and image diffusion models": {
+  "arxiv": "2411.16602",
+  "file": "vector-graphics/Chat2SVG - Vector Graphics Generation with Large Language Models and Image Diffusion Models.pdf",
+  "page": "https://arxiv.org/abs/2411.16602",
+  "pdf_url": "https://arxiv.org/pdf/2411.16602",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "Chat2SVG: Vector Graphics Generation with Large Language Models and Image Diffusion Models",
+  "year": "2024"
+ },
+ "clio privacy preserving insights into real world ai use": {
+  "doi": "https://doi.org/10.48550/arxiv.2412.13678",
+  "file": "audience-research/Clio - Privacy-Preserving Insights into Real-World AI Use.pdf",
+  "page": "https://doi.org/10.48550/arxiv.2412.13678",
+  "pdf_url": "https://arxiv.org/pdf/2412.13678",
+  "resolved": true,
+  "source": "openalex",
+  "title": "Clio: Privacy-Preserving Insights into Real-World AI Use",
+  "year": "2024"
+ },
+ "clipdraw exploring text to drawing synthesis through language image encoders": {
+  "arxiv": "2106.14843",
+  "file": "vector-graphics/CLIPDraw - Exploring Text-to-Drawing Synthesis through Language-Image Encoders.pdf",
+  "page": "https://arxiv.org/abs/2106.14843",
+  "pdf_url": "https://arxiv.org/pdf/2106.14843",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "CLIPDraw: Exploring Text-to-Drawing Synthesis through Language-Image Encoders",
+  "year": "2021"
+ },
+ "cluster route escalate a cascaded framework for cost aware llm serving": {
+  "arxiv": "2606.27457",
+  "file": "local-inference/Cluster, Route, Escalate - Cascaded Framework for Cost-Aware LLM Serving.pdf",
+  "page": "https://arxiv.org/abs/2606.27457",
+  "pdf_url": "https://arxiv.org/pdf/2606.27457",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "Cluster, Route, Escalate: Cascaded Framework for Cost-Aware LLM Serving",
+  "year": "2026"
+ },
+ "co writing screenplays and theatre scripts with language models an evaluation by industry professionals": {
+  "arxiv": "2209.14958",
+  "file": "ideation/Co-Writing Screenplays and Theatre Scripts with Language Models - An Evaluation by Industry Professionals.pdf",
+  "page": "https://arxiv.org/abs/2209.14958",
+  "pdf_url": "https://arxiv.org/pdf/2209.14958",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "Co-Writing Screenplays and Theatre Scripts with Language Models: An Evaluation by Industry Professionals",
+  "year": "2022"
+ },
+ "code2video a code centric paradigm for educational video generation": {
+  "arxiv": "2510.01174",
+  "file": "motion-graphics/Code2Video - A Code-centric Paradigm for Educational Video Generation.pdf",
+  "page": "https://arxiv.org/abs/2510.01174",
+  "pdf_url": "https://arxiv.org/pdf/2510.01174",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "Code2Video: A Code-centric Paradigm for Educational Video Generation",
+  "year": "2025"
+ },
+ "compositional svg generation via vlm driven hierarchical semantic parsing": {
+  "arxiv": "2609.14657",
+  "file": "vector-graphics/Compositional SVG Generation via VLM-Driven Hierarchical Semantic Parsing.pdf",
+  "page": "https://arxiv.org/abs/2609.14657",
+  "pdf_url": "https://arxiv.org/pdf/2609.14657",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "Compositional SVG Generation via VLM-Driven Hierarchical Semantic Parsing",
+  "year": "2026"
+ },
+ "constitutional ai harmlessness from ai feedback": {
+  "arxiv": "2212.08073",
+  "file": "policy-compliance/Constitutional AI - Harmlessness from AI Feedback.pdf",
+  "page": "https://arxiv.org/abs/2212.08073",
+  "pdf_url": "https://arxiv.org/pdf/2212.08073",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "Constitutional AI: Harmlessness from AI Feedback",
+  "year": "2022"
+ },
+ "constrained decoding eliminates structural failures in small llms but reveals a scale dependent semantic gap": {
+  "doi": "https://doi.org/10.48550/arxiv.2609.23742",
+  "file": "structured-output/Constrained Decoding Eliminates Structural Failures in Small LLMs but Reveals a Scale-Dependent Semantic Gap.pdf",
+  "page": "https://doi.org/10.48550/arxiv.2609.23742",
+  "pdf_url": "https://arxiv.org/pdf/2609.23742",
+  "resolved": true,
+  "source": "openalex",
+  "title": "Constrained Decoding Eliminates Structural Failures in Small LLMs but Reveals a Scale-Dependent Semantic Gap",
+  "year": "2026"
+ },
+ "content adaptive encoder preset prediction for adaptive live streaming": {
+  "arxiv": "2210.10330",
+  "file": "video-storage/Content-adaptive Encoder Preset Prediction for Adaptive Live Streaming.pdf",
+  "page": "https://arxiv.org/abs/2210.10330",
+  "pdf_url": "https://arxiv.org/pdf/2210.10330",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "Content-adaptive Encoder Preset Prediction for Adaptive Live Streaming",
+  "year": "2022"
+ },
+ "content adaptive encoding for interactive game streaming": {
+  "doi": "https://doi.org/10.1109/pcs65673.2025.11417690",
+  "file": "phone-streaming/Content Adaptive Encoding For Interactive Game Streaming.pdf",
+  "page": "https://doi.org/10.1109/pcs65673.2025.11417690",
+  "pdf_url": "https://arxiv.org/pdf/2511.22327",
+  "resolved": true,
+  "source": "openalex",
+  "title": "Content Adaptive Encoding For Interactive Game Streaming",
+  "year": "2025"
+ },
+ "cramming more components onto integrated circuits": {},
+ "cutscene agent an llm agent framework for automated 3d cutscene generation": {
+  "doi": "https://doi.org/10.48550/arxiv.2604.25318",
+  "file": "animation-3d/Cutscene Agent - An LLM Agent Framework for Automated 3D Cutscene Generation.pdf",
+  "page": "https://doi.org/10.48550/arxiv.2604.25318",
+  "pdf_url": "https://arxiv.org/pdf/2604.25318",
+  "resolved": true,
+  "source": "openalex",
+  "title": "Cutscene Agent: An LLM Agent Framework for Automated 3D Cutscene Generation",
+  "year": "2026"
+ },
+ "data player automatic generation of data videos with narration animation interplay": {
+  "arxiv": "2308.04703",
+  "file": "narration-to-animation/Data Player - Automatic Generation of Data Videos with Narration-Animation Interplay.pdf",
+  "page": "https://arxiv.org/abs/2308.04703",
+  "pdf_url": "https://arxiv.org/pdf/2308.04703",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "Data Player: Automatic Generation of Data Videos with Narration-Animation Interplay",
+  "year": "2023"
+ },
+ "data playwright authoring data videos with annotated narration": {
+  "arxiv": "2410.03093",
+  "file": "narration-to-animation/Data Playwright - Authoring Data Videos with Annotated Narration.pdf",
+  "page": "https://arxiv.org/abs/2410.03093",
+  "pdf_url": "https://arxiv.org/pdf/2410.03093",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "Data Playwright: Authoring Data Videos with Annotated Narration",
+  "year": "2024"
+ },
+ "deepsvg a hierarchical generative network for vector graphics animation": {
+  "arxiv": "2007.11301",
+  "file": "vector-graphics/DeepSVG - A Hierarchical Generative Network for Vector Graphics Animation.pdf",
+  "page": "https://arxiv.org/abs/2007.11301",
+  "pdf_url": "https://arxiv.org/pdf/2007.11301",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "DeepSVG: A Hierarchical Generative Network for Vector Graphics Animation",
+  "year": "2020"
+ },
+ "depth anything v2": {
+  "arxiv": "2406.09414",
+  "file": "asset-database/Depth Anything V2.pdf",
+  "page": "https://arxiv.org/abs/2406.09414",
+  "pdf_url": "https://arxiv.org/pdf/2406.09414",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "Depth Anything V2",
+  "year": "2024"
+ },
+ "design of ion implanted mosfets with very small physical dimensions": {},
+ "detikzify synthesizing graphics programs for scientific figures and sketches with tikz": {
+  "arxiv": "2405.15306",
+  "file": "vector-graphics/DeTikZify - Synthesizing Graphics Programs for Scientific Figures and Sketches with TikZ.pdf",
+  "page": "https://arxiv.org/abs/2405.15306",
+  "pdf_url": "https://arxiv.org/pdf/2405.15306",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "DeTikZify: Synthesizing Graphics Programs for Scientific Figures and Sketches with TikZ",
+  "year": "2024"
+ },
+ "direct preference optimization your language model is secretly a reward model": {
+  "arxiv": "2305.18290",
+  "file": "fine-tuning/Direct Preference Optimization - Your Language Model is Secretly a Reward Model.pdf",
+  "page": "https://arxiv.org/abs/2305.18290",
+  "pdf_url": "https://arxiv.org/pdf/2305.18290",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+  "year": "2023"
+ },
+ "distilling step by step outperforming larger language models with less training data and smaller model sizes": {
+  "arxiv": "2305.02301",
+  "file": "fine-tuning/Distilling Step-by-Step! Outperforming Larger Language Models with Less Training Data and Smaller Model Sizes.pdf",
+  "page": "https://arxiv.org/abs/2305.02301",
+  "pdf_url": "https://arxiv.org/pdf/2305.02301",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "Distilling Step-by-Step! Outperforming Larger Language Models with Less Training Data and Smaller Model Sizes",
+  "year": "2023"
+ },
+ "do i need the cloud uncertainty aware step level handoff for small language model agents": {
+  "arxiv": "2610.07816",
+  "file": "local-inference/Do I Need the Cloud Uncertainty-Aware Step-Level Handoff for Small Language Model Agents.pdf",
+  "page": "https://arxiv.org/abs/2610.07816",
+  "pdf_url": "https://arxiv.org/pdf/2610.07816",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "Do I Need the Cloud? Uncertainty-Aware Step-Level Handoff for Small Language Model Agents",
+  "year": "2026"
+ },
+ "dreamfusion text to 3d using 2d diffusion": {
+  "arxiv": "2209.14988",
+  "file": "animation-3d/DreamFusion - Text-to-3D using 2D Diffusion.pdf",
+  "page": "https://arxiv.org/abs/2209.14988",
+  "pdf_url": "https://arxiv.org/pdf/2209.14988",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "DreamFusion: Text-to-3D using 2D Diffusion",
+  "year": "2022"
+ },
+ "dscvc deep screen content video compression": {
+  "doi": "https://doi.org/10.1109/tcsvt.2025.3631516",
+  "page": "https://doi.org/10.1109/tcsvt.2025.3631516",
+  "pdf_url": "",
+  "resolved": true,
+  "source": "openalex",
+  "title": "DSCVC: Deep Screen Content Video Compression",
+  "year": "2025"
+ },
+ "editduet a multi agent system for video non linear editing": {
+  "arxiv": "2509.10761",
+  "file": "video-editing/EditDuet - A Multi-Agent System for Video Non-Linear Editing.pdf",
+  "page": "https://arxiv.org/abs/2509.10761",
+  "pdf_url": "https://arxiv.org/pdf/2509.10761",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "EditDuet: A Multi-Agent System for Video Non-Linear Editing",
+  "year": "2025"
+ },
+ "effect of reduced gravity on the preferred walk run transition speed": {},
+ "efficient guided generation for large language models": {
+  "arxiv": "2307.09702",
+  "file": "structured-output/Efficient Guided Generation for Large Language Models.pdf",
+  "page": "https://arxiv.org/abs/2307.09702",
+  "pdf_url": "https://arxiv.org/pdf/2307.09702",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "Efficient Guided Generation for Large Language Models",
+  "year": "2023"
+ },
+ "ellmpeg an edge based agentic llm video processing tool": {
+  "arxiv": "2602.00028",
+  "file": "video-editing/ELLMPEG - An Edge-based Agentic LLM Video Processing Tool.pdf",
+  "page": "https://arxiv.org/abs/2602.00028",
+  "pdf_url": "https://arxiv.org/pdf/2602.00028",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "ELLMPEG: An Edge-based Agentic LLM Video Processing Tool",
+  "year": "2026"
+ },
+ "embeddinggemma powerful and lightweight text representations": {
+  "arxiv": "2509.20354",
+  "file": "media-retrieval/EmbeddingGemma - Powerful and Lightweight Text Representations.pdf",
+  "page": "https://arxiv.org/abs/2509.20354",
+  "pdf_url": "https://arxiv.org/pdf/2509.20354",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "EmbeddingGemma: Powerful and Lightweight Text Representations",
+  "year": "2025"
+ },
+ "empowering llms to understand and generate complex vector graphics": {
+  "arxiv": "2412.11102",
+  "file": "vector-graphics/Empowering LLMs to Understand and Generate Complex Vector Graphics.pdf",
+  "page": "https://arxiv.org/abs/2412.11102",
+  "pdf_url": "https://arxiv.org/pdf/2412.11102",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "Empowering LLMs to Understand and Generate Complex Vector Graphics",
+  "year": "2024"
+ },
+ "enabling large language models to generate text with citations": {
+  "arxiv": "2305.14627",
+  "file": "factual-scriptwriting/Enabling Large Language Models to Generate Text with Citations.pdf",
+  "page": "https://arxiv.org/abs/2305.14627",
+  "pdf_url": "https://arxiv.org/pdf/2305.14627",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "Enabling Large Language Models to Generate Text with Citations",
+  "year": "2023"
+ },
+ "evaluating escalation signals for llm routing targets controls and five ways to fool yourself": {
+  "arxiv": "2610.07354",
+  "file": "local-inference/Evaluating Escalation Signals for LLM Routing - Targets, Controls, and Five Ways to Fool Yourself.pdf",
+  "page": "https://arxiv.org/abs/2610.07354",
+  "pdf_url": "https://arxiv.org/pdf/2610.07354",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "Evaluating Escalation Signals for LLM Routing: Targets, Controls, and Five Ways to Fool Yourself",
+  "year": "2026"
+ },
+ "evaluating quantized large language models for code generation on low resource language benchmarks": {
+  "arxiv": "2410.14766",
+  "file": "local-inference/Evaluating Quantized Large Language Models for Code Generation on Low-Resource Language Benchmarks.pdf",
+  "page": "https://arxiv.org/abs/2410.14766",
+  "pdf_url": "https://arxiv.org/pdf/2410.14766",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "Evaluating Quantized Large Language Models for Code Generation on Low-Resource Language Benchmarks",
+  "year": "2024"
+ },
+ "evaluating verifiability in generative search engines": {
+  "arxiv": "2304.09848",
+  "file": "factual-scriptwriting/Evaluating Verifiability in Generative Search Engines.pdf",
+  "page": "https://arxiv.org/abs/2304.09848",
+  "pdf_url": "https://arxiv.org/pdf/2304.09848",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "Evaluating Verifiability in Generative Search Engines",
+  "year": "2023"
+ },
+ "expressedit video editing with natural language and sketching": {
+  "arxiv": "2403.17693",
+  "file": "narration-to-animation/ExpressEdit - Video Editing with Natural Language and Sketching.pdf",
+  "page": "https://arxiv.org/abs/2403.17693",
+  "pdf_url": "https://arxiv.org/pdf/2403.17693",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "ExpressEdit: Video Editing with Natural Language and Sketching",
+  "year": "2024"
+ },
+ "f5 tts a fairytaler that fakes fluent and faithful speech with flow matching": {
+  "doi": "https://doi.org/10.18653/v1/2025.acl-long.313",
+  "file": "speech-audio/F5-TTS - A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching.pdf",
+  "page": "https://doi.org/10.18653/v1/2025.acl-long.313",
+  "pdf_url": "https://aclanthology.org/2025.acl-long.313.pdf",
+  "resolved": true,
+  "source": "openalex",
+  "title": "F5-TTS: A Fairytaler that Fakes Fluent and Faithful Speech with Flow Matching",
+  "year": "2025"
+ },
+ "fact or fiction verifying scientific claims": {
+  "doi": "https://doi.org/10.18653/v1/2020.emnlp-main.609",
+  "file": "factual-scriptwriting/Fact or Fiction - Verifying Scientific Claims.pdf",
+  "page": "https://doi.org/10.18653/v1/2020.emnlp-main.609",
+  "pdf_url": "https://www.aclweb.org/anthology/2020.emnlp-main.609.pdf",
+  "resolved": true,
+  "source": "openalex",
+  "title": "Fact or Fiction: Verifying Scientific Claims",
+  "year": "2020"
+ },
+ "factscore fine grained atomic evaluation of factual precision in long form text generation": {
+  "arxiv": "2305.14251",
+  "file": "factual-scriptwriting/FActScore - Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation.pdf",
+  "page": "https://arxiv.org/abs/2305.14251",
+  "pdf_url": "https://arxiv.org/pdf/2305.14251",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation",
+  "year": "2023"
+ },
+ "finfet a self aligned double gate mosfet scalable to 20 nm": {},
+ "foleyautomatic physically based sound effects for interactive simulation and animation": {},
+ "frugalgpt how to use large language models while reducing cost and improving performance": {
+  "arxiv": "2305.05176",
+  "file": "local-inference/FrugalGPT - How to Use Large Language Models While Reducing Cost and Improving Performance.pdf",
+  "page": "https://arxiv.org/abs/2305.05176",
+  "pdf_url": "https://arxiv.org/pdf/2305.05176",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance",
+  "year": "2023"
+ },
+ "gemma 3 technical report": {
+  "arxiv": "2503.19786",
+  "file": "local-inference/Gemma 3 Technical Report.pdf",
+  "page": "https://arxiv.org/abs/2503.19786",
+  "pdf_url": "https://arxiv.org/pdf/2503.19786",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "Gemma 3 Technical Report",
+  "year": "2025"
+ },
+ "goal driven explainable clustering via language descriptions": {
+  "arxiv": "2305.13749",
+  "file": "audience-research/Goal-Driven Explainable Clustering via Language Descriptions.pdf",
+  "page": "https://arxiv.org/abs/2305.13749",
+  "pdf_url": "https://arxiv.org/pdf/2305.13749",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "Goal-Driven Explainable Clustering via Language Descriptions",
+  "year": "2023"
+ },
+ "gpt4motion scripting physical motions in text to video generation via blender oriented gpt planning": {
+  "doi": "https://doi.org/10.1109/cvprw63382.2024.00150",
+  "file": "animation-3d/GPT4Motion - Scripting Physical Motions in Text-to-Video Generation via Blender-Oriented GPT Planning.pdf",
+  "page": "https://doi.org/10.1109/cvprw63382.2024.00150",
+  "pdf_url": "https://arxiv.org/pdf/2311.12631",
+  "resolved": true,
+  "source": "openalex",
+  "title": "GPT4Motion: Scripting Physical Motions in Text-to-Video Generation via Blender-Oriented GPT Planning",
+  "year": "2024"
+ },
+ "gptq accurate post training quantization for generative pre trained transformers": {
+  "arxiv": "2210.17323",
+  "file": "local-inference/GPTQ - Accurate Post-Training Quantization for Generative Pre-trained Transformers.pdf",
+  "page": "https://arxiv.org/abs/2210.17323",
+  "pdf_url": "https://arxiv.org/pdf/2210.17323",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers",
+  "year": "2022"
+ },
+ "gvr coder a visual feedback framework for structured svg generation in complex document and meeting scenarios": {
+  "arxiv": "2607.28073",
+  "file": "vector-graphics/GVR-Coder - A Visual-Feedback Framework for Structured SVG Generation in Complex Document and Meeting Scenarios.pdf",
+  "page": "https://arxiv.org/abs/2607.28073",
+  "pdf_url": "https://arxiv.org/pdf/2607.28073",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "GVR-Coder: A Visual-Feedback Framework for Structured SVG Generation in Complex Document and Meeting Scenarios",
+  "year": "2026"
+ },
+ "holodeck language guided generation of 3d embodied ai environments": {
+  "doi": "https://doi.org/10.1109/cvpr52733.2024.01536",
+  "file": "animation-3d/Holodeck - Language Guided Generation of 3D Embodied AI Environments.pdf",
+  "page": "https://doi.org/10.1109/cvpr52733.2024.01536",
+  "pdf_url": "https://arxiv.org/pdf/2312.09067",
+  "resolved": true,
+  "source": "openalex",
+  "title": "Holodeck: Language Guided Generation of 3D Embodied AI Environments",
+  "year": "2024"
+ },
+ "how quantization impacts privacy risk on llms for code": {
+  "doi": "https://doi.org/10.1109/aiware69974.2025.00013",
+  "file": "local-inference/How Does Quantization Impact Privacy Risk on LLMS for Code.pdf",
+  "page": "https://doi.org/10.1109/aiware69974.2025.00013",
+  "pdf_url": "https://arxiv.org/pdf/2508.00128",
+  "resolved": true,
+  "source": "openalex",
+  "title": "How Does Quantization Impact Privacy Risk on LLMS for Code?",
+  "year": "2025"
+ },
+ "human locomotion in subgravity": {},
+ "human motion diffusion model": {
+  "arxiv": "2209.14916",
+  "file": "digital-humans/Human Motion Diffusion Model.pdf",
+  "page": "https://arxiv.org/abs/2209.14916",
+  "pdf_url": "https://arxiv.org/pdf/2209.14916",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "Human Motion Diffusion Model",
+  "year": "2022"
+ },
+ "hunyuan3d 20 scaling diffusion models for high resolution textured 3d assets generation": {
+  "doi": "https://doi.org/10.48550/arxiv.2501.12202",
+  "file": "animation-3d/Hunyuan3D 2.0 - Scaling Diffusion Models for High Resolution Textured 3D Assets Generation.pdf",
+  "page": "https://doi.org/10.48550/arxiv.2501.12202",
+  "pdf_url": "https://arxiv.org/pdf/2501.12202",
+  "resolved": true,
+  "source": "openalex",
+  "title": "Hunyuan3D 2.0: Scaling Diffusion Models for High Resolution Textured 3D Assets Generation",
+  "year": "2025"
+ },
+ "hunyuanvideo a systematic framework for large video generative models": {
+  "arxiv": "2412.03603",
+  "file": "animation-3d/HunyuanVideo - A Systematic Framework For Large Video Generative Models.pdf",
+  "page": "https://arxiv.org/abs/2412.03603",
+  "pdf_url": "https://arxiv.org/pdf/2412.03603",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "HunyuanVideo: A Systematic Framework For Large Video Generative Models",
+  "year": "2024"
+ },
+ "iconshop text guided vector icon synthesis with autoregressive transformers": {
+  "arxiv": "2304.14400",
+  "file": "vector-graphics/IconShop - Text-Guided Vector Icon Synthesis with Autoregressive Transformers.pdf",
+  "page": "https://arxiv.org/abs/2304.14400",
+  "pdf_url": "https://arxiv.org/pdf/2304.14400",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "IconShop: Text-Guided Vector Icon Synthesis with Autoregressive Transformers",
+  "year": "2023"
+ },
+ "infinite photorealistic worlds using procedural generation": {
+  "doi": "https://doi.org/10.1109/cvpr52729.2023.01215",
+  "file": "animation-3d/Infinite Photorealistic Worlds Using Procedural Generation.pdf",
+  "page": "https://doi.org/10.1109/cvpr52729.2023.01215",
+  "pdf_url": "https://arxiv.org/pdf/2306.09310",
+  "resolved": true,
+  "source": "openalex",
+  "title": "Infinite Photorealistic Worlds Using Procedural Generation",
+  "year": "2023"
+ },
+ "interactive body driven graphics for augmented video performance": {},
+ "into the unknown unknowns engaged human learning through participation in language model agent conversations": {
+  "doi": "https://doi.org/10.18653/v1/2024.emnlp-main.554",
+  "file": "scientific-retrieval/Into the Unknown Unknowns - Engaged Human Learning through Participation in Language Model Agent Conversations.pdf",
+  "page": "https://doi.org/10.18653/v1/2024.emnlp-main.554",
+  "pdf_url": "https://aclanthology.org/2024.emnlp-main.554.pdf",
+  "resolved": true,
+  "source": "openalex",
+  "title": "Into the Unknown Unknowns: Engaged Human Learning through Participation in Language Model Agent Conversations",
+  "year": "2024"
+ },
+ "introsvg learning from rendering feedback for text to svg generation via an introspective generator critic framework": {
+  "arxiv": "2603.09312",
+  "file": "vector-graphics/IntroSVG - Learning from Rendering Feedback for Text-to-SVG Generation via an Introspective Generator-Critic Framework.pdf",
+  "page": "https://arxiv.org/abs/2603.09312",
+  "pdf_url": "https://arxiv.org/pdf/2603.09312",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "IntroSVG: Learning from Rendering Feedback for Text-to-SVG Generation via an Introspective Generator-Critic Framework",
+  "year": "2026"
+ },
+ "investigation into low latency live video streaming performance of webrtc": {
+  "doi": "",
+  "page": "https://openalex.org/W3037404310",
+  "pdf_url": "http://urn.kb.se/resolve?urn=urn:nbn:se:kth:diva-249446",
+  "resolved": true,
+  "source": "openalex",
+  "title": "Investigation into low latency live video streaming performance of WebRTC",
+  "year": "2019"
+ },
+ "jnd aware two pass per title encoding scheme for adaptive live streaming": {
+  "doi": "https://doi.org/10.1109/tcsvt.2023.3290725",
+  "file": "video-storage/JND-Aware Two-Pass Per-Title Encoding Scheme for Adaptive Live Streaming.pdf",
+  "page": "https://doi.org/10.1109/tcsvt.2023.3290725",
+  "pdf_url": "https://ieeexplore.ieee.org/ielx7/76/4358651/10168142.pdf",
+  "resolved": true,
+  "source": "openalex",
+  "title": "JND-Aware Two-Pass Per-Title Encoding Scheme for Adaptive Live Streaming",
+  "year": "2023"
+ },
+ "judging llm as a judge with mt bench and chatbot arena": {
+  "doi": "https://doi.org/10.52202/075280-2020",
+  "file": "fine-tuning/Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena.pdf",
+  "page": "https://doi.org/10.52202/075280-2020",
+  "pdf_url": "https://arxiv.org/pdf/2306.05685",
+  "resolved": true,
+  "source": "openalex",
+  "title": "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena",
+  "year": "2023"
+ },
+ "kubrick multimodal agent collaborations for synthetic video generation": {
+  "arxiv": "2408.10453",
+  "file": "video-editing/Kubrick - Multimodal Agent Collaborations for Synthetic Video Generation.pdf",
+  "page": "https://arxiv.org/abs/2408.10453",
+  "pdf_url": "https://arxiv.org/pdf/2408.10453",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "Kubrick: Multimodal Agent Collaborations for Synthetic Video Generation",
+  "year": "2024"
+ },
+ "language agents achieve superhuman synthesis of scientific knowledge": {
+  "arxiv": "2409.13740",
+  "file": "scientific-retrieval/Language agents achieve superhuman synthesis of scientific knowledge.pdf",
+  "page": "https://arxiv.org/abs/2409.13740",
+  "pdf_url": "https://arxiv.org/pdf/2409.13740",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "Language agents achieve superhuman synthesis of scientific knowledge",
+  "year": "2024"
+ },
+ "large language models are human level prompt engineers": {
+  "arxiv": "2211.01910",
+  "file": "ideation/Large Language Models Are Human-Level Prompt Engineers.pdf",
+  "page": "https://arxiv.org/abs/2211.01910",
+  "pdf_url": "https://arxiv.org/pdf/2211.01910",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "Large Language Models Are Human-Level Prompt Engineers",
+  "year": "2022"
+ },
+ "large language models can accurately predict searcher preferences": {
+  "arxiv": "2309.10621",
+  "file": "audience-research/Large language models can accurately predict searcher preferences.pdf",
+  "page": "https://arxiv.org/abs/2309.10621",
+  "pdf_url": "https://arxiv.org/pdf/2309.10621",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "Large language models can accurately predict searcher preferences",
+  "year": "2023"
+ },
+ "large language models for user interest journeys": {
+  "arxiv": "2305.15498",
+  "file": "audience-research/Large Language Models for User Interest Journeys.pdf",
+  "page": "https://arxiv.org/abs/2305.15498",
+  "pdf_url": "https://arxiv.org/pdf/2305.15498",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "Large Language Models for User Interest Journeys",
+  "year": "2023"
+ },
+ "latency contributors in webrtc based remote control system": {
+  "doi": "",
+  "page": "https://openalex.org/W3165562734",
+  "pdf_url": "",
+  "resolved": true,
+  "source": "openalex",
+  "title": "Latency contributors in WebRTC-based remote control system",
+  "year": "2021"
+ },
+ "lave latent visual evidence enhanced planning for video tool use agents": {
+  "arxiv": "2608.07585",
+  "file": "video-editing/LAVE - Latent Visual Evidence-Enhanced Planning for Video Tool-use Agents.pdf",
+  "page": "https://arxiv.org/abs/2608.07585",
+  "pdf_url": "https://arxiv.org/pdf/2608.07585",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "LAVE: Latent Visual Evidence-Enhanced Planning for Video Tool-use Agents",
+  "year": "2026"
+ },
+ "lave llm powered agent assistance and language augmentation for video editing": {
+  "arxiv": "2402.10294",
+  "file": "video-editing/LAVE - LLM-Powered Agent Assistance and Language Augmentation for Video Editing.pdf",
+  "page": "https://arxiv.org/abs/2402.10294",
+  "pdf_url": "https://arxiv.org/pdf/2402.10294",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "LAVE: LLM-Powered Agent Assistance and Language Augmentation for Video Editing",
+  "year": "2024"
+ },
+ "layoutgpt compositional visual planning and generation with large language models": {
+  "arxiv": "2305.15393",
+  "file": "asset-database/LayoutGPT - Compositional Visual Planning and Generation with Large Language Models.pdf",
+  "page": "https://arxiv.org/abs/2305.15393",
+  "pdf_url": "https://arxiv.org/pdf/2305.15393",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "LayoutGPT: Compositional Visual Planning and Generation with Large Language Models",
+  "year": "2023"
+ },
+ "learning transferable visual models from natural language supervision": {
+  "arxiv": "2103.00020",
+  "file": "media-retrieval/Learning Transferable Visual Models From Natural Language Supervision.pdf",
+  "page": "https://arxiv.org/abs/2103.00020",
+  "pdf_url": "https://arxiv.org/pdf/2103.00020",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "Learning Transferable Visual Models From Natural Language Supervision",
+  "year": "2021"
+ },
+ "lima less is more for alignment": {
+  "arxiv": "2305.11206",
+  "file": "fine-tuning/LIMA - Less Is More for Alignment.pdf",
+  "page": "https://arxiv.org/abs/2305.11206",
+  "pdf_url": "https://arxiv.org/pdf/2305.11206",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "LIMA: Less Is More for Alignment",
+  "year": "2023"
+ },
+ "ll3m large language 3d modelers": {
+  "arxiv": "2508.08228",
+  "file": "animation-3d/LL3M - Large Language 3D Modelers.pdf",
+  "page": "https://arxiv.org/abs/2508.08228",
+  "pdf_url": "https://arxiv.org/pdf/2508.08228",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "LL3M: Large Language 3D Modelers",
+  "year": "2025"
+ },
+ "llama guard llm based input output safeguard for human ai conversations": {
+  "arxiv": "2312.06674",
+  "file": "policy-compliance/Llama Guard - LLM-based Input-Output Safeguard for Human-AI Conversations.pdf",
+  "page": "https://arxiv.org/abs/2312.06674",
+  "pdf_url": "https://arxiv.org/pdf/2312.06674",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "Llama Guard: LLM-based Input-Output Safeguard for Human-AI Conversations",
+  "year": "2023"
+ },
+ "llama mesh unifying 3d mesh generation with language models": {
+  "arxiv": "2411.09595",
+  "file": "asset-database/LLaMA-Mesh - Unifying 3D Mesh Generation with Language Models.pdf",
+  "page": "https://arxiv.org/abs/2411.09595",
+  "pdf_url": "https://arxiv.org/pdf/2411.09595",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "LLaMA-Mesh: Unifying 3D Mesh Generation with Language Models",
+  "year": "2024"
+ },
+ "llavaguard an open vlm based framework for safeguarding vision datasets and models": {
+  "arxiv": "2406.05113",
+  "file": "policy-compliance/LlavaGuard - An Open VLM-based Framework for Safeguarding Vision Datasets and Models.pdf",
+  "page": "https://arxiv.org/abs/2406.05113",
+  "pdf_url": "https://arxiv.org/pdf/2406.05113",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "LlavaGuard: An Open VLM-based Framework for Safeguarding Vision Datasets and Models",
+  "year": "2024"
+ },
+ "logomotion visually grounded code generation for content aware animation": {
+  "file": "motion-graphics/LogoMotion - Visually Grounded Code Generation for Content-Aware Animation.pdf"
+ },
+ "long form factuality in large language models": {
+  "arxiv": "2403.18802",
+  "file": "factual-scriptwriting/Long-form factuality in large language models.pdf",
+  "page": "https://arxiv.org/abs/2403.18802",
+  "pdf_url": "https://arxiv.org/pdf/2403.18802",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "Long-form factuality in large language models",
+  "year": "2024"
+ },
+ "lora low rank adaptation of large language models": {
+  "arxiv": "2106.09685",
+  "file": "fine-tuning/LoRA - Low-Rank Adaptation of Large Language Models.pdf",
+  "page": "https://arxiv.org/abs/2106.09685",
+  "pdf_url": "https://arxiv.org/pdf/2106.09685",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+  "year": "2021"
+ },
+ "lost in the middle how language models use long contexts": {
+  "arxiv": "2307.03172",
+  "file": "scientific-retrieval/Lost in the Middle - How Language Models Use Long Contexts.pdf",
+  "page": "https://arxiv.org/abs/2307.03172",
+  "pdf_url": "https://arxiv.org/pdf/2307.03172",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "Lost in the Middle: How Language Models Use Long Contexts",
+  "year": "2023"
+ },
+ "lottiegpt tokenizing vector animation for autoregressive generation": {
+  "arxiv": "2604.11792",
+  "file": "motion-graphics/LottieGPT - Tokenizing Vector Animation for Autoregressive Generation.pdf",
+  "page": "https://arxiv.org/abs/2604.11792",
+  "pdf_url": "https://arxiv.org/pdf/2604.11792",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "LottieGPT: Tokenizing Vector Animation for Autoregressive Generation",
+  "year": "2026"
+ },
+ "lscd a large scale screen content dataset for video compression": {
+  "doi": "https://doi.org/10.48550/arxiv.2308.09332",
+  "file": "screen-capture/LSCD - A Large-Scale Screen Content Dataset for Video Compression.pdf",
+  "page": "https://doi.org/10.48550/arxiv.2308.09332",
+  "pdf_url": "https://arxiv.org/pdf/2308.09332",
+  "resolved": true,
+  "source": "openalex",
+  "title": "LSCD: A Large-Scale Screen Content Dataset for Video Compression",
+  "year": "2023"
+ },
+ "magicoder empowering code generation with oss instruct": {
+  "arxiv": "2312.02120",
+  "file": "fine-tuning/Magicoder - Empowering Code Generation with OSS-Instruct.pdf",
+  "page": "https://arxiv.org/abs/2312.02120",
+  "pdf_url": "https://arxiv.org/pdf/2312.02120",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "Magicoder: Empowering Code Generation with OSS-Instruct",
+  "year": "2023"
+ },
+ "make it real unleashing large multimodal model for painting 3d objects with realistic materials": {
+  "doi": "https://doi.org/10.52202/079017-3149",
+  "file": "animation-3d/Make-it-Real - Unleashing Large Multimodal Model for Painting 3D Objects with Realistic Materials.pdf",
+  "page": "https://doi.org/10.52202/079017-3149",
+  "pdf_url": "https://arxiv.org/pdf/2404.16829",
+  "resolved": true,
+  "source": "openalex",
+  "title": "Make-it-Real: Unleashing Large Multimodal Model for Painting 3D Objects with Realistic Materials",
+  "year": "2024"
+ },
+ "makehuman a review of the modelling framework": {},
+ "manibench a benchmark for testing visual logic drift and syntactic hallucinations in manim code generation": {
+  "arxiv": "2603.13251",
+  "file": "motion-graphics/ManiBench - A Benchmark for Testing Visual-Logic Drift and Syntactic Hallucinations in Manim Code Generation.pdf",
+  "page": "https://arxiv.org/abs/2603.13251",
+  "pdf_url": "https://arxiv.org/pdf/2603.13251",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "ManiBench: A Benchmark for Testing Visual-Logic Drift and Syntactic Hallucinations in Manim Code Generation",
+  "year": "2026"
+ },
+ "mapa text driven photorealistic material painting for 3d shapes": {
+  "doi": "https://doi.org/10.1145/3641519.3657504",
+  "file": "animation-3d/MaPa - Text-driven Photorealistic Material Painting for 3D Shapes.pdf",
+  "page": "https://doi.org/10.1145/3641519.3657504",
+  "pdf_url": "https://arxiv.org/pdf/2404.17569",
+  "resolved": true,
+  "source": "openalex",
+  "title": "MaPa: Text-driven Photorealistic Material Painting for 3D Shapes",
+  "year": "2024"
+ },
+ "mediapipe hands on device real time hand tracking": {
+  "arxiv": "2006.10214",
+  "file": "narration-to-animation/MediaPipe Hands - On-device Real-time Hand Tracking.pdf",
+  "page": "https://arxiv.org/abs/2006.10214",
+  "pdf_url": "https://arxiv.org/pdf/2006.10214",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "MediaPipe Hands: On-device Real-time Hand Tracking",
+  "year": "2020"
+ },
+ "mg gen single image to motion graphics generation with layer decomposition": {
+  "file": "motion-graphics/MG-Gen - Single Image to Motion Graphics Generation with Layer Decomposition.pdf"
+ },
+ "minicheck efficient fact checking of llms on grounding documents": {
+  "arxiv": "2404.10774",
+  "file": "factual-scriptwriting/MiniCheck - Efficient Fact-Checking of LLMs on Grounding Documents.pdf",
+  "page": "https://arxiv.org/abs/2404.10774",
+  "pdf_url": "https://arxiv.org/pdf/2404.10774",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "MiniCheck: Efficient Fact-Checking of LLMs on Grounding Documents",
+  "year": "2024"
+ },
+ "modeling bills gait analysis and parametric synthesis of walking sounds": {},
+ "motiondiffuse text driven human motion generation with diffusion model": {
+  "arxiv": "2208.15001",
+  "file": "narration-to-animation/MotionDiffuse - Text-Driven Human Motion Generation with Diffusion Model.pdf",
+  "page": "https://arxiv.org/abs/2208.15001",
+  "pdf_url": "https://arxiv.org/pdf/2208.15001",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "MotionDiffuse: Text-Driven Human Motion Generation with Diffusion Model",
+  "year": "2022"
+ },
+ "motiongpt human motion as a foreign language": {
+  "doi": "https://doi.org/10.52202/075280-0880",
+  "file": "animation-3d/MotionGPT - Human Motion as a Foreign Language.pdf",
+  "page": "https://doi.org/10.52202/075280-0880",
+  "pdf_url": "https://arxiv.org/pdf/2306.14795",
+  "resolved": true,
+  "source": "openalex",
+  "title": "MotionGPT: Human Motion as a Foreign Language",
+  "year": "2023"
+ },
+ "mover motion verification for motion graphics animations": {
+  "arxiv": "2502.13372",
+  "file": "motion-graphics/MoVer - Motion Verification for Motion Graphics Animations.pdf",
+  "page": "https://arxiv.org/abs/2502.13372",
+  "pdf_url": "https://arxiv.org/pdf/2502.13372",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "MoVer: Motion Verification for Motion Graphics Animations",
+  "year": "2025"
+ },
+ "multi track timeline control for text driven 3d human motion generation": {
+  "doi": "https://doi.org/10.1109/cvprw63382.2024.00197",
+  "file": "animation-3d/Multi-Track Timeline Control for Text-Driven 3D Human Motion Generation.pdf",
+  "page": "https://doi.org/10.1109/cvprw63382.2024.00197",
+  "pdf_url": "https://arxiv.org/pdf/2401.08559",
+  "resolved": true,
+  "source": "openalex",
+  "title": "Multi-Track Timeline Control for Text-Driven 3D Human Motion Generation",
+  "year": "2024"
+ },
+ "neuralsvg an implicit representation for text to vector generation": {
+  "arxiv": "2501.03992",
+  "file": "vector-graphics/NeuralSVG - An Implicit Representation for Text-to-Vector Generation.pdf",
+  "page": "https://arxiv.org/abs/2501.03992",
+  "pdf_url": "https://arxiv.org/pdf/2501.03992",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "NeuralSVG: An Implicit Representation for Text-to-Vector Generation",
+  "year": "2025"
+ },
+ "nougat neural optical understanding for academic documents": {
+  "arxiv": "2308.13418",
+  "file": "scientific-retrieval/Nougat - Neural Optical Understanding for Academic Documents.pdf",
+  "page": "https://arxiv.org/abs/2308.13418",
+  "pdf_url": "https://arxiv.org/pdf/2308.13418",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "Nougat: Neural Optical Understanding for Academic Documents",
+  "year": "2023"
+ },
+ "objaverse a universe of annotated 3d objects": {
+  "arxiv": "2212.08051",
+  "file": "asset-database/Objaverse - A Universe of Annotated 3D Objects.pdf",
+  "page": "https://arxiv.org/abs/2212.08051",
+  "pdf_url": "https://arxiv.org/pdf/2212.08051",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "Objaverse: A Universe of Annotated 3D Objects",
+  "year": "2022"
+ },
+ "omnilottie generating vector animations via parameterized lottie tokens": {
+  "arxiv": "2603.02138",
+  "file": "motion-graphics/OmniLottie - Generating Vector Animations via Parameterized Lottie Tokens.pdf",
+  "page": "https://arxiv.org/abs/2603.02138",
+  "pdf_url": "https://arxiv.org/pdf/2603.02138",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "OmniLottie: Generating Vector Animations via Parameterized Lottie Tokens",
+  "year": "2026"
+ },
+ "omnisvg a unified scalable vector graphics generation model": {
+  "arxiv": "2504.06263",
+  "file": "vector-graphics/OmniSVG - A Unified Scalable Vector Graphics Generation Model.pdf",
+  "page": "https://arxiv.org/abs/2504.06263",
+  "pdf_url": "https://arxiv.org/pdf/2504.06263",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "OmniSVG: A Unified Scalable Vector Graphics Generation Model",
+  "year": "2025"
+ },
+ "open universe indoor scene generation using llm program synthesis and uncurated object databases": {
+  "arxiv": "2403.09675",
+  "file": "asset-database/Open-Universe Indoor Scene Generation using LLM Program Synthesis and Uncurated Object Databases.pdf",
+  "page": "https://arxiv.org/abs/2403.09675",
+  "pdf_url": "https://arxiv.org/pdf/2403.09675",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "Open-Universe Indoor Scene Generation using LLM Program Synthesis and Uncurated Object Databases",
+  "year": "2024"
+ },
+ "openscholar synthesizing scientific literature with retrieval augmented lms": {
+  "arxiv": "2411.14199",
+  "file": "scientific-retrieval/OpenScholar - Synthesizing Scientific Literature with Retrieval-augmented LMs.pdf",
+  "page": "https://arxiv.org/abs/2411.14199",
+  "pdf_url": "https://arxiv.org/pdf/2411.14199",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "OpenScholar: Synthesizing Scientific Literature with Retrieval-augmented LMs",
+  "year": "2024"
+ },
+ "openshape scaling up 3d shape representation towards open world understanding": {
+  "arxiv": "2305.10764",
+  "file": "asset-database/OpenShape - Scaling Up 3D Shape Representation Towards Open-World Understanding.pdf",
+  "page": "https://arxiv.org/abs/2305.10764",
+  "pdf_url": "https://arxiv.org/pdf/2305.10764",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "OpenShape: Scaling Up 3D Shape Representation Towards Open-World Understanding",
+  "year": "2023"
+ },
+ "optimizing llms using quantization for mobile execution": {
+  "arxiv": "2512.06490",
+  "file": "local-inference/Optimizing LLMs Using Quantization for Mobile Execution.pdf",
+  "page": "https://arxiv.org/abs/2512.06490",
+  "pdf_url": "https://arxiv.org/pdf/2512.06490",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "Optimizing LLMs Using Quantization for Mobile Execution",
+  "year": "2025"
+ },
+ "overview of screen content coding in recently developed video coding standards": {
+  "doi": "https://doi.org/10.1109/tcsvt.2021.3064210",
+  "file": "screen-capture/Overview of Screen Content Coding in Recently Developed Video Coding Standards.pdf",
+  "page": "https://doi.org/10.1109/tcsvt.2021.3064210",
+  "pdf_url": "https://arxiv.org/pdf/2011.14068",
+  "resolved": true,
+  "source": "openalex",
+  "title": "Overview of Screen Content Coding in Recently Developed Video Coding Standards",
+  "year": "2021"
+ },
+ "overview of the screen content support in vvc applications coding tools and performance": {
+  "doi": "https://doi.org/10.1109/tcsvt.2021.3074312",
+  "file": "screen-capture/Overview of the Screen Content Support in VVC - Applications, Coding Tools, and Performance.pdf",
+  "page": "https://doi.org/10.1109/tcsvt.2021.3074312",
+  "pdf_url": "https://ieeexplore.ieee.org/ielx7/76/9556114/09408666.pdf",
+  "resolved": true,
+  "source": "openalex",
+  "title": "Overview of the Screen Content Support in VVC: Applications, Coding Tools, and Performance",
+  "year": "2021"
+ },
+ "paperqa retrieval augmented generative agent for scientific research": {
+  "arxiv": "2312.07559",
+  "file": "scientific-retrieval/PaperQA - Retrieval-Augmented Generative Agent for Scientific Research.pdf",
+  "page": "https://arxiv.org/abs/2312.07559",
+  "pdf_url": "https://arxiv.org/pdf/2312.07559",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "PaperQA: Retrieval-Augmented Generative Agent for Scientific Research",
+  "year": "2023"
+ },
+ "per title and per segment crf estimation using dnns for quality based video coding": {
+  "doi": "https://doi.org/10.1016/j.eswa.2023.120289",
+  "page": "https://doi.org/10.1016/j.eswa.2023.120289",
+  "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0957417423007911/pdf",
+  "resolved": true,
+  "source": "openalex",
+  "title": "Per-title and per-segment CRF estimation using DNNs for quality-based video coding",
+  "year": "2023"
+ },
+ "perceptual redundancy model for compression of screen content videos": {
+  "doi": "https://doi.org/10.1049/ipr2.12443",
+  "page": "https://doi.org/10.1049/ipr2.12443",
+  "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1049/ipr2.12443",
+  "resolved": true,
+  "source": "openalex",
+  "title": "Perceptual redundancy model for compression of screen content videos",
+  "year": "2022"
+ },
+ "perceptually aware per title encoding for adaptive video streaming": {
+  "doi": "https://doi.org/10.1109/icme52920.2022.9859744",
+  "page": "https://doi.org/10.1109/icme52920.2022.9859744",
+  "pdf_url": "",
+  "resolved": true,
+  "source": "openalex",
+  "title": "Perceptually-Aware Per-Title Encoding for Adaptive Video Streaming",
+  "year": "2022"
+ },
+ "performance trade offs of optimizing small language models for e commerce": {
+  "arxiv": "2510.21970",
+  "file": "local-inference/Performance Trade-offs of Optimizing Small Language Models for E-Commerce.pdf",
+  "page": "https://arxiv.org/abs/2510.21970",
+  "pdf_url": "https://arxiv.org/pdf/2510.21970",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "Performance Trade-offs of Optimizing Small Language Models for E-Commerce",
+  "year": "2025"
+ },
+ "phase functioned neural networks for character control": {},
+ "physically based sound synthesis and control of footsteps sounds": {},
+ "physically informed sonic modeling phism synthesis of percussive sounds": {},
+ "precision or peril a poc of python code quality from quantized large language models": {
+  "doi": "https://doi.org/10.1145/3786175.3788343",
+  "file": "local-inference/Precision or Peril - A PoC of Python Code Quality from Quantized Large Language Models.pdf",
+  "page": "https://doi.org/10.1145/3786175.3788343",
+  "pdf_url": "https://arxiv.org/pdf/2411.10656",
+  "resolved": true,
+  "source": "openalex",
+  "title": "Precision or Peril: A PoC of Python Code Quality from Quantized Large Language Models",
+  "year": "2026"
+ },
+ "presentagent multimodal agent for presentation video generation": {
+  "arxiv": "2507.04036",
+  "file": "narration-to-animation/PresentAgent - Multimodal Agent for Presentation Video Generation.pdf",
+  "page": "https://arxiv.org/abs/2507.04036",
+  "pdf_url": "https://arxiv.org/pdf/2507.04036",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "PresentAgent: Multimodal Agent for Presentation Video Generation",
+  "year": "2025"
+ },
+ "prometheus 2 an open source language model specialized in evaluating other language models": {
+  "arxiv": "2405.01535",
+  "file": "fine-tuning/Prometheus 2 - An Open Source Language Model Specialized in Evaluating Other Language Models.pdf",
+  "page": "https://arxiv.org/abs/2405.01535",
+  "pdf_url": "https://arxiv.org/pdf/2405.01535",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "Prometheus 2: An Open Source Language Model Specialized in Evaluating Other Language Models",
+  "year": "2024"
+ },
+ "qlora efficient finetuning of quantized llms": {
+  "arxiv": "2305.14314",
+  "file": "fine-tuning/QLoRA - Efficient Finetuning of Quantized LLMs.pdf",
+  "page": "https://arxiv.org/abs/2305.14314",
+  "pdf_url": "https://arxiv.org/pdf/2305.14314",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "QLoRA: Efficient Finetuning of Quantized LLMs",
+  "year": "2023"
+ },
+ "quality and error robustness assessment of low latency lightweight intra frame codecs for screen content compression": {
+  "doi": "https://doi.org/10.1109/jetcas.2016.2601166",
+  "page": "https://doi.org/10.1109/jetcas.2016.2601166",
+  "pdf_url": "",
+  "resolved": true,
+  "source": "openalex",
+  "title": "Quality and Error Robustness Assessment of Low-Latency Lightweight Intra-Frame Codecs for Screen Content Compression",
+  "year": "2016"
+ },
+ "quantize with confidence an empirical study of quantization for code generation": {
+  "arxiv": "2607.14181",
+  "file": "local-inference/Quantize with Confidence An Empirical Study of Quantization for Code Generation.pdf",
+  "page": "https://arxiv.org/abs/2607.14181",
+  "pdf_url": "https://arxiv.org/pdf/2607.14181",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "Quantize with Confidence? An Empirical Study of Quantization for Code Generation",
+  "year": "2026"
+ },
+ "qvhighlights detecting moments and highlights in videos via natural language queries": {
+  "arxiv": "2107.09609",
+  "file": "media-retrieval/QVHighlights - Detecting Moments and Highlights in Videos via Natural Language Queries.pdf",
+  "page": "https://arxiv.org/abs/2107.09609",
+  "pdf_url": "https://arxiv.org/pdf/2107.09609",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "QVHighlights: Detecting Moments and Highlights in Videos via Natural Language Queries",
+  "year": "2021"
+ },
+ "qwen25 coder technical report": {
+  "doi": "https://doi.org/10.48550/arxiv.2409.12186",
+  "file": "local-inference/Qwen2.5-Coder Technical Report.pdf",
+  "page": "https://doi.org/10.48550/arxiv.2409.12186",
+  "pdf_url": "https://arxiv.org/pdf/2409.12186",
+  "resolved": true,
+  "source": "openalex",
+  "title": "Qwen2.5-Coder Technical Report",
+  "year": "2024"
+ },
+ "qwen25 vl technical report": {
+  "doi": "https://doi.org/10.48550/arxiv.2502.13923",
+  "file": "media-retrieval/Qwen2.5-VL Technical Report.pdf",
+  "page": "https://doi.org/10.48550/arxiv.2502.13923",
+  "pdf_url": "https://arxiv.org/pdf/2502.13923",
+  "resolved": true,
+  "source": "openalex",
+  "title": "Qwen2.5-VL Technical Report",
+  "year": "2025"
+ },
+ "qwen3 technical report": {
+  "arxiv": "2505.09388",
+  "file": "local-inference/Qwen3 Technical Report.pdf",
+  "page": "https://arxiv.org/abs/2505.09388",
+  "pdf_url": "https://arxiv.org/pdf/2505.09388",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "Qwen3 Technical Report",
+  "year": "2025"
+ },
+ "rarr researching and revising what language models say using language models": {
+  "arxiv": "2210.08726",
+  "file": "factual-scriptwriting/RARR - Researching and Revising What Language Models Say, Using Language Models.pdf",
+  "page": "https://arxiv.org/abs/2210.08726",
+  "pdf_url": "https://arxiv.org/pdf/2210.08726",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "RARR: Researching and Revising What Language Models Say, Using Language Models",
+  "year": "2022"
+ },
+ "re3 generating longer stories with recursive reprompting and revision": {
+  "arxiv": "2210.06774",
+  "file": "ideation/Re3 - Generating Longer Stories With Recursive Reprompting and Revision.pdf",
+  "page": "https://arxiv.org/abs/2210.06774",
+  "pdf_url": "https://arxiv.org/pdf/2210.06774",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "Re3: Generating Longer Stories With Recursive Reprompting and Revision",
+  "year": "2022"
+ },
+ "realitytalk real time speech driven augmented presentation for ar live storytelling": {
+  "arxiv": "2208.06350",
+  "file": "narration-to-animation/RealityTalk - Real-Time Speech-Driven Augmented Presentation for AR Live Storytelling.pdf",
+  "page": "https://arxiv.org/abs/2208.06350",
+  "pdf_url": "https://arxiv.org/pdf/2208.06350",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "RealityTalk: Real-Time Speech-Driven Augmented Presentation for AR Live Storytelling",
+  "year": "2022"
+ },
+ "realtime video latency reduction for autonomous vehicle teleoperation using rtmp over udp protocols": {
+  "doi": "https://doi.org/10.1145/3575882.3575891",
+  "page": "https://doi.org/10.1145/3575882.3575891",
+  "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3575882.3575891",
+  "resolved": true,
+  "source": "openalex",
+  "title": "Realtime Video Latency Reduction for Autonomous Vehicle Teleoperation Using RTMP Over UDP Protocols",
+  "year": "2022"
+ },
+ "reason svg enhancing structured reasoning for vector graphics generation with reinforcement learning": {
+  "arxiv": "2505.24499",
+  "file": "vector-graphics/Reason-SVG - Enhancing Structured Reasoning for Vector Graphics Generation with Reinforcement Learning.pdf",
+  "page": "https://arxiv.org/abs/2505.24499",
+  "pdf_url": "https://arxiv.org/pdf/2505.24499",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "Reason-SVG: Enhancing Structured Reasoning for Vector Graphics Generation with Reinforcement Learning",
+  "year": "2025"
+ },
+ "refinesvg visual feedback driven reinforcement learning for image to svg generation": {
+  "arxiv": "2607.27699",
+  "file": "vector-graphics/RefineSVG - Visual Feedback-Driven Reinforcement Learning for Image-to-SVG Generation.pdf",
+  "page": "https://arxiv.org/abs/2607.27699",
+  "pdf_url": "https://arxiv.org/pdf/2607.27699",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "RefineSVG: Visual Feedback-Driven Reinforcement Learning for Image-to-SVG Generation",
+  "year": "2026"
+ },
+ "rendering aware reinforcement learning for vector graphics generation": {
+  "arxiv": "2505.20793",
+  "file": "vector-graphics/Rendering-Aware Reinforcement Learning for Vector Graphics Generation.pdf",
+  "page": "https://arxiv.org/abs/2505.20793",
+  "pdf_url": "https://arxiv.org/pdf/2505.20793",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "Rendering-Aware Reinforcement Learning for Vector Graphics Generation",
+  "year": "2025"
+ },
+ "retrieval augmented generation for knowledge intensive nlp tasks": {
+  "arxiv": "2005.11401",
+  "file": "scientific-retrieval/Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks.pdf",
+  "page": "https://arxiv.org/abs/2005.11401",
+  "pdf_url": "https://arxiv.org/pdf/2005.11401",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+  "year": "2020"
+ },
+ "robosvg a unified framework for interactive svg generation with multimodal guidance": {
+  "file": "vector-graphics/RoboSVG - A Unified Framework for Interactive SVG Generation with Multimodal Guidance.pdf"
+ },
+ "robust speech recognition via large scale weak supervision": {
+  "arxiv": "2212.04356",
+  "file": "speech-audio/Robust Speech Recognition via Large-Scale Weak Supervision.pdf",
+  "page": "https://arxiv.org/abs/2212.04356",
+  "pdf_url": "https://arxiv.org/pdf/2212.04356",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "Robust Speech Recognition via Large-Scale Weak Supervision",
+  "year": "2022"
+ },
+ "routellm learning to route llms with preference data": {
+  "arxiv": "2406.18665",
+  "file": "local-inference/RouteLLM - Learning to Route LLMs with Preference Data.pdf",
+  "page": "https://arxiv.org/abs/2406.18665",
+  "pdf_url": "https://arxiv.org/pdf/2406.18665",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "RouteLLM: Learning to Route LLMs with Preference Data",
+  "year": "2024"
+ },
+ "salsify low latency network video through tighter integration between a video codec and a transport protocol": {
+  "file": "phone-streaming/Salsify - Low-Latency Network Video through Tighter Integration between a Video Codec and a Transport Protocol.pdf"
+ },
+ "scenecraft an llm agent for synthesizing 3d scene as blender code": {
+  "doi": "https://doi.org/10.48550/arxiv.2403.01248",
+  "file": "animation-3d/SceneCraft - An LLM Agent for Synthesizing 3D Scene as Blender Code.pdf",
+  "page": "https://doi.org/10.48550/arxiv.2403.01248",
+  "pdf_url": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/hu24g/hu24g.pdf",
+  "resolved": true,
+  "source": "openalex",
+  "title": "SceneCraft: An LLM Agent for Synthesizing 3D Scene as Blender Code",
+  "year": "2024"
+ },
+ "scratchthat supporting command agnostic speech repair in voice driven assistants": {},
+ "self instruct aligning language models with self generated instructions": {
+  "arxiv": "2212.10560",
+  "file": "fine-tuning/Self-Instruct - Aligning Language Models with Self-Generated Instructions.pdf",
+  "page": "https://arxiv.org/abs/2212.10560",
+  "pdf_url": "https://arxiv.org/pdf/2212.10560",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "Self-Instruct: Aligning Language Models with Self-Generated Instructions",
+  "year": "2022"
+ },
+ "self rag learning to retrieve generate and critique through self reflection": {
+  "arxiv": "2310.11511",
+  "file": "scientific-retrieval/Self-RAG - Learning to Retrieve, Generate, and Critique through Self-Reflection.pdf",
+  "page": "https://arxiv.org/abs/2310.11511",
+  "pdf_url": "https://arxiv.org/pdf/2310.11511",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection",
+  "year": "2023"
+ },
+ "selfcheckgpt zero resource black box hallucination detection for generative large language models": {
+  "arxiv": "2303.08896",
+  "file": "factual-scriptwriting/SelfCheckGPT - Zero-Resource Black-Box Hallucination Detection for Generative Large Language Models.pdf",
+  "page": "https://arxiv.org/abs/2303.08896",
+  "pdf_url": "https://arxiv.org/pdf/2303.08896",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "SelfCheckGPT: Zero-Resource Black-Box Hallucination Detection for Generative Large Language Models",
+  "year": "2023"
+ },
+ "shieldgemma generative ai content moderation based on gemma": {
+  "arxiv": "2407.21772",
+  "file": "policy-compliance/ShieldGemma - Generative AI Content Moderation Based on Gemma.pdf",
+  "page": "https://arxiv.org/abs/2407.21772",
+  "pdf_url": "https://arxiv.org/pdf/2407.21772",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "ShieldGemma: Generative AI Content Moderation Based on Gemma",
+  "year": "2024"
+ },
+ "sigmoid loss for language image pre training": {
+  "arxiv": "2303.15343",
+  "file": "media-retrieval/Sigmoid Loss for Language Image Pre-Training.pdf",
+  "page": "https://arxiv.org/abs/2303.15343",
+  "pdf_url": "https://arxiv.org/pdf/2303.15343",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "Sigmoid Loss for Language Image Pre-Training",
+  "year": "2023"
+ },
+ "signed recourse routing harm aware cascades for efficient llm": {
+  "file": "local-inference/Signed Recourse Routing - Harm-Aware Cascades for Efficient LLM.pdf"
+ },
+ "sirens song in the ai ocean a survey on hallucination in large language models": {
+  "arxiv": "2309.01219",
+  "file": "factual-scriptwriting/Siren's Song in the AI Ocean - A Survey on Hallucination in Large Language Models.pdf",
+  "page": "https://arxiv.org/abs/2309.01219",
+  "pdf_url": "https://arxiv.org/pdf/2309.01219",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "Siren's Song in the AI Ocean: A Survey on Hallucination in Large Language Models",
+  "year": "2023"
+ },
+ "sketchagent language driven sequential sketch generation": {
+  "arxiv": "2411.17673",
+  "file": "vector-graphics/SketchAgent - Language-Driven Sequential Sketch Generation.pdf",
+  "page": "https://arxiv.org/abs/2411.17673",
+  "pdf_url": "https://arxiv.org/pdf/2411.17673",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "SketchAgent: Language-Driven Sequential Sketch Generation",
+  "year": "2024"
+ },
+ "small language models are the future of agentic ai": {
+  "arxiv": "2506.02153",
+  "file": "local-inference/Small Language Models are the Future of Agentic AI.pdf",
+  "page": "https://arxiv.org/abs/2506.02153",
+  "pdf_url": "https://arxiv.org/pdf/2506.02153",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "Small Language Models are the Future of Agentic AI",
+  "year": "2025"
+ },
+ "smpl a skinned multi person linear model": {},
+ "speech gesture generation from the trimodal context of text audio and speaker identity": {
+  "arxiv": "2009.02119",
+  "file": "narration-to-animation/Speech Gesture Generation from the Trimodal Context of Text, Audio, and Speaker Identity.pdf",
+  "page": "https://arxiv.org/abs/2009.02119",
+  "pdf_url": "https://arxiv.org/pdf/2009.02119",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "Speech Gesture Generation from the Trimodal Context of Text, Audio, and Speaker Identity",
+  "year": "2020"
+ },
+ "starvector generating scalable vector graphics code from images and text": {
+  "arxiv": "2312.11556",
+  "file": "vector-graphics/StarVector - Generating Scalable Vector Graphics Code from Images and Text.pdf",
+  "page": "https://arxiv.org/abs/2312.11556",
+  "pdf_url": "https://arxiv.org/pdf/2312.11556",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "StarVector: Generating Scalable Vector Graphics Code from Images and Text",
+  "year": "2023"
+ },
+ "structured 3d latents for scalable and versatile 3d generation": {
+  "arxiv": "2412.01506",
+  "file": "animation-3d/Structured 3D Latents for Scalable and Versatile 3D Generation.pdf",
+  "page": "https://arxiv.org/abs/2412.01506",
+  "pdf_url": "https://arxiv.org/pdf/2412.01506",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "Structured 3D Latents for Scalable and Versatile 3D Generation",
+  "year": "2024"
+ },
+ "structuredrag json response formatting with large language models": {
+  "arxiv": "2408.11061",
+  "file": "structured-output/StructuredRAG - JSON Response Formatting with Large Language Models.pdf",
+  "page": "https://arxiv.org/abs/2408.11061",
+  "pdf_url": "https://arxiv.org/pdf/2408.11061",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "StructuredRAG: JSON Response Formatting with Large Language Models",
+  "year": "2024"
+ },
+ "svgdreamer text guided svg generation with diffusion model": {
+  "arxiv": "2312.16476",
+  "file": "vector-graphics/SVGDreamer - Text Guided SVG Generation with Diffusion Model.pdf",
+  "page": "https://arxiv.org/abs/2312.16476",
+  "pdf_url": "https://arxiv.org/pdf/2312.16476",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "SVGDreamer: Text Guided SVG Generation with Diffusion Model",
+  "year": "2023"
+ },
+ "svgen interpretable vector graphics generation with large language models": {
+  "arxiv": "2508.09168",
+  "file": "vector-graphics/SVGen - Interpretable Vector Graphics Generation with Large Language Models.pdf",
+  "page": "https://arxiv.org/abs/2508.09168",
+  "pdf_url": "https://arxiv.org/pdf/2508.09168",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "SVGen: Interpretable Vector Graphics Generation with Large Language Models",
+  "year": "2025"
+ },
+ "svgenius benchmarking llms in svg understanding editing and generation": {
+  "arxiv": "2506.03139",
+  "file": "vector-graphics/SVGenius - Benchmarking LLMs in SVG Understanding, Editing and Generation.pdf",
+  "page": "https://arxiv.org/abs/2506.03139",
+  "pdf_url": "https://arxiv.org/pdf/2506.03139",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "SVGenius: Benchmarking LLMs in SVG Understanding, Editing and Generation",
+  "year": "2025"
+ },
+ "symbolic graphics programming with large language models": {
+  "arxiv": "2509.05208",
+  "file": "vector-graphics/Symbolic Graphics Programming with Large Language Models.pdf",
+  "page": "https://arxiv.org/abs/2509.05208",
+  "pdf_url": "https://arxiv.org/pdf/2509.05208",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "Symbolic Graphics Programming with Large Language Models",
+  "year": "2025"
+ },
+ "textalive integrated design environment for kinetic typography": {
+  "doi": "https://doi.org/10.1145/2702123.2702140",
+  "page": "https://doi.org/10.1145/2702123.2702140",
+  "pdf_url": "",
+  "resolved": true,
+  "source": "openalex",
+  "title": "TextAlive: Integrated Design Environment for Kinetic Typography",
+  "year": "2015"
+ },
+ "textbooks are all you need": {
+  "arxiv": "2306.11644",
+  "file": "fine-tuning/Textbooks Are All You Need.pdf",
+  "page": "https://arxiv.org/abs/2306.11644",
+  "pdf_url": "https://arxiv.org/pdf/2306.11644",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "Textbooks Are All You Need",
+  "year": "2023"
+ },
+ "the structured output benchmark a multi source benchmark for evaluating structured output quality in large language models": {
+  "arxiv": "2604.25359",
+  "file": "structured-output/The Structured Output Benchmark - A Multi-Source Benchmark for Evaluating Structured Output Quality in Large Language Models.pdf",
+  "page": "https://arxiv.org/abs/2604.25359",
+  "pdf_url": "https://arxiv.org/pdf/2604.25359",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "The Structured Output Benchmark: A Multi-Source Benchmark for Evaluating Structured Output Quality in Large Language Models",
+  "year": "2026"
+ },
+ "theoremexplainagent towards multimodal explanations for llm stem understanding": {
+  "doi": "https://doi.org/10.18653/v1/2025.acl-long.332",
+  "file": "motion-graphics/TheoremExplainAgent - Towards Video-based Multimodal Explanations for LLM Theorem Understanding.pdf",
+  "page": "https://doi.org/10.18653/v1/2025.acl-long.332",
+  "pdf_url": "https://aclanthology.org/2025.acl-long.332.pdf",
+  "resolved": true,
+  "source": "openalex",
+  "title": "TheoremExplainAgent: Towards Video-based Multimodal Explanations for LLM Theorem Understanding",
+  "year": "2025"
+ },
+ "tikzero zero shot text guided graphics program synthesis": {
+  "arxiv": "2503.11509",
+  "file": "vector-graphics/TikZero - Zero-Shot Text-Guided Graphics Program Synthesis.pdf",
+  "page": "https://arxiv.org/abs/2503.11509",
+  "pdf_url": "https://arxiv.org/pdf/2503.11509",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "TikZero: Zero-Shot Text-Guided Graphics Program Synthesis",
+  "year": "2025"
+ },
+ "tnt llm text mining at scale with large language models": {
+  "doi": "https://doi.org/10.1145/3637528.3671647",
+  "file": "audience-research/TnT-LLM - Text Mining at Scale with Large Language Models.pdf",
+  "page": "https://doi.org/10.1145/3637528.3671647",
+  "pdf_url": "https://arxiv.org/pdf/2403.12173",
+  "resolved": true,
+  "source": "openalex",
+  "title": "TnT-LLM: Text Mining at Scale with Large Language Models",
+  "year": "2024"
+ },
+ "topicgpt a prompt based topic modeling framework": {
+  "arxiv": "2311.01449",
+  "file": "audience-research/TopicGPT - A Prompt-based Topic Modeling Framework.pdf",
+  "page": "https://arxiv.org/abs/2311.01449",
+  "pdf_url": "https://arxiv.org/pdf/2311.01449",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "TopicGPT: A Prompt-based Topic Modeling Framework",
+  "year": "2023"
+ },
+ "toward one second latency evolution of live media streaming": {
+  "doi": "https://doi.org/10.1109/comst.2025.3555514",
+  "file": "phone-streaming/Toward One-Second Latency - Evolution of Live Media Streaming.pdf",
+  "page": "https://doi.org/10.1109/comst.2025.3555514",
+  "pdf_url": "https://arxiv.org/pdf/2310.03256",
+  "resolved": true,
+  "source": "openalex",
+  "title": "Toward One-Second Latency: Evolution of Live Media Streaming",
+  "year": "2025"
+ },
+ "towards practical real time neural video compression": {
+  "arxiv": "2502.20762",
+  "file": "video-storage/Towards Practical Real-Time Neural Video Compression.pdf",
+  "page": "https://arxiv.org/abs/2502.20762",
+  "pdf_url": "https://arxiv.org/pdf/2502.20762",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "Towards Practical Real-Time Neural Video Compression",
+  "year": "2025"
+ },
+ "training and agentic inference strategies for llm based manim animation generation": {
+  "arxiv": "2604.18364",
+  "file": "motion-graphics/Training and Agentic Inference Strategies for LLM-based Manim Animation Generation.pdf",
+  "page": "https://arxiv.org/abs/2604.18364",
+  "pdf_url": "https://arxiv.org/pdf/2604.18364",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "Training and Agentic Inference Strategies for LLM-based Manim Animation Generation",
+  "year": "2026"
+ },
+ "transcript to video efficient clip sequencing from texts": {
+  "arxiv": "2107.11851",
+  "file": "narration-to-animation/Transcript to Video - Efficient Clip Sequencing from Texts.pdf",
+  "page": "https://arxiv.org/abs/2107.11851",
+  "pdf_url": "https://arxiv.org/pdf/2107.11851",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "Transcript to Video: Efficient Clip Sequencing from Texts",
+  "year": "2021"
+ },
+ "using large language models to generate validate and apply user intent taxonomies": {
+  "arxiv": "2309.13063",
+  "file": "audience-research/Using Large Language Models to Generate, Validate, and Apply User Intent Taxonomies.pdf",
+  "page": "https://arxiv.org/abs/2309.13063",
+  "pdf_url": "https://arxiv.org/pdf/2309.13063",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "Using Large Language Models to Generate, Validate, and Apply User Intent Taxonomies",
+  "year": "2023"
+ },
+ "vanim rendering aware sparse state modeling for structure preserving vector animation": {
+  "arxiv": "2605.01517",
+  "file": "motion-graphics/VAnim - Rendering-Aware Sparse State Modeling for Structure-Preserving Vector Animation.pdf",
+  "page": "https://arxiv.org/abs/2605.01517",
+  "pdf_url": "https://arxiv.org/pdf/2605.01517",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "VAnim: Rendering-Aware Sparse State Modeling for Structure-Preserving Vector Animation",
+  "year": "2026"
+ },
+ "vectorfusion text to svg by abstracting pixel based diffusion models": {
+  "arxiv": "2211.11319",
+  "file": "vector-graphics/VectorFusion - Text-to-SVG by Abstracting Pixel-Based Diffusion Models.pdf",
+  "page": "https://arxiv.org/abs/2211.11319",
+  "pdf_url": "https://arxiv.org/pdf/2211.11319",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "VectorFusion: Text-to-SVG by Abstracting Pixel-Based Diffusion Models",
+  "year": "2022"
+ },
+ "vibevideoagent closing the perceptual loop for code driven video generation": {
+  "arxiv": "2611.34237",
+  "file": "motion-graphics/VibeVideoAgent - Closing the Perceptual Loop for Code-Driven Video Generation.pdf",
+  "page": "https://arxiv.org/abs/2611.34237",
+  "pdf_url": "https://arxiv.org/pdf/2611.34237",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "VibeVideoAgent: Closing the Perceptual Loop for Code-Driven Video Generation",
+  "year": "2026"
+ },
+ "videoagent long form video understanding with large language model as agent": {
+  "arxiv": "2403.10517",
+  "file": "video-editing/VideoAgent - Long-form Video Understanding with Large Language Model as Agent.pdf",
+  "page": "https://arxiv.org/abs/2403.10517",
+  "pdf_url": "https://arxiv.org/pdf/2403.10517",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "VideoAgent: Long-form Video Understanding with Large Language Model as Agent",
+  "year": "2024"
+ },
+ "videodirectorgpt consistent multi scene video generation via llm guided planning": {
+  "doi": "https://doi.org/10.48550/arxiv.2309.15091",
+  "file": "animation-3d/VideoDirectorGPT - Consistent Multi-scene Video Generation via LLM-Guided Planning.pdf",
+  "page": "https://doi.org/10.48550/arxiv.2309.15091",
+  "pdf_url": "https://arxiv.org/pdf/2309.15091",
+  "resolved": true,
+  "source": "openalex",
+  "title": "VideoDirectorGPT: Consistent Multi-scene Video Generation via LLM-Guided Planning",
+  "year": "2023"
+ },
+ "visual editing with llm based tool chaining an efficient distillation approach for real time applications": {
+  "arxiv": "2410.02952",
+  "file": "video-editing/Visual Editing with LLM-based Tool Chaining - An Efficient Distillation Approach for Real-Time Applications.pdf",
+  "page": "https://arxiv.org/abs/2410.02952",
+  "pdf_url": "https://arxiv.org/pdf/2410.02952",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "Visual Editing with LLM-based Tool Chaining: An Efficient Distillation Approach for Real-Time Applications",
+  "year": "2024"
+ },
+ "vmaf reproducibility validating a perceptual practical video quality metric": {
+  "doi": "https://doi.org/10.1109/bmsb.2017.7986143",
+  "page": "https://doi.org/10.1109/bmsb.2017.7986143",
+  "pdf_url": "",
+  "resolved": true,
+  "source": "openalex",
+  "title": "VMAF reproducibility: Validating a perceptual practical video quality metric",
+  "year": "2017"
+ },
+ "wan open and advanced large scale video generative models": {
+  "arxiv": "2503.20314",
+  "file": "animation-3d/Wan - Open and Advanced Large-Scale Video Generative Models.pdf",
+  "page": "https://arxiv.org/abs/2503.20314",
+  "pdf_url": "https://arxiv.org/pdf/2503.20314",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "Wan: Open and Advanced Large-Scale Video Generative Models",
+  "year": "2025"
+ },
+ "watch your language investigating content moderation with large language models": {
+  "arxiv": "2309.14517",
+  "file": "policy-compliance/Watch Your Language - Investigating Content Moderation with Large Language Models.pdf",
+  "page": "https://arxiv.org/abs/2309.14517",
+  "pdf_url": "https://arxiv.org/pdf/2309.14517",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "Watch Your Language: Investigating Content Moderation with Large Language Models",
+  "year": "2023"
+ },
+ "when correct isnt usable improving structured output reliability in small language models": {
+  "doi": "https://doi.org/10.48550/arxiv.2605.02363",
+  "file": "structured-output/When Correct Isn't Usable - Improving Structured Output Reliability in Small Language Models.pdf",
+  "page": "https://doi.org/10.48550/arxiv.2605.02363",
+  "pdf_url": "https://arxiv.org/pdf/2605.02363",
+  "resolved": true,
+  "source": "openalex",
+  "title": "When Correct Isn't Usable: Improving Structured Output Reliability in Small Language Models",
+  "year": "2026"
+ },
+ "whisperx time accurate speech transcription of long form audio": {
+  "arxiv": "2303.00747",
+  "file": "speech-audio/WhisperX - Time-Accurate Speech Transcription of Long-Form Audio.pdf",
+  "page": "https://arxiv.org/abs/2303.00747",
+  "pdf_url": "https://arxiv.org/pdf/2303.00747",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "WhisperX: Time-Accurate Speech Transcription of Long-Form Audio",
+  "year": "2023"
+ },
+ "wildguard open one stop moderation tools for safety risks jailbreaks and refusals of llms": {
+  "arxiv": "2406.18495",
+  "file": "policy-compliance/WildGuard - Open One-Stop Moderation Tools for Safety Risks, Jailbreaks, and Refusals of LLMs.pdf",
+  "page": "https://arxiv.org/abs/2406.18495",
+  "pdf_url": "https://arxiv.org/pdf/2406.18495",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "WildGuard: Open One-Stop Moderation Tools for Safety Risks, Jailbreaks, and Refusals of LLMs",
+  "year": "2024"
+ },
+ "wizardcoder empowering code large language models with evol instruct": {
+  "arxiv": "2306.08568",
+  "file": "fine-tuning/WizardCoder - Empowering Code Large Language Models with Evol-Instruct.pdf",
+  "page": "https://arxiv.org/abs/2306.08568",
+  "pdf_url": "https://arxiv.org/pdf/2306.08568",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "WizardCoder: Empowering Code Large Language Models with Evol-Instruct",
+  "year": "2023"
+ },
+ "wonderflow narration centric design of animated data videos": {
+  "arxiv": "2308.04040",
+  "file": "narration-to-animation/WonderFlow - Narration-Centric Design of Animated Data Videos.pdf",
+  "page": "https://arxiv.org/abs/2308.04040",
+  "pdf_url": "https://arxiv.org/pdf/2308.04040",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "WonderFlow: Narration-Centric Design of Animated Data Videos",
+  "year": "2023"
+ },
+ "write a video computational video montage from themed text": {
+  "doi": "https://doi.org/10.1145/3355089.3356520",
+  "page": "https://doi.org/10.1145/3355089.3356520",
+  "pdf_url": "",
+  "resolved": true,
+  "source": "openalex",
+  "title": "Write-a-video: computational video montage from themed text",
+  "year": "2019"
+ },
+ "xtts a massively multilingual zero shot text to speech model": {
+  "arxiv": "2406.04904",
+  "file": "speech-audio/XTTS - a Massively Multilingual Zero-Shot Text-to-Speech Model.pdf",
+  "page": "https://arxiv.org/abs/2406.04904",
+  "pdf_url": "https://arxiv.org/pdf/2406.04904",
+  "resolved": true,
+  "source": "arxiv",
+  "title": "XTTS: a Massively Multilingual Zero-Shot Text-to-Speech Model",
+  "year": "2024"
+ }
+}

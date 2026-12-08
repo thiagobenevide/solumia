@@ -1,0 +1,106 @@
+{
+ "id": "numero_cronometro_100m",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "O recorde de 9,58s é visualizado através de um cronômetro em centésimos e uma pista de 100m que se desenha em sincronia com a contagem.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Usain Bolt correu os 100 metros em 9,58 segundos.",
+  "Um piscar de olhos dura cerca de 0,1 segundo.",
+  "O guepardo vai de zero a cem por hora em três segundos.",
+  "O recorde mundial dos 100 metros rasos é de 9,58 segundos.",
+  "A luz do Sol leva 8 minutos para chegar até aqui.",
+  "Uma Fórmula 1 troca os quatro pneus em menos de 2 segundos."
+ ],
+ "exemplos_nao": [
+  "Bolt fez 9,58, Gatlin 9,74 e Blake 9,75 na mesma prova.",
+  "O recorde foi batido várias vezes ao longo das décadas.",
+  "Será que um humano consegue correr mais rápido que isso?"
+ ],
+ "temas": [
+  "recordes",
+  "velocidade",
+  "esporte"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "urgente"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 7.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "o tempo, com vírgula e até duas casas decimais",
+   "obrigatorio": true,
+   "max_car": 8,
+   "max_valor": 8,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "9,58"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "a unidade e o que o tempo mede",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "segundos nos 100 metros rasos"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Usain Bolt, Berlim, 2009"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Recorde mundial"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {},
+ "notas": ""
+}

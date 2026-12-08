@@ -1,0 +1,95 @@
+{
+ "id": "frase_computacao_nova_moeda",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Uma frase forte sobre computação como o recurso escasso da era da IA, com a palavra-chave grifada por uma barra e uma chamada no alto.",
+ "intencoes": [
+  "citacao",
+  "destaque",
+  "conceito",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "Na era da IA, quem tem computação decide o que existe.",
+  "A computação virou a nova moeda da tecnologia.",
+  "O gargalo da IA não é a ideia: é a fila por chips.",
+  "Ter dinheiro já não basta; é preciso ter GPU.",
+  "Não se compra mais só software: compra-se tempo de máquina."
+ ],
+ "exemplos_nao": [
+  "Em 2023 a Nvidia valia mais de um trilhão de dólares.",
+  "Quanto custa uma hora de GPU na nuvem?",
+  "O treinamento levou três meses."
+ ],
+ "temas": [
+  "computação",
+  "poder",
+  "ia"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "texto",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 7.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "frase de impacto; a palavra entre asteriscos é grifada",
+   "obrigatorio": true,
+   "max_car": 100,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quem tem *computação* decide o que existe"
+  },
+  {
+   "nome": "autor",
+   "tipo": "texto",
+   "descricao": "autoria ou contexto",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "A nova escassez da tecnologia"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "chamada curta no alto",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "A NOVA ESCASSEZ"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {
+  "frase": "stamp"
+ },
+ "notas": ""
+}

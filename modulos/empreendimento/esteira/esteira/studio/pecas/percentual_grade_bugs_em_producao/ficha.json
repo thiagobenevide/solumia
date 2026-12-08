@@ -1,0 +1,107 @@
+{
+ "id": "percentual_grade_bugs_em_producao",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra quantos de cada 100 bugs só aparecem em produção, sem terem sido pegos por testes ou revisão, numa grade de 100 pontos.",
+ "intencoes": [
+  "numero",
+  "comparacao",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "De cada 100 bugs, 68 só foram descobertos depois do deploy.",
+  "Só 32 em cada 100 defeitos são pegos pelos testes antes de chegar ao usuário.",
+  "Quase 7 em cada 10 erros que a gente corrigiu tinham passado pela revisão.",
+  "Dos 100 incidentes do ano, 41 vieram de uma mudança de configuração.",
+  "Em cada 100 pull requests, 23 quebram algum teste que ninguém rodou."
+ ],
+ "exemplos_nao": [
+  "Testes unitários verificam funções isoladas.",
+  "Tivemos 14 bugs críticos no último trimestre.",
+  "A cobertura de testes subiu de 38% para 82%."
+ ],
+ "temas": [
+  "programacao",
+  "qualidade",
+  "testes"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "quantos em cada 100, com ou sem %",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 6,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "68%"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "o que o número mede",
+   "obrigatorio": true,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "dos bugs só apareceram em produção"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 80,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Os outros 32 foram pegos pelos testes"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "De cada 100 bugs"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {
+  "numero": "tick"
+ },
+ "notas": ""
+}

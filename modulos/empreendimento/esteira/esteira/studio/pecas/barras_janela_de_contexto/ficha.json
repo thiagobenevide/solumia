@@ -1,0 +1,109 @@
+{
+ "id": "barras_janela_de_contexto",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Compara o salto exponencial da janela de contexto da IA, destacando a última barra imensa contra as anteriores quase invisíveis.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "dado_temporal",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "Em 2020 cabiam 4 mil tokens; em 2024, mais de 1 milhão.",
+  "A memória passou de 8 mil para 200 mil e depois para 2 milhões.",
+  "Antes cabia uma página; agora cabem 1.500.",
+  "O limite de leitura foi de 2 para 128 para 1000 mil tokens.",
+  "O histórico lembrado cresceu 250 vezes em quatro anos.",
+  "A janela passou de um capítulo para uma biblioteca."
+ ],
+ "exemplos_nao": [
+  "A IA lê textos longos.",
+  "Em 2023 surgiram novos modelos.",
+  "Quanto custa processar um livro?"
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "rótulo curto (ano ou modelo) e valor numérico",
+   "obrigatorio": true,
+   "max_car": 10,
+   "max_valor": 8,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "2020",
+     "valor": "4"
+    },
+    {
+     "rotulo": "2022",
+     "valor": "32"
+    },
+    {
+     "rotulo": "2023",
+     "valor": "128"
+    },
+    {
+     "rotulo": "2025",
+     "valor": "2000"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Mil tokens que a IA lê de uma vez"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: documentação dos modelos"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "pop"
+ },
+ "notas": "template barras"
+}

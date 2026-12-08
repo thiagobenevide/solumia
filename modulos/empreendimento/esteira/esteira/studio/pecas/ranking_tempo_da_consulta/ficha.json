@@ -1,0 +1,110 @@
+{
+ "id": "ranking_tempo_da_consulta",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Ordena estratégias de consulta ao banco pelo tempo de resposta, da mais lenta à mais rápida, para mostrar o efeito de índice e cache.",
+ "intencoes": [
+  "comparacao",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "A consulta sem índice levava 4,8 segundos; com índice simples, 310 milissegundos.",
+  "Com índice composto, a mesma query cai para 42 milissegundos; com cache no Redis, 3.",
+  "Varredura completa da tabela, 4800 ms; busca por índice, 12 ms.",
+  "Esse é o ranking do mais lento ao mais rápido da mesma busca de pedidos.",
+  "Cada camada que a gente adiciona derruba o tempo: tabela inteira, índice, índice certo e cache."
+ ],
+ "exemplos_nao": [
+  "Um índice é uma estrutura que acelera buscas em uma coluna.",
+  "O banco guardava 40 milhões de pedidos.",
+  "Usamos PostgreSQL na versão 16."
+ ],
+ "temas": [
+  "programacao",
+  "banco_de_dados",
+  "desempenho"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "estratégia e tempo em ms, número sem unidade",
+   "obrigatorio": true,
+   "max_car": 26,
+   "max_valor": 10,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Sem índice",
+     "valor": "4800"
+    },
+    {
+     "rotulo": "Índice simples",
+     "valor": "310"
+    },
+    {
+     "rotulo": "Índice composto",
+     "valor": "42"
+    },
+    {
+     "rotulo": "Cache no Redis",
+     "valor": "3"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "A mesma consulta, em milissegundos"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Tabela de pedidos com 40 milhões de linhas"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "swoosh"
+ },
+ "notas": ""
+}

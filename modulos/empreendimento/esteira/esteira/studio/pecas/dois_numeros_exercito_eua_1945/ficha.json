@@ -1,0 +1,121 @@
+{
+ "id": "dois_numeros_exercito_eua_1945",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Compara o tamanho do exército dos EUA em 1939 e em 1945, com o segundo número em destaque como revelação.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "narrativa_passado",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Em 1939 o exército americano tinha cerca de 190 mil homens; em 1945, mais de 8 milhões.",
+  "Os EUA entraram na guerra com um exército menor que o da Romênia e saíram com o maior do mundo.",
+  "Quanto os Estados Unidos cresceram em seis anos de guerra? De 190 mil para 8 milhões de soldados.",
+  "Em 1939 a economia americana ainda tentava sair da Depressão; em 1945 produzia metade das armas do mundo.",
+  "Foi uma multiplicação por mais de quarenta."
+ ],
+ "exemplos_nao": [
+  "Os EUA entraram na guerra depois de Pearl Harbor.",
+  "O Dia D foi em 6 de junho de 1944.",
+  "A bomba atômica caiu em Hiroshima em agosto de 1945."
+ ],
+ "temas": [
+  "segunda guerra",
+  "EUA",
+  "mobilização"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero_a",
+   "tipo": "numero",
+   "descricao": "Tamanho antes",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 10,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "190 mil"
+  },
+  {
+   "nome": "numero_b",
+   "tipo": "numero",
+   "descricao": "Tamanho depois",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 10,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "8,3 milhões"
+  },
+  {
+   "nome": "rotulo_a",
+   "tipo": "texto",
+   "descricao": "Ano e o que mede, antes",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "soldados em 1939"
+  },
+  {
+   "nome": "rotulo_b",
+   "tipo": "texto",
+   "descricao": "Ano e o que mede, depois",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "soldados em 1945"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Pergunta",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quanto o exército americano cresceu?"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero_b"
+ ],
+ "sfx": {
+  "numero_b": "boom"
+ },
+ "notas": "Primeiro número pequeno, segundo domina a tela."
+}

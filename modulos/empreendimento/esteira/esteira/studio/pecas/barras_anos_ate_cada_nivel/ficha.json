@@ -1,0 +1,110 @@
+{
+ "id": "barras_anos_ate_cada_nivel",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra em barras em pé quantos anos de carreira, em média, levam até chegar a cada nível: pleno, sênior, tech lead e principal.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "dado_temporal",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "Em média, quem começa como júnior leva 2 anos para chegar a pleno.",
+  "Chegar a sênior leva cerca de 5 anos de carreira.",
+  "Tech lead costuma vir por volta dos 8 anos de estrada.",
+  "O nível de principal ou staff leva em média 12 anos.",
+  "Cada degrau demora mais que o anterior, e esse é o ponto."
+ ],
+ "exemplos_nao": [
+  "Um tech lead lidera pessoas e decisões técnicas ao mesmo tempo.",
+  "O salário de tech lead é de R$ 21 mil na mediana.",
+  "Mudar de empresa a cada dois anos acelera a promoção."
+ ],
+ "temas": [
+  "níveis",
+  "promoção",
+  "carreira"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Níveis e anos médios de carreira até chegar neles, do menor para o maior",
+   "obrigatorio": true,
+   "max_car": 16,
+   "max_valor": 9,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Pleno",
+     "valor": "2 anos"
+    },
+    {
+     "rotulo": "Sênior",
+     "valor": "5 anos"
+    },
+    {
+     "rotulo": "Tech lead",
+     "valor": "8 anos"
+    },
+    {
+     "rotulo": "Principal",
+     "valor": "12 anos"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título curto",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Anos de carreira até cada nível"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "De onde vêm os dados",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: média de perfis públicos, estimativa"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": "Dados de exemplo; estimativas, citar fonte."
+}

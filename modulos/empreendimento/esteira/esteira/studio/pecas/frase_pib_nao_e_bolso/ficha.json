@@ -1,0 +1,91 @@
+{
+ "id": "frase_pib_nao_e_bolso",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Frase forte de que o PIB pode crescer sem que o dinheiro no bolso de cada um aumente, com a palavra-chave sublinhada por uma barra.",
+ "intencoes": [
+  "destaque",
+  "alerta",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "O PIB pode crescer e o seu bolso continuar vazio.",
+  "Média alta não quer dizer renda alta para todo mundo.",
+  "País que cresce não é o mesmo que gente que ganha mais.",
+  "O bolo cresce, mas nem toda fatia aumenta.",
+  "Crescimento sem distribuição é só estatística."
+ ],
+ "exemplos_nao": [
+  "O PIB cresceu 3,4% em 2024.",
+  "Segundo o IBGE, a renda média subiu 5%.",
+  "A Selic caiu 0,5 ponto na última reunião."
+ ],
+ "temas": [
+  "PIB",
+  "renda"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 7.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "frase de até 90 caracteres, com *palavra* para o destaque",
+   "obrigatorio": true,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O PIB pode crescer e o *seu bolso* continuar vazio."
+  },
+  {
+   "nome": "autor",
+   "tipo": "texto",
+   "descricao": "autoria ou nome do princípio",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Desigualdade na conta"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "chamada curta no alto",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Atenção à média"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {},
+ "notas": "Template frase."
+}

@@ -1,0 +1,111 @@
+{
+ "id": "ranking_imperios_area",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Ordena impérios, cidades ou exércitos do maior para o menor valor, em barras deitadas que crescem uma depois da outra.",
+ "intencoes": [
+  "comparacao",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "O maior império da história foi o Britânico, com uns trinta e cinco milhões de quilômetros quadrados.",
+  "Em segundo vem o Mongol, com cerca de vinte e quatro milhões.",
+  "O Império Russo chegou a vinte e dois milhões e meio.",
+  "A dinastia Qing, na China, passou de catorze milhões.",
+  "O Império Romano, no auge, ficou perto de cinco milhões.",
+  "Entre as cidades antigas, Roma passou de um milhão de habitantes."
+ ],
+ "exemplos_nao": [
+  "Os mongóis venceram graças à mobilidade da cavalaria.",
+  "O império britânico só começou a encolher depois da Segunda Guerra.",
+  "Gengis Khan unificou as tribos em 1206."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Nome e valor numérico, do maior para o menor",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 10,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Britânico",
+     "valor": "35,5"
+    },
+    {
+     "rotulo": "Mongol",
+     "valor": "24"
+    },
+    {
+     "rotulo": "Russo",
+     "valor": "22,8"
+    },
+    {
+     "rotulo": "Qing",
+     "valor": "14,7"
+    },
+    {
+     "rotulo": "Romano",
+     "valor": "5"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 44,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Maiores impérios (milhões de km²)"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Estimativas de historiadores"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "pop"
+ },
+ "notas": ""
+}

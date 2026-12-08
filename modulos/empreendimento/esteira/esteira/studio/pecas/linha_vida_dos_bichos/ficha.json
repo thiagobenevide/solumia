@@ -1,0 +1,113 @@
+{
+ "id": "linha_vida_dos_bichos",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Compara tempos de vida do mais curto ao mais longo em marcos lado a lado, com a duração em destaque e o último, o mais longevo, em evidência.",
+ "intencoes": [
+  "narrativa_passado",
+  "dado_temporal",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "A efêmera adulta vive cerca de um dia, e o tubarão-da-groenlândia passa de 400 anos.",
+  "Uma mosca vive em média 28 dias; um cachorro, uns 12 anos.",
+  "A tartaruga gigante passa dos 150 anos de vida.",
+  "A baleia-da-groenlândia pode viver mais de 200 anos.",
+  "O ser vivo mais velho conhecido, uma esponja, tem mais de 10 mil anos."
+ ],
+ "exemplos_nao": [
+  "Em 1900 a expectativa de vida era de 32 anos e em 2020 foi de 76.",
+  "A idade da Terra é de 4,5 bilhões de anos.",
+  "Quantos anos você acha que uma tartaruga vive?"
+ ],
+ "temas": [
+  "animais",
+  "tempo",
+  "recordes"
+ ],
+ "neutra": true,
+ "tom": [
+  "calma",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 12.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "a duração de vida (em destaque) e o ser vivo, em ordem crescente",
+   "obrigatorio": true,
+   "max_car": 34,
+   "max_valor": 14,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "1 dia",
+     "valor": "Efêmera adulta"
+    },
+    {
+     "rotulo": "28 dias",
+     "valor": "Mosca"
+    },
+    {
+     "rotulo": "12 anos",
+     "valor": "Cachorro"
+    },
+    {
+     "rotulo": "80 anos",
+     "valor": "Humano"
+    },
+    {
+     "rotulo": "400 anos",
+     "valor": "Tubarão-da-groenlândia"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quanto tempo dura uma vida"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: estimativas médias"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": ""
+}

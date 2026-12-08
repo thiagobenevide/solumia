@@ -1,0 +1,144 @@
+{
+ "fundo_tela_cheia": "tela",
+ "elementos": [
+  {
+   "tipo": "caixa",
+   "nome": "Topo",
+   "regiao": "topo",
+   "filhos": [
+    {
+     "tipo": "texto",
+     "nome": "Titulo",
+     "conteudo": "{{titulo}}",
+     "nivel": "destaque",
+     "fonte": "fD",
+     "peso": 700,
+     "se": {
+      "encaixe": "titulo"
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "caixa",
+   "nome": "Centro",
+   "regiao": "centro",
+   "disposicao": "fluxo",
+   "pesos": [
+    1,
+    1.3
+   ],
+   "espaco": 0.05,
+   "filhos": [
+    {
+     "tipo": "caixa",
+     "nome": "Anel",
+     "disposicao": "camadas",
+     "filhos": [
+      {
+       "tipo": "elipse",
+       "nome": "Trilho",
+       "d": 0.42,
+       "contorno": 0.05,
+       "cor": "fundo2"
+      },
+      {
+       "tipo": "repetir",
+       "nome": "Arco",
+       "encaixe": "percentual",
+       "maximo": 1,
+       "elementos": [
+        {
+         "tipo": "elipse",
+         "nome": "Fatia",
+         "d": 0.42,
+         "fatia": true,
+         "contorno": 0.05,
+         "cor": "destaque"
+        }
+       ],
+       "animacoes": [
+        {
+         "anim": "entrar",
+         "alvo": "Fatia",
+         "de": "escala",
+         "t": 0.1,
+         "dur": "0.7v"
+        }
+       ]
+      },
+      {
+       "tipo": "texto",
+       "nome": "Numero",
+       "conteudo": "{{percentual.valor}}",
+       "nivel": "numero",
+       "fonte": "fD",
+       "peso": 800,
+       "alinhar": "centro"
+      }
+     ]
+    },
+    {
+     "tipo": "caixa",
+     "nome": "Leitura",
+     "disposicao": "coluna",
+     "pesos": [
+      2,
+      1
+     ],
+     "alinhar": "centro",
+     "filhos": [
+      {
+       "tipo": "texto",
+       "nome": "Rotulo",
+       "conteudo": "{{percentual.rotulo}}",
+       "nivel": "titulo",
+       "fonte": "fD",
+       "peso": 700
+      },
+      {
+       "tipo": "texto",
+       "nome": "Fonte",
+       "conteudo": "{{fonte}}",
+       "nivel": "rotulo",
+       "cor": "apoio",
+       "se": {
+        "encaixe": "fonte"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "animacoes": [
+  {
+   "anim": "entrar",
+   "alvo": "Titulo",
+   "de": "aparecer",
+   "t": 0,
+   "dur": "0.5v"
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Numero",
+   "de": "escala",
+   "t": 0.3,
+   "dur": "0.5v"
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Rotulo",
+   "de": "baixo",
+   "t": 0.5,
+   "dur": "0.6v"
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Fonte",
+   "de": "aparecer",
+   "t": 1.0,
+   "dur": "0.5v"
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "id": "lista_tres_funcoes_moeda",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Explica as funções de uma ideia econômica em uma lista vertical, com marcador que cresce e cada item entrando em sequência.",
+ "intencoes": [
+  "lista",
+  "processo",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "A moeda tem três funções: meio de troca, unidade de conta e reserva de valor.",
+  "Para ser uma boa moeda, ela precisa ser escassa, durável e aceita por todos.",
+  "Um banco central cuida de três coisas: preços, juros e estabilidade do sistema.",
+  "A bolsa serve a três propósitos: captar dinheiro, dar liquidez e formar preço.",
+  "Os motivos da crise: crédito fácil, nota de risco enganosa e alavancagem.",
+  "O comércio internacional depende de câmbio, porto e confiança."
+ ],
+ "exemplos_nao": [
+  "Em 1971 os EUA romperam com o ouro.",
+  "Quantos reais valem cem dólares?",
+  "Pare de fazer essas três coisas agora."
+ ],
+ "temas": [
+  "moedas",
+  "conceitos"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 2,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Meio de troca: compra e venda sem escambo",
+    "Unidade de conta: dá preço a tudo",
+    "Reserva de valor: guarda poder de compra"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Para que serve a moeda"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: Banco Central"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {},
+ "notas": ""
+}

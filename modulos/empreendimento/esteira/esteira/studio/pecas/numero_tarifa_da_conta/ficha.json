@@ -1,0 +1,108 @@
+{
+ "id": "numero_tarifa_da_conta",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra quanto uma tarifa pequena e mensal da conta bancária soma em um ano, num número grande medido por um traço de 12 marcas.",
+ "intencoes": [
+  "numero",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "O pacote de serviços do banco custa 39,90 por mês, e você nem lembra que contratou.",
+  "Só de tarifa de conta, são quase 480 reais por ano.",
+  "Um valor que parece nada todo mês vira meio salário mínimo no fim do ano.",
+  "Esse banco cobra manutenção de conta há anos e ninguém reclama.",
+  "Faça a conta: 12 vezes 39,90 dá 478 reais jogados fora.",
+  "Tarifa de TED, de saque, de cartão: tudo somado passa de 400 reais por ano."
+ ],
+ "exemplos_nao": [
+  "A Selic subiu para 10,5% ao ano.",
+  "Em 2008 a bolsa caiu 41% em poucos meses.",
+  "Primeiro você escolhe um banco, depois compara as tarifas e só então abre a conta.",
+  "Compare a conta digital gratuita com a conta do banco tradicional."
+ ],
+ "temas": [
+  "bancos",
+  "tarifas",
+  "conta corrente",
+  "custos escondidos"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "urgente"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "valor anual somado, com R$",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "R$ 478,80"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "o que o número mede",
+   "obrigatorio": true,
+   "max_car": 48,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "por ano só de tarifa da conta"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "conta que gerou o total",
+   "obrigatorio": false,
+   "max_car": 70,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "R$ 39,90 por mês, todo mês, mesmo sem você usar"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada curta no alto",
+   "obrigatorio": false,
+   "max_car": 32,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Pacote de serviços"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero",
+  "contexto"
+ ],
+ "sfx": {},
+ "notas": "Template numero. Alerta suave, número em dourado."
+}

@@ -1,0 +1,83 @@
+{
+ "id": "riscado_mitos_napoleao",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Desfaz mitos populares sobre Napoleão Bonaparte, riscando cada crença errada em sequência.",
+ "intencoes": [
+  "lista",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "Napoleão era baixinho: na verdade tinha cerca de 1,68 m, na média da época.",
+  "Ele foi derrotado só em Waterloo: antes perdeu na Rússia e em Leipzig.",
+  "Morreu em batalha: morreu preso, em Santa Helena.",
+  "Foi exilado uma única vez: foram duas, Elba e Santa Helena.",
+  "O inverno russo sozinho o derrotou: fome, doença e distância pesaram mais."
+ ],
+ "exemplos_nao": [
+  "Napoleão se coroou imperador em 1804.",
+  "O Código Civil francês é de 1804.",
+  "Quanto vale um franco de 1800 hoje?"
+ ],
+ "temas": [
+  "napoleão",
+  "revolução francesa",
+  "mitos"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 14.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título curto da lista",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Mitos sobre Napoleão"
+  },
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "Mitos curtos, na forma como as pessoas os dizem",
+   "obrigatorio": true,
+   "max_car": 55,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Era baixinho",
+    "Morreu em batalha",
+    "Só perdeu em Waterloo",
+    "Foi exilado uma vez só"
+   ]
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {},
+ "notas": ""
+}

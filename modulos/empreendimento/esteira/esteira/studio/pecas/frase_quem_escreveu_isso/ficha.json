@@ -1,0 +1,95 @@
+{
+ "id": "frase_quem_escreveu_isso",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "A cena de abrir um código horrível, rodar o git blame e descobrir que o autor foi o próprio dev meses atrás.",
+ "intencoes": [
+  "destaque",
+  "citacao",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Você abre um código horroroso, roda o git blame e descobre que foi você mesmo.",
+  "Todo dev já xingou um código antigo antes de ver o próprio nome na linha.",
+  "Quem escreveu essa bagunça? Era eu, seis meses atrás.",
+  "O pior código que você já leu provavelmente tem a sua assinatura.",
+  "Seis meses depois, o seu eu do passado vira um colega desconhecido.",
+  "Por isso comentário e nome claro importam: o leitor futuro é você."
+ ],
+ "exemplos_nao": [
+  "Git é um sistema de controle de versão criado por Linus Torvalds.",
+  "O salário de um pleno gira em torno de oito mil reais.",
+  "Para fazer um commit, use o comando git commit."
+ ],
+ "temas": [
+  "codigo",
+  "humor",
+  "rotina"
+ ],
+ "neutra": true,
+ "tom": [
+  "leve",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "texto",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "A frase; use *asteriscos* na palavra-chave",
+   "obrigatorio": true,
+   "max_car": 110,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quem escreveu essa bagunça? Você roda o git blame e descobre: *foi você*, seis meses atrás."
+  },
+  {
+   "nome": "autor",
+   "tipo": "texto",
+   "descricao": "Autoria em tom de brincadeira",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Todo dev, toda semana"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "Chamada no alto",
+   "obrigatorio": false,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "git blame"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {
+  "frase": "type"
+ },
+ "notas": "Template frase."
+}

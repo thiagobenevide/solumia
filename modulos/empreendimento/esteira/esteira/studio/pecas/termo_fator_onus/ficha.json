@@ -1,0 +1,93 @@
+{
+ "id": "termo_fator_onus",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Define o fator ônibus: quantas pessoas do time podem sumir antes de o projeto parar, com a situação de só uma pessoa saber como algo funciona.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Se só a Marina sabe subir o sistema, o seu fator ônibus é um.",
+  "Fator ônibus é quantas pessoas precisam faltar para o projeto parar de vez.",
+  "Aquele colega de férias e ninguém sabe fazer o deploy: isso é fator ônibus baixo.",
+  "O líder deve perguntar quantas pessoas conhecem cada parte crítica do sistema.",
+  "Espalhar conhecimento é o jeito de aumentar o fator ônibus do time.",
+  "Por isso documentação e revisão de código também protegem a equipe."
+ ],
+ "exemplos_nao": [
+  "O trânsito de São Paulo piora em dias de chuva.",
+  "Fator de impacto mede a influência de revistas científicas.",
+  "Para ser tech lead é preciso saber liderar pessoas."
+ ],
+ "temas": [
+  "equipe",
+  "lideranca",
+  "conceito"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "baixa",
+ "peso": "texto",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 12.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "O termo",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fator ônibus"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "Definição em linguagem simples, até duas frases",
+   "obrigatorio": true,
+   "max_car": 160,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quantas pessoas do time podem sumir de repente antes de o projeto parar. Se a resposta é uma, só ela sabe como tudo funciona."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "Chamada no alto",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Gestão de equipes"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "termo"
+ ],
+ "sfx": {
+  "termo": "stamp"
+ },
+ "notas": "Template termo."
+}

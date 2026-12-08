@@ -1,0 +1,78 @@
+{
+ "id": "passo_critica_fonte",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Apresenta um passo do método para analisar uma fonte histórica, com o número do passo e a frase dele.",
+ "intencoes": [
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Passo 1: descubra quem escreveu o documento e para quem.",
+  "Passo 2: veja quando foi escrito, muitas crônicas medievais vêm séculos depois dos fatos.",
+  "Passo 3: pergunte o que o autor ganhava ao contar a história assim.",
+  "Passo 4: compare com outras fontes, como moedas e achados arqueológicos.",
+  "Primeiro: separe o que o texto diz do que ele quer que você acredite."
+ ],
+ "exemplos_nao": [
+  "Heródoto é chamado de pai da História.",
+  "As crônicas medievais eram escritas por monges.",
+  "Foram quatro as causas da queda."
+ ],
+ "temas": [
+  "historia antiga",
+  "idade media"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 2.5,
+ "duracao_max": 6.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "texto",
+   "descricao": "número do passo",
+   "obrigatorio": true,
+   "max_car": 3,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "1"
+  },
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Descubra quem escreveu o documento e para quem."
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {
+  "numero": "stamp"
+ },
+ "notas": ""
+}

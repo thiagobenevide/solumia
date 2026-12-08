@@ -1,0 +1,121 @@
+{
+ "id": "dois_numeros_sac_primeira_ultima",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra que a parcela de um financiamento SAC encolhe com o tempo: a primeira parcela, alta, ao lado da última, bem menor.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "No SAC você começa pagando R$ 3.233 de parcela e termina pagando só R$ 840.",
+  "A primeira parcela do financiamento pesa, mas ela vai caindo todo mês até a última.",
+  "Em trinta anos, a parcela despenca de R$ 3.233 para R$ 840.",
+  "Quem escolhe SAC paga mais no começo e muito menos no fim do contrato.",
+  "Compare: a parcela do mês um e a do mês trezentos e sessenta, no mesmo financiamento."
+ ],
+ "exemplos_nao": [
+  "O financiamento de R$ 300 mil custa R$ 3.233 por mês. (um número só, sem mudança no tempo)",
+  "O juro do cartão é de 14% ao mês e a Selic está em 10%. (dois indicadores diferentes, não o mesmo contrato)",
+  "Em 2010 o dólar valia R$ 1,70 e hoje vale R$ 5,50. (não é parcela de financiamento)"
+ ],
+ "temas": [
+  "financiamento",
+  "parcela",
+  "tempo"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero_a",
+   "tipo": "numero",
+   "descricao": "valor da primeira parcela",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 12,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "R$ 3.233"
+  },
+  {
+   "nome": "numero_b",
+   "tipo": "numero",
+   "descricao": "valor da última parcela",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 12,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "R$ 840"
+  },
+  {
+   "nome": "rotulo_a",
+   "tipo": "texto",
+   "descricao": "quando ocorre a primeira parcela",
+   "obrigatorio": false,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "1ª parcela"
+  },
+  {
+   "nome": "rotulo_b",
+   "tipo": "texto",
+   "descricao": "quando ocorre a última parcela",
+   "obrigatorio": false,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "360ª parcela"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "o que está sendo comparado",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Parcela no SAC: R$ 300 mil em 30 anos"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero_a",
+  "numero_b"
+ ],
+ "sfx": {
+  "numero_b": "ding"
+ },
+ "notas": "Usa só dois números do mesmo contrato; os valores do exemplo vêm de R$ 300 mil, 30 anos, 0,8% ao mês."
+}

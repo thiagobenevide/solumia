@@ -1,0 +1,108 @@
+{
+ "id": "ranking_taxas_que_corroem",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Ordena taxas e custos de investimento do mais pesado ao mais leve, mostrando quanto cada um come do retorno ao longo do tempo.",
+ "intencoes": [
+  "comparacao",
+  "lista",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "A previdência cobra 3% ao ano, o fundo de ações 2% e o ETF só 0,3%.",
+  "Veja o que cada taxa leva do seu dinheiro: administração 2%, performance 20%, corretagem 0,5%.",
+  "O fundo com taxa de 2% ao ano devora quase um terço do ganho em 30 anos.",
+  "Os custos em ordem: taxa de carregamento 5%, administração 2%, custódia 0,2%.",
+  "Entre os investimentos, o que mais cobra é o fundo de previdência com taxa de 3%.",
+  "Imposto de renda: 22,5% até 180 dias, 15% depois de dois anos."
+ ],
+ "exemplos_nao": [
+  "Em 2024, a bolsa rendeu 12% e a renda fixa 10%.",
+  "Abra uma conta e escolha um fundo de baixo custo.",
+  "A taxa Selic subiu para 14,75%."
+ ],
+ "temas": [
+  "investimentos",
+  "custos",
+  "longo prazo"
+ ],
+ "neutra": true,
+ "tom": [
+  "urgente",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "custos ou taxas; valor é a taxa com o símbolo, já ordenada do maior para o menor",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 8,
+   "min_itens": 3,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Previdência",
+     "valor": "3%"
+    },
+    {
+     "rotulo": "Fundo de ações",
+     "valor": "2%"
+    },
+    {
+     "rotulo": "Corretagem",
+     "valor": "0,5%"
+    },
+    {
+     "rotulo": "ETF",
+     "valor": "0,3%"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "etiqueta no topo em caixa alta",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "TAXA POR ANO"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "origem do dado, discreta",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: B3, 2025"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": ""
+}

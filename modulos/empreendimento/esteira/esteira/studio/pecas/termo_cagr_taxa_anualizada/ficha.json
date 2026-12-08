@@ -1,0 +1,92 @@
+{
+ "id": "termo_cagr_taxa_anualizada",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Define CAGR, a taxa de crescimento anual composta: o ritmo fixo por ano que levaria um valor inicial ao final.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "CAGR é a taxa anual que, aplicada todo ano, leva R$ 10 mil a R$ 20 mil em seis anos.",
+  "Quando o fundo diz que rendeu 120% em dez anos, o CAGR mostra quanto isso dá por ano.",
+  "Para comparar investimentos de prazos diferentes, use o CAGR.",
+  "CAGR significa taxa composta de crescimento anual.",
+  "A média simples engana; o CAGR conta o crescimento sobre o crescimento."
+ ],
+ "exemplos_nao": [
+  "A Selic é a taxa básica de juros do país. (outro termo)",
+  "Rentabilidade de 12% no último ano. (um ano só, sem composição)",
+  "Quem investe todo mês com disciplina chega lá. (frase de motivação, não definição)"
+ ],
+ "temas": [
+  "rentabilidade",
+  "juros compostos",
+  "sigla"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica"
+ ],
+ "energia": "baixa",
+ "peso": "texto",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 12.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "termo definido",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "CAGR"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "definição simples com exemplo numérico curto",
+   "obrigatorio": true,
+   "max_car": 200,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "A taxa fixa por ano que leva do valor inicial ao final. R$ 10 mil virarem R$ 20 mil em 6 anos dá cerca de 12% ao ano."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "pergunta ou chamada curta",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quanto rendeu, por ano?"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "termo",
+  "definicao"
+ ],
+ "sfx": {
+  "termo": "stamp"
+ },
+ "notas": "2^(1/6) = 1,122, ou seja, 12,2% ao ano, usado no exemplo."
+}

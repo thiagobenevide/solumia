@@ -1,0 +1,112 @@
+{
+ "id": "barras_forca_da_mordida",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Compara a força da mordida de um humano, um leão, um hipopótamo e um crocodilo, com a barra do crocodilo enorme perto das outras.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "A mordida humana faz uns 160 PSI, e a do crocodilo-de-água-salgada passa de 3.700.",
+  "O leão morde com cerca de 650 PSI, bem mais que a gente.",
+  "O hipopótamo morde com quase 1.800 PSI.",
+  "Nenhum animal vivo morde com mais força do que o crocodilo-de-água-salgada.",
+  "A mordida do crocodilo é mais de vinte vezes a nossa."
+ ],
+ "exemplos_nao": [
+  "O crocodilo-de-água-salgada pode passar de 6 metros de comprimento.",
+  "Os tubarões trocam de dentes durante toda a vida.",
+  "Em 2012, um crocodilo foi medido em laboratório pela primeira vez."
+ ],
+ "temas": [
+  "animais",
+  "forca",
+  "recordes"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 7.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Animal e força da mordida, em ordem crescente",
+   "obrigatorio": true,
+   "max_car": 18,
+   "max_valor": 10,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Humano",
+     "valor": "160"
+    },
+    {
+     "rotulo": "Leão",
+     "valor": "650"
+    },
+    {
+     "rotulo": "Hipopótamo",
+     "valor": "1.800"
+    },
+    {
+     "rotulo": "Crocodilo",
+     "valor": "3.700"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título com a unidade",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Força da mordida (PSI)"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Fonte do dado",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: estudos de biomecânica"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "pop",
+  "ultimo": "boom"
+ },
+ "notas": ""
+}

@@ -1,0 +1,100 @@
+{
+ "id": "etapas_portabilidade_de_credito",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Explica em etapas como trocar uma dívida cara para outro banco por portabilidade, da simulação à quitação no banco antigo.",
+ "intencoes": [
+  "processo",
+  "lista",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Portabilidade é levar sua dívida para um banco que cobra menos juros.",
+  "Primeiro peça ao banco atual o saldo devedor e a taxa do contrato.",
+  "Depois simule em outros bancos e escolha a menor taxa e o menor CET.",
+  "O banco novo faz a proposta e pede a portabilidade ao antigo.",
+  "O banco antigo tem alguns dias para igualar a oferta ou deixar você sair.",
+  "Quando o contrato muda, o banco novo quita a dívida no antigo.",
+  "Você nunca precisa pagar nada para pedir a portabilidade, é um direito."
+ ],
+ "exemplos_nao": [
+  "Como negociar uma dívida atrasada com desconto à vista.",
+  "Os melhores bancos digitais para ter conta sem tarifa.",
+  "Uma lista das taxas de juro por tipo de crédito no Brasil."
+ ],
+ "temas": [
+  "portabilidade",
+  "divida",
+  "credito"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 8.0,
+ "duracao_max": 15.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "3 a 5 etapas da portabilidade, em ordem",
+   "obrigatorio": true,
+   "max_car": 46,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Peça o saldo devedor ao banco atual",
+    "Simule em outros bancos e compare o CET",
+    "O banco novo pede a portabilidade",
+    "O banco antigo pode cobrir a oferta",
+    "A dívida é quitada e o contrato muda"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada no alto",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Como pedir a portabilidade"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "origem das regras",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Banco Central"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {},
+ "notas": ""
+}

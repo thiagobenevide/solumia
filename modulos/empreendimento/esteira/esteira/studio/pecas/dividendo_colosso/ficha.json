@@ -1,0 +1,104 @@
+{
+ "id": "dividendo_colosso",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Quanto uma carteira ou empresa pagou em dividendos, num número colossal que conta, com o período em caixa alta fina e um traço que mede o intervalo.",
+ "intencoes": [
+  "numero",
+  "destaque"
+ ],
+ "exemplos_sim": [
+  "Essa carteira pagou 1.200 reais de dividendos só neste ano.",
+  "A empresa distribuiu 4 bilhões de reais em dividendos em 2025.",
+  "Ela recebe 800 reais por mês sem vender nenhuma ação.",
+  "O dividend yield foi de 9% ao ano.",
+  "São 36 mil reais em proventos acumulados em cinco anos.",
+  "Só de dividendos, entraram 15 mil reais na conta."
+ ],
+ "exemplos_nao": [
+  "Dividendo é a parte do lucro que a empresa divide com os acionistas.",
+  "Primeiro você abre a conta na corretora, depois escolhe as ações.",
+  "Em 2019 eram 5%, hoje são 9%."
+ ],
+ "temas": [
+  "investimentos",
+  "dividendos"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "valor ou percentual de dividendos, com unidade se houver",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 14,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "R$ 1.200"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "o que o número mede, curto, vai em caixa alta espaçada",
+   "obrigatorio": true,
+   "max_car": 32,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "EM DIVIDENDOS POR ANO"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "uma linha de apoio sobre a origem ou condição",
+   "obrigatorio": false,
+   "max_car": 70,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "sem vender nenhuma ação da carteira"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "etiqueta opcional acima do número",
+   "obrigatorio": false,
+   "max_car": 22,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "PROVENTOS"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {},
+ "notas": ""
+}

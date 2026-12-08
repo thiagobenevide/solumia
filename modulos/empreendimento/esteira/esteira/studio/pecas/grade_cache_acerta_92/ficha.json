@@ -1,0 +1,106 @@
+{
+ "id": "grade_cache_acerta_92",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "De cada 100 consultas, quantas o cache responde sem incomodar o banco de dados: o cache como atalho, mostrado numa grade de 100 pontos.",
+ "intencoes": [
+  "numero",
+  "comparacao"
+ ],
+ "exemplos_sim": [
+  "De cada cem vezes que alguém abre a lista de produtos, noventa e duas vêm do cache.",
+  "O cache é aquele atalho: 92 pedidos em 100 nem chegam ao banco de dados.",
+  "Quando você abre o feed e ele aparece na hora, é porque a resposta já estava guardada.",
+  "Só 8 de cada 100 consultas precisam ir até o banco buscar de novo.",
+  "A taxa de acerto do cache da loja é de 92%: quase tudo sai da memória."
+ ],
+ "exemplos_nao": [
+  "O banco de dados tem 92 tabelas.",
+  "A consulta ao banco leva 800 milissegundos.",
+  "Antes do cache o sistema caía; depois, aguentou a Black Friday."
+ ],
+ "temas": [
+  "cache",
+  "desempenho",
+  "banco de dados"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 7.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "Percentual de acerto do cache.",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 8,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "92%"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "O que o número mede.",
+   "obrigatorio": true,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "das consultas o cache responde sem tocar no banco"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "Linha de apoio.",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Só 8 em 100 vão até o banco buscar."
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título curto no alto.",
+   "obrigatorio": false,
+   "max_car": 32,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O atalho do cache"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {
+  "numero": "tick"
+ },
+ "notas": "Base: template percentual_grade. Sem vermelho: pontos que faltam não são falha."
+}

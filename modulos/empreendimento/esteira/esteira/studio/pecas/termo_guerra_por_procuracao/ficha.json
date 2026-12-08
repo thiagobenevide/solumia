@@ -1,0 +1,92 @@
+{
+ "id": "termo_guerra_por_procuracao",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Define guerra por procuração em verbete, com a definição fechando nos casos reais da Guerra Fria.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "O que é uma guerra por procuração? Quando duas potências lutam por meio de outros países.",
+  "Na Guerra Fria, EUA e URSS evitaram o confronto direto e armaram lados opostos na Coreia, no Vietnã e no Afeganistão.",
+  "Foi assim que a Guerra Fria esquentou longe de Washington e Moscou.",
+  "Uma guerra por procuração tem financiamento e armas de fora, mas soldados locais.",
+  "Angola e Coreia foram palcos de guerras por procuração."
+ ],
+ "exemplos_nao": [
+  "A Guerra Fria foi a disputa entre EUA e URSS de 1947 a 1991.",
+  "A Doutrina Truman prometeu apoio a países ameaçados pelo comunismo.",
+  "O Pacto de Varsóvia foi a aliança militar soviética."
+ ],
+ "temas": [
+  "guerra fria",
+  "conceito",
+  "geopolítica"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 6.0,
+ "duracao_max": 12.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "O termo",
+   "obrigatorio": true,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Guerra por procuração"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "Definição simples, terminando nos casos reais",
+   "obrigatorio": true,
+   "max_car": 200,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Duas potências lutam sem se enfrentar, armando lados opostos em outro país, como na Coreia e no Vietnã."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "Pergunta em cima",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O que significa?"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "termo"
+ ],
+ "sfx": {
+  "termo": "type"
+ },
+ "notas": "Última parte da definição traz os exemplos."
+}

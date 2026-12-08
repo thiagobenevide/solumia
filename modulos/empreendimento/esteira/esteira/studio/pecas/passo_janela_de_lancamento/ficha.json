@@ -1,0 +1,79 @@
+{
+ "id": "passo_janela_de_lancamento",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra um passo de uma missão espacial com a contagem regressiva no círculo (T-10, T-3) e a ação feita naquele instante.",
+ "intencoes": [
+  "processo"
+ ],
+ "exemplos_sim": [
+  "T menos dez minutos: a equipe confere o combustível e libera o foguete para a contagem final.",
+  "Passo três: esperar a janela de lançamento, o momento em que Terra e Marte estão bem alinhados.",
+  "Segundo passo da missão: o foguete se livra do primeiro estágio e segue com a parte que sobrou.",
+  "No último passo, a sonda abre o paraquedas e desacelera na atmosfera.",
+  "Primeiro passo: escolher o dia certo para partir."
+ ],
+ "exemplos_nao": [
+  "A missão custou 2,5 bilhões de dólares.",
+  "Em 1969, o homem pisou na Lua.",
+  "O que faz um foguete subir?"
+ ],
+ "temas": [
+  "astronomia",
+  "missões",
+  "foguetes"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "urgente"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": false,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "texto",
+   "descricao": "Número do passo ou marca da contagem",
+   "obrigatorio": true,
+   "max_car": 8,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "T-3"
+  },
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "O que acontece neste passo",
+   "obrigatorio": true,
+   "max_car": 110,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Os motores acendem e o foguete deixa a plataforma."
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {
+  "circulo": "tick"
+ },
+ "notas": ""
+}

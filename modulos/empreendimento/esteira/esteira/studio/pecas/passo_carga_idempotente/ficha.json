@@ -1,0 +1,76 @@
+{
+ "id": "passo_carga_idempotente",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Apresenta um passo do método para pipelines confiáveis: tornar a carga idempotente, de modo que rodar de novo não duplique dados.",
+ "intencoes": [
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Passo um: faça a carga idempotente, para poder rodar de novo sem duplicar nada.",
+  "Passo dois: use MERGE no lugar de INSERT, assim a mesma linha não entra duas vezes.",
+  "Passo três: particione a tabela por data, e reprocessar um dia vira apagar e regravar só aquele dia.",
+  "Passo quatro: grave a data de cada execução, para saber o que já foi carregado.",
+  "Passo cinco: valide a contagem de linhas antes de publicar a tabela.",
+  "O próximo passo é guardar o dado bruto, para reprocessar quando houver erro."
+ ],
+ "exemplos_nao": [
+  "Idempotência significa que a mesma operação repetida dá sempre o mesmo resultado.",
+  "Três etapas formam o pipeline: extrair, limpar e carregar.",
+  "A carga de ontem processou 4,2 milhões de linhas."
+ ],
+ "temas": [
+  "engenharia de dados",
+  "pipeline",
+  "idempotência"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "Número do passo, exibido dentro do círculo.",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 3,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "2"
+  },
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "A ação do passo, em uma frase curta e direta, que pode citar um comando ou nome de coluna.",
+   "obrigatorio": true,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Use MERGE no lugar de INSERT, para rodar de novo sem duplicar linhas"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": ""
+}

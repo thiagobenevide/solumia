@@ -1,0 +1,99 @@
+{
+ "id": "etapas_espiral_da_morte",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra em quatro etapas como uma empresa em apuros entra na espiral em que cada corte piora o problema seguinte.",
+ "intencoes": [
+  "processo",
+  "lista",
+  "conceito",
+  "narrativa_passado"
+ ],
+ "exemplos_sim": [
+  "Primeiro o caixa aperta, depois corta-se o investimento, o produto piora e os clientes vão embora.",
+  "Menos clientes, menos caixa: o ciclo se repete até a empresa fechar.",
+  "A queda começa num corte pequeno e termina com a perda de clientes.",
+  "Cada passo da espiral piora o próximo: demissão, atraso, reclamação e cancelamento.",
+  "Quando o produto piora, a receita cai e a empresa corta de novo."
+ ],
+ "exemplos_nao": [
+  "A empresa fechou depois de 12 anos de operação.",
+  "Veja o gráfico de vendas por trimestre.",
+  "Os clientes reclamaram nas redes sociais.",
+  "Existem várias formas de gerir uma crise."
+ ],
+ "temas": [
+  "crise",
+  "falencia",
+  "ciclo"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "9:16",
+  "16:9"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "etapas curtas, em ordem de causa e efeito",
+   "obrigatorio": true,
+   "max_car": 45,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "O caixa aperta",
+    "Corta-se o investimento",
+    "O produto piora",
+    "Clientes cancelam"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada no alto",
+   "obrigatorio": false,
+   "max_car": 45,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "A espiral da morte"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "origem opcional",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": ""
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "itens": "pop"
+ },
+ "notas": ""
+}

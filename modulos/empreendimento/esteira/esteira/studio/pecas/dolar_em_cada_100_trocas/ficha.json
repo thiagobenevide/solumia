@@ -1,0 +1,107 @@
+{
+ "id": "dolar_em_cada_100_trocas",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra quantas de cada 100 trocas de moeda no mundo envolvem o dólar, numa grade de 100 pontos que acendem ao lado do número.",
+ "intencoes": [
+  "numero",
+  "comparacao",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Em 88 de cada 100 operações de câmbio no mundo, o dólar está de um lado.",
+  "Perto de 90% das trocas de moeda passam pelo dólar.",
+  "O dólar participa de quase nove de cada dez negociações no mercado de câmbio.",
+  "Mesmo com o euro, o dólar domina o comércio exterior: 88% das trocas.",
+  "De cada 100 trocas de moeda, só 12 não envolvem o dólar."
+ ],
+ "exemplos_nao": [
+  "A cotação do dólar hoje é R$ 5,30.",
+  "O dólar subiu 2% na semana.",
+  "Em 1944, Bretton Woods criou o novo sistema monetário."
+ ],
+ "temas": [
+  "moedas",
+  "dólar",
+  "comércio internacional"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "9:16",
+  "16:9"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "a porcentagem (os N primeiros pontos acendem)",
+   "obrigatorio": true,
+   "max_car": 8,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "88%"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "o que o número mede",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "das trocas de moeda no mundo têm o dólar de um lado"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "origem do dado",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Pesquisa trienal do BIS, 2022"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada no alto",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O reinado do dólar"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {
+  "numero": "tick"
+ },
+ "notas": ""
+}

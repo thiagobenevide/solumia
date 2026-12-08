@@ -1,0 +1,100 @@
+{
+ "id": "etapas_salto_da_estratosfera",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "A progressão visual acelera conforme a queda, destacando o momento em que Felix rompe a barreira do som.",
+ "intencoes": [
+  "processo",
+  "lista",
+  "narrativa_passado"
+ ],
+ "exemplos_sim": [
+  "Em 2012, Felix Baumgartner subiu de balão a 39 quilômetros de altura.",
+  "Ele abriu a porta da cápsula e saltou no vazio.",
+  "Em cerca de 50 segundos já tinha passado a velocidade do som.",
+  "A queda livre durou mais de quatro minutos até o paraquedas abrir.",
+  "Foi o primeiro humano a ultrapassar o som sem ajuda de um veículo."
+ ],
+ "exemplos_nao": [
+  "O Everest tem 8.849 metros de altura.",
+  "Os aviões comerciais voam a uns dez quilômetros de altitude.",
+  "Em 1960, Joseph Kittinger saltou de 31 km."
+ ],
+ "temas": [
+  "recordes",
+  "velocidade",
+  "historia"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "Etapas do salto, em ordem",
+   "obrigatorio": true,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Balão sobe 39 km em cerca de 2h30",
+    "Felix abre a porta e salta",
+    "Em 50 s passa a velocidade do som",
+    "Abre o paraquedas após 4min19s"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O salto da estratosfera"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Fonte",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: missão Red Bull Stratos, 2012"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {
+  "itens": "whoosh",
+  "ultimo": "boom"
+ },
+ "notas": ""
+}

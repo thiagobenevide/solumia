@@ -1,0 +1,110 @@
+{
+ "id": "rosca_vagas_por_trilha",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra como as vagas de tecnologia se dividem entre as trilhas da carreira (backend, dados, DevOps, front-end e outras), em fatias de rosca.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "De cada cem vagas de tecnologia, 32 são de backend, 18 de dados, 14 de DevOps, 20 de front-end e o resto de outras áreas.",
+  "Onde estão as oportunidades: backend lidera, mas dados e DevOps crescem mais rápido.",
+  "O mercado se divide assim: um terço em backend, um quinto em front-end e o restante espalhado.",
+  "Das 1.200 vagas abertas na plataforma, quase metade pede conhecimento de nuvem.",
+  "Dados e DevOps juntos já somam um terço das vagas de engenharia."
+ ],
+ "exemplos_nao": [
+  "Um sênior ganha o dobro de um pleno.",
+  "Foram três anos até a promoção para pleno.",
+  "Você precisa escolher uma trilha logo no começo."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.5,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "trilha e percentual das vagas; a soma deve fechar 100",
+   "obrigatorio": true,
+   "max_car": 16,
+   "max_valor": 6,
+   "min_itens": 3,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Backend",
+     "valor": "32"
+    },
+    {
+     "rotulo": "Front-end",
+     "valor": "20"
+    },
+    {
+     "rotulo": "Dados",
+     "valor": "18"
+    },
+    {
+     "rotulo": "DevOps",
+     "valor": "14"
+    },
+    {
+     "rotulo": "Outras",
+     "valor": "16"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "o que fica no furo da rosca",
+   "obrigatorio": false,
+   "max_car": 14,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "100 vagas"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada curta",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Onde estão as vagas"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "tick"
+ },
+ "notas": ""
+}

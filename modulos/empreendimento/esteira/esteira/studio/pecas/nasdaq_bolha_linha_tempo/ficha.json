@@ -1,0 +1,109 @@
+{
+ "id": "nasdaq_bolha_linha_tempo",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Conta a bolha da internet em marcos de data e evento, da euforia do começo à queda e à lenta recuperação.",
+ "intencoes": [
+  "narrativa_passado",
+  "dado_temporal",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Em 1995 a Netscape abriu capital e a corrida das ponto-com começou.",
+  "Em março de 2000, a Nasdaq passou dos 5.000 pontos pela primeira vez.",
+  "Entre 2000 e 2002, a Nasdaq perdeu cerca de 78% do valor.",
+  "Só em 2015 a Nasdaq voltou a superar o pico de 2000.",
+  "A bolha das ponto-com, em quatro datas."
+ ],
+ "exemplos_nao": [
+  "Explicar como funciona uma ação de tecnologia.",
+  "Mostrar a evolução do preço de uma ação mês a mês, como gráfico.",
+  "O Nasdaq subiu 2% ontem."
+ ],
+ "temas": [
+  "bolhas",
+  "ponto-com",
+  "Nasdaq"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "9:16",
+  "16:9"
+ ],
+ "duracao_min": 6.0,
+ "duracao_max": 12.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "de 3 a 5 marcos: data e evento curto",
+   "obrigatorio": true,
+   "max_car": 44,
+   "max_valor": 44,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "1995",
+     "valor": "Netscape abre capital e dispara no primeiro dia"
+    },
+    {
+     "rotulo": "Mar 2000",
+     "valor": "Nasdaq passa dos 5.000 pontos"
+    },
+    {
+     "rotulo": "2002",
+     "valor": "O índice já perdeu 78% do valor"
+    },
+    {
+     "rotulo": "2015",
+     "valor": "Nasdaq finalmente supera o pico de 2000"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "o tema do percurso",
+   "obrigatorio": false,
+   "max_car": 32,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "A bolha das ponto-com"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "origem do dado",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: Nasdaq"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "pares": "tick"
+ },
+ "notas": ""
+}

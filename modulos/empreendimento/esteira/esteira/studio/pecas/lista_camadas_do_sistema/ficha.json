@@ -1,0 +1,102 @@
+{
+ "id": "lista_camadas_do_sistema",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Apresenta as camadas do sistema em uma sequência vertical descendente, simulando o fluxo de uma requisição com marcadores e fios conectores.",
+ "intencoes": [
+  "lista",
+  "processo",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Todo sistema tem camadas: a interface, a API, as regras de negócio, o acesso a dados e o banco.",
+  "Uma requisição desce por cinco camadas: apresentação, gateway, serviço, repositório e banco de dados.",
+  "Na arquitetura em camadas, cada uma só conversa com a de baixo.",
+  "As camadas do nosso sistema: tela, API, regra de negócio, integração com o ERP, banco.",
+  "Pense assim: quem pede, quem decide, quem guarda.",
+  "Separar em camadas deixa trocar o banco sem mexer na tela."
+ ],
+ "exemplos_nao": [
+  "Em 2020 o sistema foi dividido em serviços. (marco histórico)",
+  "Os passos para subir um deploy são: build, teste, publicação. (processo de ações; use etapas)",
+  "O banco aguenta 800 leituras por segundo. (um número)",
+  "Camadas é o nome dado à separação de responsabilidades. (definição de um só termo)"
+ ],
+ "temas": [
+  "arquitetura de software",
+  "camadas",
+  "banco de dados"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 11.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "de três a cinco camadas, de cima para baixo, com o papel de cada uma",
+   "obrigatorio": true,
+   "max_car": 44,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Interface: o que o usuário vê",
+    "API e gateway: porta de entrada",
+    "Serviços: as regras de negócio",
+    "Integração: conversa com o ERP",
+    "Banco de dados: onde tudo fica"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "o que a lista mostra",
+   "obrigatorio": false,
+   "max_car": 45,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "As camadas do sistema, de cima para baixo"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "origem opcional",
+   "obrigatorio": false,
+   "max_car": 35,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Arquitetura em camadas"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {
+  "itens": "click"
+ },
+ "notas": ""
+}

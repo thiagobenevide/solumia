@@ -1,0 +1,107 @@
+{
+ "id": "numero_ultimo_dia_1918",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "A pergunta surge isolada, seguida por um traço que mede o tempo de tensão até a revelação impactante do número de mortos.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "No dia 11 de novembro de 1918, a guerra acabou às onze da manhã, mas morreram quase 2.700 soldados naquele dia.",
+  "O armistício foi assinado de madrugada, e mesmo assim os generais mandaram atacar até a hora marcada.",
+  "Quantos morreram nas últimas seis horas de uma guerra que já estava decidida? Cerca de 2.700.",
+  "Henry Gunther foi morto às 10h59, um minuto antes do cessar-fogo.",
+  "No último dia da guerra houve mais baixas do que no Dia D."
+ ],
+ "exemplos_nao": [
+  "A Primeira Guerra durou de 1914 a 1918.",
+  "O Tratado de Versalhes foi assinado em 1919.",
+  "A Alemanha perdeu colônias e território depois da guerra."
+ ],
+ "temas": [
+  "primeira guerra",
+  "armistício",
+  "1918"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "Mortos no último dia, só o número",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 8,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "2700"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "O que o número mede",
+   "obrigatorio": true,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "soldados mortos"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "Linha de contexto sobre o horário",
+   "obrigatorio": false,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "11 de novembro de 1918, com o armistício já assinado"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "A pergunta que abre a peça",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quantos morreram no último dia?"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {
+  "numero": "tick"
+ },
+ "notas": "Dado-chave por último: a pergunta fica sozinha antes do número."
+}

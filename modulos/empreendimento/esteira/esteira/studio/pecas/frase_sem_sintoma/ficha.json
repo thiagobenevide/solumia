@@ -1,0 +1,91 @@
+{
+ "id": "frase_sem_sintoma",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Destaca uma frase forte de que a ausência de sintoma não significa ausência de doença, com a palavra-chave sublinhada.",
+ "intencoes": [
+  "citacao",
+  "destaque",
+  "alerta",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Não sentir nada não quer dizer que está tudo bem: a pressão alta é silenciosa.",
+  "Quem se sente bem também precisa de exame, porque muita doença só dá sinal quando já avançou.",
+  "Colesterol alto não dói, e é justamente por isso que ele é perigoso.",
+  "O diabetes pode passar anos sem avisar.",
+  "Remédio que faz bem para um nem sempre faz bem para outro."
+ ],
+ "exemplos_nao": [
+  "Em 2019, 24 por cento dos adultos tinham hipertensão.",
+  "Passo um: meça a pressão.",
+  "Se inscreva no canal para ver mais."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "texto",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "frase completa; palavra-chave entre asteriscos",
+   "obrigatorio": true,
+   "max_car": 110,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Não sentir nada não quer dizer que está tudo bem: a pressão alta é *silenciosa*."
+  },
+  {
+   "nome": "autor",
+   "tipo": "texto",
+   "descricao": "autoria ou fonte",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Cardiologia, regra de ouro"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "chamada curta acima",
+   "obrigatorio": false,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Atenção"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {
+  "frase": "stamp"
+ },
+ "notas": ""
+}

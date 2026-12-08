@@ -1,0 +1,121 @@
+{
+ "fundo_tela_cheia": "tela",
+ "elementos": [
+  {
+   "tipo": "caixa",
+   "nome": "Topo",
+   "regiao": "topo",
+   "alinhar": "inicio",
+   "filhos": [
+    {
+     "tipo": "texto",
+     "nome": "Kicker",
+     "conteudo": "{{kicker}}",
+     "nivel": "rotulo",
+     "cor": "destaque",
+     "peso": 700,
+     "caps": true,
+     "tracking": 120,
+     "se": {
+      "encaixe": "kicker"
+     },
+     "tam": 0.03
+    }
+   ]
+  },
+  {
+   "tipo": "caixa",
+   "nome": "Centro",
+   "regiao": "centro",
+   "disposicao": "linha",
+   "pesos": [
+    0.05,
+    1.0,
+    0.25
+   ],
+   "espaco": 0.03,
+   "alinhar": "inicio",
+   "filhos": [
+    {
+     "tipo": "retangulo",
+     "nome": "Barra",
+     "w": 0.012,
+     "cor": "destaque",
+     "raio": 0.004
+    },
+    {
+     "tipo": "texto",
+     "nome": "Frase",
+     "conteudo": "{{frase}}",
+     "nivel": "corpo",
+     "fonte": "fD",
+     "peso": 300,
+     "tam": 0.05
+    },
+    {
+     "nome": "Grifo",
+     "tipo": "retangulo",
+     "h": 0.02,
+     "cor": "destaque",
+     "w": 0.3
+    }
+   ]
+  },
+  {
+   "tipo": "caixa",
+   "nome": "Base",
+   "regiao": "base",
+   "alinhar": "inicio",
+   "filhos": [
+    {
+     "tipo": "texto",
+     "nome": "Autor",
+     "conteudo": "{{autor}}",
+     "nivel": "corpo",
+     "cor": "apoio",
+     "se": {
+      "encaixe": "autor"
+     },
+     "tam": 0.035
+    }
+   ]
+  }
+ ],
+ "animacoes": [
+  {
+   "anim": "entrar",
+   "alvo": "Kicker",
+   "de": "aparecer",
+   "t": 0.0,
+   "dur": 0.4
+  },
+  {
+   "anim": "tracar",
+   "alvo": "Barra",
+   "t": 0.1,
+   "dur": "0.6v",
+   "vertical": true
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Frase",
+   "de": "aparecer",
+   "t": 0.5,
+   "dur": 0.8
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Autor",
+   "de": "aparecer",
+   "t": 1.8,
+   "dur": 0.5
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Grifo",
+   "de": "aparecer",
+   "t": 1.8,
+   "dur": 0.5
+  }
+ ]
+}

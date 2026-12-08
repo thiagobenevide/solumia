@@ -1,0 +1,91 @@
+{
+ "id": "frase_o_que_fica",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Frase de princípio de que o que conta no salário não é quanto entra, e sim quanto sobra, com a palavra-chave sublinhada por uma barra.",
+ "intencoes": [
+  "citacao",
+  "destaque",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Não importa o quanto você ganha, importa o quanto fica.",
+  "Salário alto com gasto alto continua sendo salário baixo.",
+  "Riqueza não é o que você recebe, é o que sobra.",
+  "Ganhar mais sem guardar é só gastar mais.",
+  "O que entra paga as contas; o que fica compra a sua liberdade."
+ ],
+ "exemplos_nao": [
+  "Meu salário é de 5 mil reais.",
+  "A Selic subiu para 15%.",
+  "Vou mostrar cinco formas de guardar dinheiro."
+ ],
+ "temas": [
+  "salário",
+  "patrimônio"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Não importa o que *entra*, importa o que *fica*."
+  },
+  {
+   "nome": "autor",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Regra básica do patrimônio"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Salário não é riqueza"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {},
+ "notas": ""
+}

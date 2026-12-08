@@ -1,0 +1,97 @@
+{
+ "id": "lista_ferramentas_banco_central",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Apresenta em lista vertical as ferramentas de que um banco central dispõe para controlar a economia: juros, compra de títulos, reservas dos bancos e câmbio.",
+ "intencoes": [
+  "lista",
+  "processo",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "O banco central tem três armas: os juros, o compulsório e a compra de títulos.",
+  "Para segurar a inflação, o Banco Central pode subir a Selic.",
+  "Para estimular a economia, ele pode comprar títulos e injetar dinheiro.",
+  "Ele também pode vender dólares das reservas para segurar o câmbio.",
+  "Há quatro ferramentas que decidem o preço do dinheiro."
+ ],
+ "exemplos_nao": [
+  "A Selic fechou o ano em 15%.",
+  "Em 2008 o Fed reduziu os juros a zero.",
+  "Os bancos centrais foram criados no século XVII."
+ ],
+ "temas": [
+  "moedas",
+  "banco central",
+  "política monetária"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "cada ferramenta numa frase curta",
+   "obrigatorio": true,
+   "max_car": 48,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Juros: o preço do dinheiro",
+    "Compulsório: o que o banco deve guardar",
+    "Compra de títulos: injeta dinheiro",
+    "Reservas: dólares para segurar o câmbio"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "As armas do banco central"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: Banco Central"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {},
+ "notas": ""
+}

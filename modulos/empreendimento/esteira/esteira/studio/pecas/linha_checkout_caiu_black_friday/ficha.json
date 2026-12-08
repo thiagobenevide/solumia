@@ -1,0 +1,115 @@
+{
+ "id": "linha_checkout_caiu_black_friday",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Conta minuto a minuto como um checkout cai na noite da promoção: do pico de acessos à fila cheia e à loja fora do ar.",
+ "intencoes": [
+  "narrativa_passado",
+  "dado_temporal",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Às 19h58 a promoção abre e os acessos triplicam; às 20h31 a loja está fora do ar.",
+  "Em 33 minutos a loja saiu de vendendo bem para fora do ar: veja o que quebrou em cada passo.",
+  "Primeiro o checkout ficou lento, depois a fila de pagamentos encheu, por fim o banco recusou conexões.",
+  "Foi assim que a falha do banco derrubou o site da loja na Black Friday.",
+  "Primeiro um pouco de lentidão, depois as filas acumulando e, no fim, tudo parado."
+ ],
+ "exemplos_nao": [
+  "Em 2008 a crise dos bancos começou em setembro.",
+  "Os microsserviços se comunicam por filas e APIs.",
+  "Um monólito é uma aplicação em um bloco só."
+ ],
+ "temas": [
+  "incidente",
+  "escala",
+  "e-commerce"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 6.0,
+ "duracao_max": 12.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Horário (rótulo) e o que aconteceu (valor), em ordem. O último é o desfecho.",
+   "obrigatorio": true,
+   "max_car": 10,
+   "max_valor": 38,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "19h58",
+     "valor": "Promoção abre, acessos triplicam"
+    },
+    {
+     "rotulo": "20h03",
+     "valor": "Checkout começa a demorar"
+    },
+    {
+     "rotulo": "20h07",
+     "valor": "Fila de pagamentos enche"
+    },
+    {
+     "rotulo": "20h12",
+     "valor": "Banco recusa conexões"
+    },
+    {
+     "rotulo": "20h31",
+     "valor": "Loja fora do ar"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título curto.",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "A noite em que o checkout caiu"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Nota de origem.",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Linha do tempo de um incidente típico"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "click"
+ },
+ "notas": "Base: template linha_do_tempo. Horários sem data para caber; evento com até 38 caracteres."
+}

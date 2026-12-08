@@ -1,0 +1,106 @@
+{
+ "id": "rosca_parcela_juros",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra quanto de uma parcela de financiamento vai para juros e quanto realmente abate a dívida, numa rosca em que a fatia dos juros domina.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "Na primeira parcela do financiamento, 70% vai só para juros e 30% abate a dívida.",
+  "De cada parcela de 2 mil reais, 1.400 é juro puro.",
+  "No começo, o banco fica com a maior parte da parcela.",
+  "Do que você paga no início, só uma fatia pequena diminui o saldo devedor.",
+  "Olha como a parcela se divide: juros, amortização e seguro.",
+  "Metade do que você paga todo mês na faculdade financiada é juro."
+ ],
+ "exemplos_nao": [
+  "Financiar um imóvel é o sonho de muita gente.",
+  "O saldo devedor foi calculado pelo sistema Price.",
+  "Quanto você gasta com moradia?",
+  "A reserva de emergência deve ter seis meses de gastos."
+ ],
+ "temas": [
+  "financiamento",
+  "juros",
+  "dívida"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "as partes da parcela e seus percentuais, a maior primeiro (a dos juros)",
+   "obrigatorio": true,
+   "max_car": 18,
+   "max_valor": 6,
+   "min_itens": 2,
+   "max_itens": 4,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Juros",
+     "valor": "70"
+    },
+    {
+     "rotulo": "Amortização",
+     "valor": "25"
+    },
+    {
+     "rotulo": "Seguro e taxas",
+     "valor": "5"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "o valor da parcela no furo",
+   "obrigatorio": false,
+   "max_car": 12,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "R$ 2.000"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "em que momento da dívida",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Para onde vai a 1ª parcela"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "pares": "swoosh"
+ },
+ "notas": "Template rosca."
+}

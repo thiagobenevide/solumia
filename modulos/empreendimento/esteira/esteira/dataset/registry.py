@@ -148,6 +148,11 @@ def _events() -> dict[str, list[dict]]:
     return ev
 
 
+# Tasks whose output is checked by execution (compile + render + measured gate): a version that passed the gate
+# with no human verdict yet is "prata" (silver), a training example kept apart from the human-approved gold.
+SILVER_TASKS = {"peca_animar"}
+
+
 def usage(r: dict) -> str:
     """Para que o registro serve no treino (regras do §4)."""
     h = (r.get("humano") or {}).get("veredito")
@@ -160,7 +165,11 @@ def usage(r: dict) -> str:
         return "dpo_ruim"
     if h == "ajuste":
         return "dpo_ruim"  # a versão seguinte (filha) é a boa
-    return "descartar" if not ok else "pendente"
+    if not ok:
+        return "descartar"
+    if r["tarefa"] in SILVER_TASKS and r.get("portao") and h is None:
+        return "prata"
+    return "pendente"
 
 
 def records(task: str | None = None, app: str | None = None) -> Iterator[dict]:

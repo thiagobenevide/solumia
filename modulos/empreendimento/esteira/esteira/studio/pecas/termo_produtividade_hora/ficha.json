@@ -1,0 +1,88 @@
+{
+ "id": "termo_produtividade_hora",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Define produtividade como o rendimento por hora, usando blocos de tempo para mostrar que trabalhar muito nem sempre é produzir bem.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Produtividade é quanto você entrega por hora de trabalho.",
+  "Chamamos de horas de foco os períodos em que você trabalha sem interrupção.",
+  "Curva de aprendizado é o ritmo em que você melhora ao repetir uma tarefa.",
+  "Custo de oportunidade é o que você deixa de ganhar ao escolher uma opção.",
+  "Senioridade é o nível de experiência e responsabilidade de um profissional."
+ ],
+ "exemplos_nao": [
+  "Você trabalha demais?",
+  "Em 2023, a produtividade subiu 2%.",
+  "Siga o canal para mais dicas."
+ ],
+ "temas": [
+  "produtividade"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 12.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "Termo definido",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Produtividade"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "Definição curta e direta",
+   "obrigatorio": true,
+   "max_car": 140,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quanto você entrega por hora de trabalho: não é trabalhar muito, é render bem."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "Etiqueta acima do termo",
+   "obrigatorio": false,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Conceito"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "termo"
+ ],
+ "sfx": {},
+ "notas": ""
+}

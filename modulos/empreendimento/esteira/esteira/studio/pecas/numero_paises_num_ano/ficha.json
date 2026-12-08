@@ -1,0 +1,105 @@
+{
+ "id": "numero_paises_num_ano",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Destaca mudanças históricas com um contador rítmico que acende marcas individuais para cada unidade, criando um efeito de metrônomo visual.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Em 1960, 17 países africanos conquistaram a independência.",
+  "A União Soviética se dissolveu em 15 repúblicas.",
+  "Em 1947, a Índia e o Paquistão nasceram do mesmo império.",
+  "A ONU começou em 1945 com 51 países.",
+  "Depois da Primeira Guerra, 4 impérios deixaram de existir.",
+  "Em 1991, a Iugoslávia começou a se partir em seis repúblicas."
+ ],
+ "exemplos_nao": [
+  "Em 1789 o povo tomou a Bastilha.",
+  "A Alemanha perdeu parte do território no Tratado de Versalhes.",
+  "Quem lucrou mais com a guerra?"
+ ],
+ "temas": [
+  "independencias",
+  "descolonizacao"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 7.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "quantidade de países ou entes, até 30 para as marcas",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 3,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "17"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "o que o número conta",
+   "obrigatorio": true,
+   "max_car": 44,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "países africanos independentes"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "ano ou frase de apoio",
+   "obrigatorio": false,
+   "max_car": 70,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Tudo isso em 1960, o Ano da África"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada curta",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Um só ano"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {},
+ "notas": ""
+}

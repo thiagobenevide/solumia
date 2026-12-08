@@ -1,0 +1,108 @@
+{
+ "id": "rosca_gasto_exercito_roma",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra como um império antigo dividia o dinheiro entre exército e o resto, em rosca com a maior fatia destacada e o total no furo.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "Quase 70% do orçamento do Império Romano ia para pagar o exército.",
+  "Na Esparta clássica, a maior parte da vida e da riqueza girava em torno da guerra.",
+  "Da arrecadação de um senhor feudal, boa parte ia para castelos e cavaleiros.",
+  "Nos tributos de Atenas, a frota consumia mais da metade do dinheiro.",
+  "Do tesouro de um califado, uma fatia enorme ficava com os salários das tropas."
+ ],
+ "exemplos_nao": [
+  "O exército romano tinha 30 legiões na época de Augusto.",
+  "Em quanto tempo os romanos construíam uma estrada?",
+  "A Idade Média durou aproximadamente mil anos."
+ ],
+ "temas": [
+  "economia antiga",
+  "roma",
+  "guerra"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "de 3 a 5 fatias; a de maior valor ganha o destaque",
+   "obrigatorio": true,
+   "max_car": 20,
+   "max_valor": 6,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Exército",
+     "valor": "70"
+    },
+    {
+     "rotulo": "Administração",
+     "valor": "15"
+    },
+    {
+     "rotulo": "Obras públicas",
+     "valor": "10"
+    },
+    {
+     "rotulo": "Pão e circo",
+     "valor": "5"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "o que aparece no furo",
+   "obrigatorio": false,
+   "max_car": 14,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "100%"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "o que a rosca divide",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Para onde ia o dinheiro de Roma (estimativa)"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": ""
+}

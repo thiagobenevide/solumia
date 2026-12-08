@@ -1,0 +1,115 @@
+{
+ "id": "linha_big_bang_primeiros_marcos",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Uma linha do tempo elegante que escala o tempo e destaca o último marco com um brilho dourado pulsante.",
+ "intencoes": [
+  "narrativa_passado",
+  "dado_temporal",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Com um segundo de vida, o universo já era um caldo de dez bilhões de graus.",
+  "Três minutos depois do Big Bang, prótons e nêutrons se juntaram e nasceram os primeiros núcleos.",
+  "Só 380 mil anos depois a luz conseguiu escapar, e o universo ficou transparente.",
+  "Passaram-se centenas de milhões de anos no escuro até acenderem as primeiras estrelas.",
+  "Do Big Bang até hoje foram 13,8 bilhões de anos, e tudo começou com uma sopa quente.",
+  "Em apenas três minutos o universo fabricou quase todo o hélio que existe."
+ ],
+ "exemplos_nao": [
+  "O universo tem cerca de 13,8 bilhões de anos.",
+  "Se o universo fosse um ano, os humanos apareceriam nos últimos minutos de dezembro.",
+  "A radiação cósmica de fundo está a 2,7 kelvin.",
+  "Em 1965, Penzias e Wilson detectaram um chiado que não sumia."
+ ],
+ "temas": [
+  "cosmologia",
+  "big_bang",
+  "tempo"
+ ],
+ "neutra": true,
+ "tom": [
+  "calma",
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 8.0,
+ "duracao_max": 16.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Tempo desde o Big Bang (rótulo) e o que aconteceu (valor), em ordem cronológica.",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 56,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "1 segundo",
+     "valor": "O universo tem 10 bilhões de graus"
+    },
+    {
+     "rotulo": "3 minutos",
+     "valor": "Nascem os primeiros núcleos de átomos"
+    },
+    {
+     "rotulo": "380 mil anos",
+     "valor": "A luz se solta e o universo fica transparente"
+    },
+    {
+     "rotulo": "200 milhões de anos",
+     "valor": "Acendem as primeiras estrelas"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título curto no topo.",
+   "obrigatorio": false,
+   "max_car": 44,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Do Big Bang à primeira estrela"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Origem dos dados.",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Modelo cosmológico padrão"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "marco": "tick",
+  "fim": "shimmer"
+ },
+ "notas": ""
+}

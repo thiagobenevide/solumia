@@ -1,0 +1,87 @@
+{
+ "id": "riscado_mitos_asteroides_cometas",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Desmente cinco ideias erradas sobre asteroides, cometas e meteoros, cada uma entrando e sendo riscada em sequência.",
+ "intencoes": [
+  "lista",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "Filme mostra asteroides colados uns nos outros, mas o cinturão é quase todo vazio",
+  "Estrela cadente não é estrela nenhuma, é um grão de poeira queimando na atmosfera",
+  "A cauda do cometa não vem atrás: ela sempre aponta para longe do Sol",
+  "Meteorito não cai em chamas: por dentro ele chega frio, às vezes gelado",
+  "Cometa não é bola de fogo, é uma bola de gelo sujo que esquenta perto do Sol",
+  "Todo mundo imagina o cinturão como um campo de rochas, mas as sondas passam sem esforço"
+ ],
+ "exemplos_nao": [
+  "O asteroide Apophis passará a 32 mil km da Terra em 2029",
+  "Júpiter tem 95 luas confirmadas",
+  "A Lua tem 12% de albedo e parece cinza"
+ ],
+ "temas": [
+  "astronomia",
+  "mitos",
+  "asteroides",
+  "cometas"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "Mitos curtos, escritos como a crença errada (o que será riscado)",
+   "obrigatorio": true,
+   "max_car": 70,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "O cinturão de asteroides é um campo cheio de rochas coladas",
+    "Estrela cadente é uma estrela caindo",
+    "A cauda do cometa sempre vem atrás dele",
+    "Meteorito chega ao chão em chamas",
+    "Cometa é uma bola de fogo"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 45,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Cinco erros sobre pedras no céu"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "risco": "swoosh",
+  "item": "tick"
+ },
+ "notas": ""
+}

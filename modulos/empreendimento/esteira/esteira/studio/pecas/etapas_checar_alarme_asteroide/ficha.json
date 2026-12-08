@@ -1,0 +1,98 @@
+{
+ "id": "etapas_checar_alarme_asteroide",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Ensina em quatro etapas como checar uma notícia alarmante de asteroide a caminho da Terra antes de acreditar.",
+ "intencoes": [
+  "processo",
+  "lista",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Viu a manchete 'asteroide vai atingir a Terra'? Primeiro ache a fonte oficial",
+  "Antes de entrar em pânico: a escala de Turim vai de 0 a 10, e quase tudo fica em 0",
+  "Um risco de 1 em 100 mil ainda é quase zero",
+  "Novas observações costumam derrubar o risco de um asteroide para zero",
+  "Como confirmar se um asteroide realmente ameaça a Terra: da fonte ao acompanhamento"
+ ],
+ "exemplos_nao": [
+  "O asteroide Bennu foi coletado pela sonda OSIRIS-REx",
+  "O impacto de Chicxulub extinguiu os dinossauros há 66 milhões de anos",
+  "Os asteroides ficam principalmente entre Marte e Júpiter"
+ ],
+ "temas": [
+  "asteroides",
+  "alarme falso",
+  "ciência",
+  "notícias"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "Passos curtos de verificação, em ordem",
+   "obrigatorio": true,
+   "max_car": 70,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 4,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Ache a fonte: NASA, ESA ou outra agência, não um print",
+    "Veja a escala de Turim: de 0 a 10, quase tudo é 0",
+    "Leia a probabilidade: 1 em milhões é quase zero",
+    "Espere novas medidas: o risco costuma cair a zero"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 55,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Notícia de asteroide: confira antes de temer"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: CNEOS/NASA"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "cartao": "pop"
+ },
+ "notas": ""
+}

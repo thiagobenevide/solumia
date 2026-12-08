@@ -1,0 +1,182 @@
+{
+ "fundo_tela_cheia": "tela",
+ "elementos": [
+  {
+   "tipo": "caixa",
+   "nome": "Topo",
+   "regiao": "topo",
+   "filhos": [
+    {
+     "tipo": "texto",
+     "nome": "Titulo",
+     "conteudo": "{{titulo}}",
+     "nivel": "destaque",
+     "fonte": "fD",
+     "peso": 700,
+     "se": {
+      "encaixe": "titulo"
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "caixa",
+   "nome": "Centro",
+   "regiao": "centro",
+   "disposicao": "coluna",
+   "pesos": [
+    1.0,
+    0.1,
+    0.5,
+    0.25,
+    0.25,
+    0.25
+   ],
+   "espaco": 0.015,
+   "filhos": [
+    {
+     "tipo": "texto",
+     "nome": "Numero",
+     "conteudo": "{{numero}}",
+     "nivel": "numero",
+     "fonte": "fD",
+     "peso": 800,
+     "cor": "texto",
+     "numero": true,
+     "tam": 0.25
+    },
+    {
+     "tipo": "retangulo",
+     "nome": "Traco",
+     "w": 0.35,
+     "h": 0.008,
+     "cor": "apoio",
+     "opacidade": 50.0
+    },
+    {
+     "tipo": "texto",
+     "nome": "Rotulo",
+     "conteudo": "{{rotulo}}",
+     "nivel": "destaque",
+     "peso": 600,
+     "se": {
+      "encaixe": "rotulo"
+     },
+     "cor": "apoio",
+     "alinhar": "centro",
+     "tam": 0.045
+    },
+    {
+     "nome": "Barra",
+     "tipo": "retangulo",
+     "proporcional": true,
+     "centralizar": true,
+     "h": 0.006,
+     "w": 0.3
+    },
+    {
+     "nome": "Desperdicio",
+     "tipo": "retangulo",
+     "proporcional": true,
+     "centralizar": true,
+     "h": 0.006,
+     "w": 0.3
+    },
+    {
+     "nome": "Regua",
+     "tipo": "retangulo",
+     "h": 0.006,
+     "cor": "apoio",
+     "opacidade": 50.0,
+     "w": 0.3
+    }
+   ]
+  },
+  {
+   "tipo": "caixa",
+   "nome": "Base",
+   "regiao": "base",
+   "filhos": [
+    {
+     "tipo": "texto",
+     "nome": "Contexto",
+     "conteudo": "{{contexto}}",
+     "nivel": "corpo",
+     "se": {
+      "encaixe": "contexto"
+     },
+     "cor": "apoio",
+     "alinhar": "centro",
+     "tam": 0.045
+    }
+   ]
+  }
+ ],
+ "animacoes": [
+  {
+   "anim": "entrar",
+   "alvo": "Titulo",
+   "de": "aparecer",
+   "t": 0,
+   "dur": "0.5v"
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Numero",
+   "de": "escala",
+   "t": 0.3,
+   "dur": "1.3v"
+  },
+  {
+   "anim": "contar",
+   "alvo": "Numero",
+   "t": 0.3,
+   "dur": "1.1v"
+  },
+  {
+   "anim": "tracar",
+   "alvo": "Traco",
+   "t": 0.6,
+   "dur": "0.6v"
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Rotulo",
+   "de": "baixo",
+   "t": 1.8,
+   "dur": "0.5v"
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Contexto",
+   "de": "aparecer",
+   "t": 1.8,
+   "dur": "0.5v"
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Barra",
+   "de": "aparecer",
+   "t": 0.5
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Desperdicio",
+   "de": "aparecer",
+   "t": 1.0
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Traco",
+   "de": "aparecer",
+   "t": 0.5,
+   "dur": 0.5
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Regua",
+   "de": "aparecer",
+   "t": 0.5
+  }
+ ]
+}

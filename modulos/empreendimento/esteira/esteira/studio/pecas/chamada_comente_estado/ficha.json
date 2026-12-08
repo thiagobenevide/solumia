@@ -1,0 +1,72 @@
+{
+ "id": "chamada_comente_estado",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Chamada para o espectador comentar o próprio estado ou cidade, com a frase grande e um botão de ação que pulsa embaixo.",
+ "intencoes": [
+  "chamada"
+ ],
+ "exemplos_sim": [
+  "Em que estado você mora? Conta nos comentários.",
+  "Quanto custa o aluguel na sua cidade? Comenta aqui.",
+  "Você sente a inflação no seu mercado? Responda abaixo.",
+  "Quer que eu compare dois estados? Diga quais nos comentários.",
+  "Qual indicador você quer que eu explique no próximo vídeo?"
+ ],
+ "exemplos_nao": [
+  "O PIB de São Paulo é o maior do país.",
+  "Por que o dólar subiu?",
+  "Passo 3: calcule o juro.",
+  "Este é o fim do capítulo."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "leve",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "A pergunta ou convite ao comentário",
+   "obrigatorio": true,
+   "max_car": 80,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "De qual estado você assiste? Quero saber quem é o PIB do momento."
+  },
+  {
+   "nome": "acao",
+   "tipo": "texto",
+   "descricao": "Texto do botão, imperativo e curto",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "COMENTE SEU ESTADO"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": ""
+}

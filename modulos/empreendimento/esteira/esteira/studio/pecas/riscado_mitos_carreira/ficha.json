@@ -1,0 +1,79 @@
+{
+ "id": "riscado_mitos_carreira",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Lista de mitos ou crenças de carreira que o espectador deve abandonar, cada um entrando na tela e sendo riscado por um traço.",
+ "intencoes": [
+  "lista",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "Pare de achar que quem tem diploma nunca fica desempregado.",
+  "Mitos que travam sua carreira: só o salário importa, trocar de emprego é ruim, estudar acaba na faculdade.",
+  "Não espere o chefe perceber o seu trabalho.",
+  "Deixe de acreditar que hora extra é produtividade.",
+  "Esqueça a ideia de que o primeiro emprego define toda a vida."
+ ],
+ "exemplos_nao": [
+  "Passo um: defina sua meta de salário.",
+  "A taxa de desemprego caiu para 6,2%.",
+  "Qual curso rende mais?"
+ ],
+ "temas": [
+  "carreira",
+  "mitos"
+ ],
+ "neutra": true,
+ "tom": [
+  "urgente",
+  "dramatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 14.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "Cada crença errada, curta e afirmativa",
+   "obrigatorio": true,
+   "max_car": 42,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Diploma garante emprego",
+    "Trocar de emprego é ruim",
+    "Hora extra é produtividade"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título da lista",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Mitos de carreira"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": ""
+}

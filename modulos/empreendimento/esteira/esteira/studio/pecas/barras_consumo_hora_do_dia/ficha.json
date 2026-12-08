@@ -1,0 +1,113 @@
+{
+ "id": "barras_consumo_hora_do_dia",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra como o consumo de eletricidade varia ao longo do dia, com as barras subindo até o pico do fim da tarde e início da noite.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "dado_temporal",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "O consumo de energia sobe de 60 GW às 6h para 95 GW às 19h.",
+  "Entre 18h e 21h a demanda de luz no Brasil chega ao pico do dia.",
+  "De madrugada o país usa menos da metade da energia do fim da tarde.",
+  "O chuveiro elétrico concentra o pico às 19h.",
+  "O pico de consumo vem justo quando o sol já se pôs e os painéis param."
+ ],
+ "exemplos_nao": [
+  "O consumo de energia cresce todo ano.",
+  "A demanda varia conforme a estação.",
+  "O Brasil tem a matriz mais limpa do G20."
+ ],
+ "temas": [
+  "consumo",
+  "demanda de energia"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "rotulo = horário; valor = consumo",
+   "obrigatorio": true,
+   "max_car": 10,
+   "max_valor": 8,
+   "min_itens": 4,
+   "max_itens": 7,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "3h",
+     "valor": "55"
+    },
+    {
+     "rotulo": "9h",
+     "valor": "78"
+    },
+    {
+     "rotulo": "13h",
+     "valor": "84"
+    },
+    {
+     "rotulo": "19h",
+     "valor": "95"
+    },
+    {
+     "rotulo": "23h",
+     "valor": "70"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Demanda de energia ao longo do dia (GW)"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: ONS"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": "barra de pico = herói"
+}

@@ -1,0 +1,107 @@
+{
+ "id": "linha_prazo_de_resgate",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Ordena investimentos pelo prazo para o dinheiro voltar à conta, do resgate imediato ao vencimento longo.",
+ "intencoes": [
+  "dado_temporal",
+  "processo",
+  "narrativa_passado"
+ ],
+ "exemplos_sim": [
+  "No Tesouro Selic o dinheiro volta em um dia útil; no CDB com carência, só em 90 dias.",
+  "Uma ação você vende hoje e recebe em dois dias; um título longo, só em 2035.",
+  "Cada investimento tem seu prazo: liquidez diária, 30 dias, 2 anos ou vencimento.",
+  "Previdência pode levar até 60 dias para o resgate cair na conta.",
+  "Quanto mais longo o prazo de resgate, maior o retorno que o banco costuma pagar."
+ ],
+ "exemplos_nao": [
+  "Em 2008 a crise financeira atingiu o mundo todo.",
+  "O dividendo cai na conta na data de pagamento.",
+  "Quantos reais você tem hoje na poupança?"
+ ],
+ "temas": [
+  "liquidez",
+  "renda fixa",
+  "prazo"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "rotulo = prazo curto, valor = o que é resgatado nesse prazo",
+   "obrigatorio": true,
+   "max_car": 12,
+   "max_valor": 40,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "D+1",
+     "valor": "Tesouro Selic"
+    },
+    {
+     "rotulo": "D+2",
+     "valor": "Ações e FIIs"
+    },
+    {
+     "rotulo": "90 DIAS",
+     "valor": "CDB com carência"
+    },
+    {
+     "rotulo": "2035",
+     "valor": "Título até o vencimento"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 45,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quando o dinheiro volta"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: regras de cada produto"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": ""
+}

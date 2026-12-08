@@ -35,6 +35,10 @@ REQUESTS = FOLDER / "pedidos.json"
 RECORD = FOLDER / "registro.jsonl"
 REFS = FOLDER / "referencias"
 REJECTED = FOLDER / "reprovadas"
+# Idea bank: batches of Claude ideas made ahead of time (while the subscription window is open), one JSON file per
+# batch, written atomically; `ideias` requests take from it before calling Claude, so the local LLM keeps working
+# after the quota is gone. A taken batch moves to `usadas/`.
+IDEA_BANK = FOLDER / "banco_ideias"
 GUIDE = P.FOLDER / "GUIA.md"
 GUIDE_EC = P.FOLDER / "GUIA_EC.md"
 GUIDE_N1_EC = P.FOLDER / "GUIA_N1_EC.md"
@@ -55,6 +59,7 @@ META_GAP = 2                 # peças por intenção × peso para a lacuna fecha
 WEIGHTS_GAP = ("2d", "2_5d")
 MODEL_LOCAL = "gemma-4-26b-a4b-it-ud-q3_k_xl"  # ia "local": MoE, ~50 tok/s; só motor html (EC não cabe em 16k)
 CAP_CALL = 0.8              # US$ por geração (peça inteira com ficha é a resposta mais longa do sistema)
+CAP_IDEAS = 2.5            # US$ por lote de ideias (o prompt com o acervo inteiro passa de 128 KB)
 STANDALONE = "avulso"               # pedido das peças que não vieram de um pedido (ajuste/variação delas)
 
 
@@ -756,6 +761,11 @@ def _query_n1_local(text, base=None):
                 os.environ[k] = v
 
 
+def _claude_review_on():
+    from esteira.core import options
+    return bool(options.read().get("factory_claude_review"))
+
+
 REVIEWS_CLAUDE = 4  # uma revisão por rodada que passa no portão técnico: só a aprovação do Claude leva à pessoa
 
 
@@ -1110,7 +1120,11 @@ def _generate_local_n1(p: Request, mode, target, idea, visual):
             r = {"ok": False, "erros": [f"{type(e).__name__}: {str(e)[:300]}"]}
         rg = _dataset(p.model_copy(update={"ia": "local"}), {**ctx, "rodada": rounded, "erros": errors}, text, pg, r,
                       id_, group, "effectcraft", parent=rg)
-        if r["ok"] and visual:  # aprovação explícita do Claude é obrigatória (sem revisão, não passa)
+        if r["ok"] and visual and not _claude_review_on():
+            # the measured gate (structure, compile, safe area, overlaps, placeholders) decides; the person reviews.
+            # Their verdict is the training signal (distillation by user feedback), not a paid review per round.
+            P.save(P.load(id_).model_copy(update={"estado": "revisao"}))
+        elif r["ok"] and visual:  # with the option on, Claude's explicit approval is required
             passou = True
             rev = None
             if reviews < REVIEWS_CLAUDE and not claude.quota_full():
@@ -1181,8 +1195,46 @@ def _query_ideas(p: Request, n):
              f"=== REQUEST ===\n{p.texto or 'fill gaps in the library with pieces useful for videos about finance, history, science'}")
     ep = f"fabrica-{date.today().isoformat()}"
     before = C.spent(ep)[0]
-    r = C.query(text, Ideas, {"claude": {"teto_chamada_usd": CAP_CALL}}, ep, "fabrica_ideias")
+    r = C.query(text, Ideas, {"claude": {"teto_chamada_usd": CAP_IDEAS}}, ep, "fabrica_ideias")
     return ([i.model_dump(mode="json") for i in r.itens] if r else []), round(C.spent(ep)[0] - before, 4)
+
+
+def banked_ideas() -> int:
+    """Batches waiting in the idea bank."""
+    if not IDEA_BANK.exists():
+        return 0
+    return len(list(IDEA_BANK.glob("*.json")))
+
+
+def take_banked_ideas() -> list[dict]:
+    """Oldest batch of the bank (moved to `usadas/`, so two processes never take the same one). → ideas or []."""
+    if not IDEA_BANK.exists():
+        return []
+    used = IDEA_BANK / "usadas"
+    used.mkdir(exist_ok=True)
+    for file in sorted(IDEA_BANK.glob("*.json")):
+        destination = used / file.name
+        try:
+            file.rename(destination)
+        except OSError:  # another process took it first
+            continue
+        return json.loads(destination.read_text()).get("ideias", [])
+    return []
+
+
+def bank_ideas(text: str, n: int = BATCH_IDEAS) -> int:
+    """One Claude call → one batch of `n` ideas in the bank. → ideas stored (0 on quota or error)."""
+    p = Request(id="banco", tipo="ideias", texto=text, quantidade=n, ia="hibrido", motor="effectcraft")
+    ideas, cost = _query_ideas(p, n)
+    if not ideas:
+        return 0
+    IDEA_BANK.mkdir(parents=True, exist_ok=True)
+    name = f"{datetime.now():%Y%m%d-%H%M%S-%f}"
+    tmp = IDEA_BANK / f".{name}.tmp"
+    tmp.write_text(json.dumps({"texto": text, "custo": cost, "ideias": ideas}, ensure_ascii=False))
+    tmp.rename(IDEA_BANK / f"{name}.json")
+    _register("banco", n=len(ideas), custo=cost, ids=[i["ficha"].get("id") for i in ideas])
+    return len(ideas)
 
 
 def request_hybrid(kind="ideias", quantidade=40, text="") -> Request:
@@ -1280,7 +1332,8 @@ def _run(pid, visual, maximum):
             return p
         if p.ia == "claude" and (reason := _brake(pid)):
             return _apply_brake(pid, reason)
-        if p.ia in ("claude", "hibrido") and claude.quota_full():
+        needs_claude = not (p.tipo == "ideias" and (p.conceitos or banked_ideas()))
+        if p.ia in ("claude", "hibrido") and needs_claude and claude.quota_full():
             events.warning(f"fábrica: cota da assinatura em {claude.quota():.0%}")
             return _change(pid, situacao=f"cota do Claude em {claude.quota():.0%}: volta quando a janela virar")
         if p.tarefas:
@@ -1295,6 +1348,9 @@ def _run(pid, visual, maximum):
         if p.tipo == "ideias":
             if len(p.pecas) + p.descartadas >= p.quantidade:
                 return _change(pid, estado="concluido", situacao=f"ideias concluídas: {len(p.pecas)} peças em revisão")
+            if not p.conceitos and (banked := take_banked_ideas()):
+                p = _change(pid, conceitos=banked, situacao=f"{len(banked)} ideias do banco")
+                continue
             if not p.conceitos:
                 _change(pid, situacao="o Claude está criando um lote de ideias", etapa=_stage("ideias"))
                 new, cost = _query_ideas(p, min(BATCH_IDEAS, p.quantidade - len(p.pecas) - p.descartadas))

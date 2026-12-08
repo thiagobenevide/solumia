@@ -1,0 +1,97 @@
+{
+ "id": "lista_sinais_de_bolha",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Lista os sinais clássicos de que um mercado está numa bolha, um item após o outro, com marcadores que crescem.",
+ "intencoes": [
+  "lista",
+  "processo",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Sinais de que um mercado virou bolha: todo mundo fala do mesmo ativo.",
+  "Quando o taxista dá dica de investimento, desconfie.",
+  "Um sinal clássico de bolha é o preço subir só porque está subindo.",
+  "Outro sinal: gente comprando a crédito para não ficar de fora.",
+  "Em toda bolha, quem questiona é chamado de ultrapassado."
+ ],
+ "exemplos_nao": [
+  "Lista de compras do mês para a casa.",
+  "Os três passos para abrir uma conta na corretora.",
+  "Ranking dos ativos que mais subiram no ano."
+ ],
+ "temas": [
+  "bolhas",
+  "psicologia de mercado",
+  "investimentos"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "urgente"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "9:16",
+  "16:9"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 11.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "de 3 a 5 sinais curtos",
+   "obrigatorio": true,
+   "max_car": 44,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Todo mundo fala do mesmo ativo",
+    "O taxista dá dica de investimento",
+    "O preço sobe só porque está subindo",
+    "Compra-se a crédito para não ficar de fora"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "o que a lista mostra",
+   "obrigatorio": false,
+   "max_car": 32,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Sinais de uma bolha"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "origem opcional",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Baseado em Kindleberger"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "itens": "pop"
+ },
+ "notas": ""
+}

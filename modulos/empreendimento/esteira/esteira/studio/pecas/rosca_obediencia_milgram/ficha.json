@@ -1,0 +1,100 @@
+{
+ "id": "rosca_obediencia_milgram",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Divide um grupo em quem obedeceu e quem parou, em uma rosca com o total de participantes no furo, como nos resultados de Milgram.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "No experimento de Milgram, 26 de 40 participantes foram até o choque máximo.",
+  "Só 14 pessoas pararam antes do fim; as outras 26 obedeceram.",
+  "Dois em cada três continuaram, mesmo ouvindo o outro reclamar.",
+  "Do total de 40, a maioria seguiu a ordem de um desconhecido de jaleco.",
+  "Quantos pararam? Menos do que qualquer psiquiatra previu."
+ ],
+ "exemplos_nao": [
+  "Os gastos se dividem em essenciais, desejos e futuro.",
+  "Em 1961 o experimento começou em Yale.",
+  "Se inscreva no canal e deixe seu comentário."
+ ],
+ "temas": [
+  "psicologia",
+  "experimentos",
+  "obediencia"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Duas ou três fatias com a quantidade. Valor numérico em texto.",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 6,
+   "min_itens": 2,
+   "max_itens": 3,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Obedeceram até o fim",
+     "valor": "26"
+    },
+    {
+     "rotulo": "Pararam antes",
+     "valor": "14"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "Total no furo.",
+   "obrigatorio": false,
+   "max_car": 8,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "40"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título curto.",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Experimento de Milgram"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "total"
+ ],
+ "sfx": {},
+ "notas": "As fatias que não importam ficam em tons neutros."
+}

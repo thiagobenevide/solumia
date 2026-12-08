@@ -1,0 +1,90 @@
+{
+ "id": "capitulo_ordem_grandeza",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Abertura de capítulo com foco na escala numérica, usando um bloco retangular dinâmico e tipografia elegante para marcar a transição de grandeza.",
+ "intencoes": [
+  "capitulo",
+  "transicao"
+ ],
+ "exemplos_sim": [
+  "Agora vamos do núcleo do átomo até a célula.",
+  "Capítulo 2: a escala humana.",
+  "Saímos do planeta e vamos ao Sistema Solar.",
+  "Parte três: o que existe além da nossa galáxia.",
+  "Vamos começar pelo menor de todos os mundos."
+ ],
+ "exemplos_nao": [
+  "O resultado foi 42%.",
+  "Você já parou para pensar nisso?",
+  "Assine o canal."
+ ],
+ "temas": [
+  "ciência",
+  "escalas"
+ ],
+ "neutra": true,
+ "tom": [
+  "calma",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 2.0,
+ "duracao_max": 5.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "texto",
+   "descricao": "Marca do capítulo: potência de dez ou número",
+   "obrigatorio": true,
+   "max_car": 10,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "10⁻⁹"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O mundo molecular"
+  },
+  {
+   "nome": "subtitulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 70,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Onde o DNA, as proteínas e os vírus vivem."
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "numero": "swoosh"
+ },
+ "notas": ""
+}

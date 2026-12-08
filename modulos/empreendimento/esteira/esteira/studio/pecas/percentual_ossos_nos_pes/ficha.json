@@ -1,0 +1,106 @@
+{
+ "id": "percentual_ossos_nos_pes",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Uma grade de 100 pontos acende em sequência rápida para visualizar a proporção, acompanhada pelo número em destaque e detalhes de contexto.",
+ "intencoes": [
+  "numero",
+  "comparacao",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Um quarto dos ossos do corpo está nos pés.",
+  "Cerca de 70% do corpo humano é água.",
+  "Só 2% do peso do corpo é o cérebro.",
+  "Apenas 3% da água do planeta é doce.",
+  "Um em cada 100 brasileiros é canhoto e gosta de reclamar de tesoura.",
+  "Mais de 90% do iceberg fica debaixo d'água."
+ ],
+ "exemplos_nao": [
+  "O pé tem 26 ossos, 33 articulações e mais de 100 músculos.",
+  "Em 1990 eram 40% e hoje são 25%.",
+  "Dos 100 pontos, quantos você acha que são do pé?"
+ ],
+ "temas": [
+  "corpo humano",
+  "proporcoes",
+  "curiosidades"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "percentual de 1 a 100",
+   "obrigatorio": true,
+   "max_car": 6,
+   "max_valor": 6,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "25%"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "dos ossos do corpo estão nos pés"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "52 de 206 ossos"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Proporção surpreendente"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {},
+ "notas": ""
+}

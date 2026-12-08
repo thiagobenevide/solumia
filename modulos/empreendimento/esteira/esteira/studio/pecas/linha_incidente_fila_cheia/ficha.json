@@ -1,0 +1,119 @@
+{
+ "id": "linha_incidente_fila_cheia",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Conta em marcos de horário um incidente em que a fila de mensagens enche, os consumidores caem e o sistema só volta depois de escalar.",
+ "intencoes": [
+  "narrativa_passado",
+  "dado_temporal",
+  "processo",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "Às 14h02 a campanha disparou e o tráfego foi a dez vezes o normal.",
+  "Às 14h09 a fila de pedidos já tinha passado de 50 mil mensagens.",
+  "Às 14h21 os consumidores começaram a cair por falta de memória.",
+  "Às 14h40 subimos doze réplicas e a fila começou a drenar.",
+  "Às 15h15 a fila zerou e o sistema voltou ao normal.",
+  "Essa foi a cronologia do incidente, minuto a minuto."
+ ],
+ "exemplos_nao": [
+  "Uma fila é uma estrutura que guarda mensagens até alguém processar.",
+  "O sistema atende 5 mil pedidos por minuto em dia normal.",
+  "Passo um: configure o limite de mensagens da fila."
+ ],
+ "temas": [
+  "arquitetura de software",
+  "filas",
+  "incidente",
+  "escalabilidade"
+ ],
+ "neutra": true,
+ "tom": [
+  "urgente",
+  "dramatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 7.0,
+ "duracao_max": 18.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Horário (rótulo) e o que aconteceu (valor), em ordem cronológica.",
+   "obrigatorio": true,
+   "max_car": 8,
+   "max_valor": 45,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "14:02",
+     "valor": "Campanha dispara 10x o tráfego"
+    },
+    {
+     "rotulo": "14:09",
+     "valor": "Fila passa de 50 mil mensagens"
+    },
+    {
+     "rotulo": "14:21",
+     "valor": "Consumidores caem sem memória"
+    },
+    {
+     "rotulo": "14:40",
+     "valor": "12 réplicas novas drenam a fila"
+    },
+    {
+     "rotulo": "15:15",
+     "valor": "Fila zerada, tudo normal"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 45,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Incidente: a fila que não parava de crescer"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Relatório pós-incidente, Black Friday"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "marco": "tick",
+  "critico": "glitch"
+ },
+ "notas": ""
+}

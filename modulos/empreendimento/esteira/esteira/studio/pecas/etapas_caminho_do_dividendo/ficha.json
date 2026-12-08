@@ -1,0 +1,95 @@
+{
+ "id": "etapas_caminho_do_dividendo",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Explica as etapas pelas quais o dividendo passa, do lucro da empresa até o dinheiro na conta de quem tem a ação.",
+ "intencoes": [
+  "processo",
+  "lista",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Primeiro a empresa lucra, depois aprova a distribuição e só então o dinheiro sai.",
+  "Para receber, você precisa ter a ação antes da data com.",
+  "O dividendo passa por quatro etapas: lucro, aprovação, data com e pagamento.",
+  "Na data ex o preço da ação cai pelo valor do dividendo.",
+  "Veja o caminho do dinheiro: da empresa até a sua corretora."
+ ],
+ "exemplos_nao": [
+  "Dividendos de 6% ao ano superam a poupança.",
+  "Quem investe em ações corre mais risco que no Tesouro.",
+  "Em 1990 o mercado era muito diferente."
+ ],
+ "temas": [
+  "dividendos",
+  "processo",
+  "ações"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 34,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "A empresa lucra",
+    "A assembleia aprova",
+    "Data com: você precisa ter",
+    "Data ex: o preço ajusta",
+    "Cai na sua conta"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 45,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O caminho do dividendo"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: B3"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": ""
+}

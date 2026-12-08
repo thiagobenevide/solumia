@@ -1,0 +1,173 @@
+{
+ "fundo_tela_cheia": "tela",
+ "elementos": [
+  {
+   "tipo": "caixa",
+   "nome": "Topo",
+   "regiao": "topo",
+   "filhos": [
+    {
+     "tipo": "texto",
+     "nome": "Titulo",
+     "conteudo": "{{titulo}}",
+     "nivel": "destaque",
+     "fonte": "fD",
+     "peso": 700,
+     "se": {
+      "encaixe": "titulo"
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "caixa",
+   "nome": "Grafico",
+   "regiao": "centro",
+   "disposicao": "linha",
+   "espaco": 0.03,
+   "filhos": [
+    {
+     "tipo": "repetir",
+     "nome": "Barras",
+     "encaixe": "pares",
+     "maximo": 5,
+     "intervalo": 0.12,
+     "disposicao_item": "coluna",
+     "pesos_item": [
+      1,
+      4,
+      1
+     ],
+     "elementos": [
+      {
+       "tipo": "texto",
+       "nome": "Valor",
+       "conteudo": "{{item.valor}}",
+       "nivel": "corpo",
+       "fonte": "fD",
+       "peso": 700,
+       "cor": "destaque"
+      },
+      {
+       "tipo": "retangulo",
+       "nome": "Barra",
+       "proporcional": true,
+       "w": 0.13,
+       "cor": "destaque",
+       "raio": 0.006
+      },
+      {
+       "tipo": "texto",
+       "nome": "Rotulo",
+       "conteudo": "{{item.rotulo}}",
+       "nivel": "rotulo"
+      }
+     ],
+     "animacoes": [
+      {
+       "anim": "entrar",
+       "alvo": "Barra",
+       "de": "baixo",
+       "t": 0.2,
+       "dur": "0.6v"
+      },
+      {
+       "anim": "entrar",
+       "alvo": "Valor",
+       "de": "aparecer",
+       "t": 0.6,
+       "dur": "0.4v"
+      },
+      {
+       "anim": "entrar",
+       "alvo": "Rotulo",
+       "de": "aparecer",
+       "t": 0.3,
+       "dur": "0.4v"
+      }
+     ]
+    },
+    {
+     "nome": "Rosca",
+     "tipo": "elipse",
+     "fatia": true,
+     "d": 0.04
+    },
+    {
+     "nome": "TotalTexto",
+     "tipo": "elipse",
+     "d": 0.12
+    }
+   ],
+   "pesos": [
+    1.0,
+    0.25,
+    0.25
+   ]
+  },
+  {
+   "tipo": "caixa",
+   "nome": "Base",
+   "regiao": "base",
+   "filhos": [
+    {
+     "tipo": "texto",
+     "nome": "Fonte",
+     "conteudo": "{{total}}",
+     "nivel": "rotulo",
+     "cor": "apoio",
+     "se": {
+      "encaixe": "total"
+     }
+    },
+    {
+     "nome": "Acento",
+     "tipo": "retangulo",
+     "h": 0.02,
+     "cor": "destaque",
+     "w": 0.3,
+     "opacidade": 100.0
+    }
+   ],
+   "pesos": [
+    1.0,
+    0.25
+   ]
+  }
+ ],
+ "animacoes": [
+  {
+   "anim": "entrar",
+   "alvo": "Titulo",
+   "de": "escala",
+   "t": 0.3,
+   "dur": 0.4
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Fonte",
+   "de": "aparecer",
+   "t": 1.2,
+   "dur": "0.5v"
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Rosca",
+   "de": "aparecer",
+   "t": 0.6
+  },
+  {
+   "anim": "entrar",
+   "alvo": "TotalTexto",
+   "de": "aparecer",
+   "t": 0.6,
+   "dur": 0.8
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Acento",
+   "de": "aparecer",
+   "t": 1.8
+  }
+ ]
+}

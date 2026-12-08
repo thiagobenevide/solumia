@@ -1,0 +1,106 @@
+{
+ "id": "linha_tempo_descobertas",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Marcos de descobertas científicas em ordem cronológica: data em destaque, trilho fino que se desenha e o evento escrito embaixo.",
+ "intencoes": [
+  "narrativa_passado",
+  "dado_temporal",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Em 1665 Hooke vê células; em 1859 Darwin publica A Origem das Espécies; em 1953 desvendam o DNA.",
+  "1543: Copérnico põe o Sol no centro; 1609: Galileu aponta o telescópio ao céu; 1687: Newton publica os Principia.",
+  "1928: penicilina; 1953: dupla hélice; 2003: genoma humano completo.",
+  "1905: relatividade restrita; 1915: relatividade geral; 2015: ondas gravitacionais detectadas.",
+  "1897: elétron; 1911: núcleo; 1932: nêutron."
+ ],
+ "exemplos_nao": [
+  "Quanto você ganha por mês?",
+  "O número cresceu 40% em dez anos.",
+  "Tudo começou com uma pergunta."
+ ],
+ "temas": [
+  "ciência",
+  "história da ciência"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 12.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 44,
+   "max_valor": 8,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Hooke observa as primeiras células",
+     "valor": "1665"
+    },
+    {
+     "rotulo": "Darwin publica A Origem das Espécies",
+     "valor": "1859"
+    },
+    {
+     "rotulo": "Estrutura do DNA é decifrada",
+     "valor": "1953"
+    },
+    {
+     "rotulo": "Detecção do bóson de Higgs",
+     "valor": "2012"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quatro descobertas"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: Royal Society"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": ""
+}

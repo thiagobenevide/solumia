@@ -1,0 +1,107 @@
+{
+ "id": "barras_consultas_n_mais_um",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Compara o tempo de resposta de uma listagem com JOIN e com o erro do N+1 conforme cresce o número de itens, em barras em pé.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "Com JOIN a listagem leva 40 milissegundos; com N+1 e cem itens, quase um segundo; com mil itens, nove.",
+  "Cada item do pedido faz uma consulta própria: com 10 itens ninguém vê, com 1.000 a tela congela.",
+  "O erro N+1 parece inofensivo no teste e vira desastre quando a lista cresce.",
+  "Veja o tempo da mesma página: uma consulta com JOIN contra cem consultas em loop.",
+  "Quanto mais itens, pior fica: o N+1 cresce em linha reta com o tamanho da lista."
+ ],
+ "exemplos_nao": [
+  "O índice reduziu a consulta de 4 segundos para 8 milissegundos.",
+  "Na tabela de teste tínhamos 50 linhas e em produção 2,4 milhões.",
+  "O N+1 é um problema clássico de ORMs como o Hibernate."
+ ],
+ "temas": [
+  "programacao",
+  "banco_de_dados",
+  "performance"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Cenários e tempo em ms, do mais rápido ao mais lento, todos na mesma unidade.",
+   "obrigatorio": true,
+   "max_car": 20,
+   "max_valor": 10,
+   "min_itens": 3,
+   "max_itens": 4,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "JOIN",
+     "valor": "40 ms"
+    },
+    {
+     "rotulo": "N+1 · 100 itens",
+     "valor": "900 ms"
+    },
+    {
+     "rotulo": "N+1 · 1.000 itens",
+     "valor": "9.000 ms"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Chamada sobre o erro.",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O erro do N+1"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Origem ou condição da medição.",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Teste ilustrativo, banco local"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "barra": "tick"
+ },
+ "notas": "Valores são ilustrativos; o roteiro deve indicar que foi um teste. Todos os valores na mesma unidade."
+}

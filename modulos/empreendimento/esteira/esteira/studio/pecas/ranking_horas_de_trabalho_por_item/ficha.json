@@ -1,0 +1,107 @@
+{
+ "id": "ranking_horas_de_trabalho_por_item",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Ordena itens de consumo pelas horas de trabalho que a pessoa precisa para pagá-los, para dar noção do verdadeiro custo de cada compra.",
+ "intencoes": [
+  "comparacao",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "Um celular novo custa 180 horas de trabalho; um jantar fora, 4 horas.",
+  "Veja quantas horas de trabalho cada compra consome do seu salário mínimo.",
+  "O carro financiado come 1.200 horas; as férias, 90; o streaming, 3 por mês.",
+  "Em horas de trabalho, o delivery da semana pesa mais que o plano de saúde do mês.",
+  "Traduzindo preço em horas: a TV nova são 120 horas de expediente."
+ ],
+ "exemplos_nao": [
+  "O salário mínimo subiu em janeiro.",
+  "Faça um orçamento e acompanhe seus gastos.",
+  "A Selic influencia o preço do crédito."
+ ],
+ "temas": [
+  "consumo",
+  "salario"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "rótulo é o item; valor são as horas de trabalho, em ordem decrescente",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 8,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Carro financiado",
+     "valor": "1.200 h"
+    },
+    {
+     "rotulo": "Celular novo",
+     "valor": "180 h"
+    },
+    {
+     "rotulo": "TV nova",
+     "valor": "120 h"
+    },
+    {
+     "rotulo": "Jantar fora",
+     "valor": "4 h"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "o que as barras medem",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "HORAS DE TRABALHO PARA PAGAR"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "base do cálculo",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Base: salário mínimo, 220 h por mês"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": "Barras deitadas de traço fino, valores em horas."
+}

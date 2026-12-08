@@ -1,0 +1,88 @@
+{
+ "id": "termo_nnt",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Define em verbete um termo de estatística médica, como NNT, o número de pessoas que precisam ser tratadas para evitar o problema.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "O NNT, número necessário para tratar, diz quantas pessoas precisam tomar um remédio para que uma delas seja beneficiada.",
+  "Incidência é quantos casos novos surgem num período, e prevalência é quantos casos existem agora.",
+  "Placebo é um tratamento sem princípio ativo, usado para comparar com o remédio de verdade.",
+  "Sensibilidade é a capacidade de um exame de achar quem realmente tem a doença.",
+  "Comorbidade é uma doença que aparece junto com outra na mesma pessoa."
+ ],
+ "exemplos_nao": [
+  "Quanto você sabe sobre estatística?",
+  "Passo um: procure o termo na bula.",
+  "Em 2021, foram 31 mil casos novos."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "termo ou sigla definidos",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "NNT"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "definição em linguagem simples",
+   "obrigatorio": true,
+   "max_car": 140,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quantas pessoas precisam tomar o remédio para que uma seja realmente beneficiada."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "categoria miúda",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Estatística médica"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "termo"
+ ],
+ "sfx": {
+  "termo": "type"
+ },
+ "notas": ""
+}

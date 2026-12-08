@@ -1,0 +1,93 @@
+{
+ "id": "termo_dizimar",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Explica a origem romana de dizimar, onde um em cada dez soldados era sorteado para morrer, revelando o sentido original com destaque.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "De onde vem a palavra dizimar? Do latim, de dez.",
+  "Em Roma, dizimar era punir uma legião covarde sorteando um soldado em cada dez.",
+  "Hoje dizimar quer dizer destruir boa parte, mas o sentido original era só um em dez.",
+  "Quando uma legião se amotinava, os soldados tiravam a sorte e um a cada dez era executado pelos próprios colegas.",
+  "A decimação era rara, mas o medo dela mantinha a disciplina."
+ ],
+ "exemplos_nao": [
+  "Uma legião tinha entre 4 e 6 mil soldados.",
+  "Os centuriões comandavam grupos de cerca de cem homens.",
+  "O dízimo era a décima parte da renda paga à Igreja."
+ ],
+ "temas": [
+  "roma",
+  "etimologia",
+  "exercito"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 6.0,
+ "duracao_max": 13.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Dizimar"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "Definição curta; o trecho entre asteriscos é o dado final em destaque",
+   "obrigatorio": true,
+   "max_car": 170,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Em Roma, punir uma tropa sorteando *1 em cada 10* soldados para morrer. Hoje, destruir boa parte de algo."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "De onde vem a palavra?"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "termo",
+  "definicao"
+ ],
+ "sfx": {
+  "termo": "stamp"
+ },
+ "notas": "Template termo. O destaque da definição guarda o número, que só aparece no fim."
+}

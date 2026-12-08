@@ -1,0 +1,84 @@
+{
+ "id": "riscado_mitos_corpo",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Risca na tela mitos populares sobre o corpo que a ciência já desmentiu, um por vez, com o traço cortando o texto.",
+ "intencoes": [
+  "lista",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "Estalar os dedos não causa artrite.",
+  "Usamos só 10% do cérebro: isso é mito.",
+  "Sair com cabelo molhado não dá gripe.",
+  "Raspar o pelo não faz ele crescer mais grosso.",
+  "Engolir chiclete não fica anos no estômago."
+ ],
+ "exemplos_nao": [
+  "Lave as mãos antes das refeições.",
+  "Três mitos sobre a vacina, que veremos agora.",
+  "Beber água ajuda na digestão."
+ ],
+ "temas": [
+  "saude",
+  "mitos"
+ ],
+ "neutra": true,
+ "tom": [
+  "leve",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 48,
+   "max_valor": 16,
+   "min_itens": 2,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Estalar os dedos dá artrite",
+    "Usamos só 10% do cérebro",
+    "Cabelo molhado dá gripe",
+    "Raspar engrossa o pelo"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Mitos desmentidos"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {
+  "itens": "stamp"
+ },
+ "notas": ""
+}

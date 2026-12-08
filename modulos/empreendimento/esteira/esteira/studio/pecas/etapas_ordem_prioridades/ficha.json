@@ -1,0 +1,100 @@
+{
+ "id": "etapas_ordem_prioridades",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Explica a ordem certa das prioridades financeiras, em etapas que acendem uma depois da outra, da dívida cara até o investimento.",
+ "intencoes": [
+  "processo",
+  "lista",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Primeiro quite o cartão, depois monte um mês de reserva, depois chegue a seis meses e só então invista.",
+  "A ordem importa: dívida cara, reserva, investimento, objetivos.",
+  "Antes de investir em ações, você precisa de três coisas: renda estável, dívida controlada e reserva.",
+  "O caminho para sair do vermelho tem quatro etapas, e a primeira é renegociar.",
+  "Passo a passo para organizar o dinheiro: mapear, cortar, guardar e investir."
+ ],
+ "exemplos_nao": [
+  "Em 2020 a taxa Selic bateu 2% ao ano.",
+  "Você tem dívida no cartão?",
+  "Dica de ouro: nunca gaste o que não tem."
+ ],
+ "temas": [
+  "prioridades",
+  "reserva",
+  "divida",
+  "investimento"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 12.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "cada etapa em verbo no imperativo, em ordem",
+   "obrigatorio": true,
+   "max_car": 44,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Quite a dívida do cartão",
+    "Monte 1 mês de reserva",
+    "Chegue a 6 meses de reserva",
+    "Só então invista"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "nome da sequência",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "A ordem do dinheiro"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "observação ou referência curta",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Ordem sugerida para a maioria das pessoas"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {
+  "itens": "click"
+ },
+ "notas": "Template etapas."
+}

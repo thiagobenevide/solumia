@@ -47,6 +47,8 @@ class FileEdit(BaseModel):
     autores: str | None = Field(None, max_length=400)
     ano: int | None = None
     area: str | None = Field(None, max_length=80)
+    resumo: str | None = Field(None, max_length=2000)
+    notas: str | None = Field(None, max_length=20000)  # "Notas rápidas" of the shelf
 
 
 class AnnotationsInput(BaseModel):

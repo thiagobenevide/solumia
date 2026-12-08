@@ -1,0 +1,111 @@
+{
+ "id": "rosca_tempo_da_requisicao",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra em fatias de rosca onde se gasta o tempo de uma requisição lenta: banco, ERP, regras de negócio e rede, com o tempo total no furo.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "Dos 1,4 segundo da requisição, 58% ficam esperando o banco de dados.",
+  "Mais da metade do tempo vai na consulta ao banco; o ERP leva mais 27%.",
+  "Do pedido até a resposta, 800 ms são do banco, 380 do ERP e o resto é regra e rede.",
+  "A requisição demora 1,4 s: banco 58%, ERP 27%, regras 9% e rede 6%.",
+  "Olhando onde o tempo vai, o gargalo é o banco, não o código.",
+  "Quase um terço do tempo é esperar a resposta do ERP."
+ ],
+ "exemplos_nao": [
+  "Um banco de dados armazena informações de forma estruturada.",
+  "O gateway recebe as chamadas e as distribui entre os serviços.",
+  "A migração começou em março e terminou em outubro."
+ ],
+ "temas": [
+  "gargalo",
+  "desempenho",
+  "banco de dados",
+  "ERP"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Etapa da requisição e fatia do tempo em porcentagem, do maior ao menor",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 8,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Consulta ao banco",
+     "valor": "58%"
+    },
+    {
+     "rotulo": "Chamada ao ERP",
+     "valor": "27%"
+    },
+    {
+     "rotulo": "Regras de negócio",
+     "valor": "9%"
+    },
+    {
+     "rotulo": "Rede e gateway",
+     "valor": "6%"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "Tempo total, no furo",
+   "obrigatorio": false,
+   "max_car": 10,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "1,4 s"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Chamada no alto",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Para onde vai o tempo da requisição"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "total": "pop"
+ },
+ "notas": ""
+}

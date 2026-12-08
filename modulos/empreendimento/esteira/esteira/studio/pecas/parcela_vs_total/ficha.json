@@ -1,0 +1,117 @@
+{
+ "id": "parcela_vs_total",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Compara o valor da parcela, que parece pequeno, com o total pago no fim do financiamento, que é o número que dói.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "A parcela é de 300 reais, mas no fim você paga 7.200 reais.",
+  "Parece barato pagar 150 por mês, só que o total chega a 5.400.",
+  "Entrada de 1.000 reais, mas o carro sai por 62 mil no final.",
+  "Aquela TV de 2.000 reais vira 3.100 reais em doze vezes com juros.",
+  "Você olha a prestação de 450 e esquece o total de 21.600."
+ ],
+ "exemplos_nao": [
+  "Em 2020 a inflação era 4,5% e em 2021 foi 10%.",
+  "Quatro etapas para sair do vermelho.",
+  "O ranking das dívidas mais caras do Brasil."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero_a",
+   "tipo": "numero",
+   "descricao": "valor da parcela",
+   "obrigatorio": true,
+   "max_car": 12,
+   "max_valor": 10,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "R$ 300"
+  },
+  {
+   "nome": "numero_b",
+   "tipo": "numero",
+   "descricao": "total pago no fim",
+   "obrigatorio": true,
+   "max_car": 12,
+   "max_valor": 10,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "R$ 7.200"
+  },
+  {
+   "nome": "rotulo_a",
+   "tipo": "texto",
+   "descricao": "o que é o primeiro número",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "a parcela que você vê"
+  },
+  {
+   "nome": "rotulo_b",
+   "tipo": "texto",
+   "descricao": "o que é o segundo número",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "o total que você paga"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada curta",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Cabe no bolso, mas e no total?"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero_a",
+  "numero_b"
+ ],
+ "sfx": {
+  "numero_a": "pop",
+  "numero_b": "boom"
+ },
+ "notas": "Contraste de escala: A pequeno, B herói."
+}

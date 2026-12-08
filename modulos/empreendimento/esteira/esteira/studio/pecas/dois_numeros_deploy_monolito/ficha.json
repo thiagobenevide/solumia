@@ -1,0 +1,123 @@
+{
+ "id": "dois_numeros_deploy_monolito",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Compara o tempo de deploy no monólito versus serviços, destacando a redução drástica com um pulso no novo valor.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "narrativa_passado",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Antes, publicar uma correção no monólito levava 47 minutos; hoje, num serviço isolado, leva 6.",
+  "O deploy da loja inteira demorava quase uma hora. Agora, cada serviço sobe em cerca de 6 minutos.",
+  "A equipe fazia 2 deploys por semana no monólito e hoje faz 14.",
+  "Rollback no monólito: 35 minutos. Rollback de um serviço: 4 minutos.",
+  "O build completo levava 22 minutos; só do módulo de pagamentos, 3.",
+  "Antes da migração eram 90 testes de regressão manuais; hoje são 12 por serviço."
+ ],
+ "exemplos_nao": [
+  "Monólito é um único bloco de código em que tudo roda junto.",
+  "Eu prefiro microsserviços porque acho mais moderno.",
+  "Em 2019 a empresa tinha 40 desenvolvedores e hoje tem 120, em quatro países."
+ ],
+ "temas": [
+  "arquitetura de software",
+  "microsserviços",
+  "deploy"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero_a",
+   "tipo": "numero",
+   "descricao": "Valor de antes (monólito), com unidade",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 10,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "47 min"
+  },
+  {
+   "nome": "numero_b",
+   "tipo": "numero",
+   "descricao": "Valor de depois (serviço isolado), com unidade",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 10,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "6 min"
+  },
+  {
+   "nome": "rotulo_a",
+   "tipo": "texto",
+   "descricao": "O que o primeiro número mede",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Deploy do monólito"
+  },
+  {
+   "nome": "rotulo_b",
+   "tipo": "texto",
+   "descricao": "O que o segundo número mede",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Deploy de um serviço"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Chamada curta no alto",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Tempo para publicar uma mudança"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero_a",
+  "numero_b"
+ ],
+ "sfx": {
+  "numero_b": "ding"
+ },
+ "notas": ""
+}

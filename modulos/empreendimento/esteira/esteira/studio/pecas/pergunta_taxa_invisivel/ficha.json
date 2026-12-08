@@ -1,0 +1,81 @@
+{
+ "id": "pergunta_taxa_invisivel",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Pergunta ao espectador quanto ele paga todo ano de taxas que nunca viu no extrato, abrindo o assunto de custos escondidos nos fundos.",
+ "intencoes": [
+  "pergunta",
+  "chamada",
+  "destaque"
+ ],
+ "exemplos_sim": [
+  "Você sabe quanto paga por ano de taxa que nunca aparece no extrato?",
+  "Quanto o seu fundo cobra de você sem avisar?",
+  "Já olhou na lâmina quanto custa manter o seu dinheiro lá?",
+  "Se ninguém te manda a conta, como saber quanto você está pagando?",
+  "Quanto do que o seu fundo rende fica com o gestor?"
+ ],
+ "exemplos_nao": [
+  "A taxa de administração é de 2% ao ano.",
+  "Abra a lâmina do fundo e procure a taxa.",
+  "Vamos ver como a taxa de performance funciona."
+ ],
+ "temas": [
+  "custos",
+  "fundos",
+  "taxas"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "urgente"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 6.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pergunta",
+   "tipo": "texto",
+   "descricao": "a pergunta; use *palavra* para a palavra-chave",
+   "obrigatorio": true,
+   "max_car": 80,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quanto você paga de *taxa* sem nunca ter visto?"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "chamada curta no alto",
+   "obrigatorio": false,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Pense rápido"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pergunta"
+ ],
+ "sfx": {
+  "pergunta": "riser"
+ },
+ "notas": "A resposta vem na peça seguinte; esta só abre a dúvida."
+}

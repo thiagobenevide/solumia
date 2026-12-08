@@ -1,0 +1,89 @@
+{
+ "id": "termo_efeito_de_rede",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Define efeito de rede: o produto fica mais valioso a cada novo usuário, o que explica gigantes que crescem sozinhos.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Efeito de rede é quando o produto vale mais a cada novo usuário.",
+  "O WhatsApp só serve se seus amigos também usam: isso é efeito de rede.",
+  "Quanto mais vendedores entram, mais compradores chegam.",
+  "Plataformas crescem pelo efeito de rede.",
+  "Esse ciclo, em que usuário atrai usuário, se chama efeito de rede."
+ ],
+ "exemplos_nao": [
+  "O app tem 50 milhões de usuários.",
+  "Como a empresa ganhou dinheiro em 2019?",
+  "Existem três tipos de crescimento."
+ ],
+ "temas": [
+  "negocios",
+  "plataformas"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "o termo",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Efeito de rede"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "definição simples",
+   "obrigatorio": true,
+   "max_car": 120,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quanto mais gente usa um produto, mais ele vale para cada pessoa."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "tema",
+   "obrigatorio": false,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Crescimento"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "termo"
+ ],
+ "sfx": {},
+ "notas": ""
+}

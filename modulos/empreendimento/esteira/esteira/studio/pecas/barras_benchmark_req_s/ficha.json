@@ -1,0 +1,115 @@
+{
+ "id": "barras_benchmark_req_s",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Compara quantas requisições por segundo cada linguagem ou framework aguenta no mesmo teste, com o líder revelado por último.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "No mesmo servidor, o PHP atendeu 3 mil requisições por segundo; o Rust passou de 60 mil.",
+  "Testei cinco frameworks com a mesma API: Node fez 12 mil por segundo, Go fez 52 mil.",
+  "Java segura 38 mil requisições por segundo depois de aquecer.",
+  "A diferença entre Python e Go nesse teste foi de quase dez vezes.",
+  "Rodei o wrk por 30 segundos em cada um e esse foi o resultado de throughput."
+ ],
+ "exemplos_nao": [
+  "Rust é uma linguagem focada em segurança de memória.",
+  "Eu prefiro Go porque a sintaxe é simples.",
+  "A latência p99 caiu de 900 para 120 milissegundos."
+ ],
+ "temas": [
+  "programacao",
+  "desempenho",
+  "benchmark"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "nome da tecnologia e valor numérico de req/s, sem separador de milhar",
+   "obrigatorio": true,
+   "max_car": 12,
+   "max_valor": 8,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "PHP",
+     "valor": "3200"
+    },
+    {
+     "rotulo": "Node",
+     "valor": "12400"
+    },
+    {
+     "rotulo": "Java",
+     "valor": "38000"
+    },
+    {
+     "rotulo": "Go",
+     "valor": "52000"
+    },
+    {
+     "rotulo": "Rust",
+     "valor": "61000"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Requisições por segundo"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 70,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Mesma API JSON, 4 núcleos, wrk por 30 s"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "tick"
+ },
+ "notas": ""
+}

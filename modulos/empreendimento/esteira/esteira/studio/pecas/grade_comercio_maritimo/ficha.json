@@ -1,0 +1,105 @@
+{
+ "id": "grade_comercio_maritimo",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Uma grade de 100 pontos mostra a proporção do comércio marítimo, com os pontos acendendo em colunas e o número crescendo em sincronia.",
+ "intencoes": [
+  "numero",
+  "comparacao",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Cerca de 90% do comércio mundial viaja por mar.",
+  "De cada 100 mercadorias trocadas entre países, 80 vão de navio.",
+  "Só 1% do valor do comércio é transportado por trem entre a Ásia e a Europa.",
+  "Quase 60% dos contêineres do mundo passam por portos asiáticos.",
+  "De cada 100 produtos que chegam à sua casa, mais de 70 já cruzaram um oceano."
+ ],
+ "exemplos_nao": [
+  "O comércio mundial mudou muito desde 1950.",
+  "Os navios ficaram maiores e mais lentos.",
+  "O preço do frete subiu em 2021."
+ ],
+ "temas": [
+  "comércio",
+  "logística",
+  "globalização"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "percentual de 0 a 100",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 6,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "90%"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 44,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "do comércio mundial vai por mar"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 80,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Um navio cruza o oceano com 20 mil contêineres."
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quase tudo vem de navio"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {},
+ "notas": ""
+}

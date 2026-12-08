@@ -1,0 +1,93 @@
+{
+ "id": "frase_citacao_cientista",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Uma citação elegante com tipografia clássica, onde um traço de destaque sublinha a palavra-chave no ritmo da fala.",
+ "intencoes": [
+  "citacao",
+  "destaque",
+  "conceito",
+  "chamada"
+ ],
+ "exemplos_sim": [
+  "O primeiro princípio é não enganar a si mesmo, e você é a pessoa mais fácil de enganar.",
+  "Se eu vi mais longe, foi por estar sobre ombros de gigantes.",
+  "A imaginação é mais importante que o conhecimento.",
+  "Extraordinárias afirmações exigem evidências extraordinárias.",
+  "Nada na biologia faz sentido exceto à luz da evolução."
+ ],
+ "exemplos_nao": [
+  "Em 2012 o Higgs foi confirmado.",
+  "Compare os três valores a seguir.",
+  "Você sabia que um átomo é quase todo vazio?"
+ ],
+ "temas": [
+  "ciência",
+  "filosofia da ciência"
+ ],
+ "neutra": true,
+ "tom": [
+  "calma",
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 140,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O primeiro princípio é não enganar a si mesmo."
+  },
+  {
+   "nome": "autor",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Richard Feynman"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 26,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Sobre o método"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {},
+ "notas": ""
+}

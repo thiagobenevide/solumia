@@ -1,0 +1,106 @@
+{
+ "id": "ranking_producao_avioes_1944",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Compara a produção de aviões de 1944 com barras horizontais, destacando a superioridade industrial dos EUA.",
+ "intencoes": [
+  "comparacao",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "Em 1944, os EUA produziram quase 100 mil aviões, mais que o dobro da Alemanha.",
+  "A Alemanha fez cerca de 40 mil aviões; o Japão, 28 mil; o Reino Unido, 26 mil.",
+  "Compare a produção de aviões de cada potência em 1944.",
+  "A guerra foi decidida nas fábricas: veja a produção de aviões.",
+  "Quem produzia mais aviões em 1944?"
+ ],
+ "exemplos_nao": [
+  "A Batalha da Inglaterra ocorreu em 1940.",
+  "O B-29 tinha quatro motores.",
+  "Quantos soldados cada país mobilizou?"
+ ],
+ "temas": [
+  "segunda guerra",
+  "indústria",
+  "comparação"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 14.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título curto",
+   "obrigatorio": false,
+   "max_car": 45,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Aviões produzidos em 1944"
+  },
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "País e produção, em ordem decrescente",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 12,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "EUA",
+     "valor": "96 mil"
+    },
+    {
+     "rotulo": "Alemanha",
+     "valor": "40 mil"
+    },
+    {
+     "rotulo": "Japão",
+     "valor": "28 mil"
+    },
+    {
+     "rotulo": "Reino Unido",
+     "valor": "26 mil"
+    }
+   ]
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Fonte discreta",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Valores aproximados, historiografia"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": ""
+}

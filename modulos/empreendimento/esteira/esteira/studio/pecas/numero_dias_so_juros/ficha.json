@@ -1,0 +1,117 @@
+{
+ "id": "numero_dias_so_juros",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Quantos dias do ano a pessoa trabalha só para pagar juros de dívida, em um número gigante que conta.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "Quem vive no rotativo trabalha 71 dias por ano só para pagar juros.",
+  "São 43 dias de salário que vão direto para o banco.",
+  "Mais de dois meses do ano você trabalha para o juro, não para você.",
+  "Em média, 52 dias do ano vão embora só em juros do cartão.",
+  "Isso dá 38 dias de trabalho por ano entregues ao cheque especial.",
+  "Quase um mês e meio de salário vira juro todo ano."
+ ],
+ "exemplos_nao": [
+  "O juro do rotativo chegou a 440% ao ano.",
+  "Em 2015 eram 12 mil reais e hoje são 20 mil.",
+  "Primeiro negocie, depois quite a dívida."
+ ],
+ "temas": [
+  "divida",
+  "juros"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "urgente"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 7.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "quantidade de dias",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 4,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "71"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "unidade em caixa alta, ex.: DIAS DE TRABALHO",
+   "obrigatorio": true,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "DIAS DE TRABALHO POR ANO"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 70,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "só para pagar juros de dívida"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O CUSTO DA DÍVIDA"
+  }
+ ],
+ "botoes": [
+  {
+   "nome": "contagem",
+   "valores": [
+    "rapida",
+    "lenta"
+   ],
+   "padrao": "rapida",
+   "descricao": ""
+  }
+ ],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {
+  "numero": "tick"
+ },
+ "notas": ""
+}

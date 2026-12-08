@@ -1,0 +1,92 @@
+{
+ "id": "capitulo_ano_marco",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Abre um capítulo do vídeo usando uma data marcante no lugar do número, com título e apoio.",
+ "intencoes": [
+  "capitulo",
+  "transicao"
+ ],
+ "exemplos_sim": [
+  "Agora vamos ao ano 476, quando cai o último imperador romano do Ocidente.",
+  "Capítulo dois: 1453, a queda de Constantinopla.",
+  "Em 800, o papa coroa Carlos Magno e começa outra história.",
+  "Passamos para 1066 e a conquista normanda da Inglaterra.",
+  "Vamos voltar a 490 a.C., para a Batalha de Maratona."
+ ],
+ "exemplos_nao": [
+  "Roma tinha um milhão de habitantes.",
+  "Quantos anos durou o império?",
+  "Se inscreva no canal para ver mais."
+ ],
+ "temas": [
+  "historia antiga",
+  "idade media"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 2.0,
+ "duracao_max": 5.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "texto",
+   "descricao": "ano ou número do capítulo",
+   "obrigatorio": true,
+   "max_car": 10,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "476"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O fim do Império Romano do Ocidente"
+  },
+  {
+   "nome": "subtitulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 70,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Odoacro depõe Rômulo Augusto"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "titulo"
+ ],
+ "sfx": {
+  "numero": "stamp"
+ },
+ "notas": ""
+}

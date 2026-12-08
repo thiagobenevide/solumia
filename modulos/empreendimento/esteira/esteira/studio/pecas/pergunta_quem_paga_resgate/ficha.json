@@ -1,0 +1,79 @@
+{
+ "id": "pergunta_quem_paga_resgate",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Faz uma pergunta central sobre dinheiro, crise ou política econômica, ocupando o centro da tela com um ponto de interrogação gigante pulsando ao fundo.",
+ "intencoes": [
+  "pergunta",
+  "chamada",
+  "destaque"
+ ],
+ "exemplos_sim": [
+  "Quando um banco gigante quebra, quem paga a conta?",
+  "Por que o governo salvou os bancos e não as famílias?",
+  "Se imprimir dinheiro resolve, por que todo país não faz isso?",
+  "Quem ganha quando a moeda de um país desaba?",
+  "O que acontece se todo mundo sacar o dinheiro ao mesmo tempo?",
+  "Será que a próxima bolha já começou?"
+ ],
+ "exemplos_nao": [
+  "A crise de 2008 começou nos Estados Unidos.",
+  "O banco quebrou em setembro de 2008.",
+  "Comente o que você acha aqui embaixo."
+ ],
+ "temas": [
+  "crises",
+  "bancos"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pergunta",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quando um banco gigante quebra, quem paga a conta?"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Crise de 2008"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pergunta"
+ ],
+ "sfx": {},
+ "notas": ""
+}

@@ -1,0 +1,144 @@
+{
+ "fundo_tela_cheia": "tela",
+ "elementos": [
+  {
+   "tipo": "caixa",
+   "nome": "Topo",
+   "regiao": "topo",
+   "filhos": [
+    {
+     "tipo": "texto",
+     "nome": "Titulo",
+     "conteudo": "{{titulo}}",
+     "nivel": "titulo",
+     "fonte": "fD",
+     "peso": 400,
+     "se": {
+      "encaixe": "titulo"
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "caixa",
+   "nome": "LadoA",
+   "regiao": "esquerda",
+   "disposicao": "coluna",
+   "pesos": [
+    2,
+    1,
+    0.25
+   ],
+   "filhos": [
+    {
+     "tipo": "texto",
+     "nome": "NumeroA",
+     "conteudo": "{{numero_a}}",
+     "nivel": "numero",
+     "fonte": "fD",
+     "peso": 700,
+     "cor": "apoio",
+     "numero": true,
+     "tam": 0.12
+    },
+    {
+     "tipo": "texto",
+     "nome": "RotuloA",
+     "conteudo": "{{rotulo_a}}",
+     "nivel": "corpo"
+    },
+    {
+     "nome": "Seta",
+     "tipo": "elipse",
+     "d": 0.05,
+     "contorno": 0.02
+    }
+   ]
+  },
+  {
+   "tipo": "caixa",
+   "nome": "LadoB",
+   "regiao": "direita",
+   "disposicao": "coluna",
+   "pesos": [
+    3.0,
+    1.0
+   ],
+   "filhos": [
+    {
+     "tipo": "texto",
+     "nome": "NumeroB",
+     "conteudo": "{{numero_b}}",
+     "nivel": "numero",
+     "fonte": "fD",
+     "peso": 800,
+     "cor": "destaque",
+     "numero": true,
+     "tam": 0.3
+    },
+    {
+     "tipo": "texto",
+     "nome": "RotuloB",
+     "conteudo": "{{rotulo_b}}",
+     "nivel": "corpo",
+     "peso": 600
+    }
+   ]
+  }
+ ],
+ "animacoes": [
+  {
+   "anim": "entrar",
+   "alvo": "Titulo",
+   "de": "aparecer",
+   "t": 0.35,
+   "dur": "0.5v"
+  },
+  {
+   "anim": "entrar",
+   "alvo": "NumeroA",
+   "de": "aparecer",
+   "t": 0.2,
+   "dur": "0.4v"
+  },
+  {
+   "anim": "contar",
+   "alvo": "NumeroA",
+   "t": 0.2,
+   "dur": "0.8v"
+  },
+  {
+   "anim": "entrar",
+   "alvo": "RotuloA",
+   "de": "aparecer",
+   "t": 0.4,
+   "dur": "0.5v"
+  },
+  {
+   "anim": "entrar",
+   "alvo": "NumeroB",
+   "de": "escala",
+   "t": 0.9,
+   "dur": "0.9v"
+  },
+  {
+   "anim": "contar",
+   "alvo": "NumeroB",
+   "t": 0.9,
+   "dur": "0.9v"
+  },
+  {
+   "anim": "entrar",
+   "alvo": "RotuloB",
+   "de": "aparecer",
+   "t": 1.6,
+   "dur": "0.4v"
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Seta",
+   "de": "aparecer",
+   "t": 0.6
+  }
+ ]
+}

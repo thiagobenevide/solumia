@@ -1,0 +1,86 @@
+{
+ "id": "verbete_termo_negocio",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Define um termo de negócios em estilo de verbete de revista: o termo grande, um traço e a definição em linguagem simples.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Burn rate é quanto dinheiro a empresa gasta por mês além do que ganha.",
+  "Market share é a fatia de um mercado que pertence a uma empresa.",
+  "Recuperação judicial é o processo em que a empresa renegocia dívidas para não fechar.",
+  "Unicórnio é a startup avaliada em mais de 1 bilhão de dólares.",
+  "Pivotar é mudar o rumo do negócio sem abandonar a empresa."
+ ],
+ "exemplos_nao": [
+  "A empresa tinha 12 funcionários em 2010.",
+  "Qual é o maior risco de abrir um negócio?",
+  "Siga em frente com o plano de ação."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "Termo definido",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Burn rate"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "Definição em até duas frases curtas",
+   "obrigatorio": true,
+   "max_car": 140,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quanto dinheiro a empresa gasta por mês além do que ganha."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "Classe do termo, como substantivo ou sigla",
+   "obrigatorio": false,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Finanças · s.m."
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "termo"
+ ],
+ "sfx": {},
+ "notas": ""
+}

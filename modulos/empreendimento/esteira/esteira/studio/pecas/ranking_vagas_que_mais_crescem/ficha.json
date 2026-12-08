@@ -1,0 +1,111 @@
+{
+ "id": "ranking_vagas_que_mais_crescem",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Ordena as profissões que mais devem crescer em vagas, do maior para o menor aumento, em barras deitadas com o valor em porcentagem.",
+ "intencoes": [
+  "comparacao",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "As profissões que mais devem crescer na próxima década: analista de dados, enfermagem e energia solar.",
+  "Quem trabalha com dados lidera: vagas devem subir 35%, contra 11% da média.",
+  "Em primeiro, técnico de energia renovável com 40% de crescimento.",
+  "O ranking das carreiras em alta mostra que saúde e tecnologia dominam.",
+  "Entre as cinco funções que mais crescem, só uma não exige ensino superior.",
+  "O que mais cresce não é o que mais paga: veja a ordem."
+ ],
+ "exemplos_nao": [
+  "Em 2012 havia 4 milhões de vagas, hoje há 6.",
+  "Os salários por escolaridade, do fundamental à pós.",
+  "Faça um planejamento para sua carreira."
+ ],
+ "temas": [
+  "carreira",
+  "mercado",
+  "emprego"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "9:16",
+  "16:9"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Profissão (rótulo) e crescimento previsto (valor), do maior para o menor",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 6,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Analista de dados",
+     "valor": "+35%"
+    },
+    {
+     "rotulo": "Técnico em energia solar",
+     "valor": "+30%"
+    },
+    {
+     "rotulo": "Enfermeiro",
+     "valor": "+19%"
+    },
+    {
+     "rotulo": "Desenvolvedor",
+     "valor": "+17%"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Carreiras que mais crescem"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: projeção de emprego"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "barra": "swoosh"
+ },
+ "notas": "Molde: ranking. Difere de ranking_salario_profissoes: aqui o valor é crescimento de vagas."
+}

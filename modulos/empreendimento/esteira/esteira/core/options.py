@@ -28,6 +28,12 @@ OPERATIONS = {
     "thumb": ("Thumbnail", "cria os conceitos (texto) e avalia as thumbs prontas (visão)", ["text", "vision"]),
     "library": ("Descrição do acervo", "descreve as imagens baixadas para reaproveitar depois", ["vision"]),
     "script": ("Roteiros", "escreve os roteiros do vault a partir das fontes", ["text"]),
+    "factcheck": ("Checagem de fatos", "confere cada afirmação do roteiro contra os PDFs citados", ["text"]),
+    "research": ("Pesquisa", "planeja perguntas e extrai achados dos artigos abertos", ["text"]),
+    "audience": ("Público", "extrai dúvidas e dores de buscas e comentários e agrupa", ["text"]),
+    "ideas": ("Ideias de vídeo", "gera, deduplica e ranqueia ideias a partir das dores do público", ["text"]),
+    "scene3d": ("Cenas 3D", "planeja a cena 3D (esquema) e confere os quadros renderizados", ["text", "vision"]),
+    "policy": ("Diretrizes do YouTube", "confere roteiro, thumb e quadros contra as políticas", ["text", "vision"]),
     "editor": ("Assistente do editor", "sugere textos e ajustes no editor de gráficos e thumbs", ["text"]),
     "studio_scene": ("Estúdio · diretor", "escolhe a cena de cada frase seguindo o estilo do canal", ["text"]),
     "direction": ("Estúdio · direção por bloco", "lê cada bloco, escolhe 1 de 5 peças do acervo e preenche os encaixes",
@@ -47,9 +53,11 @@ SUGGESTIONS = [("unsloth/gemma-4-12b-it-GGUF:UD-Q4_K_XL", "texto e visão", "mel
                ("ggml-org/MiniCPM-V-2_6-GGUF:Q4_K_M", "visão", "leve")]
 # direction: "blocks" (new per-block direction, piece library; docs/PLANO-ACERVO.md) or "sentences" (old director)
 # claude_fallback: the Studio director sends Claude what the local AI got wrong twice (off = fixed rule, zero cost)
+# factory_claude_review: Claude reviews each local factory piece before the person (off = the measured gate decides
+# and the person reviews; the paid review approved 1 in 148 and cost ~US$10, see docs/PLANO-FABRICA-LOCAL.md)
 # quota_limit: fraction of the subscription quota at which the pipeline stops calling Claude (None = 0.90)
 DEFAULT = {"engine": "local", "claude_model": None, "episode_cap_usd": None, "daily_cap_usd": None, "operations": {},
-           "claude_fallback": False, "direction": "blocks", "quota_limit": None}
+           "claude_fallback": False, "factory_claude_review": False, "direction": "blocks", "quota_limit": None}
 # option key → key of `[claude]` in config.toml
 _CLAUDE_CONFIG_KEYS = {"claude_model": "modelo", "episode_cap_usd": "teto_episodio_usd", "daily_cap_usd": "teto_dia_usd"}
 

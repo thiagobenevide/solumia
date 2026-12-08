@@ -1,0 +1,100 @@
+{
+ "id": "rosca_tres_estados",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra como a população francesa de 1789 se dividia entre clero, nobreza e Terceiro Estado, com a fatia gigante do Terceiro Estado em destaque.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "Na França de 1789, o Terceiro Estado era 98% da população, mas só tinha um voto em três.",
+  "O clero tinha menos de 1% da população, e a nobreza, cerca de 1,5%.",
+  "Quase toda a França era Terceiro Estado: camponeses, artesãos e burgueses.",
+  "Dos 100 franceses, 98 eram do Terceiro Estado, 1,5 era nobre e 0,5 era do clero.",
+  "O sistema dos Estados Gerais dava a mesma força a quem era 2% e a quem era 98%."
+ ],
+ "exemplos_nao": [
+  "A Bastilha foi tomada em 14 de julho de 1789.",
+  "Luís XVI foi guilhotinado em janeiro de 1793.",
+  "A Declaração dos Direitos do Homem foi aprovada em agosto de 1789."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Grupo como rótulo e a parte do total como valor numérico.",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 6,
+   "min_itens": 2,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Terceiro Estado",
+     "valor": "98"
+    },
+    {
+     "rotulo": "Nobreza",
+     "valor": "1,5"
+    },
+    {
+     "rotulo": "Clero",
+     "valor": "0,5"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "O que aparece no furo no fim.",
+   "obrigatorio": false,
+   "max_car": 14,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "1 voto em 3"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 48,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "França, 1789: quem era quem"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "total": "stamp"
+ },
+ "notas": "Base: rosca."
+}

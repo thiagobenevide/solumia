@@ -1,0 +1,140 @@
+{
+ "fundo_tela_cheia": "tela",
+ "elementos": [
+  {
+   "tipo": "caixa",
+   "nome": "Topo",
+   "regiao": "topo",
+   "alinhar": "inicio",
+   "filhos": [
+    {
+     "tipo": "texto",
+     "nome": "Kicker",
+     "conteudo": "{{kicker}}",
+     "nivel": "rotulo",
+     "cor": "destaque",
+     "peso": 700,
+     "caps": true,
+     "tracking": 120,
+     "se": {
+      "encaixe": "kicker"
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "caixa",
+   "nome": "Centro",
+   "regiao": "centro",
+   "disposicao": "linha",
+   "pesos": [
+    0.04,
+    1,
+    0.25,
+    0.25
+   ],
+   "espaco": 0.03,
+   "alinhar": "inicio",
+   "filhos": [
+    {
+     "tipo": "retangulo",
+     "nome": "Barra",
+     "w": 0.012,
+     "cor": "destaque",
+     "raio": 0.004,
+     "opacidade": 100.0
+    },
+    {
+     "tipo": "texto",
+     "nome": "Frase",
+     "conteudo": "{{definicao}}",
+     "nivel": "corpo",
+     "fonte": "fD",
+     "peso": 700,
+     "tam": 0.045,
+     "cor": "texto"
+    },
+    {
+     "nome": "MarcaTexto",
+     "tipo": "retangulo",
+     "h": 0.03,
+     "cor": "destaque",
+     "opacidade": 30.0,
+     "w": 0.3
+    },
+    {
+     "nome": "Linha",
+     "tipo": "retangulo",
+     "h": 0.02,
+     "cor": "destaque",
+     "w": 0.3
+    }
+   ]
+  },
+  {
+   "tipo": "caixa",
+   "nome": "Base",
+   "regiao": "base",
+   "alinhar": "inicio",
+   "filhos": [
+    {
+     "tipo": "texto",
+     "nome": "Autor",
+     "conteudo": "{{termo}}",
+     "nivel": "titulo",
+     "cor": "texto",
+     "tam": 0.12
+    }
+   ]
+  }
+ ],
+ "animacoes": [
+  {
+   "anim": "entrar",
+   "alvo": "Kicker",
+   "de": "aparecer",
+   "t": 0,
+   "dur": "0.4v"
+  },
+  {
+   "anim": "tracar",
+   "alvo": "Barra",
+   "t": 0.1,
+   "dur": "0.6v",
+   "vertical": true
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Frase",
+   "de": "baixo",
+   "t": 1.0,
+   "dur": 0.7
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Autor",
+   "de": "aparecer",
+   "t": 0.0,
+   "dur": 0.5
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Barra",
+   "de": "escala",
+   "t": 1.8,
+   "dur": 0.2
+  },
+  {
+   "anim": "entrar",
+   "alvo": "MarcaTexto",
+   "de": "aparecer",
+   "t": 0.5
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Linha",
+   "de": "aparecer",
+   "t": 0.5
+  }
+ ]
+}

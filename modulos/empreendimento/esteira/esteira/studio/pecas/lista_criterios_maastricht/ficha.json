@@ -1,0 +1,99 @@
+{
+ "id": "lista_criterios_maastricht",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Lista as condições que um país precisava cumprir para entrar no euro, os critérios de convergência de Maastricht, em itens que entram em sequência.",
+ "intencoes": [
+  "lista",
+  "processo",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Para entrar no euro, o país precisava manter a inflação sob controle.",
+  "O déficit público não podia passar de 3% do PIB.",
+  "A dívida pública tinha de ficar abaixo de 60% do PIB.",
+  "Os juros de longo prazo não podiam fugir muito da média dos melhores países.",
+  "A moeda nacional tinha de ficar estável por dois anos antes da adesão."
+ ],
+ "exemplos_nao": [
+  "O euro foi lançado em 1999 e entrou em circulação em 2002.",
+  "Hoje, 20 países usam o euro.",
+  "A Grécia quase saiu da zona do euro em 2015.",
+  "O Reino Unido votou pelo Brexit em 2016."
+ ],
+ "temas": [
+  "euro",
+  "União Europeia",
+  "moedas"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Inflação baixa e estável",
+    "Déficit abaixo de 3% do PIB",
+    "Dívida abaixo de 60% do PIB",
+    "Juros longos próximos da média",
+    "Câmbio estável por dois anos"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "A PORTA DE ENTRADA DO EURO"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Tratado de Maastricht, 1992"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {},
+ "notas": ""
+}

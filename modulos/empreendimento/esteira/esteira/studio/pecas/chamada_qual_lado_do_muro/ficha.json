@@ -1,0 +1,75 @@
+{
+ "id": "chamada_qual_lado_do_muro",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Convida o espectador a comentar de que lado do Muro de Berlim estaria, com um botão que pulsa.",
+ "intencoes": [
+  "chamada"
+ ],
+ "exemplos_sim": [
+  "Se você vivesse em Berlim em 1961, de que lado do muro estaria?",
+  "Qual lado da Guerra Fria você teria escolhido? Conte nos comentários.",
+  "Você teria tentado atravessar o muro? Responda abaixo.",
+  "Em qual bloco você acha que viveria melhor? Comente.",
+  "Qual país você quer ver no próximo vídeo da série?"
+ ],
+ "exemplos_nao": [
+  "O Muro de Berlim caiu em 9 de novembro de 1989.",
+  "Foram construídos 155 km de muro.",
+  "Por que o muro foi construído?"
+ ],
+ "temas": [
+  "guerra fria",
+  "muro de berlim",
+  "engajamento"
+ ],
+ "neutra": true,
+ "tom": [
+  "leve",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "Pergunta ou convite em segunda pessoa",
+   "obrigatorio": true,
+   "max_car": 85,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Se você vivesse em Berlim em 1961, de que lado estaria?"
+  },
+  {
+   "nome": "acao",
+   "tipo": "texto",
+   "descricao": "Texto do botão",
+   "obrigatorio": true,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Responda nos comentários"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": ""
+}

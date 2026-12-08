@@ -1,0 +1,93 @@
+{
+ "id": "frase_mito_idade_trevas",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Desfaz um mito comum sobre a história com uma frase curta e forte, com a palavra que corrige o mito sublinhada por uma barra.",
+ "intencoes": [
+  "destaque",
+  "citacao",
+  "conceito",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "A Idade Média não foi mil anos de escuridão.",
+  "Ninguém na época de Colombo achava que a Terra fosse plana.",
+  "Os gladiadores nem sempre lutavam até a morte.",
+  "Os vikings nunca usaram capacetes com chifres.",
+  "A queda de Roma não aconteceu em um dia: foi um processo de séculos."
+ ],
+ "exemplos_nao": [
+  "Em 476, Odoacro depôs o último imperador romano do Ocidente.",
+  "Quanto tempo durou a Idade Média?",
+  "Inscreva-se no canal para ver o próximo vídeo."
+ ],
+ "temas": [
+  "mitos",
+  "idade media",
+  "revisionismo"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "frase que corrige o mito; use *palavra* para a palavra sublinhada",
+   "obrigatorio": true,
+   "max_car": 100,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "A Idade Média não foi mil anos de *escuridão*."
+  },
+  {
+   "nome": "autor",
+   "tipo": "texto",
+   "descricao": "fonte ou autoria, se houver",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Consenso dos medievalistas"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "chamada curta em cima, do tipo o que se diz",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O QUE TE CONTARAM"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {},
+ "notas": ""
+}

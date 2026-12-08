@@ -1,0 +1,122 @@
+{
+ "id": "dois_numeros_previsto_real_usuarios",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Contrapõe a previsão com a realidade, usando escala e cor para destacar o impacto do número real.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "narrativa_passado",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Os analistas previam 20 milhões de usuários no primeiro ano. Foram 180 milhões.",
+  "A empresa projetava 5 mil clientes corporativos. Fechou o ano com 40 mil.",
+  "A previsão era de 2 milhões de downloads; o app passou de 30 milhões.",
+  "Esperavam que 60% dos funcionários usassem a ferramenta. Só 12% abriram.",
+  "Na projeção, o assistente atenderia 1 milhão de pessoas por dia. Atendeu 8 milhões.",
+  "O plano era chegar a 100 mil assinantes. Parou em 9 mil."
+ ],
+ "exemplos_nao": [
+  "Em 2015 o computador custava 500 dólares e hoje custa 300.",
+  "O modelo tem 70 bilhões de parâmetros, contra 7 bilhões do anterior.",
+  "Vamos ver quatro etapas do treinamento de um modelo de linguagem.",
+  "Quem usa IA no trabalho economiza em média uma hora por dia."
+ ],
+ "temas": [
+  "tecnologia",
+  "ia",
+  "adocao"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero_a",
+   "tipo": "numero",
+   "descricao": "Número previsto, dito primeiro",
+   "obrigatorio": true,
+   "max_car": 12,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "20 mi"
+  },
+  {
+   "nome": "numero_b",
+   "tipo": "numero",
+   "descricao": "Número real, em destaque",
+   "obrigatorio": true,
+   "max_car": 12,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "180 mi"
+  },
+  {
+   "nome": "rotulo_a",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "o que se previa"
+  },
+  {
+   "nome": "rotulo_b",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "o que aconteceu"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Usuários no primeiro ano"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero_a",
+  "numero_b"
+ ],
+ "sfx": {},
+ "notas": ""
+}

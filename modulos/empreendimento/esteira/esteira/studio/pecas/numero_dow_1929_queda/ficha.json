@@ -1,0 +1,107 @@
+{
+ "id": "numero_dow_1929_queda",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra o tamanho da queda de um índice ou ativo numa crise, com o número gigante e uma régua que mede quanto do valor sumiu.",
+ "intencoes": [
+  "numero",
+  "alerta",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "O Dow Jones perdeu 89% do valor entre 1929 e 1932.",
+  "A bolsa japonesa caiu quase 80% depois do pico de 1989.",
+  "O Nasdaq despencou 78% entre 2000 e 2002.",
+  "O bitcoin perdeu 64% em 2022.",
+  "A Bolsa de Moscou chegou a cair mais de 70% em 2008.",
+  "O PIB da Grécia encolheu 25% em seis anos."
+ ],
+ "exemplos_nao": [
+  "Em 1929 a bolsa de Nova York quebrou e o mundo entrou em depressão.",
+  "A queda foi de 20% num ano e 5% no outro.",
+  "Compare a queda de 1929 com a de 2008."
+ ],
+ "temas": [
+  "crises",
+  "bolsas"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "urgente"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "percentual da queda",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 10,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "89%"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "de queda do Dow Jones entre 1929 e 1932"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 80,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Só em 1954 o índice voltou ao nível do pico"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "A Grande Depressão"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {
+  "numero": "boom"
+ },
+ "notas": ""
+}

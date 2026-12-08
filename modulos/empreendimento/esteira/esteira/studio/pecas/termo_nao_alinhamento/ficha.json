@@ -1,0 +1,88 @@
+{
+ "id": "termo_nao_alinhamento",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Define não alinhamento como a posição dos países que, na Guerra Fria, recusaram se submeter a EUA ou URSS.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Não alinhados eram os países que não escolheram nem os EUA nem a URSS.",
+  "Em Bandung, em 1955, países recém-independentes ensaiaram uma terceira via.",
+  "Índia, Egito e Iugoslávia lideraram o movimento dos não alinhados.",
+  "Não alinhamento não é neutralidade: é autonomia para decidir.",
+  "O que significava ser não alinhado na Guerra Fria?"
+ ],
+ "exemplos_nao": [
+  "A Conferência de Bandung reuniu 29 países.",
+  "Nehru foi primeiro-ministro da Índia.",
+  "A OTAN foi criada em 1949."
+ ],
+ "temas": [
+  "guerra fria",
+  "independências",
+  "descolonização"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "Termo do verbete",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Não alinhados"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "Definição em linguagem simples",
+   "obrigatorio": true,
+   "max_car": 150,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Países que, na Guerra Fria, se recusaram a seguir os EUA ou a URSS e defenderam decidir por conta própria."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "Contexto de época",
+   "obrigatorio": false,
+   "max_car": 35,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Bandung, 1955"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": ""
+}

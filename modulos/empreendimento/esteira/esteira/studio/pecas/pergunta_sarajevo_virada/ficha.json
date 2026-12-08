@@ -1,0 +1,77 @@
+{
+ "id": "pergunta_sarajevo_virada",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Abre um trecho com uma pergunta contrafactual sobre um detalhe do acaso que mudou a história, com um ponto de interrogação gigante ao fundo.",
+ "intencoes": [
+  "pergunta",
+  "chamada",
+  "destaque"
+ ],
+ "exemplos_sim": [
+  "E se o motorista de Francisco Ferdinando não tivesse errado o caminho em Sarajevo?",
+  "E se Hitler tivesse sido aceito na Academia de Belas-Artes de Viena?",
+  "Como uma guerra entre duas potências virou um conflito mundial em poucas semanas?",
+  "Por que o assassinato de um arquiduque levou o mundo inteiro à guerra?",
+  "E se os Estados Unidos não tivessem entrado na Primeira Guerra?"
+ ],
+ "exemplos_nao": [
+  "Francisco Ferdinando foi morto em 28 de junho de 1914.",
+  "A Áustria declarou guerra à Sérvia em 28 de julho.",
+  "Gavrilo Princip tinha 19 anos e era um nacionalista bósnio."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pergunta",
+   "tipo": "texto",
+   "descricao": "A pergunta completa, em uma frase.",
+   "obrigatorio": true,
+   "max_car": 100,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "E se o motorista do arquiduque não tivesse errado o caminho?"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Sarajevo, 28 de junho de 1914"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pergunta"
+ ],
+ "sfx": {
+  "pergunta": "shimmer"
+ },
+ "notas": "Base: pergunta."
+}

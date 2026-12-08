@@ -1,0 +1,85 @@
+{
+ "id": "riscado_planilha_final_v7",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Lista os hábitos de planilha e envio manual de dados que a equipe quer aposentar, cada um entrando e sendo riscado.",
+ "intencoes": [
+  "lista",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "Pare de salvar a planilha como final_v7_agora_vai.xlsx.",
+  "Pare de copiar e colar o relatório toda segunda-feira.",
+  "Pare de mandar a base por e-mail, em anexo, para cinco pessoas.",
+  "Ninguém deveria corrigir o mesmo erro à mão todo mês.",
+  "Se ninguém sabe qual aba é a verdadeira, a planilha virou um problema.",
+  "Estes são os hábitos que um pipeline simples aposenta."
+ ],
+ "exemplos_nao": [
+  "Uma planilha é boa para cálculos rápidos de até mil linhas.",
+  "Os passos certos são: extrair, limpar e carregar.",
+  "O Excel foi lançado nos anos 1980."
+ ],
+ "temas": [
+  "engenharia de dados",
+  "planilhas",
+  "automação"
+ ],
+ "neutra": true,
+ "tom": [
+  "leve",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 7.0,
+ "duracao_max": 18.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "3 a 5 hábitos que o espectador reconhece; nomes de arquivo em formato literal",
+   "obrigatorio": true,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "final_v7_agora_vai.xlsx",
+    "Copiar e colar o relatório toda segunda",
+    "Mandar a base por e-mail em anexo",
+    "Corrigir o mesmo erro à mão todo mês",
+    "Descobrir qual aba é a verdadeira"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Chamada curta no alto",
+   "obrigatorio": false,
+   "max_car": 45,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O que a equipe de dados quer aposentar"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "risco": "swoosh"
+ },
+ "notas": "Template riscado."
+}

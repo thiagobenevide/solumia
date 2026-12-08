@@ -1,0 +1,110 @@
+{
+ "id": "geo_matriz_energetica",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra de quais fontes de energia um país tira o que consome, em fatias de rosca que se desenham, com o total no furo.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "A matriz elétrica do Brasil é 60% hidrelétrica, 13% eólica e 10% solar.",
+  "Na China, o carvão ainda responde por cerca de 60% da eletricidade.",
+  "A França gera 65% da sua energia elétrica em usinas nucleares.",
+  "Na Arábia Saudita, quase tudo vem de petróleo e gás.",
+  "A Noruega produz 90% da sua eletricidade com água.",
+  "Nos Estados Unidos, o gás natural já passa de 40% da geração."
+ ],
+ "exemplos_nao": [
+  "A demanda mundial de energia dobrou desde 1980.",
+  "O petróleo subiu 12% em um mês.",
+  "Primeiro vem a prospecção, depois a refinaria."
+ ],
+ "temas": [
+  "geopolitica",
+  "energia"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Fonte e participação em %",
+   "obrigatorio": true,
+   "max_car": 20,
+   "max_valor": 6,
+   "min_itens": 2,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Hidrelétrica",
+     "valor": "60"
+    },
+    {
+     "rotulo": "Eólica",
+     "valor": "13"
+    },
+    {
+     "rotulo": "Solar",
+     "valor": "10"
+    },
+    {
+     "rotulo": "Fóssil",
+     "valor": "17"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 14,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Brasil"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "MATRIZ ELÉTRICA"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "swoosh"
+ },
+ "notas": ""
+}

@@ -1,0 +1,92 @@
+{
+ "id": "termo_zona_habitavel",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Define zona habitável como a faixa de distância de uma estrela onde pode existir água líquida, em verbete com termo grande e definição simples.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "A zona habitável é a faixa em torno de uma estrela onde a água pode ficar líquida.",
+  "Perto demais, a água evapora; longe demais, congela: a zona habitável é o meio-termo.",
+  "Os astrônomos procuram planetas rochosos dentro da zona habitável de sua estrela.",
+  "A Terra está na zona habitável do Sol, e Vênus está perto do limite de dentro.",
+  "Estar na zona habitável não garante vida, só que a água líquida é possível."
+ ],
+ "exemplos_nao": [
+  "Proxima b orbita uma anã vermelha a 4,2 anos-luz.",
+  "Já foram confirmados mais de cinco mil exoplanetas.",
+  "O Kepler detecta planetas pela queda de brilho."
+ ],
+ "temas": [
+  "espaco",
+  "exoplanetas",
+  "astrobiologia"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "termo a definir",
+   "obrigatorio": true,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Zona habitável"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "definição em linguagem simples",
+   "obrigatorio": true,
+   "max_car": 160,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Faixa de distância de uma estrela onde um planeta pode ter água líquida na superfície."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "etiqueta curta no alto",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Astronomia"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "termo"
+ ],
+ "sfx": {
+  "termo": "click"
+ },
+ "notas": ""
+}

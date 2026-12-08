@@ -1,0 +1,104 @@
+{
+ "id": "linha_consulta_ganha_indice",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra em marcos de tempo como uma consulta lenta fica cada vez mais rápida conforme se aplicam índices e filtros.",
+ "intencoes": [
+  "dado_temporal",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Sem índice, a consulta varre as 8 milhões de linhas e leva 12 segundos.",
+  "Criamos um índice na coluna cliente_id e o tempo cai para 0,3 segundo.",
+  "Com um índice composto em cliente_id e data, a mesma consulta roda em 20 milissegundos.",
+  "Do primeiro teste ao último, o tempo da consulta caiu de 12 segundos para 20 milissegundos.",
+  "Cada ajuste no banco derrubou o tempo de resposta, e o cronômetro mostra a diferença.",
+  "Veja como a mesma consulta melhora a cada passo da otimização."
+ ],
+ "exemplos_nao": [
+  "O índice é uma estrutura em árvore que guarda ponteiros para as linhas.",
+  "Em 1970 Edgar Codd propôs o modelo relacional.",
+  "Compare dois bancos: o PostgreSQL leva 3 s e o MySQL leva 5 s."
+ ],
+ "temas": [
+  "engenharia de dados",
+  "SQL",
+  "índice",
+  "desempenho"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Cada par: rotulo = o que foi feito na consulta; valor = o tempo medido em destaque (ex.: 12,4 s), do mais lento ao mais rápido.",
+   "obrigatorio": true,
+   "max_car": 36,
+   "max_valor": 9,
+   "min_itens": 3,
+   "max_itens": 4,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Sem índice: varre 8 mi de linhas",
+     "valor": "12,4 s"
+    },
+    {
+     "rotulo": "Índice em cliente_id",
+     "valor": "0,3 s"
+    },
+    {
+     "rotulo": "Índice composto com data",
+     "valor": "20 ms"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título curto no alto.",
+   "obrigatorio": false,
+   "max_car": 34,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "A mesma consulta, mais rápida"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Linha discreta com a base testada.",
+   "obrigatorio": false,
+   "max_car": 44,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Tabela pedidos, 8 milhões de linhas"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": ""
+}

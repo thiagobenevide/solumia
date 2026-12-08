@@ -1,0 +1,88 @@
+{
+ "id": "riscado_erros_microsservicos",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Lista os erros clássicos de quem adota microsserviços, cada um entrando e sendo riscado por um traço, como o que não fazer.",
+ "intencoes": [
+  "lista",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "Não faça um microsserviço para cada tabela, não compartilhe o banco entre serviços e não migre tudo de uma vez.",
+  "Erros comuns de quem quebra o monólito: serviços pequenos demais, chamadas síncronas em cadeia, sem monitoramento.",
+  "Antes de dividir, deixe de lado quatro hábitos: banco compartilhado, versão única para tudo, deploy em conjunto e zero observabilidade.",
+  "O que evitar na migração: reescrever do zero, criar serviço sem dono e ignorar a latência da rede.",
+  "Se todo serviço precisa ser publicado junto, você só construiu um monólito distribuído.",
+  "Cuidado com o que parece microsserviço, mas não é: cinco serviços presos num mesmo banco."
+ ],
+ "exemplos_nao": [
+  "Os passos para migrar são: mapear, isolar, extrair. (processo, sem erro)",
+  "O cache evita ir ao banco toda hora. (conceito)",
+  "Microsserviços reduziram o tempo de deploy de 2 h para 10 min. (comparação de números)",
+  "Mitos sobre a nuvem: ela é sempre mais barata. (tema de nuvem, não arquitetura; use outro riscado)"
+ ],
+ "temas": [
+  "arquitetura de software",
+  "microsserviços",
+  "boas práticas"
+ ],
+ "neutra": true,
+ "tom": [
+  "urgente",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 12.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "de três a cinco erros curtos, cada um numa linha",
+   "obrigatorio": true,
+   "max_car": 38,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Um serviço para cada tabela",
+    "Banco compartilhado entre serviços",
+    "Chamadas síncronas em cadeia",
+    "Deploy de tudo junto",
+    "Nenhum monitoramento"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada do que não fazer",
+   "obrigatorio": false,
+   "max_car": 45,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Antes de dividir o monólito, pare de:"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {
+  "itens": "swoosh"
+ },
+ "notas": ""
+}

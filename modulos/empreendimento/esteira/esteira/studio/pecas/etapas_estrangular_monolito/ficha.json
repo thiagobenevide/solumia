@@ -1,0 +1,101 @@
+{
+ "id": "etapas_estrangular_monolito",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Explica em etapas como se quebra um monólito aos poucos, sem reescrever tudo: gateway na frente, extrair um módulo, desviar o tráfego e desligar o código antigo.",
+ "intencoes": [
+  "processo",
+  "lista",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Primeiro você coloca um gateway na frente do monólito, sem mexer em nada por dentro.",
+  "Depois escolhe um módulo, como pagamentos, e extrai como serviço independente.",
+  "Aí o tráfego é desviado aos poucos, rota por rota, e o monólito vai perdendo função.",
+  "No fim, quando ninguém mais chama o código antigo, você desliga e apaga.",
+  "Esse caminho se chama padrão strangler: a figueira que vai envolvendo a árvore velha.",
+  "A migração segura acontece em quatro passos, sempre com a opção de voltar atrás."
+ ],
+ "exemplos_nao": [
+  "O monólito tem 2 milhões de linhas de código e 14 anos de idade.",
+  "Microsserviços aumentaram em 3 vezes o número de deploys por dia.",
+  "Os erros mais comuns ao migrar são estes três."
+ ],
+ "temas": [
+  "arquitetura de software",
+  "microsserviços",
+  "migração"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 14.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "Etapas da migração, em ordem, frases curtas começando por verbo.",
+   "obrigatorio": true,
+   "max_car": 70,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Coloque um gateway na frente do monólito",
+    "Extraia o módulo de pagamentos como serviço",
+    "Desvie o tráfego aos poucos, rota a rota",
+    "Desligue o código antigo quando ninguém o chama"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 45,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Como quebrar um monólito sem parar o sistema"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Padrão strangler fig, Martin Fowler"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {
+  "cartao": "pop",
+  "final": "ding"
+ },
+ "notas": ""
+}

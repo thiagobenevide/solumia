@@ -1,0 +1,107 @@
+{
+ "id": "barras_fibra_por_porcao",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Compara quanto de um nutriente cada alimento tem por porção, com barras-moldura que se enchem da menor para a maior.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "Meia xícara de feijão tem cerca de sete gramas de fibra, contra um grama do pão branco.",
+  "Uma maçã com casca traz três gramas de fibra, e a aveia, quatro.",
+  "A lentilha entrega mais proteína por porção do que o ovo.",
+  "Uma banana tem mais potássio do que um copo de suco de laranja.",
+  "Um punhado de castanhas tem mais gordura boa do que uma colher de azeite."
+ ],
+ "exemplos_nao": [
+  "Antigamente as pessoas comiam muito mais fibra.",
+  "Qual desses alimentos você prefere?",
+  "Em 2015 o consumo caiu 20 por cento."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "alimento e valor por porção",
+   "obrigatorio": true,
+   "max_car": 14,
+   "max_valor": 8,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Pão branco",
+     "valor": "1 g"
+    },
+    {
+     "rotulo": "Maçã",
+     "valor": "3 g"
+    },
+    {
+     "rotulo": "Aveia",
+     "valor": "4 g"
+    },
+    {
+     "rotulo": "Feijão",
+     "valor": "7 g"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "o que as barras medem",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fibra por porção"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "origem do dado",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Tabela Brasileira de Composição de Alimentos"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "tick"
+ },
+ "notas": ""
+}

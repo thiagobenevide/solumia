@@ -1,0 +1,89 @@
+{
+ "id": "capitulo_dia_da_missao",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Abre um capítulo do vídeo marcando um dia de missão espacial (Dia 1, Dia 4, Dia 10), com o título do trecho e uma linha de apoio.",
+ "intencoes": [
+  "capitulo",
+  "transicao"
+ ],
+ "exemplos_sim": [
+  "Dia 4: a nave dá a volta pelo lado oculto da Lua.",
+  "Agora, o dia do lançamento: Dia 1 da missão.",
+  "Dia 10: a cápsula volta para casa.",
+  "Vamos acompanhar a missão dia a dia, começando pelo Dia 1.",
+  "Chegamos ao Dia 6, o mais perigoso da viagem."
+ ],
+ "exemplos_nao": [
+  "A missão custou 4 bilhões de dólares.",
+  "Neste vídeo vamos falar de buracos negros.",
+  "Inscreva-se no canal para ver o próximo vídeo."
+ ],
+ "temas": [
+  "espaço",
+  "missões",
+  "artemis"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "texto",
+   "descricao": "o dia da missão",
+   "obrigatorio": true,
+   "max_car": 8,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Dia 4"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "A volta pelo lado oculto"
+  },
+  {
+   "nome": "subtitulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 70,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Sem sinal de rádio por 40 minutos"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": ""
+}

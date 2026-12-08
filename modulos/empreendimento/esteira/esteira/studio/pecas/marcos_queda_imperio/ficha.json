@@ -1,0 +1,108 @@
+{
+ "id": "marcos_queda_imperio",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Percorre de três a cinco marcos de um império ou época em ordem cronológica, com a data em destaque e o evento escrito embaixo.",
+ "intencoes": [
+  "narrativa_passado",
+  "dado_temporal",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Em 27 a.C., Otávio recebeu o título de Augusto e nasceu o Império Romano.",
+  "Em 395, o império foi dividido entre Ocidente e Oriente.",
+  "Em 476, o último imperador romano do Ocidente foi deposto.",
+  "Em 800, Carlos Magno foi coroado imperador em Roma.",
+  "Em 1453, os otomanos tomaram Constantinopla e acabaram com o Império Bizantino.",
+  "Em 1066, os normandos invadiram a Inglaterra."
+ ],
+ "exemplos_nao": [
+  "Roma foi enfraquecida por crises econômicas e invasões ao longo de séculos.",
+  "Muitos historiadores discutem as causas dessa queda.",
+  "O império tinha estradas, aquedutos e um exército profissional."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 12.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "rotulo é o evento; valor é a data",
+   "obrigatorio": true,
+   "max_car": 44,
+   "max_valor": 12,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Divisão do Império",
+     "valor": "395"
+    },
+    {
+     "rotulo": "Queda de Roma no Ocidente",
+     "valor": "476"
+    },
+    {
+     "rotulo": "Carlos Magno é coroado",
+     "valor": "800"
+    },
+    {
+     "rotulo": "Constantinopla cai",
+     "valor": "1453"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Do império à Idade Média"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: manuais de história"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "tick"
+ },
+ "notas": ""
+}

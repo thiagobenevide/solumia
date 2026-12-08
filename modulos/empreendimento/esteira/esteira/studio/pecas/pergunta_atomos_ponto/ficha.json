@@ -1,0 +1,81 @@
+{
+ "id": "pergunta_atomos_ponto",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Faz o espectador chutar quantos átomos cabem num ponto final, para o número ser dito logo depois.",
+ "intencoes": [
+  "pergunta",
+  "chamada",
+  "destaque"
+ ],
+ "exemplos_sim": [
+  "Quantos átomos você acha que cabem no ponto final desta frase?",
+  "Quantas células existem no seu corpo agora?",
+  "Quantas estrelas você acha que tem só na nossa galáxia?",
+  "Quanto tempo a luz do Sol leva para chegar até aqui?",
+  "Quantas vezes você acha que já trocou de átomos desde o ano passado?"
+ ],
+ "exemplos_nao": [
+  "Hoje vamos falar sobre átomos.",
+  "Se inscreva no canal para ver mais.",
+  "Em 1911, Rutherford descobriu o núcleo atômico."
+ ],
+ "temas": [
+  "ciencia",
+  "escalas",
+  "atomo"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 2.5,
+ "duracao_max": 6.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pergunta",
+   "tipo": "texto",
+   "descricao": "Pergunta de escala cuja resposta será dita em seguida.",
+   "obrigatorio": true,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quantos átomos cabem no ponto final desta frase?"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "Chamada curta acima da pergunta.",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Chute um número"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pergunta"
+ ],
+ "sfx": {
+  "pergunta": "pop"
+ },
+ "notas": "Gancho antes de um dado de escala; a resposta vem na fala ou em peça seguinte."
+}

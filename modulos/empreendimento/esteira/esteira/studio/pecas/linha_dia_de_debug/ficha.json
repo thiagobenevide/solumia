@@ -1,0 +1,109 @@
+{
+ "id": "linha_dia_de_debug",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Percorre as horas de um dia de caça a um bug, das suspeitas erradas até a causa boba, com a hora em destaque e o que se pensou a cada momento.",
+ "intencoes": [
+  "narrativa_passado",
+  "dado_temporal",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Às 9h o erro apareceu. Às 10h30 eu jurava que era o cache.",
+  "Passei a manhã culpando o banco de dados, e às 16h45 achei: um nome de variável trocado.",
+  "Foi um dia inteiro de debug por causa de uma letra errada.",
+  "Primeiro a culpa foi do servidor, depois da biblioteca, no fim era eu mesmo.",
+  "Esse foi o meu dia: erro de manhã, suspeitas o dia todo, solução no fim da tarde."
+ ],
+ "exemplos_nao": [
+  "Para depurar, use um breakpoint na linha do erro.",
+  "Quanto tempo você gasta por dia corrigindo bugs?",
+  "Em 1947 um inseto causou falha no Harvard Mark II."
+ ],
+ "temas": [
+  "debug",
+  "bugs",
+  "dia a dia do dev"
+ ],
+ "neutra": true,
+ "tom": [
+  "leve",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 14.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "de 3 a 5 marcos do dia; rotulo = hora em destaque, valor = o que aconteceu",
+   "obrigatorio": true,
+   "max_car": 8,
+   "max_valor": 32,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "9h10",
+     "valor": "O erro aparece"
+    },
+    {
+     "rotulo": "10h30",
+     "valor": "Culpa do cache"
+    },
+    {
+     "rotulo": "13h00",
+     "valor": "Culpa do banco"
+    },
+    {
+     "rotulo": "16h45",
+     "valor": "Era um nome trocado"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada curta no alto",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Um dia de debug"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "rodapé opcional",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "dia comum de quem programa"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "pares": "tick"
+ },
+ "notas": "Template linha_do_tempo. Rótulo curto (hora), valor é o evento."
+}

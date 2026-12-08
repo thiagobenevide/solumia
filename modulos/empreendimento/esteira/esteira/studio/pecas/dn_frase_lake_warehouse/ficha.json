@@ -1,0 +1,92 @@
+{
+ "id": "dn_frase_lake_warehouse",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Frase de contraste que resume a diferença entre data lake e data warehouse: um guarda o dado como chegou, o outro como será consultado.",
+ "intencoes": [
+  "citacao",
+  "destaque",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "O data lake guarda o dado como chegou; o warehouse guarda como você vai perguntar.",
+  "No lake você guarda primeiro e decide depois; no warehouse você modela primeiro.",
+  "Lake é a despensa, warehouse é a prateleira organizada do mercado.",
+  "O lakehouse tenta juntar o melhor dos dois: o armazenamento barato do lake com a organização do warehouse.",
+  "Dado bruto é matéria-prima; dado modelado é produto pronto."
+ ],
+ "exemplos_nao": [
+  "Em 2010, James Dixon criou o termo data lake.",
+  "O warehouse consome 41% da fatura.",
+  "Lakehouse tem camadas bronze, prata e ouro."
+ ],
+ "temas": [
+  "data lake",
+  "data warehouse",
+  "arquitetura"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "texto",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "frase de contraste em duas metades; use *asteriscos* na palavra-chave",
+   "obrigatorio": true,
+   "max_car": 140,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O data lake guarda o dado *como chegou*; o warehouse guarda *como você vai perguntar*."
+  },
+  {
+   "nome": "autor",
+   "tipo": "texto",
+   "descricao": "autoria ou origem da ideia",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Engenharia de dados, em uma frase"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "chamada curta no alto",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "lake × warehouse"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {},
+ "notas": "Kicker em fM."
+}

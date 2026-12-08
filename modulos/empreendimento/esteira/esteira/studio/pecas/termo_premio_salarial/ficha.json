@@ -1,0 +1,89 @@
+{
+ "id": "termo_premio_salarial",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Define o prêmio salarial da educação: quanto a mais ganha, em média, quem tem um nível de estudo maior em comparação com quem tem menos.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Prêmio salarial é a diferença de ganho entre quem estudou mais e quem estudou menos.",
+  "Chamamos de retorno da educação o ganho extra de cada ano a mais de estudo.",
+  "Capital humano é o conjunto de conhecimentos e habilidades que valem dinheiro no trabalho.",
+  "Salário de reserva é o menor valor pelo qual alguém aceita trabalhar.",
+  "Subocupação é quando a pessoa trabalha menos horas do que gostaria."
+ ],
+ "exemplos_nao": [
+  "Quanto você ganha por mês?",
+  "Os engenheiros ganham 3 vezes mais que os professores.",
+  "Qual a sua opinião sobre o assunto?"
+ ],
+ "temas": [
+  "economia",
+  "educação"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 12.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "Nome do termo técnico",
+   "obrigatorio": true,
+   "max_car": 26,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Prêmio salarial"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "Definição em uma ou duas frases simples",
+   "obrigatorio": true,
+   "max_car": 150,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "A diferença de ganho entre quem estudou mais e quem estudou menos, em média."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "Categoria do verbete",
+   "obrigatorio": false,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Economia do trabalho"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "termo"
+ ],
+ "sfx": {},
+ "notas": ""
+}

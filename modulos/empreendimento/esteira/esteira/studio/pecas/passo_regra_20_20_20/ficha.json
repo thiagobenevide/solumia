@@ -1,0 +1,75 @@
+{
+ "id": "passo_regra_20_20_20",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Ensina a regra 20-20-20 para descansar os olhos de telas, com o número 20 em círculo e a frase do hábito.",
+ "intencoes": [
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Use a regra 20-20-20 para cansar menos a vista.",
+  "A cada 20 minutos de tela, olhe para longe por 20 segundos.",
+  "Para a vista seca, pisque mais vezes e faça pausas regulares.",
+  "O primeiro passo é programar um alarme a cada 20 minutos.",
+  "O passo dois é levantar e olhar pela janela."
+ ],
+ "exemplos_nao": [
+  "A miopia atinge cerca de 30% da população.",
+  "Óculos com filtro de luz azul funcionam ou não?",
+  "Passamos nove horas por dia olhando telas."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 3,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "20"
+  },
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "A cada 20 minutos de tela, olhe 6 metros adiante por 20 segundos"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {
+  "circulo": "pop"
+ },
+ "notas": "template passo"
+}

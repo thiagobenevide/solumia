@@ -1,0 +1,94 @@
+{
+ "id": "termo_custo_oportunidade",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Define o custo de oportunidade como o que se deixa de ganhar ao escolher uma opção, com o termo grande, um traço e a definição em linguagem simples.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Custo de oportunidade é o que você deixa de ganhar quando escolhe uma coisa em vez de outra.",
+  "Deixar dinheiro parado na poupança tem um custo de oportunidade.",
+  "Comprar um carro novo à vista custa, além do preço, o que esse dinheiro renderia investido.",
+  "Quando você gasta mil reais hoje, o custo de oportunidade é o que eles virariam em dez anos.",
+  "Esse é o conceito que explica por que nada é de graça.",
+  "O termo técnico para isso é custo de oportunidade."
+ ],
+ "exemplos_nao": [
+  "A poupança rende 0,5% ao mês.",
+  "Vou explicar como funciona o Tesouro Direto.",
+  "Minha escolha foi comprar o carro.",
+  "CDB significa certificado de depósito bancário."
+ ],
+ "temas": [
+  "conceito",
+  "decisão",
+  "investimentos"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "o termo técnico, em até três palavras",
+   "obrigatorio": true,
+   "max_car": 26,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Custo de oportunidade"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "definição em uma ou duas frases, linguagem simples",
+   "obrigatorio": true,
+   "max_car": 110,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Tudo o que você deixa de ganhar quando escolhe uma opção em vez de outra."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "chamada pequena acima do termo",
+   "obrigatorio": false,
+   "max_car": 20,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Conceito"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "termo"
+ ],
+ "sfx": {
+  "termo": "click"
+ },
+ "notas": "Template termo. Conceito de economia, não sigla."
+}

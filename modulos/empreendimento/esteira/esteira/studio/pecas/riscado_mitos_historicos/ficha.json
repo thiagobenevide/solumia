@@ -1,0 +1,81 @@
+{
+ "id": "riscado_mitos_historicos",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Desfaz erros populares sobre a história antiga e medieval: cada mito aparece e é riscado por cima, um depois do outro.",
+ "intencoes": [
+  "lista",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "Não, os vikings não usavam capacete com chifres.",
+  "A Idade Média não foi só trevas e atraso.",
+  "Ninguém na Idade Média achava que a Terra era plana.",
+  "Os gladiadores nem sempre lutavam até a morte.",
+  "Os cavaleiros de armadura não precisavam de guindaste para montar.",
+  "As pirâmides não foram construídas por escravizados, mas por trabalhadores pagos."
+ ],
+ "exemplos_nao": [
+  "Os vikings navegaram até a América do Norte por volta do ano 1000.",
+  "Para economizar, comece cortando gastos fixos.",
+  "Cinco passos para entender o feudalismo."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "leve",
+  "didatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "Cada mito como afirmação curta, como se fosse dita",
+   "obrigatorio": true,
+   "max_car": 46,
+   "max_valor": 16,
+   "min_itens": 2,
+   "max_itens": 4,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Vikings usavam capacete com chifres",
+    "A Idade Média foi só trevas",
+    "Todos achavam a Terra plana"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Mitos que você aprendeu errado"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {
+  "itens": "stamp"
+ },
+ "notas": ""
+}

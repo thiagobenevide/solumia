@@ -1,0 +1,105 @@
+{
+ "id": "numero_inflacao_1993",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "O número colossal e o traço que estoura a margem transmitem o caos da hiperinflação de 1993.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "alerta",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Em 1993 a inflação no Brasil chegou a 2.477% no ano.",
+  "Os preços subiam mais de 30% por mês e o dinheiro derretia na mão.",
+  "Na Argentina a inflação passou de 200% em 12 meses.",
+  "Na Alemanha de 1923 o preço do pão dobrava em poucos dias.",
+  "A Venezuela chegou a ter inflação anual acima de 60.000%.",
+  "Em março de 1990 a inflação mensal foi de 84%."
+ ],
+ "exemplos_nao": [
+  "A inflação está em 4,5% ao ano e dentro da meta.",
+  "Compare a inflação de 2022 com a de 2023.",
+  "A Selic subiu dois pontos na última reunião."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "urgente"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "A inflação dita, com % ou outra unidade.",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 10,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "2.477%"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "O que o número mede, em caixa alta espaçada.",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "inflação em 12 meses"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "Onde e quando.",
+   "obrigatorio": false,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Brasil, 1993, antes do Plano Real"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Hiperinflação"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {
+  "numero": "riser"
+ },
+ "notas": ""
+}

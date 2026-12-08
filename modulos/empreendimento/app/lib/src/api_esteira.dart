@@ -87,6 +87,14 @@ class ApiEsteira {
 
   Future<Episode> episode(String ep) async => Episode.fromJson(await _json('episodios/$ep'));
 
+  Future<List<FunnelStep>> funnel(String ep) async {
+    final steps = <FunnelStep>[];
+    for (final item in await _api.get('$_v1/research/funnel/$ep') as List) {
+      steps.add(FunnelStep.fromJson(item as Json));
+    }
+    return steps;
+  }
+
   /// Queues the stage. `false`: the same stage was already queued or running.
   Future<bool> run(
     String ep,

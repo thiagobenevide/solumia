@@ -1,0 +1,87 @@
+{
+ "id": "riscado_frases_do_balcao",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Lista as frases que o vendedor usa no balcão da loja para fechar a venda parcelada, cada uma entrando e sendo riscada, para o espectador desconfiar na hora.",
+ "intencoes": [
+  "lista",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "Cuidado com o que ouve no balcão da loja.",
+  "Quando o vendedor diz 'é só 12 vezes de 99', ele esconde o total.",
+  "'Última unidade' costuma ser a mesma frase de todo dia.",
+  "'A garantia estendida vale a pena' quase nunca vale.",
+  "'Hoje o desconto acaba' é pressão para você não pensar.",
+  "Não caia nas frases de loja: cabe no bolso, última peça, só hoje."
+ ],
+ "exemplos_nao": [
+  "O CET é a taxa que soma todos os custos do crédito.",
+  "Negocie desconto à vista pedindo 10% a menos.",
+  "Nunca compre nada parcelado.",
+  "Em 1990 o Plano Collor confiscou a poupança."
+ ],
+ "temas": [
+  "vendas",
+  "parcelamento",
+  "consumo consciente",
+  "pressão de compra"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "urgente"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "frases de vendedor entre aspas, curtas",
+   "obrigatorio": true,
+   "max_car": 44,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "“É só 12x de R$ 99”",
+    "“Cabe no seu bolso”",
+    "“Última unidade no estoque”",
+    "“A garantia estendida vale a pena”",
+    "“Só hoje o desconto”"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "cena",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "No balcão da loja, desconfie de:"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {},
+ "notas": "Template riscado. Diferente de riscado_frases_de_pitch (negócios) e de justificativas de gasto (voz interna)."
+}

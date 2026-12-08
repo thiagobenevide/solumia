@@ -1,0 +1,105 @@
+{
+ "id": "grade_ceu_poluido",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Uma grade de 100 pontos acende conforme o número conta, revelando a proporção de pessoas sob céus poluídos.",
+ "intencoes": [
+  "numero",
+  "comparacao",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Hoje, cerca de 8 em cada 10 pessoas no mundo vivem sob um céu poluído pela luz das cidades.",
+  "Um terço da humanidade nunca viu a Via Láctea a olho nu.",
+  "Das 100 pessoas que moram no seu bairro, quase todas já não enxergam as estrelas mais fracas.",
+  "Nos Estados Unidos e na Europa, mais de 99% das pessoas vivem sob céu com luz demais.",
+  "Quando você sai da cidade, o céu que estava apagado volta: oitenta por cento do mundo não tem essa chance."
+ ],
+ "exemplos_nao": [
+  "A Via Láctea tem forma de espiral barrada.",
+  "A Terra gira uma vez a cada 24 horas.",
+  "Um terço do lixo espacial vem de satélites inativos."
+ ],
+ "temas": [
+  "astronomia",
+  "poluicao_luminosa",
+  "cotidiano"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 12.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "quantos em cada 100 (0 a 100)",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 6,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "80%"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "das pessoas vivem sob céu poluído por luz"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 80,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Nos EUA e na Europa, passa de 99%"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O céu que sumiu"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {},
+ "notas": ""
+}

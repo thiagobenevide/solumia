@@ -1,0 +1,90 @@
+{
+ "id": "frase_cortina_de_ferro",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Destaca a frase de Churchill que nomeou a divisão da Europa na Guerra Fria, com a expressão central sublinhada.",
+ "intencoes": [
+  "citacao",
+  "destaque",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Em 1946, Churchill disse: de Estetino a Trieste, uma cortina de ferro desceu sobre o continente.",
+  "A expressão cortina de ferro nasceu num discurso de Churchill em Fulton, nos Estados Unidos.",
+  "Foi com a frase 'uma cortina de ferro desceu sobre a Europa' que a divisão do continente ganhou nome.",
+  "Churchill resumiu a nova Europa dividida numa imagem só: a cortina de ferro.",
+  "Para Churchill, em 1946, a cortina de ferro já separava a Europa Oriental do Ocidente."
+ ],
+ "exemplos_nao": [
+  "Três perguntas para entender a Guerra Fria.",
+  "A Alemanha foi dividida em quatro zonas de ocupação em 1945.",
+  "Inscreva-se no canal e ative o sininho."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "A citação; a palavra a destacar vai entre asteriscos.",
+   "obrigatorio": true,
+   "max_car": 140,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "De Estetino, no Báltico, a Trieste, no Adriático, uma *cortina de ferro* desceu sobre o continente."
+  },
+  {
+   "nome": "autor",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Winston Churchill, 1946"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 32,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fulton, Missouri"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {
+  "frase": "swoosh"
+ },
+ "notas": "Base: frase."
+}

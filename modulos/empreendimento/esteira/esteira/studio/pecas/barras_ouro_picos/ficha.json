@@ -1,0 +1,110 @@
+{
+ "id": "barras_ouro_picos",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Compara valores em barras em pé ao longo de épocas, com o valor em cima e a época embaixo, destacando o último pico.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "dado_temporal",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "O ouro custava 35 dólares a onça em 1971, 850 em 1980, 1.900 em 2011 e 2.060 em 2020.",
+  "A dívida dos EUA foi de 1 trilhão em 1981 para 36 trilhões hoje.",
+  "O Ibovespa fechou em 10 mil pontos em 2005, 60 mil em 2009 e 130 mil em 2021.",
+  "O dólar custava 1 real em 1994, 2 em 2002, 4 em 2015 e 5 em 2020.",
+  "O PIB do Brasil era de 270 bilhões de dólares em 1990 e 1,9 trilhão em 2023.",
+  "O preço da casa nos EUA cresceu de 100 para 190 pontos entre 2000 e 2006."
+ ],
+ "exemplos_nao": [
+  "O ouro é um metal precioso muito usado em joias.",
+  "Ordene as dívidas do maior para o menor.",
+  "A inflação caiu na maior parte do tempo."
+ ],
+ "temas": [
+  "ouro",
+  "moedas"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 10,
+   "max_valor": 14,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "1971",
+     "valor": "US$ 35"
+    },
+    {
+     "rotulo": "1980",
+     "valor": "US$ 850"
+    },
+    {
+     "rotulo": "2011",
+     "valor": "US$ 1.900"
+    },
+    {
+     "rotulo": "2020",
+     "valor": "US$ 2.060"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Preço da onça de ouro"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: World Gold Council"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": ""
+}

@@ -1,0 +1,108 @@
+{
+ "id": "rosca_conta_do_datacenter",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra para onde vai a energia de um datacenter em fatias de rosca, destacando a refrigeração como o elemento surpresa.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "Mais de um terço da energia do datacenter vai só para esfriar as máquinas.",
+  "Os servidores consomem a maior parte da conta de luz.",
+  "Cada watt gasto em chip vira calor que precisa ser retirado.",
+  "Da eletricidade que entra, só metade faz conta de verdade.",
+  "Refrigerar custa quase tanto quanto pensar."
+ ],
+ "exemplos_nao": [
+  "Um datacenter ocupa o tamanho de vários campos de futebol.",
+  "Qual a fatia de mercado de cada nuvem?",
+  "O consumo de energia da IA vai dobrar até 2030."
+ ],
+ "temas": [
+  "energia",
+  "datacenter",
+  "custo de computação"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "fatias com destino da energia e percentual",
+   "obrigatorio": true,
+   "max_car": 20,
+   "max_valor": 8,
+   "min_itens": 2,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Servidores",
+     "valor": "55"
+    },
+    {
+     "rotulo": "Refrigeração",
+     "valor": "35"
+    },
+    {
+     "rotulo": "Rede e energia",
+     "valor": "7"
+    },
+    {
+     "rotulo": "Outros",
+     "valor": "3"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "texto no furo da rosca",
+   "obrigatorio": false,
+   "max_car": 20,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "100% da energia"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada",
+   "obrigatorio": false,
+   "max_car": 35,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "PARA ONDE VAI A ENERGIA"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "pares": "swoosh"
+ },
+ "notas": ""
+}

@@ -1,0 +1,98 @@
+{
+ "id": "etapas_tarifa_em_cascata",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra em etapas como uma tarifa de importação se espalha: do imposto na fronteira ao preço mais alto na prateleira e à retaliação do outro país.",
+ "intencoes": [
+  "processo",
+  "lista",
+  "conceito",
+  "narrativa_passado"
+ ],
+ "exemplos_sim": [
+  "Primeiro o país taxa o aço importado, depois o fabricante local sobe o preço.",
+  "O produto fica mais caro na prateleira e a inflação sobe.",
+  "O outro país retalia e taxa o que você exporta.",
+  "Os exportadores perdem clientes e demitem.",
+  "Em quatro passos, uma tarifa vira uma guerra comercial."
+ ],
+ "exemplos_nao": [
+  "A tarifa média do Brasil é de 11%.",
+  "Em 1930 os Estados Unidos aprovaram a lei Smoot-Hawley.",
+  "Os portos ficaram vazios em 2020."
+ ],
+ "temas": [
+  "comércio",
+  "tarifas",
+  "guerra comercial"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 46,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 4,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Tarifa sobe na fronteira",
+    "Importado fica mais caro",
+    "Outro país retalia",
+    "Todo mundo vende menos"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "A tarifa em cascata"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": ""
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {},
+ "notas": ""
+}

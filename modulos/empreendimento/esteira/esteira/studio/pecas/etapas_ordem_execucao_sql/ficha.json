@@ -1,0 +1,96 @@
+{
+ "id": "etapas_ordem_execucao_sql",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra a ordem lógica em que o banco executa uma consulta SQL, que difere da ordem em que a escrevemos.",
+ "intencoes": [
+  "processo",
+  "lista",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "O SQL não roda na ordem em que você escreve: primeiro vem o FROM.",
+  "Depois de juntar as tabelas, o banco aplica o WHERE e descarta as linhas que não servem.",
+  "O GROUP BY só agrupa o que sobrou do filtro.",
+  "O SELECT vem quase no fim, por isso você não consegue usar um apelido dele no WHERE.",
+  "Por último o ORDER BY ordena o resultado e o LIMIT corta as primeiras linhas.",
+  "Entender essa ordem explica por que o filtro vem antes da agregação."
+ ],
+ "exemplos_nao": [
+  "Uma consulta com índice roda em 0,08 segundos, contra 12 sem ele.",
+  "O SELECT * traz todas as colunas e deve ser evitado em tabelas grandes.",
+  "Em 1974 a IBM criou a linguagem SEQUEL, que virou o SQL."
+ ],
+ "temas": [
+  "engenharia de dados",
+  "SQL",
+  "consulta"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "Uma cláusula por item, na ordem real de execução, no formato 'CLÁUSULA: o que faz'. A parte antes dos dois-pontos vira a palavra-chave em fonte técnica.",
+   "obrigatorio": true,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 4,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "FROM e JOIN: junta as tabelas",
+    "WHERE: descarta as linhas que não servem",
+    "GROUP BY: agrupa o que sobrou",
+    "SELECT: escolhe as colunas",
+    "ORDER BY: ordena o resultado"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título curto no alto.",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Ordem real da consulta"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Linha discreta de contexto.",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Vale para PostgreSQL e BigQuery"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": ""
+}

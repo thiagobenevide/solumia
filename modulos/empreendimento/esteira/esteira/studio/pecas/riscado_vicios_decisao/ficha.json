@@ -1,0 +1,85 @@
+{
+ "id": "riscado_vicios_decisao",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Lista o que não fazer para decidir melhor, cada item entrando e sendo riscado por um traço.",
+ "intencoes": [
+  "lista",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "Não decida com fome, com sono ou com raiva.",
+  "Pare de pedir opinião depois de contar a sua primeiro.",
+  "Não compare só com o primeiro preço que viu.",
+  "Evite decidir grandes coisas no impulso do momento.",
+  "Cuidado: esses hábitos distorcem qualquer escolha."
+ ],
+ "exemplos_nao": [
+  "A decisão tem quatro etapas.",
+  "Aqui o resultado: 75%.",
+  "O termo se chama aversão à perda."
+ ],
+ "temas": [
+  "psicologia",
+  "decisao",
+  "habitos"
+ ],
+ "neutra": true,
+ "tom": [
+  "urgente",
+  "didatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 12.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "Três a cinco coisas a evitar, curtas.",
+   "obrigatorio": true,
+   "max_car": 45,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Decidir com fome ou com sono",
+    "Contar sua opinião antes de ouvir",
+    "Ficar com o primeiro preço visto",
+    "Decidir no calor do momento"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título curto.",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Pare de decidir assim"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {
+  "itens": "swoosh"
+ },
+ "notas": "O traço usa a cor de destaque; o texto riscado esmaece."
+}

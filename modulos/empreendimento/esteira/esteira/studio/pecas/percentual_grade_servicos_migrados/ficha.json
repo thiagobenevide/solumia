@@ -1,0 +1,106 @@
+{
+ "id": "percentual_grade_servicos_migrados",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Uma grade de 100 pontos acende progressivamente conforme o número conta, destacando visualmente o progresso da migração.",
+ "intencoes": [
+  "numero",
+  "comparacao",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Dezoito meses depois, 73 de cada 100 serviços já rodam na API v2.",
+  "Dos 100 microsserviços, só 27 ainda estão no monolito.",
+  "A cobertura de testes subiu de 42% para 87%, quase tudo coberto.",
+  "Hoje, 64% do código já está em TypeScript.",
+  "Dos 100 módulos legados, só 9 foram reescritos até agora.",
+  "Faltam 27 serviços, e a previsão é terminar em março."
+ ],
+ "exemplos_nao": [
+  "Migrar é trocar um sistema antigo por um novo.",
+  "O serviço de pagamentos foi o primeiro a ser migrado.",
+  "O monolito tinha 1,2 milhão de linhas de código."
+ ],
+ "temas": [
+  "programacao",
+  "migracao",
+  "progresso"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 11.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 8,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "73%"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "dos serviços já rodam na API v2"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Faltam 27 serviços, com previsão para março"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Migração, 18 meses depois"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {},
+ "notas": "O número precisa ser uma porcentagem de 0 a 100 para a grade bater."
+}

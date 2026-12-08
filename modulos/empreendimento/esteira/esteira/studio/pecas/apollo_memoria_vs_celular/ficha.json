@@ -1,0 +1,119 @@
+{
+ "id": "apollo_memoria_vs_celular",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Compara a memória do computador que levou a Apollo 11 à Lua com a de um celular comum, em dois números onde o segundo estoura a escala.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "narrativa_passado",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "O computador da Apollo 11 tinha 4 KB de memória; um celular comum tem 8 milhões de KB.",
+  "Em 1969 a nave levou 4 quilobytes de RAM; hoje seu bolso carrega 8 gigabytes.",
+  "Uma foto do celular não caberia na memória que levou o homem à Lua.",
+  "O computador de bordo da Apollo era milhões de vezes mais fraco que o seu celular.",
+  "Antes: 4 KB para ir à Lua. Agora: 8.000.000 KB para abrir um aplicativo."
+ ],
+ "exemplos_nao": [
+  "A Apollo 11 pousou na Lua em 20 de julho de 1969.",
+  "O celular tem processador de oito núcleos.",
+  "A NASA gastou 25 bilhões de dólares no programa Apollo."
+ ],
+ "temas": [
+  "espaço",
+  "apollo",
+  "tecnologia"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero_a",
+   "tipo": "numero",
+   "descricao": "o valor antigo",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 10,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "4"
+  },
+  {
+   "nome": "numero_b",
+   "tipo": "numero",
+   "descricao": "o valor atual, muito maior",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 12,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "8.000.000"
+  },
+  {
+   "nome": "rotulo_a",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "KB na Apollo 11, em 1969"
+  },
+  {
+   "nome": "rotulo_b",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "KB num celular de hoje"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Memória para ir à Lua"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero_b"
+ ],
+ "sfx": {},
+ "notas": ""
+}

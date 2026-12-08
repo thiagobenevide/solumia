@@ -1,0 +1,111 @@
+{
+ "id": "rosca_semana_de_trabalho",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra em fatias de rosca como as 40 horas da semana de trabalho se dividem entre reuniões, e-mails, pausas e o trabalho que realmente rende.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "Das 40 horas da semana, só 12 viram trabalho focado de verdade.",
+  "Reuniões e e-mails comem quase metade do tempo de um profissional.",
+  "A semana de trabalho tem 40 horas, mas o que entrega resultado é uma fatia pequena.",
+  "Dividindo o expediente: 30% reuniões, 25% e-mails, 20% interrupções e 25% foco.",
+  "Um terço do tempo no escritório vai para coisas que ninguém pediu.",
+  "Se você tem 8 horas por dia, repare onde elas vão."
+ ],
+ "exemplos_nao": [
+  "Seu salário subiu 12% depois da pós-graduação.",
+  "Evite mexer no celular durante o trabalho.",
+  "A produtividade do Brasil é um quarto da americana."
+ ],
+ "temas": [
+  "produtividade",
+  "carreira",
+  "tempo"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "9:16",
+  "16:9"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Atividade (rótulo) e percentual (valor), somando 100",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 5,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Reuniões",
+     "valor": "30"
+    },
+    {
+     "rotulo": "E-mails",
+     "valor": "25"
+    },
+    {
+     "rotulo": "Interrupções",
+     "valor": "20"
+    },
+    {
+     "rotulo": "Trabalho focado",
+     "valor": "25"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "Total no furo",
+   "obrigatorio": false,
+   "max_car": 8,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "40 h"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Para onde vai a sua semana"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "fatia": "pop"
+ },
+ "notas": "Molde: rosca. No 9:16 a legenda fica embaixo da rosca, em coluna."
+}

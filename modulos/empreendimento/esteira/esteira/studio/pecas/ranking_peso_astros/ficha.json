@@ -1,0 +1,110 @@
+{
+ "id": "ranking_peso_astros",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra o peso em diferentes astros com barras deitadas, revelando o maior valor por último para criar suspense.",
+ "intencoes": [
+  "comparacao",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "Se você pesa 70 kg aqui, em Júpiter a balança marcaria 177 kg.",
+  "Na Lua, uma pessoa de 70 kg pesaria só 12 kg.",
+  "Em Marte, o peso cai para cerca de 26 kg.",
+  "Em Mercúrio e Marte a gravidade é quase igual, uns 38% da da Terra.",
+  "Em qual planeta você se sentiria mais pesado? Em Júpiter."
+ ],
+ "exemplos_nao": [
+  "A gravidade foi explicada por Newton em 1687.",
+  "Júpiter é feito de gás e tem 79 luas.",
+  "A Terra tem 4,5 bilhões de anos."
+ ],
+ "temas": [
+  "ciencia",
+  "astronomia",
+  "gravidade"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 14.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Astro e peso em kg, do maior para o menor. O primeiro é o dado-chave.",
+   "obrigatorio": true,
+   "max_car": 16,
+   "max_valor": 8,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Júpiter",
+     "valor": "177 kg"
+    },
+    {
+     "rotulo": "Terra",
+     "valor": "70 kg"
+    },
+    {
+     "rotulo": "Marte",
+     "valor": "26 kg"
+    },
+    {
+     "rotulo": "Lua",
+     "valor": "12 kg"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Pergunta que a peça responde.",
+   "obrigatorio": false,
+   "max_car": 55,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quanto você pesaria em cada astro?"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Fonte e base do cálculo.",
+   "obrigatorio": false,
+   "max_car": 45,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Base: pessoa de 70 kg, NASA"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "swoosh"
+ },
+ "notas": "Valores precisam ser numéricos com unidade para a barra ser proporcional."
+}

@@ -1,0 +1,80 @@
+{
+ "id": "riscado_mitos_reserva",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Risca, um por um, os mitos mais comuns sobre a reserva de emergência, para mostrar que essas desculpas não se sustentam.",
+ "intencoes": [
+  "lista",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "Reserva não é dinheiro parado: ela é o que impede a dívida de entrar.",
+  "Esqueça o mito de que só precisa de reserva quem ganha pouco.",
+  "Poupança não é o único lugar para guardar a reserva.",
+  "Cartão de crédito não é reserva de emergência.",
+  "Pare de dizer que vai guardar quando sobrar."
+ ],
+ "exemplos_nao": [
+  "A reserva ideal é de seis meses de gastos.",
+  "Em 2024 a Selic caiu 0,5 ponto.",
+  "Guardar dinheiro é importante."
+ ],
+ "temas": [
+  "reserva de emergência",
+  "mitos"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "urgente"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "mitos a serem riscados",
+   "obrigatorio": true,
+   "max_car": 46,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Reserva é dinheiro parado",
+    "Só preciso quando ganhar mais",
+    "Cartão é a minha reserva",
+    "Poupança é o único lugar"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 44,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Mitos sobre a reserva"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": ""
+}

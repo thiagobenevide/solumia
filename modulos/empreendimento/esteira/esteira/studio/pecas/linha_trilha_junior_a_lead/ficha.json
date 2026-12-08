@@ -1,0 +1,107 @@
+{
+ "id": "linha_trilha_junior_a_lead",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra em quatro marcos a trilha de carreira em tecnologia, de júnior a tech lead, com a faixa de anos e o que se faz em cada nível.",
+ "intencoes": [
+  "narrativa_passado",
+  "dado_temporal",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Em média, o caminho de júnior a tech lead leva uns oito a dez anos, e cada degrau muda o tipo de problema que você resolve.",
+  "No começo você aprende o código e pede revisão. Do pleno em diante, passa a entregar sozinho.",
+  "O sênior deixa de ser só quem programa mais rápido e vira quem decide a arquitetura.",
+  "Depois de uns oito anos, muita gente escolhe entre seguir como tech lead ou continuar como especialista.",
+  "Cada nível pede uma habilidade nova: primeiro o código, depois a autonomia, depois o impacto no time."
+ ],
+ "exemplos_nao": [
+  "Em 2008 o iPhone mudou o mercado de aplicativos e criou uma nova profissão.",
+  "Quanto ganha um desenvolvedor em cada senioridade segundo a pesquisa deste ano?",
+  "Escolha entre backend, dados e DevOps antes de dar o próximo passo."
+ ],
+ "temas": [
+  "carreira",
+  "tecnologia",
+  "senioridade"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Três a quatro marcos: rótulo é a faixa de anos (em destaque), valor é o nível e o que faz.",
+   "obrigatorio": true,
+   "max_car": 14,
+   "max_valor": 60,
+   "min_itens": 3,
+   "max_itens": 4,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "0–2 anos",
+     "valor": "Júnior: aprende o código e pede revisão"
+    },
+    {
+     "rotulo": "2–5 anos",
+     "valor": "Pleno: entrega sozinho uma funcionalidade"
+    },
+    {
+     "rotulo": "5–8 anos",
+     "valor": "Sênior: decide arquitetura e orienta"
+    },
+    {
+     "rotulo": "8+ anos",
+     "valor": "Tech lead: responde pelo time inteiro"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título curto no alto.",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Trilha de carreira em tecnologia"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Fonte ou observação em letra pequena.",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Faixas de anos aproximadas"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": ""
+}

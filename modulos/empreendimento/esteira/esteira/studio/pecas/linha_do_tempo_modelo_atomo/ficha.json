@@ -1,0 +1,114 @@
+{
+ "id": "linha_do_tempo_modelo_atomo",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Marcos dos modelos do átomo em ordem, de Dalton à descoberta do nêutron, cada ano em destaque e a ideia escrita embaixo.",
+ "intencoes": [
+  "narrativa_passado",
+  "dado_temporal",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Em 1803, Dalton imaginou o átomo como uma bolinha maciça.",
+  "Em 1897, Thomson descobriu o elétron e quebrou a ideia de átomo indivisível.",
+  "Em 1911, Rutherford mostrou que quase toda a massa fica num núcleo minúsculo.",
+  "Em 1913, Bohr colocou os elétrons em camadas de energia.",
+  "Em 1932, Chadwick descobriu o nêutron.",
+  "O átomo foi redesenhado cinco vezes em pouco mais de cem anos."
+ ],
+ "exemplos_nao": [
+  "O átomo de hidrogênio tem um próton e um elétron.",
+  "Os experimentos de 1911 usaram uma folha de ouro.",
+  "Compare o tamanho do átomo com o do núcleo."
+ ],
+ "temas": [
+  "física",
+  "história da ciência",
+  "átomo"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 6.0,
+ "duracao_max": 18.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título da linha.",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Como o átomo foi redesenhado"
+  },
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Ano em destaque e a ideia daquele marco.",
+   "obrigatorio": true,
+   "max_car": 34,
+   "max_valor": 6,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Átomo maciço",
+     "valor": "1803"
+    },
+    {
+     "rotulo": "Elétron descoberto",
+     "valor": "1897"
+    },
+    {
+     "rotulo": "Núcleo minúsculo",
+     "valor": "1911"
+    },
+    {
+     "rotulo": "Camadas de energia",
+     "valor": "1913"
+    },
+    {
+     "rotulo": "Nêutron",
+     "valor": "1932"
+    }
+   ]
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Fonte opcional.",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: história da física"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "pares": "tick"
+ },
+ "notas": "Marcos de ciência com data; peça diferente de linha_tempo_descobertas, que é genérica."
+}

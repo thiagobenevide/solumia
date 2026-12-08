@@ -1,0 +1,118 @@
+{
+ "id": "juro_por_dia",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra quanto uma dívida cobra de juros por dia, para o espectador sentir o custo de cada dia sem pagar.",
+ "intencoes": [
+  "numero",
+  "alerta",
+  "destaque"
+ ],
+ "exemplos_sim": [
+  "O rotativo do cartão cobra cerca de 47 reais de juros por dia sobre uma fatura de 3 mil reais.",
+  "Essa dívida de 10 mil reais engorda 12 reais por dia, mesmo quando você não gasta nada.",
+  "Cada dia de atraso no cheque especial custa 8 reais de juros.",
+  "Em um ano, 1 real parado no rotativo vira mais de 4 reais de dívida.",
+  "O financiamento do carro soma 30 reais de juros por dia nessa faixa de taxa."
+ ],
+ "exemplos_nao": [
+  "Em 2008 a taxa Selic chegou a 13,75% ao ano.",
+  "Primeiro, liste todas as suas dívidas em ordem de taxa.",
+  "Você conhece alguém que vive no vermelho?"
+ ],
+ "temas": [
+  "divida",
+  "juros",
+  "cartao"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "urgente"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 6.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "valor de juros por dia, com R$ se for dinheiro",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 12,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "R$ 47"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "o que o número mede",
+   "obrigatorio": true,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "de juros por dia"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "a dívida que gera esse custo",
+   "obrigatorio": false,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Sobre uma fatura de R$ 3.000 no rotativo"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada curta no alto",
+   "obrigatorio": false,
+   "max_car": 32,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O relógio da dívida"
+  }
+ ],
+ "botoes": [
+  {
+   "nome": "contagem",
+   "valores": [
+    "rapida",
+    "lenta"
+   ],
+   "padrao": "rapida",
+   "descricao": "duração da contagem do número"
+  }
+ ],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {
+  "numero": "tick",
+  "rotulo": "pop"
+ },
+ "notas": "Template numero."
+}

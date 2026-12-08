@@ -1,0 +1,93 @@
+{
+ "id": "lista_criterios_hipotese",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Uma lista de critérios científicos com tipografia editorial, marcadores dinâmicos e fios de separação que conferem um visual de revista organizada.",
+ "intencoes": [
+  "lista",
+  "processo",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Uma boa hipótese é testável, falseável e específica.",
+  "Para ser ciência, o resultado precisa ser replicável, mensurável e público.",
+  "Todo experimento confiável tem grupo controle, amostra grande e cegamento.",
+  "Os estados da matéria: sólido, líquido, gasoso e plasma.",
+  "Um bom gráfico científico tem eixo nomeado, unidade e fonte."
+ ],
+ "exemplos_nao": [
+  "O preço subiu de 10 para 40 reais.",
+  "Em 1859 saiu o livro de Darwin.",
+  "Você deixou de aprender por quê?"
+ ],
+ "temas": [
+  "ciência",
+  "método científico"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.5,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 48,
+   "max_valor": 16,
+   "min_itens": 2,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Testável: dá para checar com um experimento",
+    "Falseável: pode ser provada errada",
+    "Específica: diz o que esperar e quanto"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Uma boa hipótese"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Karl Popper, 1934"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": ""
+}

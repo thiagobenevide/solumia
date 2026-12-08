@@ -1,0 +1,145 @@
+{
+ "fundo_tela_cheia": "tela",
+ "elementos": [
+  {
+   "tipo": "caixa",
+   "nome": "Topo",
+   "regiao": "topo",
+   "alinhar": "inicio",
+   "filhos": [
+    {
+     "tipo": "texto",
+     "nome": "Kicker",
+     "conteudo": "{{kicker}}",
+     "nivel": "rotulo",
+     "cor": "destaque",
+     "peso": 100,
+     "caps": true,
+     "tracking": 120,
+     "se": {
+      "encaixe": "kicker"
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "caixa",
+   "nome": "Centro",
+   "regiao": "centro",
+   "disposicao": "linha",
+   "pesos": [
+    0.04,
+    1,
+    0.25,
+    0.25,
+    0.25
+   ],
+   "espaco": 0.03,
+   "alinhar": "inicio",
+   "filhos": [
+    {
+     "tipo": "retangulo",
+     "nome": "Barra",
+     "w": 0.012,
+     "cor": "destaque",
+     "raio": 0.004
+    },
+    {
+     "tipo": "texto",
+     "nome": "Frase",
+     "conteudo": "{{definicao}}",
+     "nivel": "corpo",
+     "fonte": "fD",
+     "peso": 100
+    },
+    {
+     "nome": "Traco1",
+     "tipo": "retangulo",
+     "h": 0.02,
+     "cor": "destaque",
+     "w": 0.3
+    },
+    {
+     "nome": "Traco2",
+     "tipo": "retangulo",
+     "h": 0.02,
+     "cor": "destaque",
+     "escala_valor": 1.0,
+     "w": 0.3
+    },
+    {
+     "nome": "Destaque",
+     "tipo": "retangulo",
+     "h": 0.01,
+     "cor": "destaque",
+     "escala_valor": 1.0,
+     "w": 0.3
+    }
+   ]
+  },
+  {
+   "tipo": "caixa",
+   "nome": "Base",
+   "regiao": "base",
+   "alinhar": "inicio",
+   "filhos": [
+    {
+     "tipo": "texto",
+     "nome": "Autor",
+     "conteudo": "{{termo}}",
+     "nivel": "titulo",
+     "cor": "apoio",
+     "peso": 100
+    }
+   ]
+  }
+ ],
+ "animacoes": [
+  {
+   "anim": "entrar",
+   "alvo": "Kicker",
+   "de": "aparecer",
+   "t": 0.2,
+   "dur": 0.3
+  },
+  {
+   "anim": "tracar",
+   "alvo": "Barra",
+   "t": 0.1,
+   "dur": "0.6v",
+   "vertical": true
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Frase",
+   "de": "baixo",
+   "t": 1.1,
+   "dur": 0.8
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Autor",
+   "de": "escala",
+   "t": 0.0,
+   "dur": 0.5
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Traco1",
+   "de": "aparecer",
+   "t": 0.5
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Traco2",
+   "de": "aparecer",
+   "t": 0.7
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Destaque",
+   "de": "aparecer",
+   "t": 1.8
+  }
+ ]
+}

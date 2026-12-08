@@ -1,0 +1,95 @@
+{
+ "id": "frase_dessa_vez_diferente",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Destaca a frase clássica dos mercados, 'dessa vez é diferente', com uma barra que sublinha a palavra-chave e a autoria embaixo.",
+ "intencoes": [
+  "citacao",
+  "destaque",
+  "conceito",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "As quatro palavras mais caras do mercado: dessa vez é diferente.",
+  "John Templeton dizia que 'dessa vez é diferente' custa caro.",
+  "Em 1929, em 2000 e em 2008 alguém disse: dessa vez é diferente.",
+  "Todo mundo jura que o preço alto agora é justificado.",
+  "Quem acha que não há bolha costuma estar dentro dela."
+ ],
+ "exemplos_nao": [
+  "A taxa de juros subiu em 0,5 ponto percentual.",
+  "Frase motivacional sobre começar a investir cedo.",
+  "Uma citação longa com mais de um parágrafo."
+ ],
+ "temas": [
+  "bolhas",
+  "psicologia de mercado",
+  "frases"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "9:16",
+  "16:9"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 7.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "a frase forte; use *palavra* para a que leva a barra",
+   "obrigatorio": true,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Dessa vez é *diferente*"
+  },
+  {
+   "nome": "autor",
+   "tipo": "texto",
+   "descricao": "autoria ou origem",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "John Templeton"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "chamada curta em cima",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "As quatro palavras mais caras"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {
+  "frase": "stamp"
+ },
+ "notas": ""
+}

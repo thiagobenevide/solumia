@@ -1,0 +1,99 @@
+{
+ "id": "anel_pediu_aumento",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Compara quantos profissionais de tecnologia pedem aumento e quantos de fato conseguem, em dois anéis que preenchem um depois do outro.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "comparacao"
+ ],
+ "exemplos_sim": [
+  "Nos últimos doze meses, 58% dos desenvolvedores pediram aumento, mas só 36% conseguiram.",
+  "Quase seis em cada dez pessoas pedem reajuste; menos de quatro em cada dez saem com ele.",
+  "Dos que pediram promoção, só 41% receberam o cargo no mesmo ciclo.",
+  "Quem leva dados e entregas para a conversa aumenta a chance de ser atendido: 63% contra 28%.",
+  "Metade dos profissionais de TI nunca pediu aumento."
+ ],
+ "exemplos_nao": [
+  "O salário do júnior é 4.800 reais.",
+  "A vaga recebeu 250 candidaturas.",
+  "Backend, dados e DevOps são caminhos possíveis."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.5,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "percentual",
+   "tipo": "pares",
+   "descricao": "um ou dois anéis: rótulo do que mede e percentual (0 a 100)",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 5,
+   "min_itens": 1,
+   "max_itens": 2,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Pediram aumento",
+     "valor": "58"
+    },
+    {
+     "rotulo": "Conseguiram",
+     "valor": "36"
+    }
+   ]
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "origem ou recorte do dado",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: pesquisa com 2 mil profissionais de TI, 2026"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada curta no alto",
+   "obrigatorio": false,
+   "max_car": 34,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Pedir nem sempre basta"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "percentual"
+ ],
+ "sfx": {
+  "percentual": "tick"
+ },
+ "notas": ""
+}

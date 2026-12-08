@@ -1,0 +1,119 @@
+{
+ "fundo_tela_cheia": "tela",
+ "elementos": [
+  {
+   "tipo": "caixa",
+   "nome": "Topo",
+   "regiao": "topo",
+   "filhos": [
+    {
+     "tipo": "texto",
+     "nome": "Titulo",
+     "conteudo": "{{titulo}}",
+     "nivel": "destaque",
+     "fonte": "fD",
+     "peso": 700,
+     "se": {
+      "encaixe": "titulo"
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "caixa",
+   "nome": "Etapas",
+   "regiao": "centro",
+   "disposicao": "fluxo",
+   "espaco": 0.025,
+   "filhos": [
+    {
+     "tipo": "repetir",
+     "nome": "Cartoes",
+     "encaixe": "itens",
+     "maximo": 5,
+     "intervalo": 0.3,
+     "disposicao_item": "camadas",
+     "elementos": [
+      {
+       "tipo": "retangulo",
+       "nome": "Cartao",
+       "cor": "fundo2",
+       "raio": 0.02
+      },
+      {
+       "tipo": "retangulo",
+       "nome": "Faixa",
+       "h": 0.008,
+       "cor": "destaque"
+      },
+      {
+       "tipo": "texto",
+       "nome": "Etapa",
+       "conteudo": "{{item}}",
+       "nivel": "titulo",
+       "peso": 600,
+       "cor": "destaque",
+       "caps": true,
+       "alinhar": "centro"
+      }
+     ],
+     "animacoes": [
+      {
+       "anim": "entrar",
+       "alvo": "Cartao",
+       "de": "escala",
+       "t": "@itens",
+       "dur": 0.4
+      },
+      {
+       "anim": "tracar",
+       "alvo": "Faixa",
+       "t": 0.5,
+       "dur": "0.4v"
+      },
+      {
+       "anim": "entrar",
+       "alvo": "Etapa",
+       "de": "aparecer",
+       "t": 0.45,
+       "dur": "0.4v"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "caixa",
+   "nome": "Base",
+   "regiao": "base",
+   "filhos": [
+    {
+     "tipo": "texto",
+     "nome": "Fonte",
+     "conteudo": "{{fonte}}",
+     "nivel": "corpo",
+     "cor": "apoio",
+     "se": {
+      "encaixe": "fonte"
+     }
+    }
+   ]
+  }
+ ],
+ "animacoes": [
+  {
+   "anim": "entrar",
+   "alvo": "Titulo",
+   "de": "aparecer",
+   "t": 0,
+   "dur": "0.5v"
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Fonte",
+   "de": "aparecer",
+   "t": 1.8,
+   "dur": "0.5v"
+  }
+ ]
+}

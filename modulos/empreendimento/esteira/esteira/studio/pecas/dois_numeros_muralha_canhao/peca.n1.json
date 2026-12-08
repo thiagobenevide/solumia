@@ -1,0 +1,159 @@
+{
+ "fundo_tela_cheia": "tela",
+ "elementos": [
+  {
+   "tipo": "caixa",
+   "nome": "Topo",
+   "regiao": "topo",
+   "filhos": [
+    {
+     "tipo": "texto",
+     "nome": "Titulo",
+     "conteudo": "{{titulo}}",
+     "nivel": "destaque",
+     "fonte": "fD",
+     "peso": 700,
+     "se": {
+      "encaixe": "titulo"
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "caixa",
+   "nome": "LadoA",
+   "regiao": "esquerda",
+   "disposicao": "coluna",
+   "pesos": [
+    2,
+    1,
+    0.25
+   ],
+   "filhos": [
+    {
+     "tipo": "texto",
+     "nome": "NumeroA",
+     "conteudo": "{{numero_a}}",
+     "nivel": "numero",
+     "fonte": "fD",
+     "peso": 700,
+     "cor": "apoio",
+     "numero": true
+    },
+    {
+     "tipo": "texto",
+     "nome": "RotuloA",
+     "conteudo": "{{rotulo_a}}",
+     "nivel": "corpo"
+    },
+    {
+     "nome": "BarraA",
+     "tipo": "retangulo",
+     "h": 0.02,
+     "cor": "apoio",
+     "w": 0.3
+    }
+   ]
+  },
+  {
+   "tipo": "caixa",
+   "nome": "LadoB",
+   "regiao": "direita",
+   "disposicao": "coluna",
+   "pesos": [
+    2,
+    1,
+    0.25
+   ],
+   "filhos": [
+    {
+     "tipo": "texto",
+     "nome": "NumeroB",
+     "conteudo": "{{numero_b}}",
+     "nivel": "numero",
+     "fonte": "fD",
+     "peso": 800,
+     "cor": "destaque",
+     "numero": true,
+     "tam": 0.35
+    },
+    {
+     "tipo": "texto",
+     "nome": "RotuloB",
+     "conteudo": "{{rotulo_b}}",
+     "nivel": "corpo",
+     "peso": 600
+    },
+    {
+     "nome": "BarraB",
+     "tipo": "retangulo",
+     "h": 0.02,
+     "cor": "destaque",
+     "escala_valor": 0.1,
+     "w": 0.3
+    }
+   ]
+  }
+ ],
+ "animacoes": [
+  {
+   "anim": "entrar",
+   "alvo": "Titulo",
+   "de": "aparecer",
+   "t": 0,
+   "dur": "0.5v"
+  },
+  {
+   "anim": "entrar",
+   "alvo": "NumeroA",
+   "de": "escala",
+   "t": 1.4,
+   "dur": 0.1
+  },
+  {
+   "anim": "contar",
+   "alvo": "NumeroA",
+   "t": 1.4,
+   "dur": "0.8v"
+  },
+  {
+   "anim": "entrar",
+   "alvo": "RotuloA",
+   "de": "aparecer",
+   "t": 0.4,
+   "dur": "0.5v"
+  },
+  {
+   "anim": "entrar",
+   "alvo": "NumeroB",
+   "de": "escala",
+   "t": 1.8,
+   "dur": 0.1
+  },
+  {
+   "anim": "contar",
+   "alvo": "NumeroB",
+   "t": 1.8,
+   "dur": "0.9v"
+  },
+  {
+   "anim": "entrar",
+   "alvo": "RotuloB",
+   "de": "aparecer",
+   "t": 1.2,
+   "dur": "0.5v"
+  },
+  {
+   "anim": "entrar",
+   "alvo": "BarraA",
+   "de": "aparecer",
+   "t": 0.5
+  },
+  {
+   "anim": "entrar",
+   "alvo": "BarraB",
+   "de": "aparecer",
+   "t": 1.8
+  }
+ ]
+}

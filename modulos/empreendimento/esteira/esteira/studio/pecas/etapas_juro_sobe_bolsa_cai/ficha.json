@@ -1,0 +1,98 @@
+{
+ "id": "etapas_juro_sobe_bolsa_cai",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Por que a bolsa tende a cair quando o juro sobe: a cadeia de quatro etapas, da Selic em alta até as ações perdendo preço.",
+ "intencoes": [
+  "processo",
+  "conceito",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "Por que a bolsa cai quando o Banco Central sobe os juros?",
+  "Primeiro a Selic sobe, depois a renda fixa paga mais, e aí comprar ação perde a graça.",
+  "Juro alto faz o lucro futuro das empresas valer menos hoje.",
+  "Quando a renda fixa paga bem, ninguém quer correr o risco da bolsa sem ganhar mais por isso.",
+  "Esse é o efeito dominó: do juro para a renda fixa, da renda fixa para o preço das ações."
+ ],
+ "exemplos_nao": [
+  "Hoje a Selic ficou parada pela terceira vez.",
+  "Quem investe em ações recebe dividendos.",
+  "Primeiro você junta a reserva, depois investe."
+ ],
+ "temas": [
+  "selic",
+  "renda variável",
+  "renda fixa"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "de 3 a 4 etapas da cadeia, a última é o efeito final",
+   "obrigatorio": true,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 4,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "A Selic sobe",
+    "A renda fixa passa a pagar mais",
+    "O lucro futuro das empresas vale menos hoje",
+    "Os preços das ações caem"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "a pergunta",
+   "obrigatorio": false,
+   "max_car": 55,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Por que a bolsa cai quando o juro sobe?"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "observação curta",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Tendência geral, não regra fixa"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {
+  "itens": "click"
+ },
+ "notas": "A última etapa é a resposta e fica em destaque."
+}

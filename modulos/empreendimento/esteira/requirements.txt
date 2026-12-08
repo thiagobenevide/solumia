@@ -15,3 +15,5 @@ python-multipart==0.0.32
 psutil>=7.0
 fonttools>=4.60  # fontes do projeto instaladas como TTF para o EffectCraft/PhotoCraft
 opencv-python-headless<5  # o 5.x tirou o CascadeClassifier (rosto no modo apresentador)
+mediapipe  # mãos (voice_commands → hand_overlay); traz opencv-contrib 5: remover e manter o headless <5
+yt-dlp

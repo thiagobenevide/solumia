@@ -1,0 +1,98 @@
+{
+ "id": "frase_reserva_protege",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Uma frase forte sobre finanças pessoais, com uma palavra em destaque desenhada por uma barra, e a chamada curta no alto.",
+ "intencoes": [
+  "citacao",
+  "destaque",
+  "pergunta",
+  "chamada",
+  "alerta",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Reserva de emergência não serve para render, serve para te proteger.",
+  "Dívida não perdoa: os juros trabalham 24 horas por dia contra você.",
+  "Quem não controla o dinheiro vira funcionário dele.",
+  "Antes de investir, quite o cartão: nenhum investimento paga 400% ao ano.",
+  "Pague primeiro a si mesmo, depois as contas."
+ ],
+ "exemplos_nao": [
+  "Em 2023 a Selic chegou a 13,75% ao ano.",
+  "Primeiro, abra a planilha e liste suas despesas fixas.",
+  "Qual foi a última vez que você olhou a fatura do cartão?"
+ ],
+ "temas": [
+  "reserva_de_emergencia",
+  "mindset",
+  "divida"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "Frase de até duas ideias; a palavra entre asteriscos recebe a barra de destaque.",
+   "obrigatorio": true,
+   "max_car": 110,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Reserva de emergência não *rende*: ela *protege*."
+  },
+  {
+   "nome": "autor",
+   "tipo": "texto",
+   "descricao": "Autoria ou origem, se houver.",
+   "obrigatorio": false,
+   "max_car": 44,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Regra básica de educação financeira"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "Chamada curta em caixa alta, acima da frase.",
+   "obrigatorio": false,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Regra número 1"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {
+  "barra": "swoosh",
+  "palavra": "stamp"
+ },
+ "notas": "Frase ocupa cerca de 62% da altura útil; kicker e autor em texto secundário legível."
+}

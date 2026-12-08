@@ -1,0 +1,97 @@
+{
+ "id": "anel_peste_negra_perda",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra a mortalidade histórica através de um anel que preenche e conta a porcentagem de forma dramática.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "comparacao"
+ ],
+ "exemplos_sim": [
+  "A Peste Negra matou cerca de 40% da população europeia entre 1347 e 1351.",
+  "Estima-se que um terço da Europa morreu em poucos anos de peste.",
+  "Mais da metade da população de Florença morreu com a peste de 1348.",
+  "Cerca de 90% da população americana original sofreu com as doenças trazidas pelos europeus.",
+  "A Praga de Justiniano atingiu perto de 25% do Império Bizantino."
+ ],
+ "exemplos_nao": [
+  "A peste chegou por navios genoveses vindos do Mar Negro.",
+  "Em 1347 a doença chegou a Messina.",
+  "A Europa tinha 75 milhões de habitantes antes da peste."
+ ],
+ "temas": [
+  "idade media"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "urgente"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 2.5,
+ "duracao_max": 6.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "percentual",
+   "tipo": "pares",
+   "descricao": "o que o anel mede e a porcentagem de 0 a 100",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 5,
+   "min_itens": 1,
+   "max_itens": 1,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "da população europeia morreu",
+     "valor": "40"
+    }
+   ]
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Estimativa para 1347–1351"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Peste Negra"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "percentual"
+ ],
+ "sfx": {
+  "percentual": "riser"
+ },
+ "notas": ""
+}

@@ -1,0 +1,106 @@
+{
+ "id": "grade_empresas_que_pagam",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Quantas de cada 100 grandes empresas listadas pagam dividendos, numa grade de 100 pontos que acende por inteiro antes de o número aparecer.",
+ "intencoes": [
+  "numero",
+  "comparacao",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "De cada 100 grandes empresas da bolsa, quantas realmente devolvem lucro ao acionista?",
+  "Será que toda empresa paga dividendo? Olhe 100 delas e conte.",
+  "Dividendo não é regra: só uma parte das empresas distribui lucro todo ano.",
+  "Entre as cem maiores, a maioria pagou dividendo no último ano.",
+  "Nem toda ação paga dividendo, e isso não é defeito: é estratégia."
+ ],
+ "exemplos_nao": [
+  "Uma empresa pagou R$ 2,40 por ação em dividendos.",
+  "O dividend yield do setor elétrico é de 7% ao ano.",
+  "Em 2020 a bolsa caiu 30% em um mês."
+ ],
+ "temas": [
+  "dividendos",
+  "renda variável"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 7.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "quantas em cada 100 (0 a 100)",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 3,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "78"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "o que os pontos acesos representam",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "empresas pagaram dividendos"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "recorte do universo e do período",
+   "obrigatorio": false,
+   "max_car": 80,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "entre as 100 maiores da bolsa, no último ano"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "a pergunta",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quantas empresas pagam dividendo?"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {
+  "numero": "tick"
+ },
+ "notas": "Os pontos acesos são os N primeiros; o resto fica apagado."
+}

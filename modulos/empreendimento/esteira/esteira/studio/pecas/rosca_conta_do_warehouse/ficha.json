@@ -1,0 +1,112 @@
+{
+ "id": "rosca_conta_do_warehouse",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra para onde vai o dinheiro da fatura mensal de um data warehouse na nuvem, em fatias de rosca com a computação dominando a conta.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "Da fatura de R$ 48 mil do warehouse, 61% é computação, ou seja, consulta rodando.",
+  "Armazenar os dados é só 17% da conta; o que pesa é consultar.",
+  "Cada R$ 100 da fatura: 61 de computação, 17 de armazenamento, 12 de transferência e 10 de licenças.",
+  "Quem otimiza consulta mexe na maior fatia da conta de nuvem.",
+  "Dividindo a fatura por categoria, a saída de dados entre regiões custa mais do que parece."
+ ],
+ "exemplos_nao": [
+  "A fatura do warehouse subiu 30% em um trimestre.",
+  "Compare o custo de três warehouses diferentes.",
+  "Desligar o cluster à noite economiza dinheiro."
+ ],
+ "temas": [
+  "engenharia de dados",
+  "custos",
+  "nuvem",
+  "warehouse"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Categorias de custo e a porcentagem de cada uma; soma 100.",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 6,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Computação",
+     "valor": "61"
+    },
+    {
+     "rotulo": "Armazenamento",
+     "valor": "17"
+    },
+    {
+     "rotulo": "Transferência",
+     "valor": "12"
+    },
+    {
+     "rotulo": "Licenças e suporte",
+     "valor": "10"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "Valor total da fatura, no furo.",
+   "obrigatorio": false,
+   "max_car": 16,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "R$ 48 mil/mês"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 44,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Para onde vai a fatura do warehouse"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "fatia": "tick",
+  "total": "ding"
+ },
+ "notas": ""
+}

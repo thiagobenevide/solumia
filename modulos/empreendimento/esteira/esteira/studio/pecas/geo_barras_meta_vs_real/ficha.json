@@ -1,0 +1,102 @@
+{
+ "id": "geo_barras_meta_vs_real",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Compara o que um país ou bloco prometeu com o que entregou, em barras em pé, e só a barra da realidade ganha a cor de destaque.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "A meta era chegar a 2% do PIB em defesa, mas a média da aliança ficou em 1,6%.",
+  "O acordo previa cortar 40% das emissões e o corte real foi de 12%.",
+  "Eram 100 mil soldados prometidos na fronteira e chegaram 62 mil.",
+  "A previsão de crescimento era de 5%, mas a economia cresceu só 1,8%.",
+  "Prometeram 30 bilhões em ajuda; 9 bilhões saíram do papel.",
+  "O plano de estocar gás pedia 90% dos tanques cheios e o bloco chegou a 74%."
+ ],
+ "exemplos_nao": [
+  "A população do país dobrou em cinquenta anos.",
+  "Primeiro vieram as sanções, depois o embargo e por fim a guerra.",
+  "Quem manda no estreito manda no comércio mundial."
+ ],
+ "temas": [
+  "geopolitica",
+  "defesa",
+  "metas"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Barras na ordem esperado → real; o último par é o que importa.",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 8,
+   "min_itens": 2,
+   "max_itens": 4,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Meta",
+     "valor": "2,0"
+    },
+    {
+     "rotulo": "Real",
+     "valor": "1,6"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Gasto em defesa (% do PIB)"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: relatório da aliança, 2024"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": "Template barras. A diferença entre esperado e real é a mensagem."
+}

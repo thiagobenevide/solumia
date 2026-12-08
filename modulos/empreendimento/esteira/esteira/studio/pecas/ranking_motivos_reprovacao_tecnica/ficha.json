@@ -1,0 +1,114 @@
+{
+ "id": "ranking_motivos_reprovacao_tecnica",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Ordena os motivos que mais reprovam candidatos na entrevista técnica de programação, do mais comum ao menos comum, em barras deitadas.",
+ "intencoes": [
+  "comparacao",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "O erro número um nem é técnico: 34% dos reprovados não explicaram o raciocínio em voz alta.",
+  "Vamos ao ranking dos motivos de reprovação, do que mais derruba ao que menos derruba.",
+  "Em segundo lugar, partir direto para o código sem entender o problema: 27%.",
+  "Quase um quarto não testou o próprio código antes de dizer que terminou.",
+  "Só 7% caíram por falta de conhecimento básico; o resto foi postura na entrevista.",
+  "Os cinco erros que mais custam a vaga, e nenhum deles é decorar algoritmo."
+ ],
+ "exemplos_nao": [
+  "Para mostrar as etapas do processo seletivo, use cartões em sequência.",
+  "Júnior ganha em média mais de cinco mil reais no Sudeste.",
+  "Quem programa em Python, JavaScript e Java tem mais vagas."
+ ],
+ "temas": [
+  "carreira",
+  "tecnologia",
+  "entrevista"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "urgente"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 8.0,
+ "duracao_max": 16.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "motivo de reprovação e a porcentagem de reprovados que cometeu esse erro, do maior ao menor",
+   "obrigatorio": true,
+   "max_car": 32,
+   "max_valor": 6,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Não explicou o raciocínio",
+     "valor": "34%"
+    },
+    {
+     "rotulo": "Foi direto ao código",
+     "valor": "27%"
+    },
+    {
+     "rotulo": "Não testou o que fez",
+     "valor": "21%"
+    },
+    {
+     "rotulo": "Travou e não pediu ajuda",
+     "valor": "11%"
+    },
+    {
+     "rotulo": "Faltou o básico",
+     "valor": "7%"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada do ranking",
+   "obrigatorio": false,
+   "max_car": 44,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Por que se reprova na entrevista técnica"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "origem do dado, discreta no rodapé",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Pesquisa com recrutadores de tecnologia, 2025"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "barra": "swoosh",
+  "fim": "tick"
+ },
+ "notas": "Dados de exemplo ilustrativos; usar só quando o roteiro citar levantamento real."
+}

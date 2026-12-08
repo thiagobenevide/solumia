@@ -1,0 +1,86 @@
+{
+ "id": "riscado_vilao_conta_luz",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Lista hábitos de consumo com itens que entram, ficam opacos e são riscados por um traço de destaque, finalizando com um sublinhado na pergunta.",
+ "intencoes": [
+  "lista",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "Pare de deixar aparelhos em standby a noite toda.",
+  "Evite banhos longos no chuveiro elétrico no modo inverno.",
+  "Não deixe a luz acesa em cômodo vazio.",
+  "Pare de abrir a porta da geladeira sem saber o que procura.",
+  "Não ligue o ar-condicionado com a janela aberta.",
+  "Não deixe o carregador na tomada sem o aparelho."
+ ],
+ "exemplos_nao": [
+  "O chuveiro elétrico gasta 5.500 watts.",
+  "Como o painel solar gera energia?",
+  "Quanto de CO2 sai de um litro de gasolina?"
+ ],
+ "temas": [
+  "consumo",
+  "economia"
+ ],
+ "neutra": true,
+ "tom": [
+  "urgente",
+  "leve"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "A pergunta de abertura.",
+   "obrigatorio": false,
+   "max_car": 70,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O que está inflando a sua conta de luz?"
+  },
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "Hábitos a evitar, em frase curta.",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Aparelho em standby a noite toda",
+    "Banho longo no chuveiro elétrico",
+    "Luz acesa em cômodo vazio",
+    "Carregador ligado sem uso"
+   ]
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {
+  "item": "swoosh",
+  "risco": "stamp"
+ },
+ "notas": "Itens devem ser hábitos, não dados."
+}

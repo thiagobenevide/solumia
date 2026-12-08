@@ -1,0 +1,103 @@
+{
+ "id": "ranking_carga_tributaria",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Ranking de países com barras horizontais que destacam o líder ou o terceiro colocado, incluindo uma linha de média opcional.",
+ "intencoes": [
+  "comparacao",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "A carga tributária do Brasil é de 32% do PIB, acima de México e Chile.",
+  "Taxa de desemprego por país: Espanha, Brasil, EUA.",
+  "Quanto cada tipo de imposto pesa na arrecadação.",
+  "Os setores que mais pagam imposto no Brasil.",
+  "Os países com mais gente trabalhando na informalidade."
+ ],
+ "exemplos_nao": [
+  "O imposto sobre consumo foi criado em 1965.",
+  "Por que o preço sobe?",
+  "Compre aos poucos.",
+  "Capítulo 3: câmbio."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "País ou tributo e o percentual",
+   "obrigatorio": true,
+   "max_car": 20,
+   "max_valor": 8,
+   "min_itens": 3,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "França",
+     "valor": "45%"
+    },
+    {
+     "rotulo": "Brasil",
+     "valor": "32%"
+    },
+    {
+     "rotulo": "Chile",
+     "valor": "24%"
+    },
+    {
+     "rotulo": "México",
+     "valor": "18%"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título curto",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "CARGA TRIBUTÁRIA (% DO PIB)"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Fonte",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: OCDE"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": ""
+}

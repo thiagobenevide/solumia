@@ -1,0 +1,93 @@
+{
+ "id": "capitulo_bretton_woods",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Abre um capítulo do vídeo sobre um marco da história econômica, com o ano ou número num bloco colorido, o título e uma linha de apoio.",
+ "intencoes": [
+  "capitulo",
+  "transicao"
+ ],
+ "exemplos_sim": [
+  "Capítulo 1: 1944, Bretton Woods e o dólar como âncora.",
+  "Parte 2: 1971, o dia em que o dólar largou o ouro.",
+  "Capítulo 3: 2008, a crise que quebrou o Lehman Brothers.",
+  "Agora vamos ao ato final: a moeda única europeia.",
+  "Capítulo 4: 1997, a crise asiática.",
+  "Parte final: o que a história ensina sobre bolhas."
+ ],
+ "exemplos_nao": [
+  "Subscreva o canal e ative o sininho.",
+  "O dólar vale quanto hoje em reais?",
+  "Os principais passos são cinco, em ordem."
+ ],
+ "temas": [
+  "historia economica",
+  "moedas"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 6,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "1944"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Bretton Woods: o dólar vira âncora"
+  },
+  {
+   "nome": "subtitulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 70,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "44 países desenham o dinheiro do pós-guerra"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "titulo"
+ ],
+ "sfx": {
+  "titulo": "whoosh"
+ },
+ "notas": ""
+}

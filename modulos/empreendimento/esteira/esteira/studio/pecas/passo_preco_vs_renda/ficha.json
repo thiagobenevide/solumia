@@ -1,0 +1,77 @@
+{
+ "id": "passo_preco_vs_renda",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Apresenta um passo de método para investir com cabeça fria em época de euforia, com o número do passo num círculo e a instrução ao lado.",
+ "intencoes": [
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Passo 1: pergunte quanto o ativo rende por ano, e não só quanto ele subiu.",
+  "Passo 2: compare o preço com o que ele gera de lucro ou aluguel.",
+  "Passo 3: desconfie quando o motivo da compra é revender mais caro.",
+  "Passo 4: nunca ponha em um único ativo mais do que você suporta perder.",
+  "Passo 5: defina o preço de saída antes de comprar.",
+  "Primeiro, olhe quem está vendendo para você."
+ ],
+ "exemplos_nao": [
+  "A bolha das tulipas estourou em 1637.",
+  "Os investidores ficaram eufóricos com a alta.",
+  "São cinco passos para investir, em ordem."
+ ],
+ "temas": [
+  "bolhas",
+  "investimento"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 3,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "2"
+  },
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Compare o preço do ativo com a renda que ele gera por ano"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {},
+ "notas": ""
+}

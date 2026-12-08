@@ -1,0 +1,107 @@
+{
+ "id": "grade_compra_que_nao_planejou",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Uma grade 10x10 mostra o percentual de compras não planejadas, com pontos que acendem em sincronia com a contagem do número.",
+ "intencoes": [
+  "numero",
+  "comparacao"
+ ],
+ "exemplos_sim": [
+  "Quase metade do que entra no carrinho do mercado não estava na lista.",
+  "De cada 100 compras por aplicativo, 42 foram por impulso.",
+  "Você entra para levar leite e 4 em cada 10 itens do carrinho são extras.",
+  "Perto do caixa estão os produtos que mais vendem por impulso.",
+  "Metade das compras de madrugada é por impulso, segundo o levantamento.",
+  "De cada 100 reais gastos em promoção, 40 não eram necessidade."
+ ],
+ "exemplos_nao": [
+  "A inflação do ano fechou em 4,6%.",
+  "Compare o preço por quilo antes de escolher.",
+  "Em 2020 o Pix foi lançado pelo Banco Central.",
+  "Todo mundo já comprou algo que nunca usou."
+ ],
+ "temas": [
+  "consumo",
+  "impulso",
+  "mercado",
+  "hábitos"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "percentual de 1 a 100",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 10,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "42%"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "o que a proporção mede",
+   "obrigatorio": false,
+   "max_car": 55,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "das compras do mês não estavam na lista"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "cena do dia a dia",
+   "obrigatorio": false,
+   "max_car": 70,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Você entrou para levar o leite e saiu com o carrinho cheio"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada curta",
+   "obrigatorio": false,
+   "max_car": 32,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "No mercado"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {},
+ "notas": "Template percentual_grade."
+}

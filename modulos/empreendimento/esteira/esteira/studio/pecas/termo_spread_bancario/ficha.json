@@ -1,0 +1,85 @@
+{
+ "id": "termo_spread_bancario",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Define spread bancário como a diferença entre o que o banco paga para captar dinheiro e o que cobra de você, em verbete com termo grande.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Spread bancário é a diferença entre o juro que o banco paga e o que ele cobra.",
+  "Por que o juro do cartão é tão maior que a Selic? Por causa do spread.",
+  "Spread: a margem que o banco coloca no empréstimo.",
+  "No Brasil o spread está entre os mais altos do mundo.",
+  "Quando você pega crédito, parte do juro é o spread."
+ ],
+ "exemplos_nao": [
+  "A Selic caiu para 10,5% ao ano.",
+  "Compare os juros do cartão e do cheque especial.",
+  "O banco central subiu os juros hoje."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "didatica"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Spread bancário"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 160,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "A diferença entre o juro que o banco paga para conseguir dinheiro e o juro que ele cobra de quem pega empréstimo."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "crédito"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "termo"
+ ],
+ "sfx": {},
+ "notas": ""
+}

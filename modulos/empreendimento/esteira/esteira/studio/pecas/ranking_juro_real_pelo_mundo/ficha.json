@@ -1,0 +1,110 @@
+{
+ "id": "ranking_juro_real_pelo_mundo",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Barras deitadas que entram da menor para a maior, deixando o líder para o final com destaque e contagem.",
+ "intencoes": [
+  "comparacao",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "Em que país o dinheiro parado rende mais, descontada a inflação?",
+  "O Brasil costuma aparecer no topo do ranking de juro real do mundo.",
+  "Compare o juro real de cinco países e veja onde guardar dinheiro paga melhor.",
+  "Quem lidera o ranking do juro real?",
+  "Dos grandes países, qual paga mais por deixar o dinheiro na renda fixa?"
+ ],
+ "exemplos_nao": [
+  "Em 1994 foi criado o Plano Real.",
+  "A inflação do mês foi de 0,4%.",
+  "Diversifique entre renda fixa e variável."
+ ],
+ "temas": [
+  "juros",
+  "renda fixa",
+  "inflação"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "país e juro real em % ao ano, do maior para o menor",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 8,
+   "min_itens": 3,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Brasil",
+     "valor": "9%"
+    },
+    {
+     "rotulo": "México",
+     "valor": "5%"
+    },
+    {
+     "rotulo": "Estados Unidos",
+     "valor": "2%"
+    },
+    {
+     "rotulo": "Japão",
+     "valor": "-1%"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "a pergunta",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Onde o juro real é mais alto?"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "fonte e data",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Juro nominal menos inflação, dados de exemplo"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "tick"
+ },
+ "notas": "Valores do exemplo ilustrativos."
+}

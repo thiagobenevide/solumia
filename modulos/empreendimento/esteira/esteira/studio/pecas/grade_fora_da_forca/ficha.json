@@ -1,0 +1,91 @@
+{
+ "id": "grade_fora_da_forca",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra quantos de cada 100 brasileiros em idade de trabalhar estão fora da força de trabalho, numa grade de 100 pontos que acende ao lado do número.",
+ "intencoes": [
+  "numero",
+  "comparacao",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "De cada 100 brasileiros em idade de trabalhar, 38 nem procuram emprego.",
+  "Quase 4 em cada 10 pessoas em idade de trabalhar estão fora da força de trabalho.",
+  "Para cada 100 desempregados, uma parte já desistiu de procurar vaga.",
+  "De cada 100 jovens, 20 nem estudam nem trabalham.",
+  "A cada 100 mulheres em idade de trabalhar, só 54 estão no mercado."
+ ],
+ "exemplos_nao": [
+  "A taxa de desemprego caiu para 6,2%.",
+  "O Brasil tem 100 milhões de pessoas ocupadas.",
+  "Em 2014 o desemprego era menor."
+ ],
+ "temas": [
+  "desemprego",
+  "mercado de trabalho"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "quantos pontos acendem, de 1 a 100, pode ter %",
+   "obrigatorio": true,
+   "max_car": 8,
+   "max_valor": 8,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "38%"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "o que o número mede",
+   "obrigatorio": true,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "fora da força de trabalho"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "quem está dentro dos 100",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "a cada 100 em idade de trabalhar"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {},
+ "notas": "Template percentual_grade."
+}

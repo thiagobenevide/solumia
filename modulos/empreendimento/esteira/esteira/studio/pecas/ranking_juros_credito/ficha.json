@@ -1,0 +1,115 @@
+{
+ "id": "ranking_juros_credito",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Ordena as modalidades de crédito da mais cara para a mais barata, em barras deitadas, para mostrar onde os juros pesam mais.",
+ "intencoes": [
+  "comparacao",
+  "lista",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "O rotativo do cartão cobra mais de 400% ao ano, bem acima do cheque especial.",
+  "O crédito mais caro é o rotativo, depois o cheque especial, depois o pessoal.",
+  "O consignado tem a menor taxa, e o cartão a maior.",
+  "As taxas de juros: cartão 430%, cheque especial 130%, pessoal 90%, consignado 25%.",
+  "Dos quatro tipos de crédito, o financiamento do carro é o mais barato.",
+  "Veja onde o dinheiro emprestado sai mais caro."
+ ],
+ "exemplos_nao": [
+  "O juro do cartão de crédito é cobrado depois do vencimento.",
+  "Quanto custa o seu financiamento por mês?",
+  "Antes de emprestar dinheiro, compare as taxas."
+ ],
+ "temas": [
+  "credito",
+  "juros",
+  "cartao",
+  "divida"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 11.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Modalidade e taxa, do maior para o menor.",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 8,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Cartão rotativo",
+     "valor": "430%"
+    },
+    {
+     "rotulo": "Cheque especial",
+     "valor": "130%"
+    },
+    {
+     "rotulo": "Crédito pessoal",
+     "valor": "90%"
+    },
+    {
+     "rotulo": "Financiamento de carro",
+     "valor": "30%"
+    },
+    {
+     "rotulo": "Consignado",
+     "valor": "25%"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Juros ao ano por tipo de crédito"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Média do mercado, Banco Central"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "pares": "swoosh"
+ },
+ "notas": "Base: template ranking."
+}

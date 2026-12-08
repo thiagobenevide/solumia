@@ -1,0 +1,107 @@
+{
+ "id": "numero_join_sem_condicao",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra o tamanho do estrago de um JOIN sem condição: o produto cartesiano transforma tabelas pequenas em centenas de milhões de linhas.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "Esqueceu o ON no JOIN? 10 mil pedidos com 10 mil clientes viram 100 milhões de linhas.",
+  "Esse erro derruba o cluster: cada linha de uma tabela casa com todas as da outra.",
+  "Duas tabelas de 50 mil linhas, sem chave, geram 2,5 bilhões de combinações.",
+  "O analista rodou a consulta e o warehouse tentou devolver 100 milhões de linhas.",
+  "Um produto cartesiano acidental custou horas de processamento e uma fatura enorme."
+ ],
+ "exemplos_nao": [
+  "O JOIN usa a chave cliente_id para ligar pedidos e clientes.",
+  "O índice reduziu a consulta para 40 milissegundos.",
+  "A tabela de fatos tem 12 milhões de linhas por mês."
+ ],
+ "temas": [
+  "SQL",
+  "JOIN",
+  "desempenho"
+ ],
+ "neutra": true,
+ "tom": [
+  "urgente",
+  "dramatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "A contagem de linhas resultante, com unidade (milhões, bilhões)",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 14,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "100 milhões"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "O que o número mede",
+   "obrigatorio": true,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "linhas saindo de um JOIN sem condição"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 80,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "10 mil pedidos × 10 mil clientes, sem ON"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Esqueceu o ON?"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {
+  "numero": "riser"
+ },
+ "notas": "Número em fonte técnica monoespaçada."
+}

@@ -1,0 +1,108 @@
+{
+ "id": "linha_caminho_independencia",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Percorre de três a cinco marcos de uma luta por independência, com a data em destaque, um trilho que se desenha e o evento escrito embaixo.",
+ "intencoes": [
+  "narrativa_passado",
+  "dado_temporal",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Índia: 1885, Congresso; 1930, Marcha do Sal; 1942, Deixem a Índia; 1947, independência.",
+  "Argélia: 1954 o início da guerra, 1958 a crise na França, 1962 a independência.",
+  "Gana: 1947 o partido nasce, 1951 eleições, 1957 independência.",
+  "Revolução Russa: fevereiro de 1917, abril, outubro, 1918 guerra civil.",
+  "Da queda do Muro à reunificação: nov. 1989, mar. 1990, out. 1990."
+ ],
+ "exemplos_nao": [
+  "A população indiana passou de 300 para 400 milhões.",
+  "O que significa a palavra 'imperialismo'?",
+  "Em 1947, 4 milhões de pessoas migraram."
+ ],
+ "temas": [
+  "independencias",
+  "descolonizacao"
+ ],
+ "neutra": true,
+ "tom": [
+  "calma",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 14.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "data (rótulo) e evento (valor), em ordem cronológica",
+   "obrigatorio": true,
+   "max_car": 10,
+   "max_valor": 36,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "1885",
+     "valor": "Nasce o Congresso Nacional"
+    },
+    {
+     "rotulo": "1930",
+     "valor": "Marcha do Sal"
+    },
+    {
+     "rotulo": "1942",
+     "valor": "Deixem a Índia"
+    },
+    {
+     "rotulo": "1947",
+     "valor": "Independência"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "o país ou processo",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O caminho da Índia"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "fonte discreta",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Cronologia resumida"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": ""
+}

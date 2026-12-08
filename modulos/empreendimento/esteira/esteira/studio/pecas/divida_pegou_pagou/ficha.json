@@ -1,0 +1,122 @@
+{
+ "id": "divida_pegou_pagou",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "O segundo número cresce dramaticamente a partir do primeiro, evidenciando o peso do total pago através de uma contagem progressiva e hierarquia visual clara.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "narrativa_passado"
+ ],
+ "exemplos_sim": [
+  "Você pegou 10 mil reais emprestados e acaba pagando 17 mil no total.",
+  "Um carro de 50 mil financiado em 60 meses custa 78 mil no fim.",
+  "Comprou a TV por 2 mil e pagou 2.900 no parcelado.",
+  "O empréstimo de 5 mil virou uma dívida de 9 mil em dois anos.",
+  "Antes do acordo a dívida era de 8 mil, depois ficou em 3 mil.",
+  "Pagou 300 reais em 36 parcelas, mas o produto valia 6 mil."
+ ],
+ "exemplos_nao": [
+  "Juros são o preço do dinheiro no tempo.",
+  "Qual é o melhor banco para pedir empréstimo?",
+  "Anote todas as parcelas que vencem neste mês."
+ ],
+ "temas": [
+  "divida",
+  "emprestimo",
+  "juros"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero_a",
+   "tipo": "numero",
+   "descricao": "Valor inicial ou pego emprestado.",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 12,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "10 mil"
+  },
+  {
+   "nome": "numero_b",
+   "tipo": "numero",
+   "descricao": "Valor final ou total pago.",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 12,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "17 mil"
+  },
+  {
+   "nome": "rotulo_a",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "o que você pegou"
+  },
+  {
+   "nome": "rotulo_b",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "o que você paga"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Empréstimo em 36 meses"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero_a",
+  "numero_b"
+ ],
+ "sfx": {
+  "numero_b": "stamp"
+ },
+ "notas": "Base: template dois_numeros."
+}

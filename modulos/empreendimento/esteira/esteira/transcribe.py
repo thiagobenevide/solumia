@@ -97,7 +97,9 @@ def transcribe(project, cfg, audio=None, output_json="transcricao.json"):
     _load_libs_cuda()
     from faster_whisper import WhisperModel
 
-    from esteira.clapper import HOTWORDS
+    from esteira.clapper import HOTWORDS as CLAPPER
+    from esteira.voice_commands import HOTWORDS as COMMANDS
+    HOTWORDS = CLAPPER + " " + COMMANDS
 
     c = cfg["transcricao"]
     disp = c["dispositivo"]

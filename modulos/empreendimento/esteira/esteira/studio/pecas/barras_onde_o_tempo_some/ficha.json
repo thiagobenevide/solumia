@@ -1,0 +1,115 @@
+{
+ "id": "barras_onde_o_tempo_some",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Em qual etapa do caminho do pedido o tempo é gasto, em milissegundos por camada, com o banco de dados como gargalo.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "Dos quase dois segundos do pedido, mais de um é só o banco respondendo.",
+  "A rede gasta 80 milissegundos, o gateway 30, mas o banco consome 1.400.",
+  "O app demora para abrir: olhe quanto cada camada leva, o culpado é a consulta ao banco.",
+  "No checkout, o pagamento leva 250 milissegundos e a consulta ao banco leva 1,4 segundo.",
+  "Para achar o gargalo, é só medir cada etapa do caminho e comparar."
+ ],
+ "exemplos_nao": [
+  "O sistema tem cinco camadas: rede, gateway, serviços, fila e banco.",
+  "A empresa economizou 40% da conta de nuvem.",
+  "Pedidos por mês subiram de 10 mil para 80 mil."
+ ],
+ "temas": [
+  "gargalo",
+  "latência",
+  "observabilidade"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Etapa e tempo em ms, na ordem do caminho. A maior barra é o gargalo.",
+   "obrigatorio": true,
+   "max_car": 14,
+   "max_valor": 10,
+   "min_itens": 3,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Rede",
+     "valor": "80 ms"
+    },
+    {
+     "rotulo": "Gateway",
+     "valor": "30 ms"
+    },
+    {
+     "rotulo": "Pedidos",
+     "valor": "120 ms"
+    },
+    {
+     "rotulo": "Pagamento",
+     "valor": "250 ms"
+    },
+    {
+     "rotulo": "Banco",
+     "valor": "1.400 ms"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título curto.",
+   "obrigatorio": false,
+   "max_car": 44,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Por que o pedido leva 2 segundos"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Origem da medição.",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Medição do tempo de resposta do pedido em produção"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "tick"
+ },
+ "notas": "Base: template barras. Rótulos curtos para caber em 9:16; valores já trazem a unidade."
+}

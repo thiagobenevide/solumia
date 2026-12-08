@@ -1,0 +1,112 @@
+{
+ "id": "barras_animais_velozes",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Compara velocidades com barras verticais que crescem, destacando o recordista e traçando uma linha de referência para o humano.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "Falcão-peregrino 389, guepardo 110, avestruz 70, humano 44 km/h.",
+  "Maior alcance de voo: albatroz 15.000, andorinha 9.000, pardal 800 km.",
+  "Os países mais populosos: Índia 1,43, China 1,41, EUA 0,34 bilhão.",
+  "Montanhas mais altas: Everest 8.849, K2 8.611, Kangchenjunga 8.586 m.",
+  "Temperatura: Vale da Morte 57, Saara 50, Sertão 42 graus.",
+  "O tamanho do coração: baleia 180, elefante 12, humano 0,3 kg."
+ ],
+ "exemplos_nao": [
+  "A velocidade média foi aumentando ao longo do século.",
+  "Veja o ranking do maior para o menor.",
+  "Conte a história do guepardo."
+ ],
+ "temas": [
+  "animais",
+  "recordes"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "9:16",
+  "16:9"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Rótulo curto embaixo da barra e valor em cima.",
+   "obrigatorio": true,
+   "max_car": 14,
+   "max_valor": 9,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Falcão",
+     "valor": "389"
+    },
+    {
+     "rotulo": "Guepardo",
+     "valor": "110"
+    },
+    {
+     "rotulo": "Avestruz",
+     "valor": "70"
+    },
+    {
+     "rotulo": "Humano",
+     "valor": "44"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 32,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "VELOCIDADE MÁXIMA (km/h)"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: Guinness"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "pop",
+  "fim": "ding"
+ },
+ "notas": "Valores numéricos comparáveis, mesma unidade."
+}

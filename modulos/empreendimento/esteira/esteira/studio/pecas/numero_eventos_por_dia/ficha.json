@@ -1,0 +1,107 @@
+{
+ "id": "numero_eventos_por_dia",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Dá a escala do volume que um pipeline processa: um número enorme de eventos ou linhas por dia, medido por um traço de marcas que acende no ritmo de uma unidade por segundo.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "O nosso pipeline de cliques recebe 480 milhões de eventos todo santo dia.",
+  "Só a tabela de pedidos ganha 2,4 milhões de linhas por dia.",
+  "Em um mês, essa fila do Kafka já passou de 14 bilhões de mensagens.",
+  "Cada app de entrega gera cerca de 5.500 eventos por segundo no horário de pico.",
+  "O log de acesso do site cresce 300 GB por dia sem ninguém notar."
+ ],
+ "exemplos_nao": [
+  "Vamos começar criando a tabela de clientes.",
+  "O índice reduziu a consulta de 42 segundos para 0,3 segundo.",
+  "23 de cada 100 linhas chegam com valor nulo."
+ ],
+ "temas": [
+  "engenharia de dados",
+  "volume",
+  "streaming"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "O volume diário, com unidade abreviada (mi, bi, GB).",
+   "obrigatorio": true,
+   "max_car": 14,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "480 mi"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "O que o número mede.",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "eventos por dia"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "Uma linha que traduz o número em ritmo ou comparação.",
+   "obrigatorio": false,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "cerca de 5.500 eventos a cada segundo"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Chamada curta em caixa alta.",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "PIPELINE DE CLIQUES"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {
+  "numero": "tick"
+ },
+ "notas": ""
+}

@@ -1,0 +1,82 @@
+{
+ "id": "pergunta_saldo_diferente",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Faz a pergunta que o espectador já viveu: por que o saldo no app do banco às vezes difere do extrato, abrindo o tema de consistência de dados.",
+ "intencoes": [
+  "pergunta",
+  "chamada",
+  "destaque"
+ ],
+ "exemplos_sim": [
+  "Por que o saldo do app é diferente do saldo do extrato?",
+  "Você já pagou uma conta e o app ainda mostrava o dinheiro na conta?",
+  "Como duas telas do mesmo banco podem mostrar números diferentes?",
+  "Por que a compra aparece na fatura só dois dias depois?",
+  "Já viu o estoque dizer 'disponível' e o pedido ser cancelado depois?",
+  "Quem está certo: o app, o extrato ou o painel?"
+ ],
+ "exemplos_nao": [
+  "O saldo é calculado somando todas as transações da conta.",
+  "Em 2024, o banco migrou para um novo sistema.",
+  "Para corrigir, rode o job de conciliação às seis da manhã."
+ ],
+ "temas": [
+  "engenharia de dados",
+  "consistência",
+  "sistemas"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pergunta",
+   "tipo": "texto",
+   "descricao": "Pergunta direta, que o espectador reconhece do dia a dia",
+   "obrigatorio": true,
+   "max_car": 80,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Por que o saldo do app é diferente do extrato?"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "Chamada curta acima da pergunta",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Você já viu isso"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pergunta"
+ ],
+ "sfx": {
+  "pergunta": "pop"
+ },
+ "notas": "Template pergunta."
+}

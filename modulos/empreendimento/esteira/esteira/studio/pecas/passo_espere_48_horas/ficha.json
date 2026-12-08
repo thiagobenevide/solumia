@@ -1,0 +1,76 @@
+{
+ "id": "passo_espere_48_horas",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Apresenta o passo de esperar 48 horas antes de fazer uma compra por impulso acima de um valor combinado.",
+ "intencoes": [
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Passo 1: compra acima de 300 reais, espere 48 horas antes de pagar.",
+  "Regra simples: viu, quis, espera dois dias.",
+  "Passo 2: anote o item e volte a ele depois de 48 horas.",
+  "Se depois de dois dias você ainda quer, compre; senão, o impulso passou.",
+  "Antes de apertar comprar, deixe o item no carrinho por 48 horas."
+ ],
+ "exemplos_nao": [
+  "A inflação corrói o poder de compra.",
+  "Quanto você gasta com delivery?",
+  "Em 1990 houve confisco da poupança."
+ ],
+ "temas": [
+  "consumo",
+  "habitos"
+ ],
+ "neutra": true,
+ "tom": [
+  "calma",
+  "didatica"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "texto",
+   "descricao": "número ou tempo no círculo",
+   "obrigatorio": true,
+   "max_car": 6,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "48h"
+  },
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "o que fazer no passo",
+   "obrigatorio": true,
+   "max_car": 100,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Compra acima de R$ 300? Deixe no carrinho e espere dois dias."
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {},
+ "notas": "Círculo de traço fino, texto com grande respiro."
+}

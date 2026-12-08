@@ -1,0 +1,121 @@
+{
+ "id": "dois_numeros_custo_do_bug",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra quanto custa corrigir o mesmo bug em dois momentos do ciclo (revisão de código versus produção), com o segundo valor gigante.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Corrigir um bug na revisão de código custa umas 100 reais de hora de dev; em produção, passa de 10 mil.",
+  "Um erro achado no teste custa 1 hora; o mesmo erro com o cliente já usando custa 30 horas.",
+  "O mesmo bug custava 5 minutos no editor e custou 2 dias depois do deploy.",
+  "Pegar o erro na tipagem custa nada; pegar na madrugada de sexta custa o fim de semana.",
+  "Um bug no code review leva 15 minutos; um incidente em produção consome o time inteiro por um dia."
+ ],
+ "exemplos_nao": [
+  "Bugs são erros no código que fazem o programa se comportar de forma inesperada.",
+  "O sistema ficou fora do ar por 3 horas na terça passada.",
+  "Revisão de código é uma prática comum em times pequenos e grandes."
+ ],
+ "temas": [
+  "programacao",
+  "qualidade",
+  "custos"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero_a",
+   "tipo": "numero",
+   "descricao": "custo cedo, com unidade",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 12,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "R$ 100"
+  },
+  {
+   "nome": "numero_b",
+   "tipo": "numero",
+   "descricao": "custo tarde, com unidade",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 12,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "R$ 10 mil"
+  },
+  {
+   "nome": "rotulo_a",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "NA REVISÃO DE CÓDIGO"
+  },
+  {
+   "nome": "rotulo_b",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "EM PRODUÇÃO"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O mesmo bug, dois momentos"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero_a",
+  "numero_b"
+ ],
+ "sfx": {
+  "numero_b": "boom"
+ },
+ "notas": ""
+}

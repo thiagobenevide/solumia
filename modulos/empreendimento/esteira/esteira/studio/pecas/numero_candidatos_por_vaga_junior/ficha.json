@@ -1,0 +1,108 @@
+{
+ "id": "numero_candidatos_por_vaga_junior",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra a alta concorrência em vagas júnior através de um número gigante que conta e um traço de medida que acende conforme a contagem avança.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "Uma vaga júnior de desenvolvedor num grande portal pode receber mais de 200 candidaturas.",
+  "Em poucos dias de anúncio, uma vaga de estágio em tecnologia passa de 300 inscritos.",
+  "São quase 150 pessoas disputando cada vaga júnior, e a maioria manda o mesmo currículo.",
+  "Isso muda a forma de procurar: com 200 concorrentes, enviar mais currículo não resolve.",
+  "Cada vaga aberta para quem está começando junta em média 180 candidaturas só na primeira semana."
+ ],
+ "exemplos_nao": [
+  "Júnior costuma ganhar entre quatro e seis mil reais no começo.",
+  "Das 100 pessoas que enviam currículo, só três chegam à entrevista.",
+  "A vaga pede três anos de experiência em Python."
+ ],
+ "temas": [
+  "carreira",
+  "tecnologia",
+  "mercado"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "urgente"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "quantidade de candidatos por vaga",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 8,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "200"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "o que o número mede",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "candidatos por vaga júnior"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "onde ou quando o dado vale",
+   "obrigatorio": false,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "em vagas abertas há menos de uma semana nas grandes capitais"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada curta no alto",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "A concorrência do primeiro emprego"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {
+  "contagem": "tick",
+  "fim": "boom"
+ },
+ "notas": "Dado de exemplo; o roteiro deve trazer o número real e a fonte, que pode ir no contexto."
+}

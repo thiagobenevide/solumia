@@ -1,0 +1,91 @@
+{
+ "id": "termo_monolito_distribuido",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Define monólito distribuído: serviços separados pela rede que ainda precisam ser implantados e mudar juntos, com a complexidade dos microsserviços e nenhuma independência.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Se os serviços só funcionam subindo todos juntos, você tem um monólito distribuído.",
+  "Monólito distribuído é o pior dos dois mundos: a rede de microsserviços e o acoplamento de um monólito.",
+  "Esse é o erro mais comum de quem divide o sistema cedo demais.",
+  "Quando mudar um serviço obriga a mudar três outros, o nome disso é monólito distribuído.",
+  "Vale a pena guardar o termo: monólito distribuído."
+ ],
+ "exemplos_nao": [
+  "Um monólito é uma aplicação única em que todos os módulos rodam no mesmo processo.",
+  "Microsserviços permitem implantar cada parte sozinha.",
+  "A empresa migrou 20 serviços para a nuvem em 2022."
+ ],
+ "temas": [
+  "arquitetura de software",
+  "microsserviços",
+  "anti-padrão"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "texto",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 6.0,
+ "duracao_max": 15.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Monólito distribuído"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 200,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Vários serviços ligados pela rede que precisam ser implantados juntos e caem juntos: toda a complexidade distribuída, nenhuma independência."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Anti-padrão"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "termo",
+  "definicao"
+ ],
+ "sfx": {},
+ "notas": ""
+}

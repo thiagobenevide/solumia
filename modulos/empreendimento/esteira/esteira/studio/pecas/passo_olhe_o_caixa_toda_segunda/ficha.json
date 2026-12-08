@@ -1,0 +1,80 @@
+{
+ "id": "passo_olhe_o_caixa_toda_segunda",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Apresenta um passo prático de gestão: toda segunda, calcular quantas semanas de caixa restam, com o número do passo em círculo.",
+ "intencoes": [
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Passo um: toda segunda-feira, some o que entrou e saiu e veja quantas semanas de caixa restam.",
+  "Passo dois: separe o que é fixo do que dá para cortar.",
+  "Passo três: projete as próximas oito semanas antes de gastar.",
+  "Passo quatro: cobre quem está devendo para você antes de pedir crédito.",
+  "Passo cinco: decida o que cortar quando o caixa passar de oito semanas."
+ ],
+ "exemplos_nao": [
+  "O caixa da empresa era de 2 milhões.",
+  "Fluxo de caixa é a diferença entre entradas e saídas.",
+  "Muitas empresas quebram por falta de caixa.",
+  "Em 2021, a empresa fechou com 300 funcionários."
+ ],
+ "temas": [
+  "fluxo_de_caixa",
+  "gestao",
+  "metodo"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "9:16",
+  "16:9"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "texto",
+   "descricao": "número do passo",
+   "obrigatorio": true,
+   "max_car": 3,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "1"
+  },
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "o que fazer neste passo",
+   "obrigatorio": true,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Toda segunda, some o que entrou e saiu e veja quantas semanas de caixa restam."
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {
+  "numero": "pop"
+ },
+ "notas": ""
+}

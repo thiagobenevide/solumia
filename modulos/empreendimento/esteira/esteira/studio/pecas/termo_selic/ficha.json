@@ -1,0 +1,85 @@
+{
+ "id": "termo_selic",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Define a Selic em um verbete: o termo grande, um traço que o sublinha e a definição em linguagem simples logo abaixo.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Selic é a taxa básica de juros da economia brasileira.",
+  "O Copom é o comitê que decide a Selic a cada 45 dias.",
+  "Spread bancário é a diferença entre o que o banco paga e o que cobra.",
+  "CDI é a taxa que os bancos usam para emprestar entre si.",
+  "Inflação é o aumento geral e contínuo dos preços."
+ ],
+ "exemplos_nao": [
+  "A Selic subiu para 15% em junho.",
+  "Será que o juro vai cair?",
+  "Vamos ver cinco exemplos de investimento.",
+  "Compare as taxas dos bancos."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "O termo em si",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "SELIC"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "Definição em linguagem simples, até duas linhas",
+   "obrigatorio": true,
+   "max_car": 160,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Taxa básica de juros do Brasil: ela influencia o custo de todo empréstimo e o rendimento de quase todo investimento."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "Classe da palavra ou categoria",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "TAXA DE JUROS"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": ""
+}

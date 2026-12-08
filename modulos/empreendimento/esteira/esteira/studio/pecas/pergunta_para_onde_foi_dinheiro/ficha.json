@@ -1,0 +1,80 @@
+{
+ "id": "pergunta_para_onde_foi_dinheiro",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Faz a pergunta que desmonta um mal-entendido comum: se a bolsa derrete, para onde vai o dinheiro que sumiu.",
+ "intencoes": [
+  "pergunta",
+  "chamada",
+  "destaque"
+ ],
+ "exemplos_sim": [
+  "Se a bolsa caiu 40%, para onde foi o dinheiro que sumiu?",
+  "Quando um banco quebra, o dinheiro some ou só muda de dono?",
+  "Onde foram parar os trilhões que evaporaram em 2008?",
+  "Se ninguém vendeu a ação, quem perdeu dinheiro de verdade?",
+  "Quem ficou com o dinheiro da bolha das pontocom?"
+ ],
+ "exemplos_nao": [
+  "Você já investiu em ações?",
+  "Como funciona uma bolsa de valores?",
+  "Se inscreva no canal e ative o sininho.",
+  "A Selic subiu para 15%."
+ ],
+ "temas": [
+  "bolsa",
+  "crises",
+  "dinheiro"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pergunta",
+   "tipo": "texto",
+   "descricao": "pergunta curta e concreta",
+   "obrigatorio": true,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Se a bolsa caiu 40%, para onde foi o dinheiro?"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "A PERGUNTA INCÔMODA"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pergunta"
+ ],
+ "sfx": {},
+ "notas": ""
+}

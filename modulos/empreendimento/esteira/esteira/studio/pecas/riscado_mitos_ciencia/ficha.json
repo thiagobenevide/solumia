@@ -1,0 +1,83 @@
+{
+ "id": "riscado_mitos_ciencia",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Uma lista do que deixar de dizer ou de acreditar: cada mito entra e um traço fino o risca por cima.",
+ "intencoes": [
+  "lista",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "Pare de dizer 'é só uma teoria', 'a ciência mudou de ideia', 'eu li num post' e 'o estudo provou'.",
+  "Mitos sobre o cérebro: só usamos 10%, hemisférios separados, memória como vídeo.",
+  "Deixe de acreditar que o Sol gira em torno da Terra ou que a Terra é plana.",
+  "Erros comuns na hora de ler um estudo: confundir correlação com causa, ignorar a amostra, ler só o título.",
+  "O que não fazer com resultados: esconder os negativos, mudar a hipótese depois, escolher só os dados bons."
+ ],
+ "exemplos_nao": [
+  "A temperatura chegou a 36 graus.",
+  "Em 1665 Hooke observou a cortiça.",
+  "Os três passos do método são observar, testar e concluir."
+ ],
+ "temas": [
+  "ciência",
+  "mitos"
+ ],
+ "neutra": true,
+ "tom": [
+  "urgente",
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.5,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 44,
+   "max_valor": 16,
+   "min_itens": 2,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "“É só uma teoria”",
+    "“O estudo provou”",
+    "“Eu li num post”",
+    "Confundir correlação com causa"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Frases para aposentar"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "itens": "swoosh"
+ },
+ "notas": ""
+}

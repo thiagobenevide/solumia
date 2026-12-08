@@ -1,0 +1,96 @@
+{
+ "id": "lista_causas_da_guerra",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Enumera causas históricas com um marcador que cresce e destaca o item atual, guiando o olhar pelo processo.",
+ "intencoes": [
+  "lista",
+  "processo",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "As causas da Primeira Guerra: alianças, militarismo, imperialismo e nacionalismo.",
+  "Quatro fatores explicam a crise de 1929 e a ascensão do nazismo.",
+  "O que fez a Revolução Francesa explodir: dívida, fome, privilégios e novas ideias.",
+  "Os pontos do Tratado de Versalhes: culpa, reparações, perda de território e desarmamento.",
+  "Os motivos da descolonização: guerra mundial, nacionalismo, pressão da ONU e pressão das duas superpotências."
+ ],
+ "exemplos_nao": [
+  "Em 1914, um tiro em Sarajevo mudou tudo.",
+  "A Alemanha pagou 132 bilhões de marcos em reparações.",
+  "Depois da guerra, veio a paz, e depois a crise."
+ ],
+ "temas": [
+  "causas",
+  "primeira guerra"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 14.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "cada causa em poucas palavras",
+   "obrigatorio": true,
+   "max_car": 44,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Alianças rígidas",
+    "Corrida militarista",
+    "Disputa por colônias",
+    "Nacionalismos"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "título da lista",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Por que 1914 explodiu"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "fonte discreta",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Resumo didático"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {},
+ "notas": ""
+}

@@ -1,0 +1,100 @@
+{
+ "id": "geo_escalada_sancoes",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Explica uma escalada em etapas, como sanções, negociação ou conflito, com cartões que acendem um depois do outro.",
+ "intencoes": [
+  "processo",
+  "lista",
+  "narrativa_passado"
+ ],
+ "exemplos_sim": [
+  "Primeiro vêm as sanções, depois o bloqueio de bancos e por fim o embargo de energia.",
+  "Uma crise diplomática segue quatro passos: protesto, expulsão, sanção, ruptura.",
+  "Como um país entra na Otan: convite, negociação, ratificação e adesão.",
+  "O caminho de um gasoduto: acordo, obra, teste e entrega.",
+  "Da ameaça ao conflito: tensão, mobilização, ultimato e ataque.",
+  "Para virar membro dos Brics é preciso pedir, ser avaliado e ser aceito."
+ ],
+ "exemplos_nao": [
+  "Os preços do gás subiram na Europa.",
+  "A Rússia exporta energia para a Ásia.",
+  "Quantos países têm armas nucleares?"
+ ],
+ "temas": [
+  "geopolitica",
+  "sancoes",
+  "conflito"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "Etapas na ordem",
+   "obrigatorio": true,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Protesto diplomático",
+    "Sanções econômicas",
+    "Embargo de energia",
+    "Ruptura de relações"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 32,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "COMO UMA CRISE ESCALA"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: Conselho de Relações Exteriores"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {
+  "itens": "stamp"
+ },
+ "notas": ""
+}

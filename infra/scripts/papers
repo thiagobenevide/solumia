@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# Research library: download, rename and index papers (docs/research/). Uses the esteira venv (Playwright).
+ROOT="$(cd "$(dirname "$0")/../.." && pwd)"
+exec "$ROOT/modulos/empreendimento/esteira/.venv/bin/python" -I "$ROOT/docs/research/papers.py" "$@"

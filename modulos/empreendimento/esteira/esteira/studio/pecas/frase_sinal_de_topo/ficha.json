@@ -1,0 +1,93 @@
+{
+ "id": "frase_sinal_de_topo",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Uma frase curta e afiada de sabedoria de mercado, com a palavra-chave gigante e a autoria embaixo, para alertar sobre euforia.",
+ "intencoes": [
+  "citacao",
+  "destaque",
+  "alerta",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Quando o engraxate dá dica de bolsa, é hora de sair.",
+  "Todo mundo sabe de ação, e é justamente esse o problema.",
+  "Quando o taxista fala de bitcoin, o topo está perto.",
+  "Na euforia, ninguém acha que está numa bolha.",
+  "O preço sobe porque todo mundo compra, e todo mundo compra porque o preço sobe."
+ ],
+ "exemplos_nao": [
+  "A bolsa subiu 2% hoje.",
+  "Em 1929 houve uma quebra.",
+  "Segundo o IBGE, a inflação desacelerou."
+ ],
+ "temas": [
+  "bolhas",
+  "psicologia de mercado",
+  "bolsas"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "a palavra-chave entre asteriscos",
+   "obrigatorio": true,
+   "max_car": 110,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quando o *engraxate* dá dica de bolsa, é hora de sair."
+  },
+  {
+   "nome": "autor",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Atribuído a Joseph Kennedy"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 26,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Sinal de topo"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {},
+ "notas": ""
+}

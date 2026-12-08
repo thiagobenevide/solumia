@@ -1,0 +1,82 @@
+{
+ "id": "pergunta_pagaria_a_vista",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Pergunta-teste que o espectador faz a si mesmo antes de parcelar: compraria isso se tivesse que pagar à vista hoje?",
+ "intencoes": [
+  "pergunta",
+  "chamada",
+  "destaque"
+ ],
+ "exemplos_sim": [
+  "Se você tivesse que pagar à vista hoje, ainda compraria?",
+  "Teste rápido: você compraria isso sem poder parcelar?",
+  "Se a compra não coubesse em dez vezes, você a faria?",
+  "Você pagaria esse valor de uma vez, tirando do bolso agora?",
+  "Pergunta para antes de passar o cartão: isso vale o preço cheio?"
+ ],
+ "exemplos_nao": [
+  "Quanto custa financiar um carro por 60 meses?",
+  "Será que o dólar vai subir ainda mais este ano?",
+  "Qual é a melhor corretora para começar a investir?"
+ ],
+ "temas": [
+  "compras",
+  "decisao",
+  "parcelamento"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pergunta",
+   "tipo": "texto",
+   "descricao": "Pergunta em segunda pessoa, com o teste claro.",
+   "obrigatorio": true,
+   "max_car": 80,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Se tivesse que pagar à vista hoje, você ainda compraria?"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "Chamada curta acima da pergunta.",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Teste antes de parcelar"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pergunta"
+ ],
+ "sfx": {
+  "pergunta": "riser",
+  "ponto": "pop"
+ },
+ "notas": "Template pergunta. Diferente de pergunta_mil_hoje_ou_depois e pergunta_custo_afundado: é o teste pessoal de compra."
+}

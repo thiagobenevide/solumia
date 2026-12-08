@@ -1,0 +1,108 @@
+{
+ "id": "linha_idades_do_dinheiro",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Percorre em marcos de idade o que se espera de cada fase da vida financeira, do primeiro salário à aposentadoria.",
+ "intencoes": [
+  "narrativa_passado",
+  "dado_temporal",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Aos 22, o primeiro salário; aos 30, a reserva completa; aos 45, a casa quitada.",
+  "Cada década pede uma prioridade diferente para o seu dinheiro.",
+  "Dos 25 aos 35 você constrói o hábito; dos 35 aos 50 o patrimônio cresce.",
+  "Aos 60, o objetivo deixa de ser acumular e passa a ser fazer o dinheiro durar.",
+  "Pense em marcos: 25 anos, o primeiro aporte; 40, a primeira meta cumprida."
+ ],
+ "exemplos_nao": [
+  "Em 1994 o real foi lançado.",
+  "Quanto você ganha por mês hoje?",
+  "A inflação de março foi de 0,16%."
+ ],
+ "temas": [
+  "planejamento",
+  "aposentadoria"
+ ],
+ "neutra": true,
+ "tom": [
+  "calma",
+  "didatica"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 12.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "valor é a idade ou faixa; rótulo é a prioridade financeira",
+   "obrigatorio": true,
+   "max_car": 44,
+   "max_valor": 10,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Primeiro salário e primeiro aporte",
+     "valor": "22 anos"
+    },
+    {
+     "rotulo": "Reserva de seis meses pronta",
+     "valor": "30 anos"
+    },
+    {
+     "rotulo": "Dívidas zeradas, patrimônio crescendo",
+     "valor": "40 anos"
+    },
+    {
+     "rotulo": "Renda passiva cobre o essencial",
+     "valor": "55 anos"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "AS IDADES DO SEU DINHEIRO"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "observação",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Roteiro de referência, não regra"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": "A data em destaque é a idade."
+}

@@ -1,0 +1,109 @@
+{
+ "id": "numero_primeira_impressao_100ms",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra em quanto tempo o cérebro julga um rosto desconhecido: 100 milissegundos, medidos num trilho que representa um segundo inteiro.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Em quanto tempo você decide se confia em alguém? Em 100 milissegundos.",
+  "Willis e Todorov mostraram rostos por apenas um décimo de segundo, e as notas de confiança já saíam.",
+  "Antes de a pessoa abrir a boca, o seu cérebro já formou uma opinião sobre ela, em 0,1 segundo.",
+  "Um piscar de olhos dura uns 300 milissegundos. O julgamento do rosto sai em um terço disso.",
+  "Quanto tempo leva uma primeira impressão? Cerca de 100 milissegundos.",
+  "Cem milissegundos bastam para você achar alguém confiável ou não."
+ ],
+ "exemplos_nao": [
+  "A primeira impressão é a que fica para sempre.",
+  "Uma entrevista de emprego dura em média 45 minutos.",
+  "Nós tomamos milhares de decisões por dia sem perceber."
+ ],
+ "temas": [
+  "psicologia",
+  "primeira impressão",
+  "percepção social"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "O tempo do julgamento, só o número.",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 4,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "100"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "Unidade ou o que o número mede.",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "milissegundos"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "Uma linha de apoio.",
+   "obrigatorio": false,
+   "max_car": 80,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Menos que um piscar de olhos: o julgamento sai antes da primeira palavra."
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "A pergunta do espectador, mostrada antes do número.",
+   "obrigatorio": true,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Em quanto tempo você julga um rosto?"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {
+  "numero": "tick",
+  "rotulo": "stamp"
+ },
+ "notas": "Dado de Willis e Todorov (2006): julgamentos de confiança a partir de 100 ms de exposição ao rosto."
+}

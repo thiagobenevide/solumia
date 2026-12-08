@@ -1,0 +1,115 @@
+{
+ "id": "numero_limite_fgc",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra o teto de proteção do FGC, 250 mil reais por CPF e por instituição, como número grande medido por uma régua.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "O FGC protege até 250 mil reais por CPF em cada instituição financeira.",
+  "O limite da garantia é de 250 mil reais; acima disso, o risco volta a ser seu.",
+  "Se o banco quebrar, o FGC devolve até 250 mil reais por pessoa e por instituição.",
+  "São 250 mil reais de proteção, e não 250 mil por produto.",
+  "O teto total do FGC por CPF, somando todas as instituições, é de 1 milhão a cada quatro anos."
+ ],
+ "exemplos_nao": [
+  "O CDB paga 110% do CDI e tem liquidez diária.",
+  "O FGC é mantido por contribuições das próprias instituições financeiras.",
+  "Quanto você tem investido em cada banco hoje?"
+ ],
+ "temas": [
+  "investimentos",
+  "renda fixa",
+  "risco"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "urgente"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "Número principal com unidade",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 14,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "R$ 250 mil"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "limite do FGC por CPF e instituição"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Acima disso, o dinheiro não tem garantia."
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "GARANTIA"
+  }
+ ],
+ "botoes": [
+  {
+   "nome": "contagem",
+   "valores": [
+    "rapida",
+    "lenta"
+   ],
+   "padrao": "rapida",
+   "descricao": ""
+  }
+ ],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {},
+ "notas": ""
+}

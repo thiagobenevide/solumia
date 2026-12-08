@@ -1,0 +1,108 @@
+{
+ "id": "numero_fossa_das_marianas",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra a profundidade do ponto mais fundo do oceano com um número grande que conta e uma régua que desce até lá.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "A Fossa das Marianas tem quase onze mil metros de profundidade.",
+  "O ponto mais fundo do oceano fica a 10.935 metros da superfície.",
+  "Se você colocasse o Everest lá dentro, ainda sobraria mais de dois quilômetros de água por cima.",
+  "O Challenger Deep é o lugar mais fundo já medido no planeta.",
+  "Até hoje, só algumas dezenas de pessoas desceram até o fundo da fossa."
+ ],
+ "exemplos_nao": [
+  "O oceano cobre cerca de 70% da superfície da Terra.",
+  "Entre 1960 e 2019, poucas expedições chegaram ao fundo.",
+  "Os submarinos modernos descem em média a 400 metros."
+ ],
+ "temas": [
+  "oceano",
+  "recordes",
+  "geografia"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 2.5,
+ "duracao_max": 6.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "A profundidade, com a unidade se houver",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 8,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "10.935 m"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "O que o número mede",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "de profundidade"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "Uma comparação curta",
+   "obrigatorio": false,
+   "max_car": 80,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O Everest caberia inteiro, com sobra"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Kicker no alto",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fossa das Marianas"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {
+  "numero": "tick",
+  "contexto": "ding"
+ },
+ "notas": ""
+}

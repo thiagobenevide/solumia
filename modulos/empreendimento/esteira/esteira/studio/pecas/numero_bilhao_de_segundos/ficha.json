@@ -1,0 +1,105 @@
+{
+ "id": "numero_bilhao_de_segundos",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Dá a dimensão de um bilhão de segundos: 31,7 anos, medido por um traço longo ao lado de um tracinho de um milhão.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Um bilhão de segundos equivale a quase 32 anos.",
+  "Um milhão de segundos passa em 11 dias; um bilhão, em 31 anos.",
+  "Se você tivesse um bilhão de segundos, viveria até os 31 e pouco.",
+  "Quanto é um bilhão de segundos? Trinta e um anos e meio.",
+  "A diferença entre milhão e bilhão é a diferença entre uma semana e uma geração."
+ ],
+ "exemplos_nao": [
+  "O bilionário tem uma fortuna de dois bilhões de dólares.",
+  "A Terra gira em torno do Sol a cerca de 30 quilômetros por segundo.",
+  "Em 2023, o país somou 1,2 bilhão de reais em exportações."
+ ],
+ "temas": [
+  "curiosidades",
+  "escala",
+  "tempo"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "valor em anos, com vírgula decimal",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 8,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "31,7"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "anos em 1 bilhão de segundos"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 70,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "1 milhão de segundos passa em apenas 11 dias"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Milhão contra bilhão"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {},
+ "notas": ""
+}

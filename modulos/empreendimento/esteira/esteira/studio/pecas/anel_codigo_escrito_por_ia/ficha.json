@@ -1,0 +1,103 @@
+{
+ "id": "anel_codigo_escrito_por_ia",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Compara a fatia do código novo escrito com ajuda de IA antes e agora, em dois anéis que preenchem um depois do outro e contam a porcentagem.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "comparacao"
+ ],
+ "exemplos_sim": [
+  "Em 2022, só 5% do código novo tinha ajuda de IA; hoje passa de 40%.",
+  "Quase metade do código novo já nasce com sugestão de IA.",
+  "Na equipe, a parcela de código gerado pela IA saltou de 10% para 60%.",
+  "Antes eram 3% das linhas; agora, mais de um terço.",
+  "A IA já escreve uma fatia grande do software novo."
+ ],
+ "exemplos_nao": [
+  "Programadores ganham em média 8 mil reais.",
+  "Quantas linguagens de programação existem?",
+  "A IA vai tirar o emprego de programadores."
+ ],
+ "temas": [
+  "programação",
+  "adoção",
+  "antes e depois"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "percentual",
+   "tipo": "pares",
+   "descricao": "um ou dois anéis: época e percentual",
+   "obrigatorio": true,
+   "max_car": 18,
+   "max_valor": 6,
+   "min_itens": 1,
+   "max_itens": 2,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "2022",
+     "valor": "5"
+    },
+    {
+     "rotulo": "hoje",
+     "valor": "40"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "o que o anel mede",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "DO CÓDIGO NOVO TEM AJUDA DE IA"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "origem do dado",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: levantamento de desenvolvedores"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "percentual"
+ ],
+ "sfx": {
+  "percentual": "tick"
+ },
+ "notas": ""
+}

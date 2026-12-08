@@ -1,0 +1,111 @@
+{
+ "id": "halley_voltas_de_76_anos",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Percorre as passagens do cometa Halley, da previsão de Edmond Halley à próxima visita em 2061, em marcos de ano e evento.",
+ "intencoes": [
+  "narrativa_passado",
+  "dado_temporal",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Em 1682 Edmond Halley viu o cometa e depois previu que ele voltaria em 1758.",
+  "O cometa Halley passa perto da Terra a cada 76 anos, mais ou menos.",
+  "Halley morreu antes de ver sua previsão se confirmar, em 1758.",
+  "A última visita do cometa foi em 1986; a próxima será em 2061.",
+  "Quem nasceu em 1986 e viver até os 75 anos verá o cometa voltar."
+ ],
+ "exemplos_nao": [
+  "Os cometas são feitos de gelo e poeira.",
+  "O cometa Halley tem um núcleo de 15 km de comprimento.",
+  "Edmond Halley foi amigo de Isaac Newton."
+ ],
+ "temas": [
+  "espaço",
+  "cometas",
+  "história da astronomia"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "ano e o que aconteceu",
+   "obrigatorio": true,
+   "max_car": 8,
+   "max_valor": 48,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "1682",
+     "valor": "Halley vê o cometa passar"
+    },
+    {
+     "rotulo": "1705",
+     "valor": "Publica: ele volta em 1758"
+    },
+    {
+     "rotulo": "1758",
+     "valor": "O cometa volta, como previsto"
+    },
+    {
+     "rotulo": "1986",
+     "valor": "Última visita à Terra"
+    },
+    {
+     "rotulo": "2061",
+     "valor": "Próxima visita"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "As voltas do Halley"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: NASA"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": ""
+}

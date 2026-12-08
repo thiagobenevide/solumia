@@ -101,7 +101,7 @@ TIME_CONVERSION = 180
 
 
 # shelf classification (backend/files/literature.py)
-LITERATURE_FIELDS = ("material", "subtipo", "autores", "ano", "area")
+LITERATURE_FIELDS = ("material", "subtipo", "autores", "ano", "area", "resumo", "notas")
 
 
 class FileNotFound(KeyError):

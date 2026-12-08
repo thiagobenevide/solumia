@@ -1,0 +1,122 @@
+{
+ "id": "salario_bruto_liquido",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra quanto do salário bruto sobra de verdade depois dos descontos: o bruto fica discreto e o líquido, bem maior, vira o herói.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Seu salário é de 5 mil, mas na conta caem só 4 mil e 12.",
+  "Do bruto de 3 mil e 500, o líquido que sobra é 3 mil e 70.",
+  "Você fechou o contrato por 8 mil e vai receber 6 mil e 900 de verdade.",
+  "Antes dos descontos eram 2 mil e 800, depois ficaram 2 mil e 510.",
+  "A empresa paga 10 mil, mas o que chega ao funcionário é 7 mil e 800."
+ ],
+ "exemplos_nao": [
+  "O imposto de renda é calculado em faixas progressivas.",
+  "Você precisa guardar pelo menos 10% do que ganha.",
+  "Em 2010 o salário mínimo era 510 reais e hoje é muito maior, em 2024."
+ ],
+ "temas": [
+  "salario",
+  "financas_pessoais",
+  "descontos"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 7.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero_a",
+   "tipo": "numero",
+   "descricao": "Valor bruto, antes dos descontos, com R$.",
+   "obrigatorio": true,
+   "max_car": 14,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "R$ 5.000"
+  },
+  {
+   "nome": "numero_b",
+   "tipo": "numero",
+   "descricao": "Valor líquido, o que realmente cai na conta.",
+   "obrigatorio": true,
+   "max_car": 14,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "R$ 4.012"
+  },
+  {
+   "nome": "rotulo_a",
+   "tipo": "texto",
+   "descricao": "O que o primeiro número é.",
+   "obrigatorio": false,
+   "max_car": 22,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Salário bruto"
+  },
+  {
+   "nome": "rotulo_b",
+   "tipo": "texto",
+   "descricao": "O que o segundo número é.",
+   "obrigatorio": false,
+   "max_car": 22,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Cai na sua conta"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Linha curta de apoio no alto.",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O que sobra do salário"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero_a",
+  "numero_b"
+ ],
+ "sfx": {
+  "numero_b": "tick",
+  "ponte": "swoosh"
+ },
+ "notas": "Divisão áurea: bruto ocupa 38% e líquido 62% da largura (altura no 9:16)."
+}

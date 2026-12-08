@@ -1,0 +1,97 @@
+{
+ "id": "anel_massa_do_sol",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "O Sol concentra quase toda a massa do Sistema Solar, num anel que preenche até 99,86% e deixa uma fresta mínima para o resto.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "comparacao"
+ ],
+ "exemplos_sim": [
+  "O Sol concentra 99,86% de toda a massa do Sistema Solar.",
+  "Todos os planetas, luas e asteroides juntos somam menos de 0,2% da massa.",
+  "Júpiter, Saturno e a Terra cabem num restinho do Sistema Solar.",
+  "Praticamente todo o Sistema Solar é o Sol; o resto é sobra.",
+  "Quase 100% do peso do nosso sistema está numa estrela só."
+ ],
+ "exemplos_nao": [
+  "O Sol tem cerca de 4,6 bilhões de anos.",
+  "A luz do Sol leva oito minutos para chegar à Terra.",
+  "A temperatura na superfície do Sol é de 5.500 graus."
+ ],
+ "temas": [
+  "curiosidades",
+  "espaco",
+  "proporcao"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "percentual",
+   "tipo": "pares",
+   "descricao": "o que o anel mede e o valor percentual, sem o símbolo",
+   "obrigatorio": true,
+   "max_car": 50,
+   "max_valor": 8,
+   "min_itens": 1,
+   "max_itens": 1,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "da massa do Sistema Solar está no Sol",
+     "valor": "99,86"
+    }
+   ]
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Dados da NASA"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O resto cabe em 0,14%"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "percentual"
+ ],
+ "sfx": {},
+ "notas": ""
+}

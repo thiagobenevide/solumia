@@ -1,0 +1,115 @@
+{
+ "id": "ranking_consultas_lentas",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Ordena as consultas SQL mais lentas da semana por tempo de execução, em barras deitadas, para mostrar onde otimizar primeiro.",
+ "intencoes": [
+  "comparacao",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "As cinco consultas mais lentas da semana: a pior leva 94 segundos.",
+  "Olhando o log, o relatório mensal de vendas é a query que mais demora.",
+  "Ordenei as queries por tempo: o JOIN de clientes com pedidos fica em segundo.",
+  "Antes de otimizar tudo, veja o top 5 de consultas lentas: é ali que está o ganho.",
+  "A primeira da lista demora quase três vezes mais que a quinta."
+ ],
+ "exemplos_nao": [
+  "Essa consulta caiu de 94 para 3 segundos depois do índice.",
+  "Um índice acelera a leitura mas deixa a escrita mais lenta.",
+  "O warehouse processou 2 milhões de consultas no mês."
+ ],
+ "temas": [
+  "engenharia de dados",
+  "SQL",
+  "desempenho"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "urgente"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Nome da consulta (até 24 caracteres, em snake_case) e o tempo em segundos, do maior para o menor.",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 8,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "relatorio_vendas_mes",
+     "valor": "94 s"
+    },
+    {
+     "rotulo": "join_clientes_pedidos",
+     "valor": "71 s"
+    },
+    {
+     "rotulo": "agg_estoque_diario",
+     "valor": "48 s"
+    },
+    {
+     "rotulo": "busca_produto_texto",
+     "valor": "39 s"
+    },
+    {
+     "rotulo": "export_notas_fiscais",
+     "valor": "33 s"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 44,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Top 5 consultas mais lentas da semana"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 44,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Log de consultas do warehouse, 7 dias"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "barra": "tick",
+  "destaque": "pop"
+ },
+ "notas": ""
+}

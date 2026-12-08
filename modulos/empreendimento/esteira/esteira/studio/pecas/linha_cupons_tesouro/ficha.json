@@ -1,0 +1,111 @@
+{
+ "id": "linha_cupons_tesouro",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Uma linha do tempo mostra o fluxo de pagamentos e o retorno do principal, destacando o vencimento com um pulso visual.",
+ "intencoes": [
+  "narrativa_passado",
+  "dado_temporal",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Quando o Tesouro Direto paga você? Ele paga juros a cada seis meses e devolve o valor no vencimento.",
+  "Você compra o título hoje, recebe cupom em seis meses e outro em um ano.",
+  "O dinheiro volta aos poucos, em cupons, e o grosso só aparece no vencimento.",
+  "Entre a compra e o vencimento, o título deposita juros na sua conta duas vezes por ano.",
+  "Só no último marco o valor investido volta inteiro para a sua conta."
+ ],
+ "exemplos_nao": [
+  "Quem chegou à Lua primeiro?",
+  "O Tesouro Selic tem liquidez diária.",
+  "O CDB costuma pagar um percentual do CDI."
+ ],
+ "temas": [
+  "renda fixa",
+  "tesouro direto",
+  "cupom"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "rotulo = data ou prazo curto; valor = o que acontece",
+   "obrigatorio": true,
+   "max_car": 14,
+   "max_valor": 44,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Hoje",
+     "valor": "Você compra o título"
+    },
+    {
+     "rotulo": "6 meses",
+     "valor": "1º cupom de juros na conta"
+    },
+    {
+     "rotulo": "1 ano",
+     "valor": "2º cupom de juros"
+    },
+    {
+     "rotulo": "Vencimento",
+     "valor": "Devolve o principal e o último cupom"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "a pergunta",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quando o Tesouro paga você?"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "fonte ou ressalva",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Título com juros semestrais, como o Tesouro IPCA+"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "tick"
+ },
+ "notas": ""
+}

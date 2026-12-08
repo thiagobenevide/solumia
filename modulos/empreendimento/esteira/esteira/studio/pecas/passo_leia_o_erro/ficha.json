@@ -1,0 +1,79 @@
+{
+ "id": "passo_leia_o_erro",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Apresenta o primeiro passo para resolver um erro de programação: ler a mensagem de erro inteira, de cima a baixo, antes de sair pesquisando.",
+ "intencoes": [
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Passo um: leia a mensagem de erro inteira antes de pesquisar.",
+  "A primeira coisa a fazer quando o terminal fica vermelho é ler o erro até o fim.",
+  "Antes de colar no Google, leia o que o erro está dizendo, de cima a baixo.",
+  "O erro quase sempre diz a linha e o arquivo. Leia primeiro.",
+  "O primeiro passo do debug é o mais ignorado: ler a mensagem."
+ ],
+ "exemplos_nao": [
+  "Um stack trace é a lista de chamadas até o ponto do erro.",
+  "Quantos erros você consegue resolver por dia?",
+  "Erros de sintaxe acontecem quando o código foge das regras da linguagem."
+ ],
+ "temas": [
+  "debug",
+  "método",
+  "dia a dia do dev"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "número do passo",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 3,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "1"
+  },
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "a ação do passo em uma frase; *palavra* ganha destaque",
+   "obrigatorio": true,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Leia a *mensagem de erro* inteira, de cima a baixo, antes de pesquisar."
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {
+  "numero": "pop"
+ },
+ "notas": "Template passo."
+}

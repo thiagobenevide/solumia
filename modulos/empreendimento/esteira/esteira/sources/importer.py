@@ -32,6 +32,19 @@ def _cross_check_quotes(quotes, cfg):
     return quotes
 
 
+def _warn_fact_check(md):
+    """Truth gate (Phase 1): the import warns but does not block; the person decides."""
+    from esteira.factcheck import OUTPUT
+    report = OUTPUT / (Path(md).stem + ".json")
+    if not report.exists():
+        print(f"  ! script not fact-checked yet: ./dark factcheck \"{md}\" --annotate")
+        return
+    blocking = json.loads(report.read_text()).get("blocking", 0)
+    if blocking:
+        print(f"  ! fact-check: {blocking} claim(s) without support in the cited sources "
+              f"(see {report.with_suffix('.md')})")
+
+
 def run_import(md, audio=None, name=None, camera=None, mode=None):
     """`modo`: "dark" (só narração + bancos de imagens) ou "apresentador" (vídeo da câmera + B-roll); padrão:
     `modo:` do frontmatter do roteiro, senão `[producao] modo` do perfil do canal."""
@@ -41,6 +54,7 @@ def run_import(md, audio=None, name=None, camera=None, mode=None):
     text = md.read_text()
     title, lines, notes, sources, quotes = obsidian.convert(text)
     quotes = _cross_check_quotes(quotes, cfg)
+    _warn_fact_check(md)
     import frontmatter
     meta = frontmatter.loads(text).metadata
     number, letter = obsidian._number(md.name, meta), obsidian.short(md.name, meta)

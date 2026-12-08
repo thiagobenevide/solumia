@@ -1,0 +1,134 @@
+{
+ "fundo_tela_cheia": "tela",
+ "elementos": [
+  {
+   "tipo": "caixa",
+   "nome": "Topo",
+   "regiao": "topo",
+   "filhos": [
+    {
+     "tipo": "texto",
+     "nome": "Titulo",
+     "conteudo": "{{titulo}}",
+     "nivel": "destaque",
+     "fonte": "fD",
+     "peso": 700,
+     "se": {
+      "encaixe": "titulo"
+     },
+     "alinhar": "esquerda"
+    }
+   ]
+  },
+  {
+   "tipo": "caixa",
+   "nome": "Grafico",
+   "regiao": "centro",
+   "disposicao": "linha",
+   "espaco": 0.03,
+   "filhos": [
+    {
+     "tipo": "repetir",
+     "nome": "Barras",
+     "encaixe": "pares",
+     "maximo": 5,
+     "intervalo": 0.12,
+     "disposicao_item": "coluna",
+     "pesos_item": [
+      1.0,
+      4.0,
+      1.0
+     ],
+     "elementos": [
+      {
+       "tipo": "texto",
+       "nome": "Valor",
+       "conteudo": "{{item.valor}}",
+       "nivel": "corpo",
+       "fonte": "fD",
+       "peso": 700,
+       "cor": "destaque"
+      },
+      {
+       "tipo": "retangulo",
+       "nome": "Barra",
+       "proporcional": true,
+       "w": 0.13,
+       "cor": "apoio",
+       "raio": 0.006
+      },
+      {
+       "tipo": "texto",
+       "nome": "Rotulo",
+       "conteudo": "{{item.rotulo}}",
+       "nivel": "rotulo"
+      }
+     ],
+     "animacoes": [
+      {
+       "anim": "entrar",
+       "alvo": "Barra",
+       "de": "escala",
+       "t": 1.8,
+       "dur": 0.1
+      },
+      {
+       "anim": "entrar",
+       "alvo": "Valor",
+       "de": "escala",
+       "t": 0.7,
+       "dur": 0.3
+      },
+      {
+       "anim": "entrar",
+       "alvo": "Rotulo",
+       "de": "aparecer",
+       "t": 0.3,
+       "dur": "0.4v"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "caixa",
+   "nome": "Base",
+   "regiao": "base",
+   "filhos": [
+    {
+     "tipo": "texto",
+     "nome": "Fonte",
+     "conteudo": "{{fonte}}",
+     "nivel": "rotulo",
+     "cor": "apoio",
+     "se": {
+      "encaixe": "fonte"
+     }
+    }
+   ]
+  }
+ ],
+ "animacoes": [
+  {
+   "anim": "entrar",
+   "alvo": "Titulo",
+   "de": "aparecer",
+   "t": 0,
+   "dur": "0.5v"
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Fonte",
+   "de": "aparecer",
+   "t": 1.2,
+   "dur": "0.5v"
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Barras",
+   "de": "esq",
+   "t": 0.2,
+   "dur": 0.5
+  }
+ ]
+}

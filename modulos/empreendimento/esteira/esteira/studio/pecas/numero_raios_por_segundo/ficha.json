@@ -1,0 +1,108 @@
+{
+ "id": "numero_raios_por_segundo",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra quantos raios caem sobre a Terra a cada segundo, num número grande que conta aos saltos e um traço que acende em tiques.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "A cada segundo, cerca de cem raios caem em algum lugar do planeta.",
+  "Enquanto você fala uma frase, centenas de raios já atingiram a Terra.",
+  "O planeta leva por volta de oito milhões de raios por dia.",
+  "Em média, o mesmo ponto da Venezuela recebe relâmpagos quase toda noite.",
+  "O Brasil é um dos países do mundo com mais raios por ano."
+ ],
+ "exemplos_nao": [
+  "Um raio chega a 30 mil graus Celsius, cinco vezes o Sol.",
+  "O pára-raios foi inventado em 1752 por Benjamin Franklin.",
+  "Em 2023, o Brasil registrou 80 milhões de descargas."
+ ],
+ "temas": [
+  "clima",
+  "recordes",
+  "planeta"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 2.5,
+ "duracao_max": 5.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "Quantidade de raios no intervalo",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 8,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "100"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "A unidade de tempo e o que conta",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "raios por segundo"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "Frase de apoio",
+   "obrigatorio": false,
+   "max_car": 80,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "No mundo todo, sem parar, o dia inteiro"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Kicker no alto",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Tempestade sem fim"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {
+  "numero": "tick",
+  "rotulo": "click"
+ },
+ "notas": ""
+}

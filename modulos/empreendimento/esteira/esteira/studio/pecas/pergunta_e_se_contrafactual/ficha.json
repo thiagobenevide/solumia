@@ -1,0 +1,79 @@
+{
+ "id": "pergunta_e_se_contrafactual",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Faz ao espectador uma pergunta contrafactual da história, do tipo e se tivesse sido diferente, com um ponto de interrogação gigante ao fundo.",
+ "intencoes": [
+  "pergunta",
+  "chamada",
+  "destaque"
+ ],
+ "exemplos_sim": [
+  "E se Aníbal tivesse marchado sobre Roma depois de Canas?",
+  "E se Alexandre, o Grande, tivesse vivido mais trinta anos?",
+  "E se os mongóis não tivessem recuado da Europa em 1242?",
+  "E se Constantinopla tivesse resistido em 1453?",
+  "E se a Peste Negra tivesse poupado metade das cidades?"
+ ],
+ "exemplos_nao": [
+  "Em 1453 os otomanos tomaram Constantinopla.",
+  "Inscreva-se para ver o próximo vídeo.",
+  "Aníbal atravessou os Alpes com elefantes em 218 a.C."
+ ],
+ "temas": [
+  "historia alternativa",
+  "gancho",
+  "grandes batalhas"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pergunta",
+   "tipo": "texto",
+   "descricao": "pergunta contrafactual completa",
+   "obrigatorio": true,
+   "max_car": 110,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "E se Aníbal tivesse marchado sobre Roma?"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "chamada curta acima da pergunta",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "HISTÓRIA ALTERNATIVA"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pergunta"
+ ],
+ "sfx": {},
+ "notas": ""
+}

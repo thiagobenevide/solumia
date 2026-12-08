@@ -1,0 +1,112 @@
+{
+ "id": "barras_desemprego_regioes",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Compara a taxa de desemprego por região do Brasil em barras em pé cuja largura diminui na razão áurea, da maior para a menor.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "O desemprego é de 8% no Nordeste, 6% no Norte, 5,5% no Sudeste e 3,5% no Sul.",
+  "Por região, o Nordeste lidera o desemprego e o Sul tem a menor taxa.",
+  "Veja como a taxa de desocupação muda de uma região para outra.",
+  "No Sul só 3 em cada 100 estão sem trabalho; no Nordeste, mais de 7.",
+  "O Sudeste tem a maior população e uma taxa de desemprego mediana."
+ ],
+ "exemplos_nao": [
+  "O desemprego caiu ao longo da última década.",
+  "Santa Catarina tem a menor taxa do país.",
+  "A taxa nacional é de 6,2%."
+ ],
+ "temas": [
+  "desemprego",
+  "regiões"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "região e taxa, ordenadas da maior para a menor",
+   "obrigatorio": true,
+   "max_car": 14,
+   "max_valor": 8,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Nordeste",
+     "valor": "8,2%"
+    },
+    {
+     "rotulo": "Norte",
+     "valor": "6,5%"
+    },
+    {
+     "rotulo": "Sudeste",
+     "valor": "5,6%"
+    },
+    {
+     "rotulo": "Centro-Oeste",
+     "valor": "4,3%"
+    },
+    {
+     "rotulo": "Sul",
+     "valor": "3,4%"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Desemprego por região"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: IBGE, PNAD Contínua"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": "Template barras."
+}

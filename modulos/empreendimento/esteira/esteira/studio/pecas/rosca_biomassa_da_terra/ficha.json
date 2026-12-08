@@ -1,0 +1,112 @@
+{
+ "id": "rosca_biomassa_da_terra",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra como a massa de seres vivos se divide na Terra: plantas dominam, bactérias vêm a seguir e os animais são uma fatia mínima.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "As plantas respondem por cerca de 82% de toda a massa viva da Terra.",
+  "Todos os animais juntos pesam menos de meio por cento da vida do planeta.",
+  "As bactérias somam 13% da biomassa; os animais, quase nada.",
+  "Se pesássemos tudo o que está vivo, o que veríamos? Plantas, quase só plantas.",
+  "Os humanos e todo o gado e a fauna selvagem cabem numa fatia minúscula."
+ ],
+ "exemplos_nao": [
+  "O Brasil abriga cerca de 20% das espécies do planeta.",
+  "A Amazônia perdeu 20% da cobertura original.",
+  "A fotossíntese transforma luz em açúcar nas folhas."
+ ],
+ "temas": [
+  "curiosidades",
+  "natureza",
+  "proporcao"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "grupo e percentual, do maior para o menor",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 8,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Plantas",
+     "valor": "82"
+    },
+    {
+     "rotulo": "Bactérias",
+     "valor": "13"
+    },
+    {
+     "rotulo": "Fungos",
+     "valor": "2"
+    },
+    {
+     "rotulo": "Outros",
+     "valor": "2,6"
+    },
+    {
+     "rotulo": "Animais",
+     "valor": "0,4"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 16,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "100%"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quem pesa mais na vida da Terra"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": ""
+}

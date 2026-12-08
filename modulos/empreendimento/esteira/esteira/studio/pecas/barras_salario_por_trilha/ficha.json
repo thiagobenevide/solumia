@@ -1,0 +1,119 @@
+{
+ "id": "barras_salario_por_trilha",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Compara o salário médio de um profissional pleno em diferentes trilhas de tecnologia, para mostrar qual paga mais.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "Entre as trilhas, DevOps lidera com cerca de 13 mil, e frontend fica com 9 mil.",
+  "Um pleno em dados ganha perto de 12 mil, enquanto em mobile fica em 10 mil.",
+  "Backend, dados e DevOps pagam mais que frontend para o mesmo nível de experiência.",
+  "Escolher a trilha muda o salário em até 4 mil reais por mês.",
+  "Para quem está decidindo o caminho, o mercado paga mais por infraestrutura e dados.",
+  "Cloud e segurança puxam os salários para cima neste ano.",
+  "Cinco trilhas, cinco faixas de salário para o mesmo nível pleno."
+ ],
+ "exemplos_nao": [
+  "O que um pleno faz no dia a dia varia de empresa para empresa.",
+  "O backend cuida do servidor e o frontend cuida do que o usuário vê.",
+  "Dados, DevOps e backend exigem raciocínio lógico e muita prática."
+ ],
+ "temas": [
+  "carreira",
+  "tecnologia",
+  "salario",
+  "trilhas"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Trilha e salário médio mensal",
+   "obrigatorio": true,
+   "max_car": 14,
+   "max_valor": 8,
+   "min_itens": 3,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Frontend",
+     "valor": "9"
+    },
+    {
+     "rotulo": "Mobile",
+     "valor": "10"
+    },
+    {
+     "rotulo": "Backend",
+     "valor": "11"
+    },
+    {
+     "rotulo": "Dados",
+     "valor": "12"
+    },
+    {
+     "rotulo": "DevOps",
+     "valor": "13"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "O que as barras medem",
+   "obrigatorio": false,
+   "max_car": 44,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Salário médio de pleno, em mil reais"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Origem do dado",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: guia salarial 2026"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "barra": "tick",
+  "destaque": "ding"
+ },
+ "notas": "Valores de exemplo, em milhares de reais."
+}

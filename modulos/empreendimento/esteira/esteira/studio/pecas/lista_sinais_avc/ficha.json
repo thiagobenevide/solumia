@@ -1,0 +1,94 @@
+{
+ "id": "lista_sinais_avc",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Lista curta dos sinais de AVC para reconhecer rápido e chamar ajuda, em ordem, com o tempo como último item.",
+ "intencoes": [
+  "lista",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Quatro sinais ajudam a reconhecer um AVC: rosto, braço, fala e tempo.",
+  "Se um lado do rosto cai, desconfie de AVC.",
+  "Fraqueza em um braço pode ser sinal de derrame.",
+  "Fala enrolada de repente é motivo para ligar 192.",
+  "No AVC, cada minuto conta: ligue para o Samu."
+ ],
+ "exemplos_nao": [
+  "O AVC é a segunda maior causa de morte no mundo.",
+  "Controlar a pressão reduz o risco de derrame.",
+  "Em 2019 houve 100 mil internações por AVC."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "urgente",
+  "didatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Rosto: um lado cai ao sorrir",
+    "Braço: fraqueza em um lado",
+    "Fala: enrolada ou confusa",
+    "Tempo: ligue 192 na hora"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Sinais de AVC"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: Ministério da Saúde"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {
+  "item": "tick"
+ },
+ "notas": "template lista"
+}

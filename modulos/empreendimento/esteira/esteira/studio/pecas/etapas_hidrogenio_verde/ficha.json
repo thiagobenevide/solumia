@@ -1,0 +1,97 @@
+{
+ "id": "etapas_hidrogenio_verde",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Explica em quatro etapas como o hidrogênio verde é feito: energia limpa, separação da água, armazenamento e uso.",
+ "intencoes": [
+  "processo",
+  "lista",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "O hidrogênio verde nasce assim: energia limpa liga o eletrolisador, a água se separa, o gás é guardado e depois usado.",
+  "Primeiro a energia solar ou eólica, depois a água é dividida, o hidrogênio é armazenado e vira combustível.",
+  "Para fazer hidrogênio verde, você precisa de eletricidade limpa, água e um eletrolisador.",
+  "O que sobra da queima do hidrogênio é só vapor de água.",
+  "Do vento ao combustível: quatro passos do hidrogênio verde."
+ ],
+ "exemplos_nao": [
+  "O hidrogênio é o elemento mais abundante do universo.",
+  "O Brasil planeja hubs de hidrogênio no Ceará e em Pernambuco.",
+  "Hidrogênio cinza vem do gás natural."
+ ],
+ "temas": [
+  "hidrogênio",
+  "transição energética"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "9:16",
+  "16:9"
+ ],
+ "duracao_min": 6.0,
+ "duracao_max": 12.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "cada etapa em frase curta",
+   "obrigatorio": true,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Sol ou vento geram a eletricidade",
+    "A água é separada em hidrogênio e oxigênio",
+    "O hidrogênio é comprimido e guardado",
+    "Vira combustível; o resíduo é vapor de água"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "nome do processo",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Como se faz hidrogênio verde"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "fonte opcional",
+   "obrigatorio": false,
+   "max_car": 32,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: Empresa de Pesquisa Energética"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {
+  "etapa": "swoosh"
+ },
+ "notas": ""
+}

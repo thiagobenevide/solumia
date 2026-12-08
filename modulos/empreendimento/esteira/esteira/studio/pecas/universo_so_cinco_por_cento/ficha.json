@@ -1,0 +1,104 @@
+{
+ "id": "universo_so_cinco_por_cento",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Revela do que o universo é feito em fatias de rosca, deixando para o fim a menor: os 5% de matéria comum, tudo o que já vimos.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "Do que o universo é feito? 68% energia escura, 27% matéria escura e só 5% de matéria comum.",
+  "Tudo o que você já viu, estrelas, planetas e gente, soma apenas 5% do universo.",
+  "A energia escura é a maior fatia do universo: 68%.",
+  "Quase 95% do universo é feito de coisas que ninguém consegue enxergar.",
+  "A matéria escura é 5 vezes mais abundante que a matéria comum."
+ ],
+ "exemplos_nao": [
+  "O universo tem 13,8 bilhões de anos.",
+  "A matéria escura foi proposta por Fritz Zwicky em 1933.",
+  "Existem bilhões de galáxias."
+ ],
+ "temas": [
+  "cosmologia",
+  "universo",
+  "materia_escura"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "fatias da maior para a menor, a menor é o dado-chave",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 8,
+   "min_itens": 3,
+   "max_itens": 4,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Energia escura",
+     "valor": "68%"
+    },
+    {
+     "rotulo": "Matéria escura",
+     "valor": "27%"
+    },
+    {
+     "rotulo": "Matéria comum",
+     "valor": "5%"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "o que fica no furo",
+   "obrigatorio": false,
+   "max_car": 10,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Universo"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "a pergunta do espectador",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Do que o universo é feito?"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "pares": "swoosh"
+ },
+ "notas": "template rosca; a ordem dos pares é a ordem do desenho"
+}

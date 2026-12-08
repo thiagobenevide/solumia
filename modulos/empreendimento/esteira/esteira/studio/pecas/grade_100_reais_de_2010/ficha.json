@@ -1,0 +1,106 @@
+{
+ "id": "grade_100_reais_de_2010",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra a perda do poder de compra através de uma grade de 100 pontos que se apagam, enquanto o valor numérico decresce em destaque.",
+ "intencoes": [
+  "numero",
+  "comparacao",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Dos R$ 100 que você guardou em 2010, só R$ 38 compram hoje o mesmo que compravam.",
+  "Cada R$ 100 parado desde 2010 perdeu mais da metade do valor.",
+  "Se você deixou o dinheiro debaixo do colchão, de cada cem reais sobraram uns trinta e oito.",
+  "A inflação de quinze anos comeu 62 de cada 100 reais.",
+  "Mesmo dinheiro, mesmo valor na nota: o que mudou foi quanto ele compra."
+ ],
+ "exemplos_nao": [
+  "A inflação do ano passado foi de 4,8%. (taxa de um ano só, sem grade de 100)",
+  "O Brasil tem 215 milhões de habitantes. (não é proporção de cada 100)",
+  "O salário mínimo subiu de R$ 510 para R$ 1.518. (dois valores, não um percentual)"
+ ],
+ "temas": [
+  "inflacao",
+  "poder de compra"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "quantos reais de cada 100 ainda compram o mesmo",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 6,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "38%"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "o que o número mede",
+   "obrigatorio": true,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "do poder de compra dos seus R$ 100 de 2010"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "linha de apoio com o período",
+   "obrigatorio": false,
+   "max_car": 70,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Inflação acumulada de 2010 a 2024"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada curta no alto",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O que sobrou dos seus R$ 100"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {
+  "numero": "tick"
+ },
+ "notas": "Valor do exemplo é ilustrativo (IPCA acumulado de 2010 a 2024); o roteiro define o número real."
+}

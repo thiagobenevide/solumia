@@ -1,0 +1,92 @@
+{
+ "id": "termo_entropia",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Define entropia como a medida de quantas formas existem de arrumar as partes de um sistema, e por que a desordem tende a aumentar.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Entropia é a medida da desordem de um sistema.",
+  "Por que um copo quebrado nunca se junta sozinho? Entropia.",
+  "A segunda lei da termodinâmica diz que a entropia sempre tende a aumentar.",
+  "Quanto mais jeitos de arrumar as partes, maior a entropia.",
+  "O calor passa do quente para o frio por causa da entropia.",
+  "É a entropia que dá uma direção ao tempo."
+ ],
+ "exemplos_nao": [
+  "A temperatura de uma estrela anã branca chega a 100 mil graus.",
+  "Clausius cunhou o termo em 1865.",
+  "Compare a eficiência de motores a diesel e a gasolina."
+ ],
+ "temas": [
+  "física",
+  "termodinâmica"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "texto",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 12.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "Área do termo.",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Termodinâmica"
+  },
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "O termo, uma palavra.",
+   "obrigatorio": true,
+   "max_car": 20,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Entropia"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "Definição em linguagem simples.",
+   "obrigatorio": true,
+   "max_car": 150,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "A medida de quantas formas existem de arrumar as partes de um sistema. Quanto mais formas, mais entropia."
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "termo"
+ ],
+ "sfx": {
+  "termo": "type"
+ },
+ "notas": "Definição com no máximo duas frases curtas."
+}

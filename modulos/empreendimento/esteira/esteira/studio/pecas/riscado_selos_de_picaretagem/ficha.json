@@ -1,0 +1,85 @@
+{
+ "id": "riscado_selos_de_picaretagem",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Lista frases que são sinais de alerta de pseudociência e as risca uma a uma como promessas que não se sustentam.",
+ "intencoes": [
+  "lista",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "Desconfie de quem diz: 'cura tudo'.",
+  "'Os cientistas não querem que você saiba' é o selo clássico da enganação.",
+  "Se o produto é 'natural' e 'sem química', desconfie, tudo é química.",
+  "'Comprovado por mil depoimentos' não é estudo.",
+  "'Energia quântica' vendida em pulseira é conversa de vendedor."
+ ],
+ "exemplos_nao": [
+  "Vacinas passam por três fases de teste.",
+  "Confira se o estudo foi revisado por pares.",
+  "Cuidado ao compartilhar notícias sem checar."
+ ],
+ "temas": [
+  "pseudociência",
+  "método científico"
+ ],
+ "neutra": true,
+ "tom": [
+  "urgente",
+  "leve"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "9:16",
+  "16:9"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 44,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Cura tudo",
+    "Os cientistas escondem",
+    "Natural e sem química",
+    "Mil depoimentos comprovam",
+    "Energia quântica"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Sinais de picaretagem"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {
+  "itens": "stamp"
+ },
+ "notas": "Diferente dos mitos riscados existentes: aqui são frases de venda, não crenças."
+}

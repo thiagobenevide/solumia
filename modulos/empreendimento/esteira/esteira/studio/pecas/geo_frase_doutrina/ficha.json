@@ -1,0 +1,95 @@
+{
+ "id": "geo_frase_doutrina",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Destaca uma frase forte de estadista, doutrina ou princípio geopolítico, com chamada no alto, barra que grifa e autoria.",
+ "intencoes": [
+  "citacao",
+  "destaque",
+  "conceito",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "Não existem aliados permanentes, apenas interesses permanentes.",
+  "Quem controla a energia controla o jogo.",
+  "Fale suavemente e carregue um grande porrete.",
+  "Geografia é destino, e a geografia não muda.",
+  "Quem tem o gás tem a influência.",
+  "O petróleo é uma arma, não só uma mercadoria."
+ ],
+ "exemplos_nao": [
+  "A Índia tem 1,4 bilhão de habitantes.",
+  "Em 1949 nasceu a Otan.",
+  "Será que o petróleo vai acabar?"
+ ],
+ "temas": [
+  "geopolitica",
+  "principios"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "Frase central; a palavra entre asteriscos é grifada",
+   "obrigatorio": true,
+   "max_car": 100,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Não existem aliados permanentes, apenas interesses permanentes."
+  },
+  {
+   "nome": "autor",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Lord Palmerston, 1848"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 32,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "PRINCÍPIO DA REALPOLITIK"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {
+  "frase": "swoosh"
+ },
+ "notas": ""
+}

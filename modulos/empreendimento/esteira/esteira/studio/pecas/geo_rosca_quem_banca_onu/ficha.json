@@ -1,0 +1,111 @@
+{
+ "id": "geo_rosca_quem_banca_onu",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra quanto cada país paga do orçamento regular da ONU, em fatias de rosca com o total no furo.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "Os Estados Unidos pagam 22% do orçamento regular da ONU e a China, 20%.",
+  "Quase metade do orçamento da ONU vem só de dois países.",
+  "O Japão e a Alemanha completam o grupo de quem mais banca a organização.",
+  "Os outros 185 países juntos pagam menos de metade da conta.",
+  "O Brasil contribui com menos de 3% do orçamento da ONU."
+ ],
+ "exemplos_nao": [
+  "A ONU foi fundada em 1945 em São Francisco.",
+  "Quantos países fazem parte do Conselho de Segurança?",
+  "O secretário-geral da ONU tem mandato de cinco anos."
+ ],
+ "temas": [
+  "geopolitica",
+  "organizacoes"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "país ou grupo e a porcentagem do orçamento",
+   "obrigatorio": true,
+   "max_car": 20,
+   "max_valor": 8,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "EUA",
+     "valor": "22"
+    },
+    {
+     "rotulo": "China",
+     "valor": "20"
+    },
+    {
+     "rotulo": "Japão",
+     "valor": "7"
+    },
+    {
+     "rotulo": "Alemanha",
+     "valor": "6"
+    },
+    {
+     "rotulo": "Outros",
+     "valor": "45"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 12,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "100%"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quem banca a ONU"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": ""
+}

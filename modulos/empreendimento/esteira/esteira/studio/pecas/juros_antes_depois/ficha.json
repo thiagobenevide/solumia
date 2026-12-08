@@ -1,0 +1,134 @@
+{
+ "id": "juros_antes_depois",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra quanto um valor em dinheiro vira (ou perde) com o tempo: o valor de hoje ao lado do valor futuro, o segundo em destaque.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "narrativa_passado",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "R$ 1.000 investidos a 8% ao ano viram R$ 4.660 em vinte anos.",
+  "Em 1994, um real valia o mesmo que um dólar. Hoje, precisa de cinco.",
+  "Quem começou a poupar aos 25 chega aos 60 com o triplo de quem começou aos 40.",
+  "R$ 100 de 2010 compram hoje o que R$ 45 compravam naquele ano.",
+  "A dívida de R$ 2.000 no rotativo do cartão virou R$ 9.000 em dois anos.",
+  "O preço do pão francês era R$ 0,30 em 1995 e chega a R$ 1,50 hoje."
+ ],
+ "exemplos_nao": [
+  "Os juros compostos foram chamados de oitava maravilha do mundo.",
+  "A inflação é medida todo mês pelo IBGE.",
+  "Existem três tipos de investimento: renda fixa, variável e híbrida.",
+  "Em 1999 a empresa abriu capital, em 2005 comprou a rival e em 2012 fechou."
+ ],
+ "temas": [
+  "finanças",
+  "economia",
+  "história"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.5,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero_a",
+   "tipo": "numero",
+   "descricao": "Valor de partida (antes), com unidade se houver",
+   "obrigatorio": true,
+   "max_car": 14,
+   "max_valor": 14,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "R$ 1.000"
+  },
+  {
+   "nome": "numero_b",
+   "tipo": "numero",
+   "descricao": "Valor de chegada (depois), o que fica em destaque",
+   "obrigatorio": true,
+   "max_car": 14,
+   "max_valor": 14,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "R$ 4.660"
+  },
+  {
+   "nome": "rotulo_a",
+   "tipo": "texto",
+   "descricao": "Quando ou em que condição vale o primeiro número",
+   "obrigatorio": false,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Hoje"
+  },
+  {
+   "nome": "rotulo_b",
+   "tipo": "texto",
+   "descricao": "Quando ou em que condição vale o segundo número",
+   "obrigatorio": false,
+   "max_car": 32,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Em 20 anos a 8% ao ano"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "O que está sendo comparado",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Juros compostos em ação"
+  }
+ ],
+ "botoes": [
+  {
+   "nome": "contagem",
+   "valores": [
+    "rapida",
+    "lenta"
+   ],
+   "padrao": "rapida",
+   "descricao": "Duração da contagem do segundo número"
+  }
+ ],
+ "batidas": [
+  "numero_b"
+ ],
+ "sfx": {
+  "numero_b": "tick",
+  "titulo": "pop"
+ },
+ "notas": "Template dois_numeros. Serve para juros, inflação e perda de poder de compra."
+}

@@ -1,0 +1,108 @@
+{
+ "fundo_tela_cheia": "tela",
+ "elementos": [
+  {
+   "tipo": "caixa",
+   "nome": "Topo",
+   "regiao": "topo",
+   "alinhar": "inicio",
+   "filhos": [
+    {
+     "tipo": "texto",
+     "nome": "Kicker",
+     "conteudo": "{{kicker}}",
+     "nivel": "rotulo",
+     "cor": "destaque",
+     "peso": 700,
+     "caps": true,
+     "tracking": 120,
+     "se": {
+      "encaixe": "kicker"
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "caixa",
+   "nome": "Centro",
+   "regiao": "centro",
+   "disposicao": "linha",
+   "pesos": [
+    0.04,
+    1,
+    0.25,
+    0.25
+   ],
+   "espaco": 0.03,
+   "alinhar": "inicio",
+   "filhos": [
+    {
+     "tipo": "retangulo",
+     "nome": "Barra",
+     "w": 0.012,
+     "cor": "destaque",
+     "raio": 0.004
+    },
+    {
+     "tipo": "texto",
+     "nome": "Frase",
+     "conteudo": "{{pergunta}}",
+     "nivel": "destaque",
+     "fonte": "fD",
+     "peso": 700,
+     "cor": "texto",
+     "caps": false
+    },
+    {
+     "nome": "Palavra",
+     "tipo": "elipse",
+     "d": 0.1,
+     "contorno": 0.01,
+     "fatia": true
+    },
+    {
+     "nome": "Sublinhado",
+     "tipo": "retangulo",
+     "h": 0.015,
+     "cor": "destaque",
+     "w": 0.3
+    }
+   ]
+  }
+ ],
+ "animacoes": [
+  {
+   "anim": "entrar",
+   "alvo": "Kicker",
+   "de": "aparecer",
+   "t": 0.2,
+   "dur": "0.4v"
+  },
+  {
+   "anim": "tracar",
+   "alvo": "Barra",
+   "t": 0.1,
+   "dur": "0.6v",
+   "vertical": true
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Frase",
+   "de": "aparecer",
+   "t": 0.4,
+   "dur": "1.2v"
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Palavra",
+   "de": "aparecer",
+   "t": 1.8
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Sublinhado",
+   "de": "aparecer",
+   "t": 1.8
+  }
+ ]
+}

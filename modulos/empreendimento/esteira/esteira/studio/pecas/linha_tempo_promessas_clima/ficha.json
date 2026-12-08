@@ -1,0 +1,113 @@
+{
+ "id": "linha_tempo_promessas_clima",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Percorre os marcos dos acordos do clima em ordem, cada data em destaque, e termina no marco mais importante como revelação.",
+ "intencoes": [
+  "narrativa_passado",
+  "dado_temporal",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Em 1992, a Rio-92 colocou o clima na pauta do mundo.",
+  "Em 1997, o Protocolo de Kyoto fixou metas para os países ricos.",
+  "Em 2015, o Acordo de Paris prometeu limitar o aquecimento a bem menos de 2 graus.",
+  "Em 2021, a COP26 em Glasgow falou em acabar com o carvão aos poucos.",
+  "Em 2025, a COP30 aconteceu em Belém, no coração da Amazônia.",
+  "Desde quando o mundo promete cortar emissões? Veja a sequência."
+ ],
+ "exemplos_nao": [
+  "Compare as emissões por setor.",
+  "Quanto emite um litro de gasolina?",
+  "Se inscreva no canal."
+ ],
+ "temas": [
+  "acordos",
+  "metas",
+  "clima"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 6.0,
+ "duracao_max": 14.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "A pergunta de abertura.",
+   "obrigatorio": false,
+   "max_car": 70,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Desde quando o mundo promete cortar emissões?"
+  },
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Data (ano) e o evento daquele marco.",
+   "obrigatorio": true,
+   "max_car": 8,
+   "max_valor": 40,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "1992",
+     "valor": "Rio-92 abre a pauta do clima"
+    },
+    {
+     "rotulo": "1997",
+     "valor": "Kyoto: metas para países ricos"
+    },
+    {
+     "rotulo": "2015",
+     "valor": "Paris: limite de 1,5 °C"
+    },
+    {
+     "rotulo": "2025",
+     "valor": "COP30 em Belém"
+    }
+   ]
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Fonte discreta.",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: ONU, convenção do clima"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "marco": "click",
+  "final": "stamp"
+ },
+ "notas": "Datas devem vir do roteiro; conferir fatos."
+}

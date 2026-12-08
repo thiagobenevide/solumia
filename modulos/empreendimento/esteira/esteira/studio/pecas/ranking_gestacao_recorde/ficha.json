@@ -1,0 +1,112 @@
+{
+ "id": "ranking_gestacao_recorde",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Ordena o tempo de gestação de vários animais, do mais longo ao mais curto, em barras deitadas, com uma linha de referência no tempo humano.",
+ "intencoes": [
+  "comparacao",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "A elefanta fica grávida por 22 meses, a girafa por 15 e a baleia-azul por 11.",
+  "Uma gestação humana dura 9 meses, a de um cachorro, dois.",
+  "O tubarão-frade passa de três anos gestando, segundo estimativas.",
+  "A gambá gesta por apenas 12 dias.",
+  "Entre os mamíferos terrestres, o elefante é o que gesta por mais tempo."
+ ],
+ "exemplos_nao": [
+  "A elefanta pesa até 6 toneladas e vive em manadas.",
+  "Em 1980 eram 40 mil animais e hoje são 15 mil.",
+  "Quanto tempo você acha que a girafa espera pelo filhote?"
+ ],
+ "temas": [
+  "animais",
+  "tempo",
+  "recordes"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 12.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "animal e tempo de gestação em meses, do maior ao menor",
+   "obrigatorio": true,
+   "max_car": 20,
+   "max_valor": 14,
+   "min_itens": 3,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Elefante",
+     "valor": "22 meses"
+    },
+    {
+     "rotulo": "Girafa",
+     "valor": "15 meses"
+    },
+    {
+     "rotulo": "Baleia-azul",
+     "valor": "11 meses"
+    },
+    {
+     "rotulo": "Humano",
+     "valor": "9 meses"
+    },
+    {
+     "rotulo": "Cachorro",
+     "valor": "2 meses"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quanto tempo dura uma gestação"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: valores médios"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": ""
+}

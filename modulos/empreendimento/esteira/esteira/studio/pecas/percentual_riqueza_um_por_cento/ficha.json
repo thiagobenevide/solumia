@@ -1,0 +1,106 @@
+{
+ "id": "percentual_riqueza_um_por_cento",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Uma grade 10x10 mostra visualmente a fatia da riqueza que pertence ao 1% enquanto o número conta em sincronia.",
+ "intencoes": [
+  "numero",
+  "comparacao",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "O 1% mais rico do mundo concentra cerca de 45 de cada 100 dólares de riqueza.",
+  "De cada 100 reais de patrimônio no Brasil, quase 50 estão nas mãos dos mais ricos.",
+  "Dos 100 pontos de riqueza global, 45 pertencem a uma única fatia minúscula da população.",
+  "Nos Estados Unidos, os 10% mais ricos controlam cerca de 70% de toda a riqueza.",
+  "Metade da população mundial divide menos de 2% do patrimônio total."
+ ],
+ "exemplos_nao": [
+  "O PIB do Brasil cresceu 2,9% no ano passado.",
+  "Em 2008 o banco Lehman Brothers faliu.",
+  "O dólar fechou a R$ 5,40 nesta sexta-feira.",
+  "A riqueza mundial cresceu ao longo de várias décadas."
+ ],
+ "temas": [
+  "desigualdade",
+  "riqueza",
+  "economia mundial"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "quantos em cada 100 pontos acendem",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 6,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "45%"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "da riqueza global nas mãos de 1%"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 70,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "os outros 99% dividem o resto"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "CONCENTRAÇÃO"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {},
+ "notas": ""
+}

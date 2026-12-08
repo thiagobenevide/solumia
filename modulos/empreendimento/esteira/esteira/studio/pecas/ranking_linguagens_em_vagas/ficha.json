@@ -1,0 +1,116 @@
+{
+ "id": "ranking_linguagens_em_vagas",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Ordena as linguagens de programação pela fatia das vagas que as pedem, da mais exigida para a menos, para orientar quem escolhe o que estudar.",
+ "intencoes": [
+  "comparacao",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "Java aparece em 34% das vagas de desenvolvedor, a mais pedida.",
+  "JavaScript vem logo atrás, em 31% das vagas.",
+  "Python está em 29% das vagas e é a que mais cresce.",
+  "Go aparece em só 6% das vagas, mas costuma pagar bem.",
+  "Se a dúvida é o que estudar primeiro, olhe quais linguagens as vagas pedem."
+ ],
+ "exemplos_nao": [
+  "Python é fácil de aprender porque a sintaxe é simples.",
+  "Em 2020 Python estava em 18% das vagas e hoje está em 29%.",
+  "A linguagem que mais paga é a que tem menos profissionais no mercado."
+ ],
+ "temas": [
+  "linguagens",
+  "vagas",
+  "tecnologia"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 6.0,
+ "duracao_max": 12.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Linguagens e a porcentagem das vagas que as citam, do maior para o menor",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 6,
+   "min_itens": 3,
+   "max_itens": 7,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Java",
+     "valor": "34%"
+    },
+    {
+     "rotulo": "JavaScript",
+     "valor": "31%"
+    },
+    {
+     "rotulo": "Python",
+     "valor": "29%"
+    },
+    {
+     "rotulo": "TypeScript",
+     "valor": "24%"
+    },
+    {
+     "rotulo": "C#",
+     "valor": "15%"
+    },
+    {
+     "rotulo": "Go",
+     "valor": "6%"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título curto",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Linguagens mais pedidas em vagas"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "De onde vêm os dados",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: análise de vagas em portais, 2026"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": "Dados de exemplo; vagas podem citar mais de uma linguagem, por isso a soma passa de 100%."
+}
