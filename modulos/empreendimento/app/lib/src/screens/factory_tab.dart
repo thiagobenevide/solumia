@@ -3,6 +3,8 @@ import 'package:flutter/material.dart';
 
 import '../api_esteira.dart';
 import '../models.dart';
+import '../studio/piece_live.dart';
+import '../ui/layer_funnel.dart';
 import 'util.dart';
 
 /// Live piece factory panel: Claude creates the ideas, the local LLM writes each piece in N1, the gate
@@ -50,6 +52,7 @@ class FactoryTab extends StatelessWidget {
           ),
           const Section('Fluxo agora'),
           _Flow(d: d, active: active),
+          PieceLiveBuild(api: api),
           Section(
             'Pedidos',
             acao: Wrap(
@@ -319,17 +322,7 @@ class _Flow extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            SingleChildScrollView(
-              scrollDirection: Axis.horizontal,
-              child: Row(
-                children: [
-                  for (final (i, e) in stages.indexed) ...[
-                    if (i > 0) const Icon(Icons.arrow_forward, size: 18, color: Colors.grey),
-                    _Node(label: e.$2, who: e.$3, numero: e.$4, lit: nome == e.$1),
-                  ],
-                ],
-              ),
-            ),
+            LayerFunnel(layers: _layers(stages, nome), maxHeight: 76, minHeight: 50, minLayerWidth: 130),
             const SizedBox(height: 10),
             if (active == null)
               Text('Nada rodando agora. Gere ideias ou retome um pedido.', style: t.bodyMedium)
@@ -349,50 +342,25 @@ class _Flow extends StatelessWidget {
     );
   }
 
+  /// Stages before the lit one already passed data (done); the lit one works (amber); the rest wait.
+  static List<FunnelLayer> _layers(List<(String, String, String, String)> stages, String? lit) {
+    var litIndex = -1;
+    for (var i = 0; i < stages.length; i++) {
+      if (stages[i].$1 == lit) litIndex = i;
+    }
+    final layers = <FunnelLayer>[];
+    for (var i = 0; i < stages.length; i++) {
+      var state = LayerState.done;
+      if (litIndex >= 0 && i == litIndex) state = LayerState.running;
+      if (litIndex >= 0 && i > litIndex) state = LayerState.pending;
+      layers.add(FunnelLayer(title: stages[i].$2, detail: stages[i].$4, icon: iconOf(stages[i].$3), state: state));
+    }
+    return layers;
+  }
+
   static String _since(String iso) {
     final t = DateTime.tryParse(iso);
     return t == null ? '?' : duration(DateTime.now().difference(t).inSeconds.toDouble());
-  }
-}
-
-class _Node extends StatelessWidget {
-  const _Node({required this.label, required this.who, required this.numero, required this.lit});
-
-  final String label;
-  final String who;
-  final String numero;
-  final bool lit;
-
-  @override
-  Widget build(BuildContext context) {
-    final color = colorOf(who);
-    final t = Theme.of(context).textTheme;
-    return AnimatedContainer(
-      duration: const Duration(milliseconds: 300),
-      width: 132,
-      margin: const EdgeInsets.symmetric(horizontal: 4),
-      padding: const EdgeInsets.all(10),
-      decoration: BoxDecoration(
-        color: lit ? color.withValues(alpha: 0.18) : null,
-        borderRadius: BorderRadius.circular(10),
-        border: Border.all(color: lit ? color : color.withValues(alpha: 0.3), width: lit ? 2 : 1),
-      ),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          Row(
-            children: [
-              Icon(iconOf(who), size: 16, color: color),
-              const SizedBox(width: 4),
-              Expanded(child: Text(label, style: t.labelLarge, overflow: TextOverflow.ellipsis)),
-            ],
-          ),
-          const SizedBox(height: 4),
-          Text(numero, style: t.bodySmall),
-          if (lit) ...[const SizedBox(height: 6), LinearProgressIndicator(color: color, minHeight: 3)],
-        ],
-      ),
-    );
   }
 }
 

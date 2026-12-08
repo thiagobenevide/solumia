@@ -3,67 +3,192 @@ import 'package:flutter/material.dart';
 
 import '../api_esteira.dart';
 import '../models.dart';
+import '../ui/solumia.dart';
+import 'costs_tab.dart' show StatusPillS;
 import 'graph.dart';
 import 'util.dart';
 
-/// Each heavy `./dark`, from the terminal or the queue, with the machine and Claude slots.
-class ProcessesTab extends StatelessWidget {
+/// Each heavy `./dark`, from the terminal or the queue, with the machine and Claude slots, as the processes
+/// table of reference screen 7: status pill, task, episode, start, duration; filters Todos/Rodando/Falhas.
+class ProcessesTab extends StatefulWidget {
   const ProcessesTab({super.key, required this.api});
 
   final ApiEsteira api;
 
   @override
+  State<ProcessesTab> createState() => _ProcessesTabState();
+}
+
+const _failed = {'erro', 'abortado', 'interrompido'};
+
+Color processColor(String state) {
+  if (state == 'rodando') return SColors.amber;
+  if (_failed.contains(state)) return SColors.danger;
+  if (state == 'ok' || state == 'done') return SColors.success;
+  return SColors.textSecondary;
+}
+
+String processLabel(String state) {
+  if (state == 'rodando') return 'Rodando';
+  if (_failed.contains(state)) return 'Falhou';
+  if (state == 'ok' || state == 'done') return 'Concluído';
+  return state;
+}
+
+class _ProcessesTabState extends State<ProcessesTab> {
+  String _filter = 'todos';
+
+  @override
   Widget build(BuildContext context) => Sondagem<Json>(
     intervalo: const Duration(seconds: 5),
-    carregar: api.processes,
+    carregar: widget.api.processes,
     construir: (context, d, _) {
-      final list = [for (final p in d['processos'] as List) p as Json];
+      final all = <Json>[];
+      for (final p in d['processos'] as List) {
+        all.add(p as Json);
+      }
+      var failures = 0;
+      final list = <Json>[];
+      for (final p in all) {
+        final state = apiState(p['state']);
+        if (_failed.contains(state)) failures++;
+        if (_filter == 'rodando' && state != 'rodando') continue;
+        if (_filter == 'falhas' && !_failed.contains(state)) continue;
+        list.add(p);
+      }
       final slots = d['vagas'] as Json;
+      final cards = <Widget>[];
+      for (final MapEntry(key: v, value: owner) in slots.entries) {
+        cards.add(
+          MetricCard(
+            label: v == 'machine' ? 'Vaga da máquina' : 'Vaga do Claude',
+            value: owner == null ? 'Livre' : 'Ocupada',
+            detail: owner == null ? (v == 'machine' ? 'GPU / LLM local' : 'em paralelo') : './dark ${(owner as Json)['command']}',
+            color: owner == null ? SColors.success : SColors.amber,
+          ),
+        );
+      }
       return ListView(
-        padding: const EdgeInsets.all(16),
+        padding: const EdgeInsets.all(24),
         children: [
-          const Text(
-            'Cada ./dark pesado, do terminal ou da fila. Abra um para ver só ele: o que faz agora, por onde passou, '
-            'chamadas de LLM, eventos e log.',
-          ),
-          const SizedBox(height: 12),
           Wrap(
-            spacing: 8,
-            runSpacing: 8,
-            children: [
-              for (final MapEntry(key: v, value: owner) in slots.entries)
-                StatePill(
-                  owner == null ? 'ok' : 'rodando',
-                  texto:
-                      '${v == 'machine' ? 'Máquina (GPU/local)' : 'Claude'}: '
-                      '${owner == null ? 'livre' : 'ocupada por ${(owner as Json)['command']}'}',
+            spacing: 16,
+            runSpacing: 16,
+            children: [for (final c in cards) SizedBox(width: 280, child: c)],
+          ),
+          const SizedBox(height: 24),
+          SCard(
+            padding: EdgeInsets.zero,
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Padding(
+                  padding: const EdgeInsets.fromLTRB(16, 12, 16, 4),
+                  child: Wrap(
+                    spacing: 8,
+                    runSpacing: 8,
+                    crossAxisAlignment: WrapCrossAlignment.center,
+                    children: [
+                      Text('Processos', style: SText.titleMd),
+                      const SizedBox(width: 8),
+                      for (final (id, label) in [('todos', 'Todos'), ('rodando', 'Rodando'), ('falhas', 'Falhas ($failures)')])
+                        FilterChip(
+                          label: Text(label),
+                          selected: _filter == id,
+                          showCheckmark: _filter == id,
+                          onSelected: (_) => setState(() => _filter = id),
+                        ),
+                    ],
+                  ),
                 ),
-            ],
+                if (list.isEmpty)
+                  const Padding(padding: EdgeInsets.all(16), child: Empty('Nenhum processo neste filtro.'))
+                else
+                  SingleChildScrollView(
+                    scrollDirection: Axis.horizontal,
+                    child: DataTable(
+                      showCheckboxColumn: false,
+                      headingTextStyle: SText.labelSm,
+                      columns: const [
+                        DataColumn(label: Text('STATUS')),
+                        DataColumn(label: Text('TAREFA')),
+                        DataColumn(label: Text('EPISÓDIO')),
+                        DataColumn(label: Text('VAGA')),
+                        DataColumn(label: Text('ORIGEM')),
+                        DataColumn(label: Text('INÍCIO')),
+                        DataColumn(label: Text('DURAÇÃO')),
+                        DataColumn(label: Text('AÇÕES')),
+                      ],
+                      rows: [for (final p in list) _row(context, p)],
+                    ),
+                  ),
+              ],
+            ),
           ),
           const SizedBox(height: 12),
-          if (list.isEmpty) const Empty('Nenhum processo registrado ainda.'),
-          for (final p in list)
-            Card(
-              margin: const EdgeInsets.only(bottom: 8),
-              child: ListTile(
-                leading: StatePill(apiState(p['state'])),
-                title: Text(
-                  './dark ${p['command']} ${(p['args'] as List? ?? const []).join(' ')}',
-                  style: const TextStyle(fontFamily: 'monospace'),
-                  overflow: TextOverflow.ellipsis,
-                ),
-                subtitle: Text(
-                  '${p['slot'] == 'claude' ? 'Claude' : 'máquina'} · ${p['queue'] != null ? 'fila' : 'terminal'} · '
-                  '${dayHour(_data(p['start']))} · ${duration((p['duration'] as num?)?.toDouble())}',
-                ),
-                trailing: const Icon(Icons.chevron_right),
-                onTap: () => openProcess(context, api, '${p['id']}'),
-              ),
-            ),
+          Text('Abra um processo para ver só ele: o que faz agora, por onde passou, chamadas de LLM, eventos e log.', style: SText.bodySm),
         ],
       );
     },
   );
+
+  DataRow _row(BuildContext context, Json p) {
+    final state = apiState(p['state']);
+    final args = (p['args'] as List? ?? const []);
+    final episode = args.isEmpty ? '—' : '${args.first}';
+    return DataRow(
+      onSelectChanged: (_) => openProcess(context, widget.api, '${p['id']}'),
+      cells: [
+        DataCell(StatusPillS(processLabel(state), processColor(state))),
+        DataCell(Text('./dark ${p['command']}', style: SText.monoSm.copyWith(color: SColors.text))),
+        DataCell(Text(episode, style: SText.monoSm)),
+        DataCell(Text(p['slot'] == 'claude' ? 'Claude' : 'máquina', style: SText.bodySm)),
+        DataCell(Text(p['queue'] != null ? 'fila' : 'terminal', style: SText.bodySm)),
+        DataCell(Text(dayHour(_data(p['start'])), style: SText.monoSm)),
+        DataCell(Text(duration((p['duration'] as num?)?.toDouble()), style: SText.monoSm)),
+        DataCell(
+          Row(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              if (state == 'rodando')
+                TextButton(
+                  onPressed: () => _cancel(context, p),
+                  style: TextButton.styleFrom(foregroundColor: SColors.danger),
+                  child: const Text('Cancelar'),
+                ),
+              if (_failed.contains(state) || state == 'cancelado')
+                TextButton(onPressed: () => _retry(context, p), child: const Text('Tentar de novo')),
+              TextButton(onPressed: () => openProcess(context, widget.api, '${p['id']}'), child: const Text('Ver log')),
+            ],
+          ),
+        ),
+      ],
+    );
+  }
+
+  Future<void> _cancel(BuildContext context, Json p) async {
+    final ok = await showDialog<bool>(
+      context: context,
+      builder: (context) => AlertDialog(
+        title: const Text('Cancelar processo?'),
+        content: Text('“./dark ${p['command']} ${(p['args'] as List? ?? const []).join(' ')}” será interrompido.'),
+        actions: [
+          TextButton(onPressed: () => Navigator.pop(context, false), child: const Text('Voltar')),
+          FilledButton(onPressed: () => Navigator.pop(context, true), child: const Text('Cancelar processo')),
+        ],
+      ),
+    );
+    if (ok != true || !context.mounted) return;
+    await actionWithWarning(context, () async {
+      await widget.api.stopProcess('${p['id']}');
+      return 'Processo cancelado.';
+    });
+  }
+
+  Future<void> _retry(BuildContext context, Json p) => actionWithWarning(context, () async {
+    await widget.api.retryProcess('${p['id']}');
+    return 'Na fila de novo: ./dark ${p['command']}';
+  });
 }
 
 DateTime? _data(Object? t) => t is num ? DateTime.fromMillisecondsSinceEpoch((t * 1000).round()) : null;

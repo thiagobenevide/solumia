@@ -95,6 +95,17 @@ class ApiEsteira {
     return steps;
   }
 
+  /// 3D animations made by Blender (`./dark scene3d`), newest first, each with its stages.
+  Future<List<dynamic>> scenes3d() => _list('scene3d');
+
+  Future<Json> scene3d(String slug) => _json('scene3d/${Uri.encodeComponent(slug)}');
+
+  /// What is being built right now in node [node] (`scene3d` or `fabrica`): the LLM answer token by token.
+  Future<List<dynamic>> liveBuild(String node) => _list('scene3d/live?node=$node');
+
+  String scene3dFile(String slug, String name) =>
+      arquivo('$_v1/scene3d/${Uri.encodeComponent(slug)}/files/${Uri.encodeComponent(name)}');
+
   /// Queues the stage. `false`: the same stage was already queued or running.
   Future<bool> run(
     String ep,
@@ -410,4 +421,25 @@ class ApiEsteira {
   Future<void> channelsProof(List<String> styles) => _post('estudio/pecas/prova-canais', {'estilos': styles});
 
   Future<Json> resultChannelsProof() => _json('estudio/pecas/prova-canais');
+
+  /// YouTube upload kit of the episode: title, `descricao.txt`, chosen thumbnail, A/B slots, final video.
+  Future<Json> delivery(String ep) => _json('episodios/$ep/entrega');
+
+  /// Puts a waiting task in front of the others of its slot.
+  Future<void> prioritize(int task) => _post('fila/$task/priorizar');
+
+  /// Queues a finished queue task again with the same command and arguments.
+  Future<void> retryTask(int task) => _post('fila/$task/repetir');
+
+  /// Queues a finished process again (`./dark <command> <args>`), from the queue or the terminal.
+  Future<void> retryProcess(String id) => _post('processos/$id/repetir');
+
+  /// Partial update of `publicacao.json` (prazo, tags, playlist, categoria, criancas, agendamento).
+  Future<Json> savePublication(String ep, Json fields) async =>
+      await _api.put('$_v1/episodios/$ep/publicacao', fields) as Json;
+
+  Future<Json> markPublished(String ep, {String url = ''}) async =>
+      await _post('episodios/$ep/publicado', {'url': url}) as Json;
+
+  Future<Json> unmarkPublished(String ep) async => await _api.delete('$_v1/episodios/$ep/publicado') as Json;
 }

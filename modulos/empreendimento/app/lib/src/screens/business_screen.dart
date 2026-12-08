@@ -4,6 +4,9 @@ import '../api_esteira.dart';
 import '../youtube/youtube_api.dart';
 import '../studio/studio_tab.dart';
 import '../recording/recording_tab.dart';
+import '../scene3d/scene3d_tab.dart';
+import '../ui/layer_funnel.dart';
+import '../ui/solumia.dart';
 import '../youtube/youtube_tab.dart';
 import 'library_tab.dart';
 import 'costs_tab.dart';
@@ -28,9 +31,10 @@ class _Page {
 
 /// Esteira stages, in the order the video goes through them.
 final _stages = <_Page>[
-  _Page('Canais', 'planejar', Icons.smart_display_outlined, (t) => YoutubeTab(api: t.youtube)),
+  _Page('Canais', 'planejar', Icons.smart_display_outlined, (t) => YoutubeTab(api: t.youtube, esteira: t.api)),
   _Page('Estúdio', 'definir o estilo', Icons.auto_awesome_motion_outlined, (t) => StudioTab(api: t.api)),
   _Page('Fábrica', 'ideias, motion e thumbs', Icons.precision_manufacturing_outlined, (t) => FactoryTab(api: t.api)),
+  _Page('Animação 3D', 'Blender', Icons.view_in_ar_outlined, (t) => Scene3dTab(api: t.api)),
   _Page('Roteiros', 'escrever e escolher', Icons.description_outlined, (t) => ScriptsTab(api: t.api)),
   _Page('Fila', 'produzir', Icons.queue_outlined, (t) => QueueTab(api: t.api)),
   _Page('Produção', 'revisar episódios', Icons.movie_outlined, (t) => ProductionTab(api: t.api)),
@@ -47,12 +51,7 @@ final _support = <(String, List<_Page>)>[
       _Page('Dataset', 'treino e backup', Icons.dataset_outlined, (t) => DatasetTab(api: t.api)),
     ],
   ),
-  (
-    'Captura',
-    [
-      _Page('Gravação', 'câmera e tela', Icons.videocam_outlined, (t) => const RecordingTab()),
-    ],
-  ),
+  ('Captura', [_Page('Gravação', 'câmera e tela', Icons.videocam_outlined, (t) => const RecordingTab())]),
   (
     'Configuração',
     [
@@ -62,8 +61,9 @@ final _support = <(String, List<_Page>)>[
   ),
 ];
 
-/// Module top as a production esteira: the stages numbered and linked in flow order and, apart,
-/// the tracking and configuration pages. Only the open page stays mounted (as in TabBarView).
+/// Module top as a production esteira, in the Solumia look: breadcrumb and title, then the stages as a
+/// horizontal funnel tapered from the first to the last (the stages before the open one already passed data)
+/// and, apart, the tracking and configuration pages. Only the open page stays mounted (as in TabBarView).
 class BusinessScreen extends StatefulWidget {
   const BusinessScreen({super.key, required this.api, required this.youtube});
 
@@ -77,188 +77,108 @@ class BusinessScreen extends StatefulWidget {
 class _BusinessScreenState extends State<BusinessScreen> {
   late _Page _current = _stages[1];
 
+  void _choose(_Page page) => setState(() => _current = page);
+
   @override
-  Widget build(BuildContext context) {
-    final schema = Theme.of(context).colorScheme;
-    return Column(
-      children: [
-        Material(
-          color: schema.surfaceContainerLow,
-          child: LayoutBuilder(
-            builder: (context, c) {
-              final compact = c.maxWidth < 1100;
-              // phone: a single strip, scrolling horizontally, without labels, so it does not eat half the screen
-              final estreito = c.maxWidth < 700;
-              final esteira = _Esteira(
-                current: _current,
-                compact: compact,
-                estreito: estreito,
-                onChoose: (p) => setState(() => _current = p),
-              );
-              final support = _Support(current: _current, estreito: estreito, onChoose: (p) => setState(() => _current = p));
-              if (estreito) {
-                return SingleChildScrollView(
-                  scrollDirection: Axis.horizontal,
-                  padding: const EdgeInsets.fromLTRB(8, 6, 8, 6),
-                  child: Row(children: [esteira, const SizedBox(width: 12), support]),
-                );
-              }
+  Widget build(BuildContext context) => SolumiaScope(
+    child: ColoredBox(
+      color: SColors.background,
+      child: Column(
+        children: [
+          LayoutBuilder(
+            builder: (context, box) {
+              final narrow = box.maxWidth < 700;
+              final support = _Support(current: _current, estreito: narrow, onChoose: _choose);
+              final header = _Header(page: _current, stage: _stages.contains(_current));
               return Padding(
-                padding: const EdgeInsets.fromLTRB(12, 10, 12, 10),
-                child: compact
-                    ? Column(
+                padding: EdgeInsets.fromLTRB(narrow ? 8 : 24, 12, narrow ? 8 : 24, 12),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    if (narrow)
+                      header
+                    else
+                      Row(
                         crossAxisAlignment: CrossAxisAlignment.start,
-                        children: [esteira, const SizedBox(height: 8), support],
-                      )
-                    : Row(
                         children: [
-                          Expanded(child: esteira),
-                          const SizedBox(width: 12),
-                          support,
+                          Expanded(child: header),
+                          const SizedBox(width: 16),
+                          Flexible(child: support),
                         ],
                       ),
+                    const SizedBox(height: 12),
+                    LayerFunnel(layers: _layers(), minLayerWidth: narrow ? 120 : 140),
+                    if (narrow) ...[
+                      const SizedBox(height: 8),
+                      SingleChildScrollView(scrollDirection: Axis.horizontal, child: support),
+                    ],
+                  ],
+                ),
               );
             },
           ),
-        ),
-        Divider(height: 1, color: schema.outlineVariant),
-        Expanded(
-          child: AnimatedSwitcher(
-            duration: const Duration(milliseconds: 180),
-            child: KeyedSubtree(key: ValueKey(_current.titulo), child: _current.construir(widget)),
-          ),
-        ),
-      ],
-    );
-  }
-}
-
-/// Stage strip: numbered cards linked by arrows; the stages before the open one are marked.
-class _Esteira extends StatelessWidget {
-  const _Esteira({required this.current, required this.compact, this.estreito = false, required this.onChoose});
-
-  final _Page current;
-  final bool compact;
-  final bool estreito;
-  final ValueChanged<_Page> onChoose;
-
-  @override
-  Widget build(BuildContext context) {
-    final schema = Theme.of(context).colorScheme;
-    final currentIndex = _stages.indexOf(current);
-    final items = <Widget>[];
-    for (var i = 0; i < _stages.length; i++) {
-      if (i > 0) {
-        items.add(
-          Padding(
-            padding: const EdgeInsets.symmetric(horizontal: 4),
-            child: Icon(
-              Icons.arrow_forward_rounded,
-              size: 18,
-              color: currentIndex >= i ? schema.primary : schema.outline,
+          const Divider(height: 1),
+          Expanded(
+            child: AnimatedSwitcher(
+              duration: const Duration(milliseconds: 180),
+              switchInCurve: const Cubic(0.2, 0, 0, 1),
+              child: KeyedSubtree(key: ValueKey(_current.titulo), child: _current.construir(widget)),
             ),
           ),
-        );
-      }
-      items.add(
-        _StageCard(
-          numero: i + 1,
-          page: _stages[i],
-          open: i == currentIndex,
-          pass: currentIndex > i,
-          compact: compact,
-          onTap: () => onChoose(_stages[i]),
+        ],
+      ),
+    ),
+  );
+
+  List<FunnelLayer> _layers() {
+    final open = _stages.indexOf(_current);
+    final layers = <FunnelLayer>[];
+    for (var i = 0; i < _stages.length; i++) {
+      final page = _stages[i];
+      var state = LayerState.pending;
+      if (i < open) state = LayerState.done;
+      if (i == open) state = LayerState.active;
+      layers.add(
+        FunnelLayer(
+          title: page.titulo,
+          detail: page.subtitulo,
+          icon: page.icone,
+          state: state,
+          onTap: () => _choose(page),
         ),
       );
     }
-    if (estreito) return Row(mainAxisSize: MainAxisSize.min, children: items);
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.start,
-      mainAxisSize: MainAxisSize.min,
-      children: [
-        _Label('Esteira de produção de conteúdo', Icons.conveyor_belt),
-        const SizedBox(height: 6),
-        SingleChildScrollView(
-          scrollDirection: Axis.horizontal,
-          child: Row(children: items),
-        ),
-      ],
-    );
+    return layers;
   }
 }
 
-class _StageCard extends StatelessWidget {
-  const _StageCard({
-    required this.numero,
-    required this.page,
-    required this.open,
-    required this.pass,
-    required this.compact,
-    required this.onTap,
-  });
+/// Breadcrumb + title of the open page.
+class _Header extends StatelessWidget {
+  const _Header({required this.page, required this.stage});
 
-  final int numero;
   final _Page page;
-  final bool open;
-  final bool pass;
-  final bool compact;
-  final VoidCallback onTap;
+  final bool stage;
 
   @override
   Widget build(BuildContext context) {
-    final tema = Theme.of(context);
-    final schema = tema.colorScheme;
-    final background = open ? schema.primaryContainer : schema.surface;
-    final frente = open ? schema.onPrimaryContainer : schema.onSurface;
-    return Tooltip(
-      message: '${page.titulo}: ${page.subtitulo}',
-      waitDuration: const Duration(milliseconds: 600),
-      child: Material(
-        color: background,
-        shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(12),
-          side: BorderSide(color: open ? schema.primary : schema.outlineVariant, width: open ? 1.5 : 1),
-        ),
-        clipBehavior: Clip.antiAlias,
-        child: InkWell(
-          onTap: onTap,
-          child: Padding(
-            padding: EdgeInsets.symmetric(horizontal: compact ? 10 : 14, vertical: 8),
-            child: Row(
-              mainAxisSize: MainAxisSize.min,
-              children: [
-                CircleAvatar(
-                  radius: 12,
-                  backgroundColor: open || pass ? schema.primary : schema.surfaceContainerHighest,
-                  foregroundColor: open || pass ? schema.onPrimary : schema.onSurfaceVariant,
-                  child: Text('$numero', style: const TextStyle(fontSize: 12, fontWeight: FontWeight.bold)),
-                ),
-                const SizedBox(width: 8),
-                Icon(page.icone, size: 20, color: open ? schema.primary : schema.onSurfaceVariant),
-                const SizedBox(width: 8),
-                Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  mainAxisSize: MainAxisSize.min,
-                  children: [
-                    Text(
-                      page.titulo,
-                      style: tema.textTheme.titleSmall?.copyWith(
-                        color: frente,
-                        fontWeight: open ? FontWeight.bold : FontWeight.w500,
-                      ),
-                    ),
-                    if (!compact)
-                      Text(
-                        page.subtitulo,
-                        style: tema.textTheme.labelSmall?.copyWith(color: schema.onSurfaceVariant),
-                      ),
-                  ],
-                ),
-              ],
+    final position = stage ? 'etapa ${_stages.indexOf(page) + 1} de ${_stages.length}' : 'apoio';
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Text('Empreendimento / Esteira de produção / ${page.titulo}', style: SText.bodySm),
+        const SizedBox(height: 2),
+        Row(
+          crossAxisAlignment: CrossAxisAlignment.baseline,
+          textBaseline: TextBaseline.alphabetic,
+          children: [
+            Flexible(
+              child: Text(page.titulo, style: SText.headline, overflow: TextOverflow.ellipsis),
             ),
-          ),
+            const SizedBox(width: 12),
+            Text('${page.subtitulo} • $position', style: SText.monoSm),
+          ],
         ),
-      ),
+      ],
     );
   }
 }

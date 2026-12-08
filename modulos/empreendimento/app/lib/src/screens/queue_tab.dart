@@ -83,16 +83,39 @@ class _TaskLine extends StatelessWidget {
             ],
           ],
         ),
-        trailing: t.active
-            ? IconButton(
+        trailing: Row(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            if (t.state == 'na fila')
+              IconButton(
+                tooltip: 'Priorizar (vai para a frente da vaga)',
+                icon: const Icon(Icons.vertical_align_top),
+                onPressed: () => _act(context, () => api.prioritize(t.id), 'Tarefa priorizada.'),
+              ),
+            if (!t.active && t.state != 'ok')
+              IconButton(
+                tooltip: 'Tentar de novo',
+                icon: const Icon(Icons.replay),
+                onPressed: () => _act(context, () => api.retryTask(t.id), 'Na fila de novo.'),
+              ),
+            if (t.active)
+              IconButton(
                 tooltip: 'Cancelar',
                 icon: const Icon(Icons.stop_circle_outlined),
                 onPressed: () => _cancel(context),
-              )
-            : null,
+              ),
+          ],
+        ),
       ),
     );
   }
+
+  Future<void> _act(BuildContext context, Future<void> Function() action, String done) =>
+      actionWithWarning(context, () async {
+        await action();
+        await recarregar();
+        return done;
+      });
 
   Future<void> _cancel(BuildContext context) async {
     final ok = await showDialog<bool>(

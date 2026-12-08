@@ -20,7 +20,9 @@ Talks to the esteira JSON API (`modulos/empreendimento/esteira/esteira/web/api.p
 - `lib/src/studio/`: Studio (motion graphics pieces, styles, factory, production): `studio_tab`, `style_screen` +
   `style_tabs` (part file), `factory_screen`, `production_screen`, `piece_preview`, `library_screen`, `cut_screen`,
   `marking_screen`, `timeline`, `system`.
-- `lib/src/youtube/`: **Channels** tab (management of the 5 channels) → `youtube_tab` → `channel_screen` (Management +
+- `lib/src/youtube/`: **Channels** tab = hub (reference screen 1: KPIs, filters, `channel_card` grid with the
+  Studio palette and esteira episodes) → `youtube_tab` → `channel_screen` (reference screen 2: 3-layer funnel
+  Estrutura → Estilo → Produção; `channel_production` = video cards + channel summary; Estrutura = Management +
   one tab per collection) → `item_screen`; `form.dart` builds the form from the schema. Talks to the platform
   backend `/api/youtube` (`youtube_api.dart`; backend in `modulos/empreendimento/youtube/`, vault notes).
 - `lib/src/jobs/`: **Jobs** section → `jobs_screen` (+ `jobs_map`), `resumes_screen`; `jobs_api.dart` talks to
@@ -33,6 +35,17 @@ Talks to the esteira JSON API (`modulos/empreendimento/esteira/esteira/web/api.p
   framing, `studio_sources_panel` sources/mixer) + `capture_api.dart` → GStreamer engine
   `modulos/empreendimento/capture` (`python -m capture`, API 127.0.0.1:5620; `model.py` pure and tested,
   `engine.py` pipeline, `overlay.py` drawing, `face.py` face, `api.py` routes; venv: `infra/scripts/install_capture`).
+- `lib/src/ui/`: Solumia look (reference `~/Documents/stitch_solumia_video_pipeline_os`): `solumia.dart` tokens,
+  `solumiaTheme()` (wraps the module and pushed screens), `SCard`/`MetricCard`; `layer_funnel.dart` = tapered
+  horizontal funnel with flowing packets (used by the module top, episode, factory, 3D); `live_build.dart` +
+  `partial_json.dart` = live view of what the LLM is writing (`GET /api/v1/scene3d/live?node=`, from `core/trace`).
+- `lib/src/scene3d/`: **Animação 3D** stage (Blender, `web/api_scene3d.py`): `scene3d_tab` (8-stage funnel, lesson
+  per stage, shots, cast, check stills, render) and `scene3d_live` (stage drawn from the partial Storyboard/ShotPlan/
+  Check). Motion pieces live: `studio/piece_live.dart` in the Factory tab.
+- Reference screens elsewhere: 4 = `episode/delivery_tab.dart` (pre-flight, YouTube kit, chapters/tags/publication
+  in `<ep>/publicacao.json` via `esteira/publication.py`); 5 = `studio/style_screen` 3 columns + `style_inspector` +
+  `style_preview` (animated live preview); 7 = `costs_tab` (local LLM energy estimate × Claude, from `trace.jsonl`),
+  `processes_tab`/`queue_tab` (cancel, prioritize, retry).
 - `lib/src/screens/util.dart`: shared widgets and formatting — check here before writing a new helper.
 - Shared core (`plataforma/app_core/lib/src/`): `api.dart` (HTTP), `sondagem.dart` (polling), `tema.dart`.
 

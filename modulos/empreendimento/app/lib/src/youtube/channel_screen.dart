@@ -1,19 +1,32 @@
 import 'package:agent_core/agent_core.dart';
 import 'package:flutter/material.dart';
 
+import '../api_esteira.dart';
+import '../models.dart' show Json;
 import '../screens/util.dart';
+import '../studio/style_screen.dart';
+import '../ui/layer_funnel.dart';
+import '../ui/solumia.dart';
+import 'channel_card.dart';
+import 'channel_production.dart';
 import 'youtube_api.dart';
 import 'form.dart';
 import 'item_screen.dart';
 import 'youtube_tab.dart';
 
-/// One channel: "Gerência" tab (channel note + counts) and one tab per schema collection.
+/// One channel (reference screen 2): header, then a 3-layer funnel — 1. Estrutura e DNA (the vault: "Gerência"
+/// tab and one tab per collection), 2. Estúdio de Estilo (the channel's styles), 3. Produção de Vídeos (the
+/// esteira episodes). Without the esteira only the first layer has content.
 class ChannelScreen extends StatefulWidget {
-  const ChannelScreen({super.key, required this.api, required this.slug, required this.schema});
+  const ChannelScreen({super.key, required this.api, required this.slug, required this.schema, this.esteira, this.style});
 
   final ApiYoutube api;
   final String slug;
   final Doc schema;
+  final ApiEsteira? esteira;
+
+  /// Entry of `GET /api/v1/estudio/canais` for this channel.
+  final Json? style;
 
   @override
   State<ChannelScreen> createState() => _ChannelScreenState();
@@ -21,6 +34,7 @@ class ChannelScreen extends StatefulWidget {
 
 class _ChannelScreenState extends State<ChannelScreen> {
   late Future<Doc> _channel = widget.api.channel(widget.slug);
+  late int _layer = widget.esteira == null ? 0 : 2;
 
   List<Doc> get _collections => [for (final c in widget.schema['colecoes'] as List) c as Doc];
 
@@ -66,51 +80,233 @@ class _ChannelScreenState extends State<ChannelScreen> {
     future: _channel,
     builder: (context, s) {
       final channel = s.data;
-      return DefaultTabController(
-        length: 1 + _collections.length,
-        child: Scaffold(
-          appBar: AppBar(
-            title: Text(channel == null ? widget.slug : '${channel['nome']}'),
-            actions: [
-              if (channel != null) ...[
-                IconButton(onPressed: () => _edit(channel), icon: const Icon(Icons.edit_outlined), tooltip: 'Editar'),
-                IconButton(
-                  onPressed: () => _delete(channel),
-                  icon: const Icon(Icons.delete_outline),
-                  tooltip: 'Excluir',
-                ),
-              ],
+      Widget body;
+      if (s.hasError) {
+        body = ErroComRetry(erro: s.error!, tentar: _recarregar);
+      } else if (channel == null) {
+        body = const Center(child: CircularProgressIndicator());
+      } else {
+        body = Column(
+          children: [
+            Padding(
+              padding: const EdgeInsets.fromLTRB(24, 16, 24, 12),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  _Header(
+                    channel: channel,
+                    style: _mainStyle,
+                    onEdit: () => _edit(channel),
+                    onDelete: () => _delete(channel),
+                  ),
+                  const SizedBox(height: 16),
+                  LayerFunnel(layers: _layers(channel), maxHeight: 80, minHeight: 56),
+                ],
+              ),
+            ),
+            const Divider(height: 1),
+            Expanded(child: _section(channel)),
+          ],
+        );
+      }
+      return Scaffold(body: body);
+    },
+  );
+
+  Json? get _mainStyle {
+    final styles = widget.style?['estilos'] as List? ?? const [];
+    return styles.isEmpty ? null : styles.first as Json;
+  }
+
+  List<FunnelLayer> _layers(Doc channel) {
+    final counts = channel['colecoes'] as Doc? ?? const {};
+    final parts = <String>[];
+    for (final c in _collections) {
+      final total = (counts[c['id']] as Doc?)?['total'] ?? 0;
+      if (total != 0) parts.add('$total ${'${c['nome']}'.toLowerCase()}');
+    }
+    final style = _mainStyle;
+    final episodes = widget.style?['episodios'] ?? 0;
+    final entries = [
+      ('Estrutura e DNA', parts.isEmpty ? 'cofre vazio' : parts.take(2).join(' • '), Icons.account_tree_outlined, true),
+      ('Estúdio de Estilo', style == null ? 'sem estilo' : 'Estilo v${style['versao']}', Icons.palette_outlined, style != null),
+      ('Produção de Vídeos', '$episodes vídeos', Icons.movie_outlined, widget.esteira != null),
+    ];
+    final layers = <FunnelLayer>[];
+    for (var i = 0; i < entries.length; i++) {
+      final (title, detail, icon, ready) = entries[i];
+      var state = ready ? LayerState.done : LayerState.pending;
+      if (i == _layer) state = LayerState.active;
+      layers.add(FunnelLayer(title: title, detail: detail, icon: icon, state: state, onTap: () => setState(() => _layer = i)));
+    }
+    return layers;
+  }
+
+  Widget _section(Doc channel) {
+    final esteira = widget.esteira;
+    if (_layer == 2 && esteira != null) {
+      return ChannelProductionView(
+        esteira: esteira,
+        slug: widget.slug,
+        channel: channel,
+        schema: widget.schema,
+        style: widget.style,
+      );
+    }
+    if (_layer == 1) return _StyleLayer(esteira: esteira, style: widget.style);
+    return DefaultTabController(
+      length: 1 + _collections.length,
+      child: Column(
+        children: [
+          TabBar(
+            isScrollable: true,
+            tabAlignment: TabAlignment.start,
+            tabs: [
+              const Tab(text: 'Gerência'),
+              for (final c in _collections) Tab(text: '${c['nome']}'),
             ],
-            bottom: TabBar(
-              isScrollable: true,
-              tabAlignment: TabAlignment.start,
-              tabs: [
-                const Tab(text: 'Gerência'),
-                for (final c in _collections) Tab(text: '${c['nome']}'),
+          ),
+          Expanded(
+            child: TabBarView(
+              children: [
+                _Management(channel: channel, collections: _collections),
+                for (final c in _collections)
+                  CollectionList(
+                    api: widget.api,
+                    slug: widget.slug,
+                    collection: c,
+                    schema: widget.schema,
+                    aoMudar: _recarregar,
+                  ),
               ],
             ),
           ),
-          body: s.hasError
-              ? ErroComRetry(erro: s.error!, tentar: _recarregar)
-              : channel == null
-              ? const Center(child: CircularProgressIndicator())
-              : TabBarView(
-                  children: [
-                    _Management(channel: channel, collections: _collections),
-                    for (final c in _collections)
-                      CollectionList(
-                        api: widget.api,
-                        slug: widget.slug,
-                        collection: c,
-                        schema: widget.schema,
-                        aoMudar: _recarregar,
-                      ),
-                  ],
-                ),
+        ],
+      ),
+    );
+  }
+}
+
+/// Breadcrumb, avatar, name, style status and the channel actions.
+class _Header extends StatelessWidget {
+  const _Header({required this.channel, required this.style, required this.onEdit, required this.onDelete});
+
+  final Doc channel;
+  final Json? style;
+  final VoidCallback onEdit;
+  final VoidCallback onDelete;
+
+  @override
+  Widget build(BuildContext context) {
+    final name = '${channel['nome'] ?? channel['slug']}';
+    final accent = hexColor(style?['destaque']) ?? SColors.primary;
+    return Row(
+      children: [
+        Container(
+          width: 40,
+          height: 40,
+          alignment: Alignment.center,
+          decoration: BoxDecoration(
+            color: accent.withValues(alpha: 0.18),
+            borderRadius: sControlRadius,
+            border: Border.all(color: accent.withValues(alpha: 0.6)),
+          ),
+          child: Text(name.isEmpty ? '?' : name[0].toUpperCase(), style: SText.headline.copyWith(color: accent)),
         ),
-      );
-    },
-  );
+        const SizedBox(width: 12),
+        Expanded(
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text('YouTube / $name', style: SText.bodySm),
+              Row(
+                children: [
+                  Flexible(child: Text(name, style: SText.headline, overflow: TextOverflow.ellipsis)),
+                  const SizedBox(width: 12),
+                  Text(
+                    style == null ? 'sem estilo' : 'Estilo v${style!['versao']} ${style!['travado'] == true ? 'publicado' : 'em edição'}',
+                    style: SText.monoSm.copyWith(color: style == null ? SColors.amber : SColors.success),
+                  ),
+                ],
+              ),
+            ],
+          ),
+        ),
+        OutlinedButton.icon(onPressed: onEdit, icon: const Icon(Icons.edit_outlined, size: 18), label: const Text('Editar canal')),
+        const SizedBox(width: 8),
+        IconButton(onPressed: onDelete, icon: const Icon(Icons.delete_outline), tooltip: 'Excluir'),
+      ],
+    );
+  }
+}
+
+/// Layer 2: the channel's styles as cards with palette and version, each one opening the style studio.
+class _StyleLayer extends StatelessWidget {
+  const _StyleLayer({required this.esteira, required this.style});
+
+  final ApiEsteira? esteira;
+  final Json? style;
+
+  @override
+  Widget build(BuildContext context) {
+    final styles = style?['estilos'] as List? ?? const [];
+    final api = esteira;
+    if (styles.isEmpty || api == null) {
+      return const Empty('Este canal ainda não tem estilo. Crie um na etapa Estúdio.', icone: Icons.palette_outlined);
+    }
+    return ListView(
+      padding: const EdgeInsets.all(24),
+      children: [
+        Wrap(
+          spacing: 16,
+          runSpacing: 16,
+          children: [
+            for (final s in styles)
+              SizedBox(
+                width: 320,
+                child: InkWell(
+                  borderRadius: sCardRadius,
+                  onTap: () => abrirTela(
+                    context,
+                    (_) => StyleScreen(api: api, id: s['id'] as String),
+                    titulo: 'Estúdio de Estilo',
+                    icone: Icons.palette_outlined,
+                  ),
+                  child: SCard(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Row(
+                          children: [
+                            for (final key in ['fundo', 'destaque'])
+                              Container(
+                                width: 36,
+                                height: 36,
+                                margin: const EdgeInsets.only(right: 6),
+                                decoration: BoxDecoration(
+                                  color: hexColor((s as Json)[key]) ?? SColors.border,
+                                  borderRadius: sControlRadius,
+                                  border: Border.all(color: SColors.border),
+                                ),
+                              ),
+                          ],
+                        ),
+                        const SizedBox(height: 12),
+                        Text('${(s as Json)['nome']}', style: SText.titleMd),
+                        const SizedBox(height: 4),
+                        Text('v${s['versao']} • ${s['modo']} • ${(s['formatos'] as List? ?? const []).join(' ')}', style: SText.monoSm),
+                        const SizedBox(height: 8),
+                        Text('Abrir no Estúdio de Estilo →', style: SText.labelLg.copyWith(color: SColors.primaryHover)),
+                      ],
+                    ),
+                  ),
+                ),
+              ),
+          ],
+        ),
+      ],
+    );
+  }
 }
 
 class _Management extends StatelessWidget {
