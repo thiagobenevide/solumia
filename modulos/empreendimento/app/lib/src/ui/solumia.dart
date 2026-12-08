@@ -60,6 +60,30 @@ abstract final class SText {
   static const monoSm = TextStyle(fontFamily: mono, fontSize: 11, color: SColors.textSecondary, fontFeatures: tabular);
 }
 
+/// Breakpoints of the module, by screen width: phone below [phone], tablet below [tablet], desktop above.
+abstract final class SBreak {
+  static const phone = 600.0;
+  static const tablet = 1024.0;
+}
+
+bool isPhone(BuildContext context) => MediaQuery.sizeOf(context).width < SBreak.phone;
+
+/// Page gutter: 24 on desktop, 16 on tablet, 12 on phone.
+double sGutter(BuildContext context) {
+  final width = MediaQuery.sizeOf(context).width;
+  if (width < SBreak.phone) return 12;
+  if (width < SBreak.tablet) return 16;
+  return 24;
+}
+
+EdgeInsets sPagePadding(BuildContext context) => EdgeInsets.all(sGutter(context));
+
+/// Page title: [SText.headline], a step smaller on the phone so the app bars keep room for the actions.
+TextStyle sHeadlineOf(BuildContext context) {
+  if (!isPhone(context)) return SText.headline;
+  return SText.headline.copyWith(fontSize: 18, height: 24 / 18);
+}
+
 const sCardRadius = BorderRadius.all(Radius.circular(12));
 const sControlRadius = BorderRadius.all(Radius.circular(8));
 
@@ -189,6 +213,28 @@ class MetricCard extends StatelessWidget {
         if (detail.isNotEmpty) ...[const SizedBox(height: 4), Text(detail, style: SText.bodySm)],
       ],
     ),
+  );
+}
+
+/// KPI cards side by side on wide screens; two per row when narrower than [SBreak.phone].
+class MetricRow extends StatelessWidget {
+  const MetricRow({super.key, required this.children, this.spacing = 16});
+
+  final List<Widget> children;
+  final double spacing;
+
+  @override
+  Widget build(BuildContext context) => LayoutBuilder(
+    builder: (context, box) {
+      final columns = box.maxWidth < SBreak.phone ? 2 : children.length;
+      final gap = box.maxWidth < SBreak.phone ? 12.0 : spacing;
+      final width = (box.maxWidth - gap * (columns - 1)) / columns;
+      return Wrap(
+        spacing: gap,
+        runSpacing: gap,
+        children: [for (final c in children) SizedBox(width: width, child: c)],
+      );
+    },
   );
 }
 

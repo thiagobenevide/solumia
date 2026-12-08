@@ -54,14 +54,14 @@ class _ChannelProductionViewState extends State<ChannelProductionView> {
           style: widget.style,
         );
         if (box.maxWidth < 1000) {
-          return ListView(padding: const EdgeInsets.all(24), children: [main, const SizedBox(height: 24), side]);
+          return ListView(padding: sPagePadding(context), children: [main, const SizedBox(height: 24), side]);
         }
         return Row(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             Expanded(
               flex: 72,
-              child: ListView(padding: const EdgeInsets.all(24), children: [main]),
+              child: ListView(padding: sPagePadding(context), children: [main]),
             ),
             SizedBox(
               width: box.maxWidth * 0.28,
@@ -134,7 +134,7 @@ class _ChannelProductionViewState extends State<ChannelProductionView> {
           children: [
             Text('Em produção (${open.length})', style: SText.titleMd),
             const SizedBox(width: 8),
-            Text('por prazo de entrega', style: SText.bodySm),
+            Flexible(child: Text('por prazo de entrega', style: SText.bodySm, overflow: TextOverflow.ellipsis)),
           ],
         ),
         const SizedBox(height: 12),

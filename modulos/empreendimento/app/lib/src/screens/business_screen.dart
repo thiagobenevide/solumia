@@ -107,7 +107,12 @@ class _BusinessScreenState extends State<BusinessScreen> {
                         ],
                       ),
                     const SizedBox(height: 12),
-                    LayerFunnel(layers: _layers(), minLayerWidth: narrow ? 120 : 140),
+                    LayerFunnel(
+                      layers: _layers(),
+                      maxHeight: narrow ? 60 : 80,
+                      minHeight: narrow ? 44 : 52,
+                      minLayerWidth: narrow ? 112 : 140,
+                    ),
                     if (narrow) ...[
                       const SizedBox(height: 8),
                       SingleChildScrollView(scrollDirection: Axis.horizontal, child: support),
@@ -165,17 +170,26 @@ class _Header extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        Text('Empreendimento / Esteira de produção / ${page.titulo}', style: SText.bodySm),
-        const SizedBox(height: 2),
+        // phone: no breadcrumb, the platform app bar already says Empreendimento
+        if (!isPhone(context))
+        Text(
+          'Empreendimento / Esteira de produção / ${page.titulo}',
+          style: SText.bodySm,
+          maxLines: 1,
+          overflow: TextOverflow.ellipsis,
+        ),
+        if (!isPhone(context)) const SizedBox(height: 2),
         Row(
           crossAxisAlignment: CrossAxisAlignment.baseline,
           textBaseline: TextBaseline.alphabetic,
           children: [
             Flexible(
-              child: Text(page.titulo, style: SText.headline, overflow: TextOverflow.ellipsis),
+              child: Text(page.titulo, style: sHeadlineOf(context), overflow: TextOverflow.ellipsis),
             ),
             const SizedBox(width: 12),
-            Text('${page.subtitulo} • $position', style: SText.monoSm),
+            Flexible(
+              child: Text('${page.subtitulo} • $position', style: SText.monoSm, overflow: TextOverflow.ellipsis),
+            ),
           ],
         ),
       ],

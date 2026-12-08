@@ -22,7 +22,7 @@ class MonitorTab extends StatelessWidget {
     intervalo: const Duration(seconds: 2),
     carregar: api.machine,
     construir: (context, m, _) => ListView(
-      padding: const EdgeInsets.all(24),
+      padding: sPagePadding(context),
       children: [
         _StatusCards(m: m),
         const SizedBox(height: 8),

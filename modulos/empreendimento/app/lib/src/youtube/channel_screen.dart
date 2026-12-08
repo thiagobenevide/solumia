@@ -89,7 +89,7 @@ class _ChannelScreenState extends State<ChannelScreen> {
         body = Column(
           children: [
             Padding(
-              padding: const EdgeInsets.fromLTRB(24, 16, 24, 12),
+              padding: EdgeInsets.fromLTRB(sGutter(context), 16, sGutter(context), 12),
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
@@ -221,19 +221,26 @@ class _Header extends StatelessWidget {
               Text('YouTube / $name', style: SText.bodySm),
               Row(
                 children: [
-                  Flexible(child: Text(name, style: SText.headline, overflow: TextOverflow.ellipsis)),
+                  Flexible(child: Text(name, style: sHeadlineOf(context), overflow: TextOverflow.ellipsis)),
                   const SizedBox(width: 12),
-                  Text(
-                    style == null ? 'sem estilo' : 'Estilo v${style!['versao']} ${style!['travado'] == true ? 'publicado' : 'em edição'}',
-                    style: SText.monoSm.copyWith(color: style == null ? SColors.amber : SColors.success),
+                  Flexible(
+                    child: Text(
+                      style == null ? 'sem estilo' : 'Estilo v${style!['versao']} ${style!['travado'] == true ? 'publicado' : 'em edição'}',
+                      style: SText.monoSm.copyWith(color: style == null ? SColors.amber : SColors.success),
+                      overflow: TextOverflow.ellipsis,
+                    ),
                   ),
                 ],
               ),
             ],
           ),
         ),
-        OutlinedButton.icon(onPressed: onEdit, icon: const Icon(Icons.edit_outlined, size: 18), label: const Text('Editar canal')),
-        const SizedBox(width: 8),
+        if (isPhone(context))
+          IconButton(onPressed: onEdit, icon: const Icon(Icons.edit_outlined), tooltip: 'Editar canal')
+        else ...[
+          OutlinedButton.icon(onPressed: onEdit, icon: const Icon(Icons.edit_outlined, size: 18), label: const Text('Editar canal')),
+          const SizedBox(width: 8),
+        ],
         IconButton(onPressed: onDelete, icon: const Icon(Icons.delete_outline), tooltip: 'Excluir'),
       ],
     );
@@ -255,7 +262,7 @@ class _StyleLayer extends StatelessWidget {
       return const Empty('Este canal ainda não tem estilo. Crie um na etapa Estúdio.', icone: Icons.palette_outlined);
     }
     return ListView(
-      padding: const EdgeInsets.all(24),
+      padding: sPagePadding(context),
       children: [
         Wrap(
           spacing: 16,

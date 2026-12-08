@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 import '../../api_esteira.dart';
 import '../../models.dart';
 import '../../ui/layer_funnel.dart';
+import '../../ui/solumia.dart';
 
 /// Horizontal funnel of the episode's whole path: demand → ideas → research → script → fact-check →
 /// policy → production → final video, tapered from the first to the last stage. The first stage that is
@@ -19,7 +20,7 @@ class EpisodeFunnel extends StatelessWidget {
     intervalo: const Duration(seconds: 5),
     carregar: () => api.funnel(ep),
     construir: (context, steps, _) => Padding(
-      padding: const EdgeInsets.fromLTRB(24, 12, 24, 8),
+      padding: EdgeInsets.fromLTRB(sGutter(context), 12, sGutter(context), 8),
       child: LayerFunnel(layers: layersOf(steps), maxHeight: 104, minHeight: 52, minLayerWidth: 140),
     ),
   );

@@ -59,10 +59,19 @@ class _LayerFunnelState extends State<LayerFunnel> with SingleTickerProviderStat
     super.dispose();
   }
 
+  // phone: lower and narrower chevrons, so the funnel does not eat the screen above the content
+  bool _phone = false;
+
+  double get _maxHeight => _phone && widget.maxHeight > 64 ? 64 : widget.maxHeight;
+
+  double get _minHeight => _phone && widget.minHeight > 44 ? 44 : widget.minHeight;
+
+  double get _minLayerWidth => _phone && widget.minLayerWidth > 112 ? 112 : widget.minLayerWidth;
+
   double _heightOf(int index) {
     final count = widget.layers.length;
-    if (count <= 1) return widget.maxHeight;
-    return widget.maxHeight - (widget.maxHeight - widget.minHeight) * index / (count - 1);
+    if (count <= 1) return _maxHeight;
+    return _maxHeight - (_maxHeight - _minHeight) * index / (count - 1);
   }
 
   /// Width weight: the first layer is the widest, the last ~70% of it.
@@ -73,8 +82,13 @@ class _LayerFunnelState extends State<LayerFunnel> with SingleTickerProviderStat
   }
 
   @override
-  Widget build(BuildContext context) => Container(
-    height: widget.maxHeight + 24,
+  Widget build(BuildContext context) {
+    _phone = isPhone(context);
+    return _frame();
+  }
+
+  Widget _frame() => Container(
+    height: _maxHeight + 24,
     padding: const EdgeInsets.symmetric(horizontal: 12),
     decoration: BoxDecoration(
       color: SColors.recessed,
@@ -87,7 +101,7 @@ class _LayerFunnelState extends State<LayerFunnel> with SingleTickerProviderStat
         for (var i = 0; i < widget.layers.length; i++) {
           total += _weightOf(i);
         }
-        final needed = widget.minLayerWidth * total;
+        final needed = _minLayerWidth * total;
         final width = box.maxWidth > needed ? box.maxWidth : needed;
         final row = SizedBox(width: width, child: _row(width, total));
         if (width <= box.maxWidth) return row;
@@ -105,7 +119,7 @@ class _LayerFunnelState extends State<LayerFunnel> with SingleTickerProviderStat
       children.add(
         SizedBox(
           width: usable * _weightOf(i) / total,
-          height: widget.maxHeight + 12,
+          height: _maxHeight + 12,
           child: Center(
             child: _Layer(
               layer: widget.layers[i],

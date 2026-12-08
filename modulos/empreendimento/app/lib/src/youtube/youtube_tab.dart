@@ -119,10 +119,10 @@ class _YoutubeTabState extends State<YoutubeTab> {
       final esteira = dados[1] as _Esteira;
       final visible = _visible(channels, esteira);
       return ListView(
-        padding: const EdgeInsets.all(24),
+        padding: sPagePadding(context),
         children: [
           _Kpis(esteira: esteira, channels: channels),
-          const SizedBox(height: 24),
+          SizedBox(height: isPhone(context) ? 16 : 24),
           _toolbar(schema),
           const SizedBox(height: 16),
           if (channels.isEmpty)
@@ -197,7 +197,65 @@ class _YoutubeTabState extends State<YoutubeTab> {
     return out;
   }
 
-  Widget _toolbar(Doc schema) => Wrap(
+  /// Phone: search with "novo canal" and a menu (import, order, reload), the filters as one chip row.
+  Widget _phoneToolbar(Doc schema) => Column(
+    crossAxisAlignment: CrossAxisAlignment.stretch,
+    spacing: 8,
+    children: [
+      Row(
+        spacing: 4,
+        children: [
+          Expanded(
+            child: SizedBox(
+              height: 40,
+              child: TextField(
+                onChanged: (v) => setState(() => _query = v),
+                decoration: const InputDecoration(
+                  isDense: true,
+                  prefixIcon: Icon(Icons.search, size: 18),
+                  hintText: 'Buscar canal…',
+                ),
+              ),
+            ),
+          ),
+          IconButton.filled(tooltip: 'Novo canal', onPressed: () => _newChannel(schema), icon: const Icon(Icons.add)),
+          PopupMenuButton<String>(
+            tooltip: 'Mais',
+            onSelected: _phoneAction,
+            itemBuilder: (_) => [
+              const PopupMenuItem(value: 'import', child: Text('Importar do Obsidian')),
+              CheckedPopupMenuItem(value: 'atividade', checked: _sort == 'atividade', child: const Text('Ordenar: atividade')),
+              CheckedPopupMenuItem(value: 'nome', checked: _sort == 'nome', child: const Text('Ordenar: nome')),
+              const PopupMenuItem(value: 'reload', child: Text('Recarregar')),
+            ],
+          ),
+        ],
+      ),
+      SingleChildScrollView(
+        scrollDirection: Axis.horizontal,
+        child: Row(
+          spacing: 8,
+          children: [
+            for (final (id, label) in const [('todos', 'Todos'), ('ativos', 'Ativos'), ('config', 'Em configuração')])
+              FilterChip(
+                label: Text(label),
+                selected: _filter == id,
+                showCheckmark: _filter == id,
+                onSelected: (_) => setState(() => _filter = id),
+              ),
+          ],
+        ),
+      ),
+    ],
+  );
+
+  void _phoneAction(String action) {
+    if (action == 'import') _import();
+    if (action == 'reload') _recarregar();
+    if (action == 'atividade' || action == 'nome') setState(() => _sort = action);
+  }
+
+  Widget _toolbar(Doc schema) => isPhone(context) ? _phoneToolbar(schema) : Wrap(
     spacing: 8,
     runSpacing: 8,
     crossAxisAlignment: WrapCrossAlignment.center,

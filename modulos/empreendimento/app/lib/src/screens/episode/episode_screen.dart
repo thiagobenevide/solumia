@@ -87,7 +87,7 @@ class _Header extends StatelessWidget {
         Row(
           children: [
             Flexible(
-              child: Text(titulo.isEmpty ? ep : titulo, style: SText.headline, overflow: TextOverflow.ellipsis),
+              child: Text(titulo.isEmpty ? ep : titulo, style: sHeadlineOf(context), overflow: TextOverflow.ellipsis),
             ),
             const SizedBox(width: 12),
             Container(

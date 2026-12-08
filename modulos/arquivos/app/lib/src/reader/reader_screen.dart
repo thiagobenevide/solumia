@@ -169,6 +169,48 @@ class _ReaderScreenState extends State<ReaderScreen> {
     );
   }
 
+  /// Phone: the app bar keeps only save/undo/redo; the active project goes to the tool strip and the rest
+  /// to this menu, so the title is not squeezed out.
+  static bool _phone(BuildContext context) => MediaQuery.sizeOf(context).width < 600;
+
+  Widget _phoneMenu(BuildContext context) => PopupMenuButton<String>(
+    tooltip: 'Mais',
+    onSelected: (v) => _phoneAction(context, v),
+    itemBuilder: (_) => [
+      PopupMenuItem(
+        value: 'guide',
+        child: ListTile(
+          leading: const Icon(Icons.record_voice_over_outlined),
+          title: Text(_guide.active ? 'Fechar a leitura guiada' : 'Leitura guiada'),
+        ),
+      ),
+      CheckedPopupMenuItem(
+        value: 'panel',
+        checked: _mode.value == TranslationMode.panel,
+        child: const Text('Traduzir no painel'),
+      ),
+      CheckedPopupMenuItem(
+        value: 'page',
+        checked: _mode.value == TranslationMode.overPage,
+        child: const Text('Traduzir sobre a página'),
+      ),
+      if (_mode.value != TranslationMode.off) const PopupMenuItem(value: 'off', child: Text('Desligar a tradução')),
+      const PopupMenuDivider(),
+      const PopupMenuItem(
+        value: 'highlights',
+        child: ListTile(leading: Icon(Icons.format_list_bulleted), title: Text('Destaques deste arquivo')),
+      ),
+    ],
+  );
+
+  void _phoneAction(BuildContext context, String action) {
+    if (action == 'guide') _toggleGuide();
+    if (action == 'panel') _translate(TranslationMode.panel);
+    if (action == 'page') _translate(TranslationMode.overPage);
+    if (action == 'off') _translate(TranslationMode.off);
+    if (action == 'highlights') Scaffold.of(context).openEndDrawer();
+  }
+
   /// Guided reading: the voice reads from the page on screen; tapping a word translates it.
   void _toggleGuide() {
     if (_guide.active) {
@@ -228,6 +270,7 @@ class _ReaderScreenState extends State<ReaderScreen> {
         appBar: AppBar(
           title: Text(widget.file.title, overflow: TextOverflow.ellipsis),
           actions: [
+            if (!_phone(context)) ...[
             ListenableBuilder(
               listenable: _guide,
               builder: (context, _) => IconButton(
@@ -262,6 +305,7 @@ class _ReaderScreenState extends State<ReaderScreen> {
               ],
             ),
             ActiveProjectButton(api: widget.api, onLinkPage: _linkPage),
+            ],
             ListenableBuilder(
               listenable: _annotator,
               builder: (context, _) => Row(
@@ -280,15 +324,24 @@ class _ReaderScreenState extends State<ReaderScreen> {
                 ],
               ),
             ),
-            Builder(
-              builder: (context) => IconButton(
-                tooltip: 'Destaques deste arquivo',
-                icon: const Icon(Icons.format_list_bulleted),
-                onPressed: () => Scaffold.of(context).openEndDrawer(),
+            if (_phone(context))
+              Builder(builder: _phoneMenu)
+            else
+              Builder(
+                builder: (context) => IconButton(
+                  tooltip: 'Destaques deste arquivo',
+                  icon: const Icon(Icons.format_list_bulleted),
+                  onPressed: () => Scaffold.of(context).openEndDrawer(),
+                ),
               ),
-            ),
           ],
-          bottom: PreferredSize(preferredSize: const Size.fromHeight(52), child: _Toolbar(_toolbox)),
+          bottom: PreferredSize(
+            preferredSize: const Size.fromHeight(52),
+            child: _Toolbar(
+              _toolbox,
+              leading: _phone(context) ? ActiveProjectButton(api: widget.api, onLinkPage: _linkPage) : null,
+            ),
+          ),
         ),
         endDrawer: Drawer(
           width: 360,
@@ -472,9 +525,12 @@ class _SaveIcon extends StatelessWidget {
 
 /// Tools, color, thickness, ruler and "só caneta", in a strip that scrolls horizontally on the phone.
 class _Toolbar extends StatelessWidget {
-  const _Toolbar(this.toolbox);
+  const _Toolbar(this.toolbox, {this.leading});
 
   final ReaderToolbox toolbox;
+
+  /// Shown before the tools (the active project on the phone).
+  final Widget? leading;
 
   @override
   Widget build(BuildContext context) => ListenableBuilder(
@@ -488,6 +544,7 @@ class _Toolbar extends StatelessWidget {
           scrollDirection: Axis.horizontal,
           padding: const EdgeInsets.symmetric(horizontal: 8),
           children: [
+            if (leading != null) ...[Center(child: leading), const VerticalDivider(indent: 10, endIndent: 10)],
             for (final option in Tool.values)
               IconButton(
                 tooltip: option.label,

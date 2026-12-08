@@ -27,7 +27,7 @@ class CostsTab extends StatelessWidget {
         byEp.add(p as Json);
       }
       return ListView(
-        padding: const EdgeInsets.all(24),
+        padding: sPagePadding(context),
         children: [
           _StatusCards(d: d),
           const SizedBox(height: 24),
@@ -149,10 +149,11 @@ class _StackedDaily extends StatelessWidget {
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         SectionLabel('Custo por dia (R\$)', trailing: Text('média diária: ${reais(average)}', style: SText.monoSm)),
-        Row(
+        Wrap(
+          spacing: 16,
+          runSpacing: 4,
           children: [
             const _Legend(color: SColors.success, text: 'LLM local (energia, estimativa)'),
-            const SizedBox(width: 16),
             _Legend(color: SColors.amber, text: 'Claude (US\$ × ${local['cotacao_usd']})'),
           ],
         ),

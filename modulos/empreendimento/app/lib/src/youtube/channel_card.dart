@@ -150,11 +150,11 @@ class _ChannelCardState extends State<ChannelCard> {
                     const SizedBox(height: 6),
                     _NextDelivery(production: widget.production, active: isActive(channel)),
                     const SizedBox(height: 12),
-                    Row(
+                    Wrap(
+                      alignment: WrapAlignment.spaceBetween,
                       children: [
                         if (widget.onStudio != null)
                           TextButton(onPressed: widget.onStudio, child: const Text('Estúdio de Estilo')),
-                        const Spacer(),
                         TextButton(onPressed: widget.onOpen, child: const Text('Entrar no canal →')),
                       ],
                     ),

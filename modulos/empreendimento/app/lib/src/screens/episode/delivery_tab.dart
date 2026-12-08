@@ -44,12 +44,12 @@ class DeliveryTab extends StatelessWidget {
         final checks = _Checks(episode: data.episode, kit: data.kit);
         if (box.maxWidth < 1000) {
           return ListView(
-            padding: const EdgeInsets.all(24),
+            padding: sPagePadding(context),
             children: [checks, const SizedBox(height: 16), left, const SizedBox(height: 16), right],
           );
         }
         return ListView(
-          padding: const EdgeInsets.all(24),
+          padding: sPagePadding(context),
           children: [
             checks,
             const SizedBox(height: 16),
@@ -648,8 +648,8 @@ class _KitState extends State<_Kit> {
         borderRadius: sControlRadius,
         border: Border.all(color: SColors.success),
       ),
-      child: Row(
-        mainAxisSize: MainAxisSize.min,
+      child: Wrap(
+        crossAxisAlignment: WrapCrossAlignment.center,
         children: [
           const Icon(Icons.check_circle, size: 18, color: SColors.success),
           const SizedBox(width: 8),
@@ -674,15 +674,28 @@ class _SettingRow extends StatelessWidget {
   final Widget child;
 
   @override
-  Widget build(BuildContext context) => Padding(
-    padding: const EdgeInsets.only(bottom: 10),
-    child: Row(
-      children: [
-        SizedBox(width: 130, child: Text(label, style: SText.bodySm)),
-        Expanded(child: child),
-      ],
-    ),
-  );
+  Widget build(BuildContext context) {
+    // phone: label above the control, so wide controls (segmented buttons) keep the full card width
+    if (isPhone(context)) {
+      return Padding(
+        padding: const EdgeInsets.only(bottom: 12),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          spacing: 4,
+          children: [Text(label, style: SText.bodySm), child],
+        ),
+      );
+    }
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 10),
+      child: Row(
+        children: [
+          SizedBox(width: 130, child: Text(label, style: SText.bodySm)),
+          Expanded(child: child),
+        ],
+      ),
+    );
+  }
 }
 
 class _Field extends StatelessWidget {

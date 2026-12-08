@@ -64,9 +64,9 @@ class _Scene3dTabState extends State<Scene3dTab> {
 
   @override
   Widget build(BuildContext context) => ListView(
-    padding: const EdgeInsets.all(24),
+    padding: sPagePadding(context),
     children: [
-      Text('Animação 3D', style: SText.headline),
+      Text('Animação 3D', style: sHeadlineOf(context)),
       const SizedBox(height: 4),
       Text('Blender • roteiro de planos → cada plano → tempos → crítica visual → render', style: SText.bodySm),
       const SizedBox(height: 16),
@@ -113,23 +113,12 @@ class _Scene3dTabState extends State<Scene3dTab> {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        Row(
+        MetricRow(
           children: [
-            Expanded(
-              child: MetricCard(label: 'Animações', value: '${items.length}'),
-            ),
-            const SizedBox(width: 16),
-            Expanded(
-              child: MetricCard(label: 'Planos', value: '$shots'),
-            ),
-            const SizedBox(width: 16),
-            Expanded(
-              child: MetricCard(label: 'Quadros conferidos', value: '$checks', detail: 'crítico visual'),
-            ),
-            const SizedBox(width: 16),
-            Expanded(
-              child: MetricCard(label: 'Renderizadas', value: '$rendered', detail: 'Cycles', color: SColors.success),
-            ),
+            MetricCard(label: 'Animações', value: '${items.length}'),
+            MetricCard(label: 'Planos', value: '$shots'),
+            MetricCard(label: 'Quadros conferidos', value: '$checks', detail: 'crítico visual'),
+            MetricCard(label: 'Renderizadas', value: '$rendered', detail: 'Cycles', color: SColors.success),
           ],
         ),
         const SizedBox(height: 24),
@@ -258,7 +247,7 @@ class _SceneDetailState extends State<_SceneDetail> {
       return Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Text('${scene['title']}', style: SText.headline),
+          Text('${scene['title']}', style: sHeadlineOf(context)),
           const SizedBox(height: 4),
           Text('${scene['slug']} • atualizado ${scene['updated']}', style: SText.monoSm),
           const SizedBox(height: 16),
