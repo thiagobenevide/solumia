@@ -23,7 +23,16 @@ if [ ! -x "$repo/infra/scripts/install_vps" ]; then
         [ -x "$d/infra/scripts/install_vps" ] && repo="$d" && break
     done
 fi
-[ -x "$repo/infra/scripts/install_vps" ] || { echo "✗ repository not found on the VPS" >&2; exit 1; }
+if [ ! -x "$repo/infra/scripts/install_vps" ]; then
+    # Installed by the configurator: code in /opt/solumia/fonte, no git; it is updated by sending it again.
+    if [ -f /opt/solumia/compose.yml ] && [ ! -d /opt/solumia/.git ]; then
+        echo "✗ this VPS was installed by the Solumia configurator (/opt/solumia, no git):" >&2
+        echo "  update it from the configurator (VPS → install again; it resends the code and rebuilds)" >&2
+    else
+        echo "✗ repository not found on the VPS" >&2
+    fi
+    exit 1
+fi
 cd "$repo"
 echo "▶ $repo: $(git log --oneline -1)"
 git fetch -q origin
