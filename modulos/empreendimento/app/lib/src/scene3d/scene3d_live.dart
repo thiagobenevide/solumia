@@ -110,7 +110,7 @@ class _StoryboardLive extends StatelessWidget {
         TypingText(
           '${data['title'] ?? ''}',
           typing: !data.containsKey('background') && !data.containsKey('objects'),
-          style: SText.headline,
+          style: sHeadlineOf(context),
         ),
         if (world.isNotEmpty) ...[
           const SizedBox(height: 8),
@@ -482,15 +482,17 @@ class _ShotStrip extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     if (shots.isEmpty) return Text('Os planos aparecem depois do elenco.', style: SText.bodySm);
+    return LayoutBuilder(builder: (context, box) => _strip(box.maxWidth / shots.length < 90));
+  }
+
+  /// [scroll]: too many shots for the width (phone), so each one gets a readable width and the strip scrolls.
+  Widget _strip(bool scroll) {
     final cards = <Widget>[];
     for (var i = 0; i < shots.length; i++) {
       final shot = shots[i];
       final seconds = shot['seconds'] is num ? (shot['seconds'] as num).toDouble() : 7.5;
       final newest = writing && i == shots.length - 1;
-      cards.add(
-        Expanded(
-          flex: (seconds * 10).round().clamp(10, 200),
-          child: TweenAnimationBuilder<double>(
+      final card = TweenAnimationBuilder<double>(
             key: ValueKey('shot-$i'),
             tween: Tween(begin: 0, end: 1),
             duration: const Duration(milliseconds: 360),
@@ -507,7 +509,12 @@ class _ShotStrip extends StatelessWidget {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Text('P${i + 1} • ${seconds.toStringAsFixed(1)} s • ${shot['subject'] ?? ''}', style: SText.monoSm),
+                  Text(
+                    'P${i + 1} • ${seconds.toStringAsFixed(1)} s • ${shot['subject'] ?? ''}',
+                    style: SText.monoSm,
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                  ),
                   const SizedBox(height: 4),
                   Expanded(
                     child: TypingText(
@@ -520,10 +527,15 @@ class _ShotStrip extends StatelessWidget {
                 ],
               ),
             ),
-          ),
-        ),
       );
+      final flex = (seconds * 10).round().clamp(10, 200);
+      if (scroll) {
+        cards.add(SizedBox(width: 90 + flex * 0.6, child: card));
+      } else {
+        cards.add(Expanded(flex: flex, child: card));
+      }
     }
+    if (scroll) return SingleChildScrollView(scrollDirection: Axis.horizontal, child: Row(children: cards));
     return Row(children: cards);
   }
 }
@@ -549,34 +561,9 @@ class _ShotPlanLive extends StatelessWidget {
       key: const ValueKey('shot'),
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        Text('Planejando ${detail.replaceFirst('shot', 'plano')}', style: SText.headline),
+        Text('Planejando ${detail.replaceFirst('shot', 'plano')}', style: sHeadlineOf(context)),
         const SizedBox(height: 12),
-        Row(
-          children: [
-            for (final (label, value, icon) in camera)
-              Expanded(
-                child: Padding(
-                  padding: const EdgeInsets.only(right: 8),
-                  child: SCard(
-                    padding: const EdgeInsets.all(12),
-                    child: Row(
-                      children: [
-                        Icon(icon, size: 20, color: SColors.amber),
-                        const SizedBox(width: 8),
-                        Column(
-                          crossAxisAlignment: CrossAxisAlignment.start,
-                          children: [
-                            Text(label.toUpperCase(), style: SText.labelSm),
-                            Text(value, style: SText.labelLg),
-                          ],
-                        ),
-                      ],
-                    ),
-                  ),
-                ),
-              ),
-          ],
-        ),
+        _cameraCards(context, camera),
         const SizedBox(height: 12),
         const SectionLabel('Legendas'),
         if (captions.isEmpty) Text('—', style: SText.bodySm),
@@ -591,7 +578,9 @@ class _ShotPlanLive extends StatelessWidget {
         for (var i = 0; i < actions.length; i++)
           Padding(
             padding: const EdgeInsets.only(bottom: 6),
-            child: Row(
+            child: Wrap(
+              crossAxisAlignment: WrapCrossAlignment.center,
+              runSpacing: 4,
               children: [
                 _Chip('${actions[i]['kind'] ?? '…'}', i == actions.length - 1 ? SColors.amber : SColors.success),
                 const SizedBox(width: 8),
@@ -607,6 +596,39 @@ class _ShotPlanLive extends StatelessWidget {
           ),
       ],
     );
+  }
+
+  /// Framing, angle and move side by side; stacked on the phone, where three cards would cut the labels.
+  Widget _cameraCards(BuildContext context, List<(String, String, IconData)> camera) {
+    final cards = <Widget>[];
+    for (final (label, value, icon) in camera) {
+      cards.add(
+        SCard(
+          padding: const EdgeInsets.all(12),
+          child: Row(
+            children: [
+              Icon(icon, size: 20, color: SColors.amber),
+              const SizedBox(width: 8),
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(label.toUpperCase(), style: SText.labelSm, maxLines: 1, overflow: TextOverflow.ellipsis),
+                    Text(value, style: SText.labelLg, maxLines: 1, overflow: TextOverflow.ellipsis),
+                  ],
+                ),
+              ),
+            ],
+          ),
+        ),
+      );
+    }
+    if (isPhone(context)) return Column(spacing: 8, children: cards);
+    final row = <Widget>[];
+    for (final c in cards) {
+      row.add(Expanded(child: Padding(padding: const EdgeInsets.only(right: 8), child: c)));
+    }
+    return Row(children: row);
   }
 }
 
@@ -625,7 +647,7 @@ class _CheckLive extends StatelessWidget {
       key: const ValueKey('check'),
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        Text('Crítico visual conferindo os quadros', style: SText.headline),
+        Text('Crítico visual conferindo os quadros', style: sHeadlineOf(context)),
         const SizedBox(height: 12),
         Wrap(
           spacing: 8,

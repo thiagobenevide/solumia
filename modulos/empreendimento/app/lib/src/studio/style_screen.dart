@@ -429,22 +429,40 @@ class _StyleScreenState extends State<StyleScreen> with SingleTickerProviderStat
     );
   }
 
-  Widget _sourceLine(String role, String label) {
+  /// Role × font table; on a narrow panel each role becomes a stacked block (label and size, font, sample).
+  Widget _sourceTable(bool narrow, ThemeData tema) {
+    final children = <Widget>[];
+    if (!narrow) {
+      children.add(
+        const Row(
+          spacing: 16,
+          children: [
+            SizedBox(width: 150, child: _Label('Papel')),
+            SizedBox(width: 230, child: _Label('Fonte')),
+            Expanded(child: _Label('Amostra')),
+            SizedBox(width: 90, child: _Label('Tamanho')),
+          ],
+        ),
+      );
+    }
+    for (final MapEntry(key: k, value: label) in _sourceRoles.entries) {
+      children.add(_sourceLine(k, label, narrow: narrow));
+    }
+    children.add(const SizedBox(height: 6));
+    children.add(
+      Text('Tamanhos em px para 1080p. O 9:16 usa a mesma escala relativa à largura.', style: tema.textTheme.bodySmall),
+    );
+    return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: children);
+  }
+
+  Widget _sourceLine(String role, String label, {bool narrow = false}) {
     final current = '${_skin[role] ?? _skin['fonte_destaque']}';
     final names = [for (final f in _sources) '${f['nome']}'];
     final outside = names.isNotEmpty && !names.contains(current);
     final size = ((_e!['tamanhos'] as Json)[role] as List?) ?? const [];
     final dest = _palette['destaque']!;
     final sample = _samples[role]!;
-    return Padding(
-      padding: const EdgeInsets.symmetric(vertical: 4),
-      child: Row(
-        spacing: 16,
-        children: [
-          SizedBox(width: 150, child: Text(label)),
-          SizedBox(
-            width: 230,
-            child: DropdownButtonFormField<String>(
+    final dropdown = DropdownButtonFormField<String>(
               initialValue: outside ? null : current,
               isExpanded: true,
               hint: Text('$current (fora do catálogo)'),
@@ -457,41 +475,67 @@ class _StyleScreenState extends State<StyleScreen> with SingleTickerProviderStat
                   ),
               ],
               onChanged: _locked ? null : (v) => setState(() => _skin[role] = v),
+    );
+    final preview = Text.rich(
+      TextSpan(
+        children: [
+          for (final (i, part) in sample.split(RegExp(r'(?=ESSE)|(?<=ESSE)|(?=81,7%)|(?<=81,7%)')).indexed)
+            TextSpan(
+              text: part,
+              style: TextStyle(color: part == 'ESSE' || (part == '81,7%' && i == 0) ? dest : null),
             ),
-          ),
-          Expanded(
-            child: Text.rich(
-              TextSpan(
-                children: [
-                  for (final (i, part) in sample.split(RegExp(r'(?=ESSE)|(?<=ESSE)|(?=81,7%)|(?<=81,7%)')).indexed)
-                    TextSpan(
-                      text: part,
-                      style: TextStyle(color: part == 'ESSE' || (part == '81,7%' && i == 0) ? dest : null),
-                    ),
-                ],
-              ),
-              overflow: TextOverflow.ellipsis,
-              style: TextStyle(
-                fontFamily: 'Estudio-$current',
-                fontSize: role == 'fonte_destaque' ? 26 : 20,
-                fontWeight: role == 'fonte_legenda' ? FontWeight.w800 : FontWeight.w500,
-              ),
+        ],
+      ),
+      overflow: TextOverflow.ellipsis,
+      style: TextStyle(
+        fontFamily: 'Estudio-$current',
+        fontSize: role == 'fonte_destaque' ? 26 : 20,
+        fontWeight: role == 'fonte_legenda' ? FontWeight.w800 : FontWeight.w500,
+      ),
+    );
+    final sizeField = SizedBox(
+      width: 90,
+      child: TextFormField(
+        key: ValueKey('tam$role${_e!['versao']}'),
+        initialValue: size.length == 2 ? '${size[0]}–${size[1]}' : '',
+        enabled: !_locked,
+        style: const TextStyle(fontFamily: 'monospace'),
+        decoration: const InputDecoration(isDense: true, border: OutlineInputBorder()),
+        onChanged: (v) {
+          final n = RegExp(r'\d+').allMatches(v).map((m) => int.parse(m[0]!)).toList();
+          if (n.length == 2) (_e!['tamanhos'] as Json)[role] = n;
+        },
+      ),
+    );
+    if (narrow) {
+      return Padding(
+        padding: const EdgeInsets.symmetric(vertical: 8),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          spacing: 8,
+          children: [
+            Row(
+              spacing: 12,
+              children: [
+                Expanded(child: Text(label)),
+                sizeField,
+              ],
             ),
-          ),
-          SizedBox(
-            width: 90,
-            child: TextFormField(
-              key: ValueKey('tam$role${_e!['versao']}'),
-              initialValue: size.length == 2 ? '${size[0]}–${size[1]}' : '',
-              enabled: !_locked,
-              style: const TextStyle(fontFamily: 'monospace'),
-              decoration: const InputDecoration(isDense: true, border: OutlineInputBorder()),
-              onChanged: (v) {
-                final n = RegExp(r'\d+').allMatches(v).map((m) => int.parse(m[0]!)).toList();
-                if (n.length == 2) (_e!['tamanhos'] as Json)[role] = n;
-              },
-            ),
-          ),
+            dropdown,
+            preview,
+          ],
+        ),
+      );
+    }
+    return Padding(
+      padding: const EdgeInsets.symmetric(vertical: 4),
+      child: Row(
+        spacing: 16,
+        children: [
+          SizedBox(width: 150, child: Text(label)),
+          SizedBox(width: 230, child: dropdown),
+          Expanded(child: preview),
+          sizeField,
         ],
       ),
     );
@@ -751,22 +795,8 @@ class _StyleScreenState extends State<StyleScreen> with SingleTickerProviderStat
       _Panel(
         titulo: 'Fontes',
         acao: OutlinedButton(onPressed: _sendSource, child: const Text('Enviar fonte')),
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.stretch,
-          children: [
-            const Row(
-              spacing: 16,
-              children: [
-                SizedBox(width: 150, child: _Label('Papel')),
-                SizedBox(width: 230, child: _Label('Fonte')),
-                Expanded(child: _Label('Amostra')),
-                SizedBox(width: 90, child: _Label('Tamanho')),
-              ],
-            ),
-            for (final MapEntry(key: k, value: label) in _sourceRoles.entries) _sourceLine(k, label),
-            const SizedBox(height: 6),
-            Text('Tamanhos em px para 1080p. O 9:16 usa a mesma escala relativa à largura.', style: tema.textTheme.bodySmall),
-          ],
+        child: LayoutBuilder(
+          builder: (context, box) => _sourceTable(box.maxWidth < 640, tema),
         ),
       ),
       LayoutBuilder(
@@ -1279,20 +1309,27 @@ class _StyleTitle extends StatelessWidget {
       crossAxisAlignment: CrossAxisAlignment.start,
       mainAxisSize: MainAxisSize.min,
       children: [
-        Text('YouTube / ${style['canal'] ?? ''} / Estúdio de Estilo', style: SText.bodySm),
+        Text(
+          'YouTube / ${style['canal'] ?? ''} / Estúdio de Estilo',
+          style: SText.bodySm,
+          maxLines: 1,
+          overflow: TextOverflow.ellipsis,
+        ),
         const SizedBox(height: 2),
         Row(
           children: [
-            Flexible(child: Text('${style['nome']}', style: SText.headline, overflow: TextOverflow.ellipsis)),
+            Flexible(child: Text('${style['nome']}', style: sHeadlineOf(context), overflow: TextOverflow.ellipsis)),
             const SizedBox(width: 12),
-            Container(
-              padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
-              decoration: BoxDecoration(
-                color: color.withValues(alpha: 0.12),
-                borderRadius: BorderRadius.circular(999),
-                border: Border.all(color: color.withValues(alpha: 0.5)),
+            Flexible(
+              child: Container(
+                padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
+                decoration: BoxDecoration(
+                  color: color.withValues(alpha: 0.12),
+                  borderRadius: BorderRadius.circular(999),
+                  border: Border.all(color: color.withValues(alpha: 0.5)),
+                ),
+                child: Text(status, style: SText.monoSm.copyWith(color: color), maxLines: 1, overflow: TextOverflow.ellipsis),
               ),
-              child: Text(status, style: SText.monoSm.copyWith(color: color)),
             ),
           ],
         ),

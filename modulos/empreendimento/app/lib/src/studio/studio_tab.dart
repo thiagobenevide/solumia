@@ -54,7 +54,15 @@ class _StudioTabState extends State<StudioTab> {
               ],
             );
           }
-          return ListView(children: [SizedBox(height: 300, child: menu), const Divider(), SizedBox(height: 900, child: content)]);
+          // narrow: channels as a sideways strip on top and the open channel fills the rest (one scroll only)
+          final strip = _ChannelStrip(
+            channels: list,
+            selecionado: sel?['canal'] as String?,
+            onChoose: (c) => setState(() => _channel = c),
+            onAdd: () => _add(recarregar),
+            api: widget.api,
+          );
+          return Column(children: [strip, const Divider(height: 1), Expanded(child: content)]);
         },
       );
     },
@@ -126,6 +134,79 @@ class _Channels extends StatelessWidget {
       ),
     ],
   );
+}
+
+/// Phone version of [_Channels]: add button, one chip per channel and the studio pages in a menu.
+class _ChannelStrip extends StatelessWidget {
+  const _ChannelStrip({
+    required this.channels,
+    required this.selecionado,
+    required this.onChoose,
+    required this.onAdd,
+    required this.api,
+  });
+
+  final List<Json> channels;
+  final String? selecionado;
+  final ValueChanged<String> onChoose;
+  final VoidCallback onAdd;
+  final ApiEsteira api;
+
+  @override
+  Widget build(BuildContext context) {
+    final children = <Widget>[
+      IconButton.filled(tooltip: 'Adicionar canal', onPressed: onAdd, icon: const Icon(Icons.add)),
+    ];
+    for (final c in channels) {
+      final styles = c['estilos'] as List;
+      children.add(
+        ChoiceChip(
+          avatar: CircleAvatar(backgroundColor: color(styles.isEmpty ? null : styles.first['destaque'] as String)),
+          label: Text('${c['canal']}'),
+          tooltip: '${styles.length} template(s) · ${c['episodios']} episódio(s)',
+          selected: c['canal'] == selecionado,
+          showCheckmark: false,
+          onSelected: (_) => onChoose(c['canal'] as String),
+        ),
+      );
+    }
+    return SizedBox(
+      height: 56,
+      child: Row(
+        children: [
+          Expanded(
+            child: ListView(
+              scrollDirection: Axis.horizontal,
+              padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
+              children: [
+                for (final w in children) Padding(padding: const EdgeInsets.only(right: 8), child: w),
+              ],
+            ),
+          ),
+          PopupMenuButton<String>(
+            tooltip: 'Páginas do estúdio',
+            onSelected: (v) => _open(context, v),
+            itemBuilder: (_) => const [
+              PopupMenuItem(value: 'system', child: Text('Dependências do motor')),
+              PopupMenuItem(value: 'library', child: Text('Acervo de peças')),
+              PopupMenuItem(value: 'factory', child: Text('Fábrica de peças')),
+            ],
+          ),
+        ],
+      ),
+    );
+  }
+
+  void _open(BuildContext context, String page) {
+    final route = MaterialPageRoute<void>(builder: (_) => _pageOf(page));
+    Navigator.push(context, route);
+  }
+
+  Widget _pageOf(String page) {
+    if (page == 'system') return SystemScreen(api: api);
+    if (page == 'library') return LibraryScreen(api: api);
+    return FactoryScreen(api: api);
+  }
 }
 
 /// `#rrggbb` color → [Color] (grey if empty or invalid).

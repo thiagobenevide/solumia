@@ -207,8 +207,7 @@ class _Agent extends StatelessWidget {
                 children: [
                   Icon(iconOf(who), color: color),
                   const SizedBox(width: 8),
-                  Text(titulo, style: t.titleMedium),
-                  const Spacer(),
+                  Expanded(child: Text(titulo, style: t.titleMedium, overflow: TextOverflow.ellipsis)),
                   Chip(
                     visualDensity: VisualDensity.compact,
                     label: Text(c != null ? 'trabalhando' : 'ocioso'),

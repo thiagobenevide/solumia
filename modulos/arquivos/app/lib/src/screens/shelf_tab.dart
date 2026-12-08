@@ -419,6 +419,9 @@ class _ShelfTabState extends State<ShelfTab> with SingleTickerProviderStateMixin
   Widget _topBar() {
     final unclassified = _countWhere((i) => i.material == null);
     final running = _organizing?.running ?? false;
+    // phone: the two actions become icon buttons so the search keeps a usable width
+    final compact = MediaQuery.sizeOf(context).width < 600;
+    final organizeLabel = unclassified > 0 ? 'Organizar com o Claude ($unclassified)' : 'Organizar com o Claude';
     return Padding(
       padding: const EdgeInsets.fromLTRB(12, 12, 12, 10),
       child: Row(
@@ -440,11 +443,22 @@ class _ShelfTabState extends State<ShelfTab> with SingleTickerProviderStateMixin
               onChanged: (v) => setState(() => _search = v),
             ),
           ),
-          FilledButton.tonalIcon(
-            onPressed: running ? null : _organize,
-            icon: const Icon(Icons.auto_awesome, size: 18),
-            label: Text(unclassified > 0 ? 'Organizar com o Claude ($unclassified)' : 'Organizar com o Claude'),
-          ),
+          if (compact)
+            Badge(
+              isLabelVisible: unclassified > 0,
+              label: Text('$unclassified'),
+              child: IconButton.filledTonal(
+                tooltip: organizeLabel,
+                onPressed: running ? null : _organize,
+                icon: const Icon(Icons.auto_awesome),
+              ),
+            )
+          else
+            FilledButton.tonalIcon(
+              onPressed: running ? null : _organize,
+              icon: const Icon(Icons.auto_awesome, size: 18),
+              label: Text(organizeLabel),
+            ),
           PopupMenuButton<String>(
             tooltip: 'Mais',
             onSelected: (_) => _organize(all: true),
@@ -452,11 +466,18 @@ class _ShelfTabState extends State<ShelfTab> with SingleTickerProviderStateMixin
               PopupMenuItem(value: 'todos', child: Text('Reclassificar e resumir tudo com o Claude')),
             ],
           ),
-          FilledButton.icon(
-            onPressed: _sending == null ? _import : null,
-            icon: const Icon(Icons.upload_file, size: 18),
-            label: Text(_sending ?? 'Importar PDF/Livro'),
-          ),
+          if (compact)
+            IconButton.filled(
+              tooltip: _sending ?? 'Importar PDF/Livro',
+              onPressed: _sending == null ? _import : null,
+              icon: const Icon(Icons.upload_file),
+            )
+          else
+            FilledButton.icon(
+              onPressed: _sending == null ? _import : null,
+              icon: const Icon(Icons.upload_file, size: 18),
+              label: Text(_sending ?? 'Importar PDF/Livro'),
+            ),
         ],
       ),
     );
@@ -496,9 +517,13 @@ class _ShelfTabState extends State<ShelfTab> with SingleTickerProviderStateMixin
   Widget _rows(List<LiteratureItem> visible, double width, double height, bool narrow) {
     var columns = ((width - 24) / slotWidth).floor();
     if (columns < 1) columns = 1;
+    // phone: at least two books per plank, the covers shrunk to fit
+    if (columns < 2) columns = 2;
+    var scale = (width - 24) / columns / slotWidth;
+    if (scale > 1) scale = 1;
     var rowCount = (visible.length / columns).ceil();
     // empty planks down to the bottom: it reads as a bookcase, not as a list
-    final fill = (height / rowHeight).ceil();
+    final fill = (height / _rowHeight(scale)).ceil();
     if (rowCount < fill) rowCount = fill;
     return RefreshIndicator(
       onRefresh: _load,
@@ -507,16 +532,18 @@ class _ShelfTabState extends State<ShelfTab> with SingleTickerProviderStateMixin
         itemCount: rowCount,
         itemBuilder: (context, r) {
           final start = r * columns;
-          if (start >= visible.length) return _row(const [], start, visible.length, narrow);
+          if (start >= visible.length) return _row(const [], start, visible.length, narrow, scale);
           var end = start + columns;
           if (end > visible.length) end = visible.length;
-          return _row(visible.sublist(start, end), start, visible.length, narrow);
+          return _row(visible.sublist(start, end), start, visible.length, narrow, scale);
         },
       ),
     );
   }
 
-  Widget _row(List<LiteratureItem> row, int firstIndex, int total, bool narrow) {
+  static double _rowHeight(double scale) => coverHeight * scale + 44 + plankHeight;
+
+  Widget _row(List<LiteratureItem> row, int firstIndex, int total, bool narrow, double scale) {
     final slots = <Widget>[];
     for (var k = 0; k < row.length; k++) {
       final item = row[k];
@@ -527,6 +554,7 @@ class _ShelfTabState extends State<ShelfTab> with SingleTickerProviderStateMixin
           thumbnail: _thumb(item),
           headers: widget.api.cabecalhos,
           selected: item.id == _selectedId,
+          scale: scale,
           entry: _entry,
           order: total == 0 ? 0 : (firstIndex + k) / total,
           onTap: (rect) => _select(item, rect, narrow: narrow),
@@ -538,7 +566,7 @@ class _ShelfTabState extends State<ShelfTab> with SingleTickerProviderStateMixin
       );
     }
     return SizedBox(
-      height: rowHeight,
+      height: _rowHeight(scale),
       child: Stack(
         children: [
           const Positioned.fill(child: ShelfBackdrop()),
@@ -565,6 +593,7 @@ class _ShelfSlot extends StatefulWidget {
     required this.thumbnail,
     required this.headers,
     required this.selected,
+    this.scale = 1,
     required this.entry,
     required this.order,
     required this.onTap,
@@ -575,6 +604,7 @@ class _ShelfSlot extends StatefulWidget {
   final Uri? thumbnail;
   final Map<String, String> headers;
   final bool selected;
+  final double scale;
   final Animation<double> entry;
   final double order;
   final ValueChanged<Rect> onTap;
@@ -613,7 +643,7 @@ class _ShelfSlotState extends State<_ShelfSlot> {
     final start = (widget.order * 0.6).clamp(0.0, 0.6);
     final entry = CurvedAnimation(parent: widget.entry, curve: Interval(start, start + 0.4, curve: Curves.easeOutBack));
     return SizedBox(
-      width: slotWidth,
+      width: slotWidth * widget.scale,
       child: Center(
         child: AnimatedBuilder(
           animation: entry,
@@ -650,7 +680,12 @@ class _ShelfSlotState extends State<_ShelfSlot> {
                 child: Tooltip(
                   message: widget.item.title,
                   waitDuration: const Duration(milliseconds: 600),
-                  child: ShelfCover(item: widget.item, thumbnail: widget.thumbnail, headers: widget.headers),
+                  child: ShelfCover(
+                    item: widget.item,
+                    thumbnail: widget.thumbnail,
+                    headers: widget.headers,
+                    scale: widget.scale,
+                  ),
                 ),
               ),
             ),

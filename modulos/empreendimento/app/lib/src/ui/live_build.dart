@@ -75,16 +75,29 @@ class LiveHeader extends StatelessWidget {
         _Tag('${call.tokens} tokens • ${call.tokensPerSecond.toStringAsFixed(0)} tok/s', SColors.textSecondary),
       );
     }
-    return Row(
+    final head = Row(
       children: [
         const PulseDot(color: SColors.amber),
         const SizedBox(width: 8),
-        Text(title, style: SText.titleMd),
+        Flexible(child: Text(title, style: SText.titleMd, maxLines: 1, overflow: TextOverflow.ellipsis)),
         const SizedBox(width: 10),
         Flexible(
           child: Text(live.detail, maxLines: 1, overflow: TextOverflow.ellipsis, style: SText.monoSm),
         ),
-        const Spacer(),
+      ],
+    );
+    // narrow: the engine/model/speed chips go to a second line instead of squeezing the title
+    if (isPhone(context)) {
+      return Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        spacing: 6,
+        children: [head, Wrap(spacing: 6, runSpacing: 6, children: chips)],
+      );
+    }
+    return Row(
+      children: [
+        Expanded(child: head),
+        const SizedBox(width: 10),
         Wrap(spacing: 6, children: chips),
       ],
     );

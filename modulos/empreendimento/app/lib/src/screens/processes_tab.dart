@@ -69,12 +69,18 @@ class _ProcessesTabState extends State<ProcessesTab> {
         );
       }
       return ListView(
-        padding: const EdgeInsets.all(24),
+        padding: sPagePadding(context),
         children: [
-          Wrap(
-            spacing: 16,
-            runSpacing: 16,
-            children: [for (final c in cards) SizedBox(width: 280, child: c)],
+          LayoutBuilder(
+            builder: (context, box) {
+              // narrow: two cards per row instead of one tall column
+              final width = box.maxWidth < 620 ? (box.maxWidth - 12) / 2 : 280.0;
+              return Wrap(
+                spacing: 12,
+                runSpacing: 12,
+                children: [for (final c in cards) SizedBox(width: width, child: c)],
+              );
+            },
           ),
           const SizedBox(height: 24),
           SCard(
@@ -103,6 +109,8 @@ class _ProcessesTabState extends State<ProcessesTab> {
                 ),
                 if (list.isEmpty)
                   const Padding(padding: EdgeInsets.all(16), child: Empty('Nenhum processo neste filtro.'))
+                else if (isPhone(context))
+                  Column(children: [for (final p in list) _tile(context, p)])
                 else
                   SingleChildScrollView(
                     scrollDirection: Axis.horizontal,
@@ -131,6 +139,48 @@ class _ProcessesTabState extends State<ProcessesTab> {
       );
     },
   );
+
+  /// Phone row: status and command on top, episode/slot/start/duration below, the actions in a menu.
+  Widget _tile(BuildContext context, Json p) {
+    final state = apiState(p['state']);
+    final args = (p['args'] as List? ?? const []);
+    final episode = args.isEmpty ? '—' : '${args.first}';
+    final slot = p['slot'] == 'claude' ? 'Claude' : 'máquina';
+    final when = '${dayHour(_data(p['start']))} • ${duration((p['duration'] as num?)?.toDouble())}';
+    return ListTile(
+      onTap: () => openProcess(context, widget.api, '${p['id']}'),
+      contentPadding: const EdgeInsets.only(left: 16, right: 4),
+      title: Row(
+        spacing: 8,
+        children: [
+          StatusPillS(processLabel(state), processColor(state)),
+          Expanded(
+            child: Text(
+              './dark ${p['command']}',
+              style: SText.monoSm.copyWith(color: SColors.text),
+              overflow: TextOverflow.ellipsis,
+            ),
+          ),
+        ],
+      ),
+      subtitle: Text('$episode • $slot • $when', style: SText.monoSm),
+      trailing: PopupMenuButton<String>(
+        tooltip: 'Ações',
+        itemBuilder: (_) => [
+          if (state == 'rodando') const PopupMenuItem(value: 'cancel', child: Text('Cancelar')),
+          if (_failed.contains(state) || state == 'cancelado') const PopupMenuItem(value: 'retry', child: Text('Tentar de novo')),
+          const PopupMenuItem(value: 'log', child: Text('Ver log')),
+        ],
+        onSelected: (v) => _act(context, p, v),
+      ),
+    );
+  }
+
+  void _act(BuildContext context, Json p, String action) {
+    if (action == 'cancel') _cancel(context, p);
+    if (action == 'retry') _retry(context, p);
+    if (action == 'log') openProcess(context, widget.api, '${p['id']}');
+  }
 
   DataRow _row(BuildContext context, Json p) {
     final state = apiState(p['state']);
