@@ -109,6 +109,52 @@ def cancel(tid):
         _close(target)
 
 
+def prioritize(tid):
+    """Moves a queued task in front of the others of its slot (`_next` takes the first queued one in
+    file order). False when the task is not waiting."""
+    with _lock:
+        queue = _read()
+        target = None
+        for t in queue:
+            if t["id"] == tid:
+                target = t
+        if not target or target["estado"] != "na fila":
+            return False
+        queue.remove(target)
+        slot = target.get("vaga", "machine")
+        index = len(queue)
+        for i, t in enumerate(queue):
+            if t["estado"] == "na fila" and t.get("vaga", "machine") == slot:
+                index = i
+                break
+        queue.insert(index, target)
+        _save(queue)
+        return True
+
+
+def plain_args(args, slot):
+    """Arguments without the `--engine claude` that `add` appends for the Claude slot."""
+    args = list(args)
+    if slot == "claude" and args[-2:] == ["--engine", "claude"]:
+        args = args[:-2]
+    return args
+
+
+def retry(tid):
+    """Queues again a finished task (failed, interrupted or cancelled) with the same command and
+    arguments. None when it is not found, still active or already queued."""
+    with _lock:
+        target = None
+        for t in _read():
+            if t["id"] == tid:
+                target = t
+    if not target or target["estado"] in ("na fila", "rodando"):
+        return None
+    slot = target.get("vaga", "machine")
+    engine = "claude" if slot == "claude" else "local"
+    return add(target["ep"], target["comando"], plain_args(target.get("args", []), slot), engine)
+
+
 def clean_finished():
     with _lock:
         _save([t for t in _read() if t["estado"] in ("na fila", "rodando")])

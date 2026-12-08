@@ -73,3 +73,18 @@ def test_accepts_local_origin_and_domain():
     for origin in ("http://127.0.0.1:8765", "https://solumialocal.thiagobenevide.com"):
         # Rota inexistente: 404 mostra que a trava deixou passar sem mexer na fila real.
         assert c.post("/nao-existe", headers={"origin": origin}).status_code == 404
+
+
+def test_delivery_kit_reads_title_description_and_thumbs(tmp_path, monkeypatch):
+    import json
+
+    from esteira.web import app as painel
+    project = type("P", (), {"cfg": {"video": {"formato": "16:9"}}})
+    monkeypatch.setattr(painel, "_folder", lambda ep: tmp_path)
+    monkeypatch.setattr(painel, "Project", lambda p: project)
+    (tmp_path / "roteiro.json").write_text(json.dumps({"titulo": "Horizonte", "fontes": [{}, {}]}))
+    (tmp_path / "descricao.txt").write_text("Fontes\n• A (2019)\n")
+    (tmp_path / "thumb_1.png").write_bytes(b"x")
+    r = c.get("/api/v1/episodios/canal-001/entrega").json()
+    assert r["titulo"] == "Horizonte" and r["fontes"] == 2 and r["descricao"].startswith("Fontes")
+    assert r["thumb"] is None and r["vagas"][0]["vaga"] == 1 and not r["final"]

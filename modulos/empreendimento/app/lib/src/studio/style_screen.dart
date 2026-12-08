@@ -8,8 +8,11 @@ import 'package:flutter/services.dart';
 import '../api_esteira.dart';
 import '../models.dart';
 import '../screens/util.dart';
+import '../ui/solumia.dart';
 import 'studio_tab.dart' show color;
 import 'piece_preview.dart';
+import 'style_inspector.dart';
+import 'style_preview.dart';
 
 part 'style_tabs.dart';
 
@@ -1113,26 +1116,17 @@ class _StyleScreenState extends State<StyleScreen> with SingleTickerProviderStat
   @override
   Widget build(BuildContext context) {
     final e = _e;
-    final estreita = MediaQuery.sizeOf(context).width < 900;
+    final width = MediaQuery.sizeOf(context).width;
+    final estreita = width < 900;
+    // wide: 3 columns as the reference (section navigator | section | inspector) instead of the tab bar
+    final wide = width >= 1200;
     final siblings = _siblings;
     return DefaultTabController(
       length: _tabSpecs.length,
       child: Scaffold(
         appBar: AppBar(
-          toolbarHeight: 68,
-          title: e == null
-              ? Text(widget.id)
-              : Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text('${e['nome']}'),
-                    Text(
-                      'v${e['versao']} publicada · '
-                      '${e['travado'] == true ? 'travado' : 'editando rascunho v${(e['versao'] as num) + 1}'}',
-                      style: Theme.of(context).textTheme.bodySmall,
-                    ),
-                  ],
-                ),
+          toolbarHeight: 72,
+          title: e == null ? Text(widget.id) : _StyleTitle(style: e),
           actions: [
             if (e != null && siblings.length > 1 && !estreita)
               Padding(
@@ -1175,7 +1169,7 @@ class _StyleScreenState extends State<StyleScreen> with SingleTickerProviderStat
                     : FilledButton(onPressed: _save, child: Text('Publicar v${(e['versao'] as num) + 1}')),
               ),
           ],
-          bottom: e == null
+          bottom: e == null || wide
               ? null
               : TabBar(
                   controller: _tabs,
@@ -1197,7 +1191,10 @@ class _StyleScreenState extends State<StyleScreen> with SingleTickerProviderStat
         ),
         body: e == null
             ? const Center(child: CircularProgressIndicator())
-            : Column(
+            : _columns(
+                wide: wide,
+                style: e,
+                center: Column(
                 children: [
                   AnimatedSize(
                     duration: const Duration(milliseconds: 250),
@@ -1233,7 +1230,73 @@ class _StyleScreenState extends State<StyleScreen> with SingleTickerProviderStat
                   ),
                 ],
               ),
+              ),
       ),
+    );
+  }
+
+  /// Wide: section navigator, the open section and the inspector side by side; otherwise only the section.
+  Widget _columns({required bool wide, required Json style, required Widget center}) {
+    if (!wide) return center;
+    return Row(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        AnimatedBuilder(
+          animation: _tabs,
+          builder: (context, _) => StyleSectionNav(
+            sections: _tabSpecs,
+            selected: _tabs.index,
+            onSelect: (i) => _tabs.animateTo(i),
+          ),
+        ),
+        Expanded(
+          child: Column(
+            children: [
+              StylePreview(palette: _palette, style: style),
+              Expanded(child: center),
+            ],
+          ),
+        ),
+        StyleInspector(style: style, palette: _palette, roleNames: _colorDesc, fontRoles: _sourceRoles),
+      ],
+    );
+  }
+}
+
+/// AppBar title: path, style name and the version status as a pill.
+class _StyleTitle extends StatelessWidget {
+  const _StyleTitle({required this.style});
+
+  final Json style;
+
+  @override
+  Widget build(BuildContext context) {
+    final locked = style['travado'] == true;
+    final version = style['versao'] as num? ?? 0;
+    final status = locked ? 'v$version publicado • travado' : 'v$version publicado • rascunho v${version + 1}';
+    final color = locked ? SColors.success : SColors.amber;
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      mainAxisSize: MainAxisSize.min,
+      children: [
+        Text('YouTube / ${style['canal'] ?? ''} / Estúdio de Estilo', style: SText.bodySm),
+        const SizedBox(height: 2),
+        Row(
+          children: [
+            Flexible(child: Text('${style['nome']}', style: SText.headline, overflow: TextOverflow.ellipsis)),
+            const SizedBox(width: 12),
+            Container(
+              padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
+              decoration: BoxDecoration(
+                color: color.withValues(alpha: 0.12),
+                borderRadius: BorderRadius.circular(999),
+                border: Border.all(color: color.withValues(alpha: 0.5)),
+              ),
+              child: Text(status, style: SText.monoSm.copyWith(color: color)),
+            ),
+          ],
+        ),
+      ],
     );
   }
 }

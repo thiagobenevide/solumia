@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 import '../api_esteira.dart';
 import '../models.dart';
 import 'graph.dart';
+import '../ui/solumia.dart';
 import 'processes_tab.dart';
 import 'time_series.dart';
 import 'util.dart';
@@ -21,8 +22,10 @@ class MonitorTab extends StatelessWidget {
     intervalo: const Duration(seconds: 2),
     carregar: api.machine,
     construir: (context, m, _) => ListView(
-      padding: const EdgeInsets.all(16),
+      padding: const EdgeInsets.all(24),
       children: [
+        _StatusCards(m: m),
+        const SizedBox(height: 8),
         Section(
           'Grafo da operação',
           acao: TextButton.icon(
@@ -36,7 +39,7 @@ class MonitorTab extends StatelessWidget {
         ),
         const Text('Toque num nó para ver como funciona, as chamadas de LLM e as métricas. Arraste para mover, roda para zoom.'),
         const SizedBox(height: 8),
-        SizedBox(height: 460, child: OperationGraph(api: api)),
+        SCard(padding: const EdgeInsets.all(4), child: SizedBox(height: 460, child: OperationGraph(api: api))),
         if (m.collecting)
           ..._body(context, m)
         else
@@ -286,4 +289,62 @@ class _Card extends StatelessWidget {
       ),
     ),
   );
+}
+
+
+/// Top row of reference screen 7: local LLM, GPU, VRAM and queue at a glance.
+class _StatusCards extends StatelessWidget {
+  const _StatusCards({required this.m});
+
+  final Machine m;
+
+  static double _n(Object? v) => v is num ? v.toDouble() : 0;
+
+  @override
+  Widget build(BuildContext context) {
+    final gpu = m.gpu;
+    final models = <String>[];
+    for (final mod in m.ollama) {
+      models.add('${mod['modelo']}');
+    }
+    var running = 0;
+    var queued = 0;
+    for (final t in m.queue) {
+      if (t.state == 'rodando') running++;
+      if (t.state == 'na fila') queued++;
+    }
+    final vramUsed = _n(gpu?['vram_mb']) / 1024;
+    final vramTotal = _n(gpu?['vram_total_mb']) / 1024;
+    final cards = [
+      MetricCard(
+        label: 'LLM local',
+        value: models.isEmpty ? 'Ociosa' : 'Online',
+        detail: models.isEmpty ? 'nenhum modelo na VRAM' : models.join(' • '),
+        color: models.isEmpty ? SColors.textSecondary : SColors.success,
+      ),
+      MetricCard(
+        label: 'GPU',
+        value: gpu == null ? '—' : '${_n(gpu['uso']).round()}%',
+        detail: gpu == null ? 'sem leitura' : '${gpu['nome']} • ${gpu['temp'] ?? '—'} °C',
+        color: _n(gpu?['temp']) >= 83 ? SColors.danger : SColors.text,
+      ),
+      MetricCard(
+        label: 'VRAM',
+        value: gpu == null ? '—' : '${vramUsed.toStringAsFixed(1)} GB',
+        detail: gpu == null ? '' : 'de ${vramTotal.toStringAsFixed(1)} GB',
+      ),
+      MetricCard(label: 'Fila', value: '${running + queued} jobs', detail: '$running rodando • $queued na fila'),
+    ];
+    return LayoutBuilder(
+      builder: (context, box) {
+        final columns = box.maxWidth >= 900 ? 4 : 2;
+        final width = (box.maxWidth - 16 * (columns - 1)) / columns;
+        return Wrap(
+          spacing: 16,
+          runSpacing: 16,
+          children: [for (final c in cards) SizedBox(width: width, child: c)],
+        );
+      },
+    );
+  }
 }

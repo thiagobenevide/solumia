@@ -12,6 +12,7 @@ import re
 from pathlib import Path
 from urllib.parse import quote
 
+from esteira import publication
 from esteira.core import status
 from esteira.sources import recordings, obsidian
 from esteira.project import Project, ep_id, episodes, folder_ep
@@ -65,7 +66,8 @@ def _summary(folder):
     ep = ep_id(folder)
     return {"id": ep, "canal": folder.parent.name, "numero": folder.name,
             "titulo": (_json(folder / "roteiro.json", {}) or {}).get("titulo", ""),
-            "prog": painel._summary_ep(ep), "thumbs": _thumbs(folder, ep)}
+            "prog": painel._summary_ep(ep), "thumbs": _thumbs(folder, ep),
+            "prazo": publication.load(folder).get("prazo")}
 
 
 def _project(ep):
@@ -200,6 +202,46 @@ def episode(ep: str):
             "fcproj": (folder / "projeto.fcproj").exists(),
             "manuais": sorted(p.name for p in folder.glob("projeto.manual-*.fcproj")),
             "motor_ia": painel._engine_ai()}
+
+
+@router.get("/episodios/{ep}/entrega")
+def delivery(ep: str):
+    """Kit for the YouTube upload, read only: script title, `descricao.txt` (sources with DOI and
+    image credits), chosen thumbnail, A/B slots and whether the final video exists."""
+    folder = painel._folder(ep)
+    rot = _json(folder / "roteiro.json", {}) or {}
+    description = folder / "descricao.txt"
+    thumb = folder / "thumb.png"
+    final = painel.final_of_ep(folder)
+    return {"titulo": rot.get("titulo", ""), "fontes": len(rot.get("fontes", [])),
+            "descricao": description.read_text() if description.exists() else "",
+            "thumb": f"/arq/{ep}/thumb.png?v={_v(thumb)}" if thumb.exists() else None,
+            "vagas": _thumbs(folder, ep), "final": final.exists(),
+            "final_bytes": final.stat().st_size if final.exists() else 0,
+            "capitulos": publication.chapters(folder),
+            "tags_sugeridas": publication.suggested_tags(folder),
+            "publicacao": publication.load(folder)}
+
+
+@router.put("/episodios/{ep}/publicacao")
+def save_publication(ep: str, corpo: publication.Settings):
+    """Partial update of the publication data (deadline, tags, playlist, category, audience,
+    schedule)."""
+    return publication.update(painel._folder(ep), corpo)
+
+
+class Published(BaseModel):
+    url: str = ""
+
+
+@router.post("/episodios/{ep}/publicado")
+def mark_published(ep: str, corpo: Published | None = None):
+    return publication.mark_published(painel._folder(ep), (corpo or Published()).url.strip())
+
+
+@router.delete("/episodios/{ep}/publicado")
+def unmark_published(ep: str):
+    return publication.unmark_published(painel._folder(ep))
 
 
 class Run(BaseModel):
@@ -532,6 +574,23 @@ def list_queue():
 def cancel(tid: int):
     queue.cancel(tid)
     return {"ok": True}
+
+
+@router.post("/fila/{tid}/priorizar")
+def prioritize(tid: int):
+    """Puts a waiting task in front of the others of its slot."""
+    if not queue.prioritize(tid):
+        raise HTTPException(409, "a tarefa não está esperando na fila")
+    return {"ok": True}
+
+
+@router.post("/fila/{tid}/repetir")
+def retry(tid: int):
+    """Queues again a finished task with the same command and arguments."""
+    task = queue.retry(tid)
+    if task is None:
+        raise HTTPException(409, "a tarefa ainda está ativa, já está na fila ou não existe")
+    return task
 
 
 @router.post("/fila/limpar")

@@ -77,7 +77,8 @@ class EpisodeSummary {
       numero = j['numero'] as String,
       titulo = j['titulo'] as String? ?? '',
       prog = Progress.fromJson(j['prog'] as Json),
-      thumbs = [for (final t in j['thumbs'] as List? ?? const []) Thumbnail.fromJson(t as Json)];
+      thumbs = [for (final t in j['thumbs'] as List? ?? const []) Thumbnail.fromJson(t as Json)],
+      prazo = DateTime.tryParse(j['prazo'] as String? ?? '');
 
   final String id;
   final String channel;
@@ -85,6 +86,23 @@ class EpisodeSummary {
   final String titulo;
   final Progress prog;
   final List<Thumbnail> thumbs;
+
+  /// Delivery deadline (`publicacao.json`), null when not set.
+  final DateTime? prazo;
+}
+
+const _weekdays = ['seg', 'ter', 'qua', 'qui', 'sex', 'sáb', 'dom'];
+const _months = ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez'];
+
+/// "sex, 12 dez".
+String deadlineLabel(DateTime day) => '${_weekdays[day.weekday - 1]}, ${day.day} ${_months[day.month - 1]}';
+
+/// Whole days past the deadline (0 when on time or no deadline).
+int daysLate(DateTime? deadline, {DateTime? now}) {
+  if (deadline == null) return 0;
+  final today = now ?? DateTime.now();
+  final late = DateTime(today.year, today.month, today.day).difference(DateTime(deadline.year, deadline.month, deadline.day)).inDays;
+  return late > 0 ? late : 0;
 }
 
 class Stage {

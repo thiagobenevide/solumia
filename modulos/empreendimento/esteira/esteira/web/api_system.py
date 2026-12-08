@@ -4,7 +4,7 @@ download de modelos do Ollama), custos do Claude e acervo de mídia. Para o app 
 import json
 import re
 import threading
-from datetime import datetime
+from datetime import datetime, timedelta
 
 from esteira.web import app as painel
 from esteira.web import queue
@@ -63,6 +63,24 @@ def stop(pid_id: str):
         raise HTTPException(404, "processo não encontrado")
     painel.stop_process(pid_id)
     return {"ok": True}
+
+
+@router.post("/processos/{pid_id}/repetir")
+def retry_process(pid_id: str):
+    """Queues the process again (`./dark <command> <args>`), from the queue or from the terminal."""
+    from esteira.core import processes
+    record = processes.get(pid_id)
+    if not record:
+        raise HTTPException(404, "processo não encontrado")
+    args = list(record.get("args") or [])
+    if not args:
+        raise HTTPException(400, "processo sem alvo para repetir")
+    slot = record.get("slot") or "machine"
+    engine = "claude" if slot == "claude" else "local"
+    task = queue.add(args[0], record["command"], queue.plain_args(args[1:], slot), engine)
+    if task is None:
+        raise HTTPException(409, "a mesma etapa já está na fila")
+    return task
 
 
 # ---------- Opções de IA ----------
@@ -139,16 +157,113 @@ def downloading():
 
 # ---------- Custos do Claude ----------
 
+LOCAL_WATTS = 250  # GPU box draw while the local LLM answers; `[monitor] potencia_llm_w`
+USD_BRL = 5.5  # to put Claude (US$) and the local energy (R$) on one chart; `[monitor] cotacao_usd`
+DAYS = 30
+
+
+def _day(stamp):
+    return datetime.fromtimestamp(stamp).date().isoformat()
+
+
+def local_usage(log, claude_records, watts, rate_kwh, usd_brl, today, days=DAYS):
+    """Local LLM × Claude from `cache/trace.jsonl` (read line by line, only `kind: call`) and
+    the Claude records: calls, tokens and GPU seconds per day and per stage, the share of local
+    calls and the estimated energy cost (seconds × `watts` × `rate_kwh`). Claude costs enter the
+    same days and stages in R$."""
+    first = (datetime.fromisoformat(today) - timedelta(days=days - 1)).date().isoformat()
+    per_day = {}
+    per_stage = {}
+    totals = {"calls": 0, "claude_calls": 0, "tokens": 0, "seconds": 0.0}
+    if log.exists():
+        with open(log, encoding="utf-8", errors="replace") as f:
+            for line in f:
+                if '"kind": "call"' not in line:
+                    continue
+                try:
+                    record = json.loads(line)
+                except ValueError:
+                    continue
+                _count_call(record, first, per_day, per_stage, totals)
+    for r in claude_records:
+        day = str(r.get("t", ""))[:10]
+        brl = (r.get("cost") or 0) * usd_brl
+        stage = per_stage.setdefault(r.get("reason") or "outro", _empty_stage())
+        stage["claude_brl"] += brl
+        if day >= first:
+            per_day.setdefault(day, _empty_day())["claude_brl"] += brl
+    per_kwh = watts / 1000 / 3600 * rate_kwh
+    day_list = []
+    for i in range(days):
+        day = (datetime.fromisoformat(first) + timedelta(days=i)).date().isoformat()
+        entry = per_day.get(day, _empty_day())
+        entry["dia"] = day
+        entry["local_brl"] = round(entry["seconds"] * per_kwh, 4)
+        entry["claude_brl"] = round(entry["claude_brl"], 4)
+        day_list.append(entry)
+    stage_list = []
+    for name, entry in per_stage.items():
+        entry["etapa"] = name
+        entry["local_brl"] = round(entry["seconds"] * per_kwh, 4)
+        entry["claude_brl"] = round(entry["claude_brl"], 4)
+        stage_list.append(entry)
+    stage_list.sort(key=lambda e: -(e["local_brl"] + e["claude_brl"]))
+    every = totals["calls"] + totals["claude_calls"]
+    return {"chamadas": totals["calls"], "chamadas_claude": totals["claude_calls"],
+            "tokens": totals["tokens"], "segundos": round(totals["seconds"], 1),
+            "pct_local": round(100 * totals["calls"] / every, 1) if every else 0,
+            "energia_brl": round(totals["seconds"] * per_kwh, 2), "watts": watts,
+            "tarifa_kwh": rate_kwh, "cotacao_usd": usd_brl, "estimativa": True,
+            "por_dia": day_list, "por_etapa": stage_list[:12]}
+
+
+def _empty_day():
+    return {"calls": 0, "seconds": 0.0, "claude_brl": 0.0}
+
+
+def _empty_stage():
+    return {"calls": 0, "seconds": 0.0, "tokens": 0, "claude_brl": 0.0}
+
+
+def _count_call(record, first, per_day, per_stage, totals):
+    if record.get("kind") != "call":
+        return
+    if record.get("engine") != "local":
+        totals["claude_calls"] += 1
+        return
+    seconds = float(record.get("seconds") or 0)
+    tokens = (record.get("input_tokens") or 0) + (record.get("output_tokens") or 0)
+    totals["calls"] += 1
+    totals["tokens"] += tokens
+    totals["seconds"] += seconds
+    stage = per_stage.setdefault(record.get("name") or "outro", _empty_stage())
+    stage["calls"] += 1
+    stage["seconds"] += seconds
+    stage["tokens"] += tokens
+    stamp = record.get("t")
+    if isinstance(stamp, (int, float)) and _day(stamp) >= first:
+        day = per_day.setdefault(_day(stamp), _empty_day())
+        day["calls"] += 1
+        day["seconds"] += seconds
+
+
 @router.get("/custos")
 def costs():
     from esteira.ai import claude
+    from esteira.core import trace
     regs = list(reversed(claude._records()))
     by_ep = {}
     for r in regs:
         by_ep[r["ep"]] = by_ep.get(r["ep"], 0) + (r.get("cost") or 0)
     today = datetime.now().date().isoformat()
     cfg = painel._cfg().get("claude", {})
-    return {"registros": regs[:200], "n_registros": len(regs), "total": sum(by_ep.values()),
+    monitor_cfg = painel._cfg().get("monitor", {})
+    watts = monitor_cfg.get("potencia_llm_w", LOCAL_WATTS)
+    rate = monitor_cfg.get("tarifa_kwh", 0.85)
+    usd_brl = monitor_cfg.get("cotacao_usd", USD_BRL)
+    local = local_usage(trace.LOG, regs, watts, rate, usd_brl, today)
+    return {"local": local,
+            "registros": regs[:200], "n_registros": len(regs), "total": sum(by_ep.values()),
             "hoje": sum((r.get("cost") or 0) for r in regs if r["t"].startswith(today)),
             "por_episodio": [{"ep": ep, "custo": v} for ep, v in sorted(by_ep.items(), key=lambda x: -x[1])],
             "teto_dia_usd": cfg.get("teto_dia_usd", 3), "teto_episodio_usd": cfg.get("teto_episodio_usd", 1),
