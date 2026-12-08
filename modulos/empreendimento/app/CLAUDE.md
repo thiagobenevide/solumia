@@ -49,4 +49,4 @@ Talks to the esteira JSON API (`modulos/empreendimento/esteira/esteira/web/api.p
 - `lib/src/screens/util.dart`: shared widgets and formatting — check here before writing a new helper.
 - Shared core (`plataforma/app_core/lib/src/`): `api.dart` (HTTP), `sondagem.dart` (polling), `tema.dart`.
 
-Validate: `infra/scripts/verificar modulos/empreendimento/app` (at the repository root).
+Validate: `infra/scripts/check modulos/empreendimento/app` (at the repository root).

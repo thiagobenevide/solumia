@@ -1,0 +1,333 @@
+{
+  "$comment": "Single source of the plugin contracts (ARCHITECTURE §9.7). Edit here and run sdk/contracts/generate.py: it writes the Python, Dart and Kotlin types; --check fails when they drift.",
+  "platform_api": 1,
+  "permission_kinds": [
+    "llm.chat",
+    "storage",
+    "notes.read",
+    "notes.write",
+    "events.publish",
+    "events.subscribe",
+    "worker",
+    "net"
+  ],
+  "definitions": {
+    "Manifest": {
+      "description": "plugin.toml at the plugin root.",
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "version",
+        "platform_api"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "author.name; solumia.<m> is reserved for official plugins"
+        },
+        "name": {
+          "type": "string"
+        },
+        "version": {
+          "type": "string",
+          "description": "semver"
+        },
+        "description": {
+          "type": "string"
+        },
+        "platform_api": {
+          "type": "string",
+          "description": "range such as >=1,<2"
+        },
+        "permissions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "backend": {
+          "$ref": "ManifestBackend"
+        },
+        "worker": {
+          "$ref": "ManifestWorker"
+        },
+        "ui": {
+          "$ref": "ManifestUi"
+        }
+      }
+    },
+    "ManifestBackend": {
+      "type": "object",
+      "required": [
+        "command"
+      ],
+      "properties": {
+        "command": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "ManifestWorker": {
+      "type": "object",
+      "properties": {
+        "tasks": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "resources": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "ManifestUi": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "type": "string",
+          "description": "declarative | native (official only)"
+        }
+      }
+    },
+    "UiNode": {
+      "description": "Declarative UI node drawn by app_core (TelaDeclarativa).",
+      "type": "object",
+      "required": [
+        "tipo"
+      ],
+      "properties": {
+        "tipo": {
+          "type": "string",
+          "description": "coluna, linha, cartao, titulo, texto, campo, botao, lista, divisor, espaco"
+        },
+        "texto": {
+          "type": "string"
+        },
+        "filhos": {
+          "type": "array",
+          "items": {
+            "$ref": "UiNode"
+          }
+        },
+        "nome": {
+          "type": "string"
+        },
+        "rotulo": {
+          "type": "string"
+        },
+        "valor": {
+          "type": "string"
+        },
+        "multilinha": {
+          "type": "boolean"
+        },
+        "acao": {
+          "$ref": "UiAction"
+        },
+        "itens": {
+          "type": "array",
+          "items": {
+            "$ref": "UiItem"
+          }
+        }
+      }
+    },
+    "UiAction": {
+      "type": "object",
+      "required": [
+        "caminho"
+      ],
+      "properties": {
+        "metodo": {
+          "type": "string",
+          "description": "GET or POST"
+        },
+        "caminho": {
+          "type": "string",
+          "description": "plugin route, e.g. /ui/greet"
+        },
+        "enviar": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "field names sent"
+        }
+      }
+    },
+    "UiItem": {
+      "type": "object",
+      "required": [
+        "titulo"
+      ],
+      "properties": {
+        "titulo": {
+          "type": "string"
+        },
+        "subtitulo": {
+          "type": "string"
+        }
+      }
+    },
+    "UiAnswer": {
+      "description": "Answer of a plugin route called by the declarative UI.",
+      "type": "object",
+      "properties": {
+        "ui": {
+          "$ref": "UiNode"
+        },
+        "mensagem": {
+          "type": "string"
+        }
+      }
+    },
+    "ChatInput": {
+      "type": "object",
+      "required": [
+        "messages"
+      ],
+      "properties": {
+        "messages": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        },
+        "think": {
+          "type": "boolean"
+        },
+        "max_tokens": {
+          "type": "integer"
+        }
+      }
+    },
+    "ChatAnswer": {
+      "type": "object",
+      "required": [
+        "content"
+      ],
+      "properties": {
+        "content": {
+          "type": "string"
+        }
+      }
+    },
+    "NoteInput": {
+      "type": "object",
+      "required": [
+        "titulo"
+      ],
+      "properties": {
+        "titulo": {
+          "type": "string"
+        },
+        "tipo": {
+          "type": "string"
+        },
+        "pasta": {
+          "type": "string"
+        },
+        "corpo": {
+          "type": "string"
+        },
+        "tags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "Event": {
+      "type": "object",
+      "required": [
+        "seq",
+        "topic",
+        "source"
+      ],
+      "properties": {
+        "seq": {
+          "type": "integer"
+        },
+        "topic": {
+          "type": "string"
+        },
+        "source": {
+          "type": "string"
+        },
+        "data": {
+          "type": "object"
+        }
+      }
+    },
+    "WorkerTaskInput": {
+      "type": "object",
+      "properties": {
+        "payload": {
+          "type": "object"
+        },
+        "timeout_s": {
+          "type": "number"
+        }
+      }
+    },
+    "IndexEntry": {
+      "description": "One plugin in an index ({\"plugins\": [IndexEntry]}).",
+      "type": "object",
+      "required": [
+        "id",
+        "nome",
+        "versao",
+        "url",
+        "sha256"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "nome": {
+          "type": "string"
+        },
+        "versao": {
+          "type": "string"
+        },
+        "descricao": {
+          "type": "string"
+        },
+        "autor": {
+          "type": "string"
+        },
+        "permissoes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "url": {
+          "type": "string"
+        },
+        "sha256": {
+          "type": "string"
+        },
+        "assinatura": {
+          "type": "string",
+          "description": "base64 Ed25519 signature of the archive bytes (required when the index has a key)"
+        },
+        "screenshots": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

@@ -26,6 +26,7 @@ dependencies = [
     "pydantic-settings>=2.6,<3.0",
     "pyyaml>=6.0",
     "python-multipart>=0.0.12",
+    "cryptography>=43",
 ]
 
 [project.optional-dependencies]
@@ -39,6 +40,10 @@ dev = [
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/backend"]
+
+[project.entry-points."solumia.plugins"]
+"solumia.notas" = "backend.notes.plugin:PLUGIN"
+"solumia.arquivos" = "backend.files.plugin:PLUGIN"
 
 [tool.uv.sources]
 agent-shared = { workspace = true }

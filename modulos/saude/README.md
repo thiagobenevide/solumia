@@ -88,7 +88,7 @@ and the last 14 days of logged meals (kcal/protein vs targets); the screen has a
 `com.thiagobenevide.agent.watch`, applicationId kept as `com.thiagobenevide.agent.relogio`). Talks straight to the
 backend (`url` + one `CLIENT_API_KEYS` key), using the phone's internet over Bluetooth or Wi‑Fi.
 Install: `modulos/saude/wear/instalar <ip:port>` (Wi‑Fi debugging on the watch; asks for the key without echo).
-Update: `publicar_app` also publishes `relogio.apk` (same build); the watch Home shows "Atualizar app" when there is a new build. The first time, Wear OS asks to allow the app to install apps.
+Update: `publish_app` also publishes `relogio.apk` (same build); the watch Home shows "Atualizar app" when there is a new build. The first time, Wear OS asks to allow the app to install apps.
 
 - **Navigation**: pages side by side (Home, Workout, Coach, Agenda, Alerts), switched by swiping
   sideways, with a page indicator; Home has shortcut cards.
@@ -192,5 +192,5 @@ devices, the usage and the "watcher". On Android it only **reads usage** through
 (`PACKAGE_USAGE_STATS`) gives time per app, launches and minutes per hour. There is no blocking on the device:
 accessibility, local DNS VPN and device admin were removed because the bank app
 started flagging agent as suspicious. The only permission is usage reading (`permissoes`/`pedir`).
-Native code is not covered by `infra/scripts/verificar` (only
+Native code is not covered by `infra/scripts/check` (only
 ruff/pytest/flutter analyze): it needs a build on the device.

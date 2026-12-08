@@ -62,7 +62,7 @@ updates come from the **Update** button on its home screen. Details in
 |---|---|
 | Python dependencies (uv workspace) | `uv sync` |
 | Flutter dependencies (pub workspace) | `flutter pub get` at the repository root |
-| Lint and tests for what changed | `infra/scripts/verificar [paths]` |
+| Lint and tests for what changed | `infra/scripts/check [paths]` |
 | Run the backend locally | `infra/scripts/run_gateway.sh` |
 | Run the worker | `infra/scripts/run_worker.sh` |
 | Build the app | `cd plataforma/app && flutter build linux` (or `apk`) |

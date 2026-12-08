@@ -1,4 +1,4 @@
-# infra/scripts/instalar_vps generates nginx.conf from this file on its own. By hand: copy this file to nginx.conf (same directory) and replace
+# infra/scripts/install_vps generates nginx.conf from this file on its own. By hand: copy this file to nginx.conf (same directory) and replace
 # "seu-dominio.exemplo.com" with your VPS's real domain. This file is
 # generic on purpose — no domain from any specific install —
 # so anyone can use the LLM Gateway in their own

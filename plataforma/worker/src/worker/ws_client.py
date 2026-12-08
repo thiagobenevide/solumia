@@ -8,7 +8,7 @@ from pydantic import ValidationError
 
 from shared import web_search
 from shared.claude_code import claude_json, rewrite
-from shared.ngspice import run_ngspice
+from shared.plugins import WORKER_GROUP, WorkerContext, WorkerHandler, discover
 from shared.protocol import (
     ChatRequest,
     ChatResponse,
@@ -19,11 +19,9 @@ from shared.protocol import (
     WorkerHelloAck,
     parse_gateway_message,
 )
-from worker import pc, resources
+from worker import resources
 from worker.claude_accounts import TASKS as TAREFAS_CONTAS
 from worker.claude_accounts import Accounts
-from worker.coding import TASKS as TAREFAS_CODIGO
-from worker.coding import Code
 from worker.core.config import WorkerSettings
 from worker.providers.base import Provider
 from worker.voice import TASKS, Voice
@@ -46,8 +44,8 @@ class WorkerClient:
         self._voice = voice or Voice(settings)
         self._background_tasks: set[asyncio.Task[None]] = set()
         self._websocket: websockets.WebSocketClientProtocol | None = None
-        # Claude Code sessions survive reconnections: each step goes through the current connection.
-        self._codigo = Code(settings, self._issue_code)
+        # tasks of the module plugins (ARCHITECTURE §9): task name → handler
+        self._plugin_tasks = self._load_plugins()
         # active Claude Code account (switched from the app): applies to every `claude` of this
         # process
         self._contas = Accounts(settings.claude_contas_dir, settings.codigo_claude_bin)
@@ -100,10 +98,19 @@ class WorkerClient:
                 task_group.create_task(self._heartbeat_loop(websocket))
                 task_group.create_task(self._receive_loop(websocket))
 
-    async def _issue_code(self, dados: dict) -> None:
+    def _load_plugins(self) -> dict[str, WorkerHandler]:
+        context = WorkerContext(settings=self._settings, emit=self._emit)
+        tasks: dict[str, WorkerHandler] = {}
+        for plugin in discover(WORKER_GROUP):
+            handler = plugin.build(context)
+            for task in plugin.tasks:
+                tasks[task] = handler
+        return tasks
+
+    async def _emit(self, canal: str, dados: dict) -> None:
         if self._websocket is None:
             raise RuntimeError("sem conexão com o Gateway")
-        await self._websocket.send(WorkerEvent(canal="codigo", dados=dados).model_dump_json())
+        await self._websocket.send(WorkerEvent(canal=canal, dados=dados).model_dump_json())
 
     async def _heartbeat_loop(self, websocket: websockets.WebSocketClientProtocol) -> None:
         interval = self._settings.heartbeat_interval_seconds
@@ -133,18 +140,12 @@ class WorkerClient:
             task = message.payload.get("task")
             if task in TASKS:
                 payload = await self._voice.executar(task, message.payload)
-            elif task in TAREFAS_CODIGO:
-                payload = await self._codigo.executar(task, message.payload)
+            elif task in self._plugin_tasks:
+                payload = await self._plugin_tasks[task](task, message.payload)
             elif task in TAREFAS_CONTAS:
                 payload = await self._contas.executar(task, message.payload)
-            elif task == pc.TASK:
-                payload = await pc.execute(message.payload)
             elif task == "carregar_modelo":
                 payload = await self._provider.load(str(message.payload["modelo"]))
-            elif task == "simular_spice":
-                payload = await run_ngspice(
-                    str(message.payload["netlist"]), float(message.payload.get("timeout_s", 120))
-                )
             elif task == "reescrever":
                 # Claude Code with the subscription logged in on this PC (never the Anthropic API)
                 payload = await rewrite(message.payload)

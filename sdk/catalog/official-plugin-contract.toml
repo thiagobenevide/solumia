@@ -1,0 +1,7 @@
+name = "Official plugin contract (in-process)"
+language = "python"
+kind = "official"
+where = "plataforma/shared/src/shared/plugins.py"
+api = "Plugin(id, name, setup, routes, requires, background, ready) · WorkerPlugin(id, tasks, build) · Host.chat/json_local/claude_json/worker_task/provide/collect"
+purpose = "First-party modules mounted by entry points (solumia.plugins, solumia.worker_plugins); they share data only through hooks (period_data, actions, tasks, alerts, note_types)."
+example = "modulos/rotinas/backend/src/routines/plugin.py"

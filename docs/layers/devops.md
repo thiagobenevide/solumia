@@ -7,9 +7,9 @@
 | Environment | Where | How it starts |
 |---|---|---|
 | Development | PC | `uv sync --all-packages`, `flutter run`, `./dark panel` |
-| VPS | Ubuntu/Debian + Docker | `sudo infra/scripts/instalar_vps` |
-| PC (production) | systemd `--user` | `infra/scripts/conectar_vps` |
-| Apps | phone, watch, Linux | `infra/scripts/publicar_app` |
+| VPS | Ubuntu/Debian + Docker | `sudo infra/scripts/install_vps` |
+| PC (production) | systemd `--user` | `infra/scripts/connect_vps` |
+| Apps | phone, watch, Linux | `infra/scripts/publish_app` |
 
 ## Docker Compose (`infra/docker/docker-compose.yml`)
 
@@ -37,35 +37,35 @@ sequenceDiagram
     participant D as Developer (PC)
     participant V as VPS
     D->>V: git clone · cp .env.prd.example .env.prd
-    V->>V: sudo instalar_vps (Docker, secrets, tunnel, nginx, TLS, ufw)
+    V->>V: sudo install_vps (Docker, secrets, tunnel, nginx, TLS, ufw)
     V-->>D: .env.pc + chave_pc
-    D->>D: conectar_vps (worker + tunnel as systemd --user)
+    D->>D: connect_vps (worker + tunnel as systemd --user)
     D->>D: backup --instalar
-    D->>V: publicar_app (APK, Linux, watch)
+    D->>V: publish_app (APK, Linux, watch)
 ```
 
-`instalar_vps` is **idempotent**: re-running it reuses secrets, keys and certificates and only rebuilds and
+`install_vps` is **idempotent**: re-running it reuses secrets, keys and certificates and only rebuilds and
 restarts. Collabora and certbot images are **pinned by digest** in `infra/docker/imagens.env` (delete the file
-and re-run to upgrade on purpose). Subsequent updates: `infra/scripts/atualizar_vps`.
+and re-run to upgrade on purpose). Subsequent updates: `infra/scripts/update_vps`.
 
 ## Scripts (`infra/scripts/`)
 
 | Script | Purpose |
 |---|---|
-| `instalar_vps` / `atualizar_vps` | VPS installation and update |
-| `conectar_vps` | worker and tunnel services on the PC |
+| `install_vps` / `update_vps` | VPS installation and update |
+| `connect_vps` | worker and tunnel services on the PC |
 | `backup` | Google Drive backup (rclone) with retention |
-| `publicar_app` | builds with `BUILD=<minutes since 1970>` and publishes for the in-app update button |
-| `empacotar_linux` | desktop app packaging |
-| `instalar_xtts` | XTTS-v2 speech environment |
+| `publish_app` | builds with `BUILD=<minutes since 1970>` and publishes for the in-app update button |
+| `package_linux` | desktop app packaging |
+| `install_xtts` | XTTS-v2 speech environment |
 | `run_gateway`, `run_worker`, `llm_gateway` (`.sh`/`.ps1`) | local runs |
 | `verificar` | **standard validation**: ruff, pytest and `flutter analyze` on changed files only, compact output |
 
 ## Validation and quality
 
 ```sh
-infra/scripts/verificar                 # everything changed since HEAD
-infra/scripts/verificar <path>...       # explicit scope
+infra/scripts/check                 # everything changed since HEAD
+infra/scripts/check <path>...       # explicit scope
 ```
 
 - Python: ruff + pytest (uv workspace); the pipeline has its own venv (CUDA, torch), outside the workspace (D2).

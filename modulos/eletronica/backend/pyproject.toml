@@ -9,11 +9,21 @@ description = "Backend do módulo Eletrônica: projetos de circuito (esquemátic
 requires-python = ">=3.12"
 license = { text = "MIT" }
 dependencies = [
+    "agent-shared",
     "fastapi>=0.115,<1.0",
     "pydantic>=2.9,<3.0",
     "python-multipart>=0.0.12",
     "httpx>=0.27",
 ]
+
+[project.entry-points."solumia.plugins"]
+"solumia.eletronica" = "electronics.plugin:PLUGIN"
+
+[project.entry-points."solumia.worker_plugins"]
+"solumia.eletronica" = "electronics.worker:WORKER_PLUGIN"
+
+[tool.uv.sources]
+agent-shared = { workspace = true }
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/electronics"]

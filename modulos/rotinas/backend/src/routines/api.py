@@ -9,6 +9,7 @@ from fastapi import APIRouter, Depends, HTTPException, Request, Response
 from pydantic import BaseModel, Field
 
 from routines.board import Frame, NotFound
+from shared.plugins import LLMUnavailable  # noqa: F401 (re-exported)
 
 router = APIRouter(tags=["rotinas"])
 
@@ -22,8 +23,6 @@ SYSTEM = (
 )
 
 
-class LLMUnavailable(Exception):
-    pass
 
 
 def get_frame(request: Request) -> Frame:

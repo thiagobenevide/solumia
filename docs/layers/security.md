@@ -72,7 +72,7 @@ Bearer header, not in cookies.
 | Home PC | **no open ports**: worker and tunnel are outbound |
 | SSH tunnel (`infra/docker/tunel/sshd_config`) | key-only, no password, no TTY, `ForceCommand /bin/false`, `PermitOpen none`, only the reverse forward of port 8765; the PC key is `restrict` |
 | Internal ports | gateway, Collabora and the tunneled pipeline listen on `127.0.0.1` only |
-| Firewall | `instalar_vps` opens only 80, 443 and the tunnel port in ufw |
+| Firewall | `install_vps` opens only 80, 443 and the tunnel port in ufw |
 | Docker images | Collabora and certbot **pinned by digest** (`infra/docker/imagens.env`) |
 | Collabora | signed, time-limited WOPI tokens (`wopi_token_minutos`) |
 
@@ -81,7 +81,7 @@ Details in [Network](network.md).
 ## Secrets
 
 - `.env` files are never committed; every package ships an `.env.example` with names and formats only.
-- `instalar_vps` generates and reuses secrets; `.env.pc` (holding the worker key) is not versioned.
+- `install_vps` generates and reuses secrets; `.env.pc` (holding the worker key) is not versioned.
 - Keys for future cloud providers live on the worker only ([Cloud LLMs](cloud-llms.md)).
 
 ## Threat model (STRIDE summary)

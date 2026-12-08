@@ -12,7 +12,7 @@ set -euo pipefail
 export GRADLE_OPTS="${GRADLE_OPTS:-} --enable-native-access=ALL-UNNAMED"
 
 VERSION="${1:-}"
-[[ "$VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || { echo "uso: $0 X.Y.Z" >&2; exit 2; }
+[[ "$VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || { echo "usage: $0 X.Y.Z" >&2; exit 2; }
 
 REPO="thiagobenevide/solumia"
 URL="${SOLUMIA_URL:-https://solumialocal.thiagobenevide.com}"
@@ -31,33 +31,33 @@ BUILD_NUMBER=$((major * 10000 + minor * 100 + patch))  # same rule as the workfl
 DEFINES=(--dart-define=API_URL="$URL" --dart-define=BUILD="$BUILD_NUMBER")
 
 step() { printf '\n\033[1m== %s\033[0m\n' "$1"; }
-fail() { printf '\n\033[31mERRO: %s\033[0m\n' "$1" >&2; exit 1; }
+fail() { printf '\n\033[31mERROR: %s\033[0m\n' "$1" >&2; exit 1; }
 remove_props() { rm -f "$PROPS_APP" "$PROPS_WEAR"; }
 
 check_signer() {
     local apk="$1" signer
     signer=$("$APKSIGNER" verify --print-certs "$apk" | awk -F': ' '/Signer #1 certificate DN/{print $2; exit}')
-    [ "$signer" = "CN=Solumia, C=BR" ] || fail "$(basename "$apk") assinado por '$signer', não pela keystore de release"
-    echo "   ok: $(basename "$apk") assinado por $signer"
+    [ "$signer" = "CN=Solumia, C=BR" ] || fail "$(basename "$apk") signed by '$signer', not by the release keystore"
+    echo "   ok: $(basename "$apk") signed by $signer"
 }
 
-[ -f "$KEYSTORE" ] || fail "keystore $KEYSTORE não encontrada (restaure do backup)"
-gpg --list-secret-keys "$FPR" >/dev/null 2>&1 || fail "chave GPG $FPR não está neste PC"
-gh auth status >/dev/null 2>&1 || fail "gh sem login: rode 'gh auth login'"
-gh api "repos/$REPO/git/ref/tags/v$VERSION" >/dev/null 2>&1 || fail "a tag v$VERSION não está no GitHub"
-if gh release view "v$VERSION" -R "$REPO" >/dev/null 2>&1; then fail "a release v$VERSION já existe"; fi
+[ -f "$KEYSTORE" ] || fail "keystore $KEYSTORE not found (restore it from the backup)"
+gpg --list-secret-keys "$FPR" >/dev/null 2>&1 || fail "GPG key $FPR is not on this PC"
+gh auth status >/dev/null 2>&1 || fail "gh is not logged in: run 'gh auth login'"
+gh api "repos/$REPO/git/ref/tags/v$VERSION" >/dev/null 2>&1 || fail "tag v$VERSION is not on GitHub"
+if gh release view "v$VERSION" -R "$REPO" >/dev/null 2>&1; then fail "release v$VERSION already exists"; fi
 # minSdk 26+ means APK signature v2+ only: keytool cannot read it, apksigner can.
 APKSIGNER=$(ls -d "${ANDROID_HOME:-$HOME/Android/Sdk}"/build-tools/*/apksigner 2>/dev/null | sort -V | tail -n 1)
-[ -n "$APKSIGNER" ] || fail "apksigner não encontrado no Android SDK"
+[ -n "$APKSIGNER" ] || fail "apksigner not found in the Android SDK"
 [ -f "$WEAR/local.properties" ] || echo "sdk.dir=${ANDROID_HOME:-$HOME/Android/Sdk}" > "$WEAR/local.properties"
 mkdir -p "$OUT"
-echo "   Versão $VERSION, build $BUILD_NUMBER, servidor $URL"
+echo "   Version $VERSION, build $BUILD_NUMBER, server $URL"
 
-step "1/5 Senha da keystore"
-read -rsp "   Senha da keystore: " KS_PASS; echo
+step "1/5 Keystore password"
+read -rsp "   Keystore password: " KS_PASS; echo
 export KS_PASS
 keytool -list -keystore "$KEYSTORE" -storepass:env KS_PASS -alias solumia >/dev/null 2>&1 \
-    || fail "senha da keystore incorreta"
+    || fail "wrong keystore password"
 trap remove_props EXIT
 for props in "$PROPS_APP" "$PROPS_WEAR"; do
     (umask 077; printf 'storeFile=%s\nstorePassword=%s\nkeyAlias=solumia\nkeyPassword=%s\n' \
@@ -65,19 +65,19 @@ for props in "$PROPS_APP" "$PROPS_WEAR"; do
 done
 unset KS_PASS
 
-step "2/5 App do celular (APK)"
+step "2/5 Phone app (APK)"
 (cd "$APP" && "$FLUTTER" build apk --release "${DEFINES[@]}" \
     --build-name "$VERSION" --build-number "$BUILD_NUMBER" 2>&1 | tail -n 1)
 cp "$APP/build/app/outputs/flutter-apk/app-release.apk" "$OUT/solumia-$VERSION-android.apk"
 check_signer "$OUT/solumia-$VERSION-android.apk"
 
-step "3/5 App do relógio (Wear OS)"
+step "3/5 Watch app (Wear OS)"
 (cd "$WEAR" && ./gradlew -q assembleRelease -Pbuild="$BUILD_NUMBER" -PversionName="$VERSION")
 cp "$WEAR/app/build/outputs/apk/release/app-release.apk" "$OUT/solumia-$VERSION-wear.apk"
 check_signer "$OUT/solumia-$VERSION-wear.apk"
 remove_props
 
-step "4/5 App do PC (Linux AppImage)"
+step "4/5 PC app (Linux AppImage)"
 (cd "$APP" && "$FLUTTER" build linux --release "${DEFINES[@]}" \
     --build-name "$VERSION" --build-number "$BUILD_NUMBER" 2>&1 | tail -n 1)
 if [ ! -x "$APPIMAGETOOL" ]; then
@@ -103,21 +103,21 @@ echo "   ok: solumia-$VERSION-linux-x86_64.AppImage"
 # Windows installers are built on a Windows machine (infra/windows/build_local.ps1) and copied here.
 if [ -n "${WINDOWS_DIST:-}" ]; then
     for name in "solumia-$VERSION-windows-x64-setup.exe" "solumia-configurador-$VERSION-windows-x64-setup.exe"; do
-        [ -f "$WINDOWS_DIST/$name" ] || fail "$name não está em $WINDOWS_DIST"
+        [ -f "$WINDOWS_DIST/$name" ] || fail "$name is not in $WINDOWS_DIST"
         cp "$WINDOWS_DIST/$name" "$OUT/"
         echo "   ok: $name"
     done
 fi
 
-step "5/5 SHA256SUMS assinado e release no GitHub"
+step "5/5 Signed SHA256SUMS and GitHub release"
 cd "$OUT"
 rm -f SHA256SUMS.txt SHA256SUMS.txt.asc release-signing-key.asc
 sha256sum solumia-* > SHA256SUMS.txt
-echo "   O gpg vai pedir a senha da chave GPG."
+echo "   gpg will ask for the GPG key passphrase."
 gpg --local-user "$FPR" --armor --detach-sign --output SHA256SUMS.txt.asc SHA256SUMS.txt
 gpg --armor --export "$FPR" > release-signing-key.asc
 gpg --status-fd 1 --verify SHA256SUMS.txt.asc SHA256SUMS.txt 2>/dev/null | grep -q "VALIDSIG .* $FPR\$" \
-    || fail "a assinatura não confere"
+    || fail "the signature does not verify"
 sed 's/^/   /' SHA256SUMS.txt
 gh release create "v$VERSION" -R "$REPO" --verify-tag --title "Solumia $VERSION" \
     --notes "Phone, watch, Linux and Windows apps for $URL." \

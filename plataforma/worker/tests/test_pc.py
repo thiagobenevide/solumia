@@ -1,6 +1,6 @@
 import pytest
 
-from worker import pc
+from panel import pc_worker as pc
 
 
 @pytest.fixture

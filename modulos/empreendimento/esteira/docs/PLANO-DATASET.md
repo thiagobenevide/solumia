@@ -171,7 +171,7 @@ do diretor e os demais modelos maiores seguem só com prompt + exemplos.
 
 ## 8. Plano de desenvolvimento
 
-Cada fase fecha com o critério de pronto conferido e `infra/scripts/verificar`. Código novo do dataset em
+Cada fase fecha com o critério de pronto conferido e `infra/scripts/check`. Código novo do dataset em
 `esteira/dataset/` (registro, índice, exportação) e `esteira/n1/<app>/` (esquema + compilador + levantador).
 
 ```
@@ -194,7 +194,7 @@ F8 (app) acompanha F1, F4 e F6
   `estado.json` com início, fim, bytes e erro por módulo.
 - Timer do systemd de usuário (diário, de madrugada, fora da vaga pesada da esteira).
 - VPS: não há PostgreSQL no `docker-compose`; copiar só os volumes/dados persistentes dela (levantar quais).
-- `infra/scripts/backup --restaurar <modulo> [--data D] --destino <pasta>` para o teste mensal.
+- `infra/scripts/backup --restore <modulo> [--date D] --dest <pasta>` para o teste mensal.
 - **Pronto:** primeira cópia completa (~38 GB) e uma restauração de módulo conferida com `rclone check`.
 
 ### F2 · Registro canônico

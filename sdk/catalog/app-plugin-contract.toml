@@ -1,0 +1,7 @@
+name = "App plugin contract (native screens)"
+language = "dart"
+kind = "official"
+where = "plataforma/app_core/lib/src/plugin.dart"
+api = "PluginApp(id, ordem, criar(ContextoPlugin)) · ContextoPlugin.oferecer/servico · lib/plugin.dart + infra/scripts/plugins_app"
+purpose = "Native module screens compiled into the app and listed in plugins.g.dart; cross-module services (e.g. AbrirNoLeitor) without imports between modules."
+example = "modulos/arquivos/app/lib/plugin.dart"

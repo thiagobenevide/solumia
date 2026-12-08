@@ -1,13 +1,12 @@
 """Note types: fields and relations the app turns into a form and buttons.
 
-Any module can use these types; the Nagger (Panel module) reads `status`, `prazo` and the `cobra`
+Any module can use these types and plugins add their own (hook `note_types`); the Nagger
+(Panel module) reads `status`, `prazo` and the `cobra`
 relations of goals/tasks to write the nagging messages.
 """
 
 
 from typing import Any
-
-from youtube.schema import KINDS_NOTE
 
 _STATUS = ["aberta", "em andamento", "concluida", "cancelada"]
 
@@ -75,5 +74,4 @@ KINDS: list[dict[str, Any]] = [
         "relacoes": ["relacionada"],
         "modelo": "",
     },
-    *KINDS_NOTE,
 ]

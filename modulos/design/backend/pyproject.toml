@@ -9,11 +9,18 @@ description = "Backend do módulo Design: quadros brancos com traços vetoriais 
 requires-python = ">=3.12"
 license = { text = "MIT" }
 dependencies = [
+    "agent-shared",
     "fastapi>=0.115,<1.0",
     "pydantic>=2.9,<3.0",
     "python-multipart>=0.0.12",
     "httpx>=0.27",
 ]
+
+[project.entry-points."solumia.plugins"]
+"solumia.design" = "design.plugin:PLUGIN"
+
+[tool.uv.sources]
+agent-shared = { workspace = true }
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/design"]

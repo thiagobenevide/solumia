@@ -1,0 +1,7 @@
+name = "Web search from the home IP"
+language = "python"
+kind = "official"
+where = "plataforma/shared/src/shared/web_search.py"
+api = "await search(httpx_client, query)"
+purpose = "Search engines block the VPS IP; the worker searches from home (task buscar_web)."
+example = "plataforma/worker/src/worker/ws_client.py"

@@ -32,7 +32,7 @@ flowchart LR
 | Reverse SSH tunnel | **PC** to VPS (`:2222`) | the pipeline API (`:8765`) |
 | Collabora (WOPI) | Collabora to backend, inside the VPS | document reads and writes |
 
-The PC's systemd `--user` services (installed by `infra/scripts/conectar_vps`) keep the worker and tunnel up
+The PC's systemd `--user` services (installed by `infra/scripts/connect_vps`) keep the worker and tunnel up
 and reconnect automatically.
 
 ## Real client IP and Cloudflare

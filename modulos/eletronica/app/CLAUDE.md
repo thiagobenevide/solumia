@@ -30,4 +30,4 @@ Lista de projetos + tela de CAD do esquemático. Fala com `/api/eletronica` (ver
 - `bom_tela.dart` tem a 3ª aba "Verificação (ERC)" (`ApiEletronica.erc`; erro vermelho, aviso âmbar).
 
 Testes: `test/modelos_test.dart`, `test/cad_tela_test.dart` (usa `test/simbolos.json`, cópia de símbolos do backend).
-Validar: `infra/scripts/verificar modulos/eletronica`.
+Validar: `infra/scripts/check modulos/eletronica`.

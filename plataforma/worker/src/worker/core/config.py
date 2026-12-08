@@ -75,7 +75,7 @@ class WorkerSettings(BaseSettings):
     """Carrega o Whisper ao ligar o worker, em vez de na primeira fala."""
 
     xtts_python: str = ""
-    """Python do venv do XTTS-v2 (`infra/scripts/instalar_xtts`); vazio = `xtts/.venv` do worker.
+    """Python do venv do XTTS-v2 (`infra/scripts/install_xtts`); vazio = `xtts/.venv` do worker.
     Sem o venv, a fala usa o Kokoro."""
 
     pronuncia_python: str = ""
@@ -119,11 +119,11 @@ class WorkerSettings(BaseSettings):
     (não há ninguém no terminal). `acceptEdits` restringe os comandos a `codigo_ferramentas`."""
 
     codigo_ferramentas: str = (
-        "Bash(infra/scripts/verificar:*),Bash(git status:*),Bash(git diff:*),Bash(git log:*),"
+        "Bash(infra/scripts/check:*),Bash(git status:*),Bash(git diff:*),Bash(git log:*),"
         "Bash(git add:*),Bash(git commit:*),Bash(git push:*),Bash(grep:*),Bash(rg:*),Bash(wc:*),"
         "Bash(sed -n:*),Bash(ls:*),Bash(find:*),Bash(jq:*),Bash(head:*),Bash(tail:*),"
         "Bash(uv sync:*),Bash(~/development/flutter/bin/flutter pub get:*),"
-        "Bash(infra/scripts/publicar_app:*),Bash(infra/scripts/atualizar_vps:*)"
+        "Bash(infra/scripts/publish_app:*),Bash(infra/scripts/update_vps:*)"
     )
     """`--allowedTools` (separados por vírgula): comandos liberados sem aprovação."""
 

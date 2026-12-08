@@ -9,9 +9,16 @@ description = "Backend do módulo Rotinas: Kanban de tarefas, temporizador por t
 requires-python = ">=3.12"
 license = { text = "MIT" }
 dependencies = [
+    "agent-shared",
     "fastapi>=0.115,<1.0",
     "pydantic>=2.9,<3.0",
 ]
+
+[project.entry-points."solumia.plugins"]
+"solumia.rotinas" = "routines.plugin:PLUGIN"
+
+[tool.uv.sources]
+agent-shared = { workspace = true }
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/routines"]

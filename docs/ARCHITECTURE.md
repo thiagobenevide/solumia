@@ -175,7 +175,16 @@ Contracts between the platform and the modules:
 ## 9. Plugins
 
 Goal: the platform knows no module by name. Each module (ours or a third party's) declares what it
-provides, and the platform discovers, starts and mounts it. Status: **design, not implemented**.
+provides, and the platform discovers, starts and mounts it. Status: **P1–P9 implemented** (2026-12-08).
+
+Where it lives: contract `plataforma/shared/src/shared/plugins.py` (`Plugin`, `WorkerPlugin`, `Host`);
+backend host `backend/plugins.py` (entry points `solumia.plugins`, hooks `provide`/`collect`: `period_data`,
+`actions`, `tasks`, `alerts`, `note_types`); worker dispatch by `solumia.worker_plugins` in `ws_client.py`;
+out-of-process runtime and Platform API `backend/plugin_runtime.py`; store `backend/plugin_store.py`
+(`/api/plugins`, `official.json`, `enabled.json`, `plugins.lock` under `GATEWAY_PLUGINS_DIR`); app contract
+`app_core/lib/src/plugin.dart` + `lib/plugin.dart` per package → `infra/scripts/plugins_app` →
+`plataforma/app/lib/plugins.g.dart`; declarative UI `app_core/lib/src/ui_declarativa.dart`; Plugins screen
+`plataforma/app/lib/plugins_tela.dart`; CLI `infra/scripts/solumia plugin ...`; SDK `sdk/`.
 
 ### 9.1 Two trust levels, one contract
 
@@ -314,5 +323,24 @@ sdk/
 | P7 | `sdk/`: contracts + codegen (Python, Dart, Kotlin), templates, catalogue | a plugin is built from a template using only `sdk/` |
 | P8 | community index, install from URL | a third party publishes a plugin and it is installed from the app |
 | P9 | signing, extra indices, community features in the catalogue | — |
+
+State (2026-12-08):
+
+- P1–P7 done with tests (`test_plugins`, `test_plugin_runtime`, `test_plugin_store`, `test_sdk_contracts`,
+  `plugins_test.dart`, `ui_declarativa_test.dart`). Without `official.json` every official plugin stays on
+  (installs from before the store); `solumia plugin init-clean` makes a clean install start empty.
+  Disabling/removing an official plugin keeps its data and answers 404 on its routes.
+- P8: install from URL (SHA-256 required), local folder and indices works; `solumia plugin pack` prints the
+  archive, checksum and index entry. Still external: creating the official/community index repositories
+  and setting `GATEWAY_PLUGINS_INDICE_*`.
+- Not yet: community plugins with worker tasks (refused at install), outbound network enforcement
+  (declared only, no container), Kotlin contract types are generated but not compiled here.
+- P9: extra indices and **Ed25519 signing** (decided by the user, 2026-12-08; `cryptography`/pyca,
+  `backend/plugin_signing.py`). An index may have a public key (`GATEWAY_PLUGINS_CHAVE_OFICIAL`,
+  `GATEWAY_PLUGINS_CHAVE_COMUNIDADE`, or the key field of an added index); then its packages install
+  only by URL with `assinatura` valid over the archive bytes, and the "verified" badge needs the official
+  key. Keys: `solumia plugin keygen`; signing: `solumia plugin pack ... --key`. Updates from an index
+  take its current entry (new URL, checksum, signature). Still external: the key pair of the official
+  index and the index repositories.
 
 Open: the project licence (it defines what third-party plugins may be licensed under).

@@ -9,11 +9,21 @@ description = "Backend do módulo Painel: cobrador de metas e agenda do dia, ale
 requires-python = ">=3.12"
 license = { text = "MIT" }
 dependencies = [
+    "agent-shared",
     "anthropic>=2.3",
     "fastapi>=0.115,<1.0",
     "pydantic>=2.9,<3.0",
     "python-multipart>=0.0.12",
 ]
+
+[project.entry-points."solumia.plugins"]
+"solumia.painel" = "panel.plugin:PLUGIN"
+
+[project.entry-points."solumia.worker_plugins"]
+"solumia.painel" = "panel.pc_worker:WORKER_PLUGIN"
+
+[tool.uv.sources]
+agent-shared = { workspace = true }
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/panel"]

@@ -1,0 +1,7 @@
+name = "SPICE simulation"
+language = "python"
+kind = "official"
+where = "plataforma/shared/src/shared/ngspice.py"
+api = "await run_ngspice(netlist, timeout_s, binary)"
+purpose = "ngspice on the worker (WorkerPlugin solumia.eletronica) or on the backend."
+example = "modulos/eletronica/backend/src/electronics/worker.py"

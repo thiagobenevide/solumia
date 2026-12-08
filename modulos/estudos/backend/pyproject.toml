@@ -16,6 +16,9 @@ dependencies = [
     "agent-shared",
 ]
 
+[project.entry-points."solumia.plugins"]
+"solumia.estudos" = "studies.plugin:PLUGIN"
+
 [tool.uv.sources]
 agent-shared = { workspace = true }
 

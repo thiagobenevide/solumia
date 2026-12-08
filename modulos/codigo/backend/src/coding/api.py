@@ -79,7 +79,7 @@ def prompt_commit(request: Commit) -> str:
         )
     if request.publicar:
         parts.append(
-            "Then publish the new app version with `infra/scripts/publicar_app` and say the build."
+            "Then publish the new app version with `infra/scripts/publish_app` and say the build."
         )
     parts.append("If there is nothing of yours to commit, just say so.")
     return "\n".join(parts)

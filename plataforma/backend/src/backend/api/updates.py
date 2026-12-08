@@ -1,7 +1,7 @@
 """App update: the published version and the packages (APK and Linux) the "Atualizar app"
 button downloads.
 
-`infra/scripts/publicar_app` writes into `atualizacoes_dir` the `versao.json` (`build`, `versao`,
+`infra/scripts/publish_app` writes into `atualizacoes_dir` the `versao.json` (`build`, `versao`,
 `publicado`) and the files `agent.apk`, `agent-linux.tar.gz` and `relogio.apk` (the watch app, same
 `build`).
 """

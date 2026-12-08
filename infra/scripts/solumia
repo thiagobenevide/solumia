@@ -1,0 +1,209 @@
+#!/usr/bin/env python3
+"""Solumia CLI: the same backend as the Plugins screen (ARCHITECTURE §9.5).
+
+  solumia plugin list
+  solumia plugin install <url|folder> [--sha256 HEX]
+  solumia plugin enable <id>          (asks to accept the permissions)
+  solumia plugin disable <id>
+  solumia plugin update <id> [--sha256 HEX]
+  solumia plugin remove <id> [--delete-data]
+  solumia plugin pack <folder> <base-url> [--key PRIVATE.pem]
+                                            (tar.gz + SHA-256 + index entry; signed with the key)
+  solumia plugin keygen <PRIVATE.pem>       (Ed25519 key pair of an index; prints the public key)
+  solumia plugin init-clean [--dir PATH]    (clean install: no official module until installed)
+
+Server: SOLUMIA_URL (default http://localhost:48080); key: SOLUMIA_API_KEY (a client key of
+GATEWAY_CLIENT_API_KEYS or a session token). Standard library only, except keygen/pack --key,
+which need `cryptography` (run with the repository venv: .venv/bin/python infra/scripts/solumia).
+"""
+
+import argparse
+import base64
+import hashlib
+import json
+import os
+import sys
+import tarfile
+import tomllib
+import urllib.error
+import urllib.request
+from pathlib import Path
+
+
+def call(method: str, path: str, body: object = None) -> object:
+    url = os.environ.get("SOLUMIA_URL", "http://localhost:48080").rstrip("/") + path
+    data = None if body is None else json.dumps(body).encode()
+    request = urllib.request.Request(url, data=data, method=method)
+    request.add_header("Authorization", "Bearer " + os.environ.get("SOLUMIA_API_KEY", ""))
+    request.add_header("Content-Type", "application/json")
+    try:
+        with urllib.request.urlopen(request, timeout=300) as answer:
+            return json.loads(answer.read() or b"null")
+    except urllib.error.HTTPError as e:
+        raise SystemExit(f"{e.code}: {e.read().decode(errors='replace')}") from e
+
+
+def show(listing: object) -> None:
+    assert isinstance(listing, dict)
+    for kind, label in (("oficiais", "official"), ("comunidade", "community")):
+        for plugin in listing[kind]:
+            state = "enabled" if plugin["ligado"] else "disabled"
+            version = plugin.get("versao", "")
+            print(f"{plugin['id']:32} {label:10} {state:9} {version}")
+
+
+def plugin_list(_: argparse.Namespace) -> None:
+    show(call("GET", "/api/plugins"))
+
+
+def plugin_install(args: argparse.Namespace) -> None:
+    origin = args.source
+    if not origin.startswith(("http://", "https://")):
+        origin = str(Path(origin).expanduser().resolve())
+    answer = call("POST", "/api/plugins/instalar", {"origem": origin, "sha256": args.sha256})
+    assert isinstance(answer, dict)
+    print(f"Installed {answer['id']} (disabled). Permissions: {', '.join(answer['permissoes'])}")
+    print(f"To enable: solumia plugin enable {answer['id']}")
+
+
+def plugin_enable(args: argparse.Namespace) -> None:
+    listing = call("GET", "/api/plugins")
+    assert isinstance(listing, dict)
+    permissions: list[str] = []
+    for plugin in listing["comunidade"]:
+        if plugin["id"] == args.id:
+            permissions = plugin["permissoes"]
+    if permissions:
+        print("The plugin will be able to:", ", ".join(permissions))
+        if input("Allow and enable? [y/N] ").strip().lower() != "y":
+            raise SystemExit("Cancelled.")
+    show(call("POST", f"/api/plugins/{args.id}/ligar", {"permissoes_aceitas": permissions}))
+
+
+def plugin_disable(args: argparse.Namespace) -> None:
+    show(call("POST", f"/api/plugins/{args.id}/desligar"))
+
+
+def plugin_update(args: argparse.Namespace) -> None:
+    show(call("POST", f"/api/plugins/{args.id}/atualizar", {"origem": "-", "sha256": args.sha256}))
+
+
+def plugin_remove(args: argparse.Namespace) -> None:
+    keep = "false" if args.delete_data else "true"
+    show(call("DELETE", f"/api/plugins/{args.id}?manter_dados={keep}"))
+
+
+def plugin_pack(args: argparse.Namespace) -> None:
+    folder = Path(args.folder).resolve()
+    manifest = tomllib.loads((folder / "plugin.toml").read_text())
+    name = f"{manifest['id']}-{manifest['version']}.tar.gz"
+    target = Path.cwd() / name
+    with tarfile.open(target, "w:gz") as archive:
+        archive.add(folder, arcname=f"{manifest['id']}-{manifest['version']}", filter=_skip)
+    data = target.read_bytes()
+    digest = hashlib.sha256(data).hexdigest()
+    entry = {
+        "id": manifest["id"],
+        "nome": manifest.get("name", manifest["id"]),
+        "versao": manifest["version"],
+        "descricao": manifest.get("description", ""),
+        "permissoes": manifest.get("permissions", []),
+        "url": args.base_url.rstrip("/") + "/" + name,
+        "sha256": digest,
+    }
+    if args.key:
+        entry["assinatura"] = sign(Path(args.key), data)
+    print(f"{target}\nIndex entry:\n{json.dumps(entry, indent=2, ensure_ascii=False)}")
+
+
+def _ed25519() -> object:
+    try:
+        from cryptography.hazmat.primitives import serialization
+        from cryptography.hazmat.primitives.asymmetric import ed25519
+    except ImportError as e:
+        raise SystemExit(
+            "Needs `cryptography`: .venv/bin/python infra/scripts/solumia ..."
+        ) from e
+    return serialization, ed25519
+
+
+def sign(key_file: Path, data: bytes) -> str:
+    serialization, _ = _ed25519()  # type: ignore[misc]
+    key = serialization.load_pem_private_key(key_file.read_bytes(), password=None)
+    return base64.b64encode(key.sign(data)).decode()
+
+
+def plugin_keygen(args: argparse.Namespace) -> None:
+    serialization, ed25519 = _ed25519()  # type: ignore[misc]
+    target = Path(args.file).expanduser()
+    if target.exists():
+        raise SystemExit(f"{target} already exists: a key is never overwritten.")
+    key = ed25519.Ed25519PrivateKey.generate()
+    pem = key.private_bytes(
+        serialization.Encoding.PEM,
+        serialization.PrivateFormat.PKCS8,
+        serialization.NoEncryption(),
+    )
+    target.touch(mode=0o600)
+    target.write_bytes(pem)
+    public = key.public_key().public_bytes(
+        serialization.Encoding.Raw, serialization.PublicFormat.Raw
+    )
+    print(f"Private key: {target} (keep it outside the repository)")
+    print(f"Public key (index): {base64.b64encode(public).decode()}")
+
+
+def _skip(info: tarfile.TarInfo) -> tarfile.TarInfo | None:
+    if "__pycache__" in info.name or "/.git" in info.name or info.issym() or info.islnk():
+        return None
+    return info
+
+
+def plugin_init_clean(args: argparse.Namespace) -> None:
+    folder = Path(args.dir).expanduser()
+    file = folder / "official.json"
+    if file.exists():
+        raise SystemExit(f"{file} already exists: not a new install; nothing changed.")
+    folder.mkdir(parents=True, exist_ok=True)
+    file.write_text("[]")
+    print(f"{file}: clean install, only the Plugins screen until a module is installed.")
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(prog="solumia")
+    groups = parser.add_subparsers(dest="group", required=True)
+    plugin = groups.add_parser("plugin").add_subparsers(dest="command", required=True)
+    plugin.add_parser("list").set_defaults(run=plugin_list)
+    p = plugin.add_parser("install")
+    p.add_argument("source")
+    p.add_argument("--sha256", default="")
+    p.set_defaults(run=plugin_install)
+    for name, run in (("enable", plugin_enable), ("disable", plugin_disable)):
+        p = plugin.add_parser(name)
+        p.add_argument("id")
+        p.set_defaults(run=run)
+    p = plugin.add_parser("update")
+    p.add_argument("id")
+    p.add_argument("--sha256", default="")
+    p.set_defaults(run=plugin_update)
+    p = plugin.add_parser("remove")
+    p.add_argument("id")
+    p.add_argument("--delete-data", action="store_true")
+    p.set_defaults(run=plugin_remove)
+    p = plugin.add_parser("pack")
+    p.add_argument("folder")
+    p.add_argument("base_url")
+    p.add_argument("--key", default="")
+    p.set_defaults(run=plugin_pack)
+    p = plugin.add_parser("keygen")
+    p.add_argument("file")
+    p.set_defaults(run=plugin_keygen)
+    p = plugin.add_parser("init-clean")
+    p.add_argument("--dir", default="~/agent-data/plugins")
+    p.set_defaults(run=plugin_init_clean)
+    args = parser.parse_args()
+    args.run(args)
+
+
+if __name__ == "__main__":
+    sys.exit(main())

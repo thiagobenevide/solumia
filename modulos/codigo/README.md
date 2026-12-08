@@ -11,7 +11,7 @@ Claude Code (`claude -p`, logged-in subscription) **inside this repository**, lo
   WebSocket (`evento`, channel `codigo`); the backend writes them to `~/agent-data/codigo/sessoes/<id>/eventos.jsonl`
   and the app fetches the new ones every 2 s (`?desde=`).
 - **Commit and release**: the button asks the tab's Claude to commit only what it changed, `git push` and, if checked,
-  `infra/scripts/publicar_app`.
+  `infra/scripts/publish_app`.
 - **Browse the code** (read-only): tree of the PC repository at a commit (default: the latest) via
   `codigo.arvore`/`codigo.arquivo` (`git ls-tree`/`git show`, hash only, never a ref). What the commit brought is
   highlighted: new/changed files in the tree and new lines in green in the file.
@@ -21,4 +21,4 @@ approval. To restrict to the `codigo_ferramentas` list (verificar, git, grep…)
 
 Code: `backend/src/coding/` (`sessions.py`, `api.py`), `plataforma/worker/src/worker/coding.py`,
 `app/lib/src/` (`code_screen.dart`, `browser_screen.dart`, `code_api.dart`, `models.dart`).
-Validate: `infra/scripts/verificar modulos/codigo plataforma/worker`.
+Validate: `infra/scripts/check modulos/codigo plataforma/worker`.
