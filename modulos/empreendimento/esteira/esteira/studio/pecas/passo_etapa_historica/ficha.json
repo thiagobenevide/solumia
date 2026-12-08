@@ -1,0 +1,76 @@
+{
+ "id": "passo_etapa_historica",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Destaca uma etapa numerada de um processo histórico, com o círculo do número e uma frase curta que diz o que aconteceu naquele passo.",
+ "intencoes": [
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Passo 1: o arquiduque é morto em Sarajevo.",
+  "Etapa 3: em abril de 1917, Lênin volta à Rússia num trem lacrado.",
+  "Passo 2: a Áustria envia um ultimato à Sérvia.",
+  "Etapa 4: a Alemanha invade a Bélgica e a Inglaterra entra na guerra.",
+  "Passo 5: os Aliados desembarcam na Normandia em 6 de junho de 1944."
+ ],
+ "exemplos_nao": [
+  "A guerra deixou o continente em ruínas.",
+  "Seis países tinham a bomba nos anos 1960.",
+  "Será que a guerra era evitável?"
+ ],
+ "temas": [
+  "processos historicos",
+  "passo a passo"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "número da etapa",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 2,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "3"
+  },
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "o que aconteceu naquele passo",
+   "obrigatorio": true,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Em abril de 1917, Lênin volta à Rússia num trem lacrado"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {},
+ "notas": ""
+}

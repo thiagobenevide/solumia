@@ -1,0 +1,111 @@
+{
+ "id": "numero_p99_latencia",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra o tempo de resposta de um endpoint (p99) em milissegundos, medido numa régua contra o limite de 1 segundo em que o usuário desiste.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "alerta",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "No pior 1% dos acessos, o checkout levava 1.840 milissegundos para responder.",
+  "O p99 da nossa API de busca estava em 2.300 ms depois do deploy.",
+  "Quase dois segundos de espera: é o que o usuário mais azarado via no login.",
+  "A média era 120 ms, mas o p99 chegava a 3.100 ms.",
+  "Cada pedido do carrinho demorava 950 milissegundos no horário de pico.",
+  "O timeout estourava em 5.000 ms quando o banco travava."
+ ],
+ "exemplos_nao": [
+  "Subimos o servidor em 3 regiões diferentes.",
+  "A função recebe dois parâmetros e retorna uma lista.",
+  "Em 2019, a empresa tinha 40 desenvolvedores."
+ ],
+ "temas": [
+  "programacao",
+  "desempenho",
+  "api"
+ ],
+ "neutra": true,
+ "tom": [
+  "urgente",
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 7.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "tempo medido, com a unidade (ms ou s)",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 14,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "1.840 ms"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "o que o número mede, em caixa baixa",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "latência p99 do checkout"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "linha de apoio sobre o limite",
+   "obrigatorio": false,
+   "max_car": 70,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "acima de 1 s, o usuário já desiste"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Resposta lenta"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {
+  "numero": "tick",
+  "estouro": "glitch"
+ },
+ "notas": ""
+}

@@ -1,0 +1,87 @@
+{
+ "id": "riscado_erros_linkedin_dev",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Erros de perfil de LinkedIn que fazem recrutadores de tecnologia passarem direto, cada um entrando na tela e sendo riscado.",
+ "intencoes": [
+  "lista",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "Antes de pedir indicação, risque da lista: o título 'Em busca de oportunidades' não diz o que você faz.",
+  "Foto de churrasco, de óculos escuro ou cortada de uma festa: o recrutador decide em dois segundos.",
+  "A seção Sobre não é lugar de colar o currículo inteiro em um parágrafo gigante.",
+  "Cinco mil conexões aleatórias não valem uma conversa com três pessoas da sua área.",
+  "Tem GitHub no perfil mas só forks e README vazio? Isso trabalha contra você.",
+  "Quem escreve 'apaixonado por tecnologia' no resumo não diz nada que alguém possa conferir.",
+  "Pedir vaga por mensagem direta sem dizer quem você é e qual vaga quer é o erro mais comum."
+ ],
+ "exemplos_nao": [
+  "Hoje o LinkedIn tem mais de 60 milhões de usuários no Brasil.",
+  "O que mais pesa na triagem é a palavra-chave certa na vaga certa.",
+  "Para montar o perfil, siga estes quatro passos na ordem."
+ ],
+ "temas": [
+  "carreira",
+  "tecnologia",
+  "linkedin"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "urgente"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 6.0,
+ "duracao_max": 14.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "cada erro de perfil, em frase curta que dê para ler em dois segundos",
+   "obrigatorio": true,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Título: 'Em busca de oportunidades'",
+    "Foto de churrasco ou de óculos escuros",
+    "Sobre: o currículo inteiro colado",
+    "Pedir indicação a quem nunca falou com você",
+    "GitHub só com forks e README vazio"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada curta do quadro",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Erros no perfil de LinkedIn"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "risco": "stamp",
+  "entrada": "tick"
+ },
+ "notas": "Distinta de riscado_erros_de_curriculo_dev: o assunto aqui é só o perfil de LinkedIn (título, foto, Sobre, conexões)."
+}

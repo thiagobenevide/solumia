@@ -1,0 +1,102 @@
+{
+ "id": "custo_cafe_ano",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra quanto um gasto pequeno e diário vira no ano: um número grande que conta e o traço que mede o hábito.",
+ "intencoes": [
+  "numero",
+  "destaque"
+ ],
+ "exemplos_sim": [
+  "Aquele café de 18 reais por dia custa 6.570 reais no fim do ano.",
+  "Só de assinaturas que você nem usa, são 1.200 reais por ano saindo da conta.",
+  "Dez reais de delivery por dia dão 3.650 reais por ano.",
+  "Cinco reais de tarifa bancária por mês viram 60 reais, e você nem percebe.",
+  "Esse gastinho de todo dia soma 2.190 reais em doze meses."
+ ],
+ "exemplos_nao": [
+  "Em 1994 o Brasil trocou de moeda e a inflação despencou.",
+  "O cartão cobra 12% de juros ao mês no rotativo.",
+  "Compare o que cada banco cobra de tarifa."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 7.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "valor anual do gasto, com moeda",
+   "obrigatorio": true,
+   "max_car": 14,
+   "max_valor": 12,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "R$ 6.570"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "o que o número mede",
+   "obrigatorio": true,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "gastos por ano só com café"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "o gasto diário que origina o total",
+   "obrigatorio": false,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "R$ 18 por dia, todo dia, parece pouco"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada curta no alto",
+   "obrigatorio": false,
+   "max_car": 32,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O custo do hábito"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {
+  "numero": "tick"
+ },
+ "notas": "Gasto pequeno e repetido vira número grande."
+}

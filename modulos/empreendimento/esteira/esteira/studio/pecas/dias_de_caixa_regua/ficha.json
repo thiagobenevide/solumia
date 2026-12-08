@@ -1,0 +1,104 @@
+{
+ "id": "dias_de_caixa_regua",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra o fôlego financeiro com um número gigante que conta sobre uma régua que se desenha, respeitando as margens e o ritmo dramático.",
+ "intencoes": [
+  "numero",
+  "alerta",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "A empresa tinha caixa para apenas 47 dias de operação.",
+  "Sem novas vendas, o dinheiro acabava em 90 dias.",
+  "A startup queimava tanto que restavam 21 dias de fôlego.",
+  "Antes de quebrar, a varejista só conseguia pagar 12 dias de fornecedores.",
+  "O investidor exige pelo menos 540 dias de caixa antes de aportar.",
+  "A rede fechou as portas com 3 dias de caixa sobrando."
+ ],
+ "exemplos_nao": [
+  "Em 2008 a empresa faturou 4 bilhões de reais.",
+  "Primeiro cortamos custos, depois renegociamos a dívida.",
+  "Quem é o dono da maior varejista do país?"
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 2.5,
+ "duracao_max": 6.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "Quantidade de dias de caixa",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 6,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "47"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "O que o número mede, em caixa alta",
+   "obrigatorio": false,
+   "max_car": 32,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "dias de caixa restantes"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "Uma linha de contexto sobre a empresa",
+   "obrigatorio": false,
+   "max_car": 70,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Era o que sobrava antes da recuperação judicial."
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Chamada pequena no alto",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fôlego financeiro"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {
+  "numero": "tick"
+ },
+ "notas": ""
+}

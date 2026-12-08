@@ -1,0 +1,91 @@
+{
+ "id": "capitulo_especialista_ou_gestao",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Abertura do trecho sobre a bifurcação da carreira depois do pleno: seguir como especialista técnico ou virar gestor de pessoas.",
+ "intencoes": [
+  "capitulo",
+  "transicao"
+ ],
+ "exemplos_sim": [
+  "Capítulo três: depois do pleno, você escolhe entre aprofundar a técnica ou liderar pessoas.",
+  "Agora vamos falar da bifurcação que toda pessoa de tecnologia enfrenta.",
+  "Parte dois: o caminho de especialista, quem fica na técnica e cresce em influência.",
+  "Vamos para a segunda metade do vídeo, em que o foco sai do código e vai para as pessoas.",
+  "Bloco final: como escolher entre trilha técnica e trilha de gestão."
+ ],
+ "exemplos_nao": [
+  "Gestor ganha mais do que especialista na maioria das empresas.",
+  "Você já pensou se quer ser líder ou continuar programando?",
+  "Inscreva-se no canal para ver o próximo capítulo da série."
+ ],
+ "temas": [
+  "carreira",
+  "tecnologia",
+  "liderança"
+ ],
+ "neutra": true,
+ "tom": [
+  "calma",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 6.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "texto",
+   "descricao": "número ou marca do capítulo, no bloco colorido",
+   "obrigatorio": true,
+   "max_car": 4,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "03"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "título do capítulo",
+   "obrigatorio": true,
+   "max_car": 38,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Especialista ou gestão?"
+  },
+  {
+   "nome": "subtitulo",
+   "tipo": "texto",
+   "descricao": "linha de apoio",
+   "obrigatorio": false,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Depois do pleno, a carreira se divide em dois caminhos"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "titulo"
+ ],
+ "sfx": {},
+ "notas": "Template capitulo. O traço em duas linhas é o gesto da bifurcação."
+}

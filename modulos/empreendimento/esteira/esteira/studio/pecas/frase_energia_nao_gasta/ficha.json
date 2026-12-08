@@ -1,0 +1,92 @@
+{
+ "id": "frase_energia_nao_gasta",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Destaca o princípio da eficiência energética: a energia mais limpa e barata é a que a gente nem precisa gerar.",
+ "intencoes": [
+  "citacao",
+  "destaque",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "A energia mais limpa é a que você não gasta.",
+  "Antes de gerar mais energia, vale parar de desperdiçar a que já existe.",
+  "Eficiência é a fonte de energia mais barata que existe.",
+  "A usina mais limpa do mundo é a lâmpada que ficou apagada.",
+  "Economizar um watt custa menos do que produzir um watt."
+ ],
+ "exemplos_nao": [
+  "Em 2023 o consumo de energia cresceu 2,2% no mundo.",
+  "Troque suas lâmpadas por LED e economize.",
+  "O que é eficiência energética?"
+ ],
+ "temas": [
+  "eficiência energética"
+ ],
+ "neutra": true,
+ "tom": [
+  "calma",
+  "didatica"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "9:16",
+  "16:9"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 7.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "frase com a palavra-chave entre asteriscos",
+   "obrigatorio": true,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "A energia mais limpa é a que você *não gasta*."
+  },
+  {
+   "nome": "autor",
+   "tipo": "texto",
+   "descricao": "quem diz ou o princípio",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Princípio da eficiência energética"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "chamada curta no alto",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Antes de gerar, economize"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {
+  "barra": "swoosh"
+ },
+ "notas": ""
+}

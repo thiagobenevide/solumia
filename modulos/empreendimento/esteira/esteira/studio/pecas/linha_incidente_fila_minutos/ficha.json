@@ -1,0 +1,112 @@
+{
+ "id": "linha_incidente_fila_minutos",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Conta em marcos de horário como uma fila foi acumulando mensagens durante um incidente, com a contagem de mensagens crescendo até o último marco.",
+ "intencoes": [
+  "narrativa_passado",
+  "dado_temporal",
+  "processo",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "Às 14h02 o consumidor caiu; às 14h09 a fila já tinha 20 mil mensagens; às 14h30, 480 mil.",
+  "O incidente começou com um deploy às 18h00 e, às 18h40, o ERP parou de responder.",
+  "Em dez minutos, o sistema saiu de normal para 5 mil mensagens e depois para 200 mil.",
+  "A sequência foi: alerta às 03h10, escalonamento às 03h25, correção às 03h50.",
+  "Às 9h o pedido entrou; às 9h01 o ERP deu timeout; às 9h05 a fila de reprocessamento enchia."
+ ],
+ "exemplos_nao": [
+  "Uma fila guarda mensagens até alguém consumir.",
+  "Em arquitetura de eventos, produtores e consumidores são independentes.",
+  "O ERP é o sistema que controla estoque e faturamento."
+ ],
+ "temas": [
+  "arquitetura de software",
+  "incidentes",
+  "filas"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "urgente"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 12.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "rotulo é o evento com o tamanho da fila; valor é o horário em destaque",
+   "obrigatorio": true,
+   "max_car": 50,
+   "max_valor": 8,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Consumidor cai; fila com 0",
+     "valor": "14h02"
+    },
+    {
+     "rotulo": "Fila chega a 20 mil",
+     "valor": "14h09"
+    },
+    {
+     "rotulo": "Alerta dispara; 150 mil",
+     "valor": "14h20"
+    },
+    {
+     "rotulo": "Fila em 480 mil",
+     "valor": "14h30"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "MINUTO A MINUTO DO INCIDENTE"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Post-mortem, 12/10"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "tick"
+ },
+ "notas": "Marcos em ordem cronológica; o último é o pior."
+}

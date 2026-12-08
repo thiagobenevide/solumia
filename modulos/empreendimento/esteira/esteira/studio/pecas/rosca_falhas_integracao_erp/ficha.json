@@ -1,0 +1,105 @@
+{
+ "id": "rosca_falhas_integracao_erp",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Divide as falhas da integração com o ERP por causa (timeout, formato de dado, autenticação, duplicidade), mostrando onde a integração mais quebra.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "Das falhas de integração com o ERP, 46% são timeout e 27% são dados fora do formato.",
+  "Olha de onde vêm os erros quando o sistema conversa com o ERP legado.",
+  "Quase metade dos chamados da integração é lentidão do ERP, não bug nosso.",
+  "Mapeamos 1.200 falhas em um mês, e duas causas explicam 73% delas.",
+  "Mensagem duplicada é só 9% dos erros, mas é a que gera pedido em dobro.",
+  "A autenticação expirada aparecia em 1 de cada 6 falhas."
+ ],
+ "exemplos_nao": [
+  "O ERP guarda estoque, faturamento e financeiro.",
+  "A integração usa uma fila para desacoplar os sistemas.",
+  "A nota fiscal é emitida depois da confirmação do pagamento."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Causa da falha e sua fatia em %; somam cerca de 100.",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 6,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Timeout do ERP",
+     "valor": "46%"
+    },
+    {
+     "rotulo": "Formato de dado",
+     "valor": "27%"
+    },
+    {
+     "rotulo": "Autenticação expirada",
+     "valor": "17%"
+    },
+    {
+     "rotulo": "Mensagem duplicada",
+     "valor": "10%"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 14,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "1.200 falhas"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Por que a integração com o ERP falha"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "total"
+ ],
+ "sfx": {},
+ "notas": ""
+}

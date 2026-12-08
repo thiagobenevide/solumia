@@ -1,0 +1,105 @@
+{
+ "id": "linha_revisao_espacada",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Quando revisar o que se estudou para não esquecer: marcos de tempo após o estudo, do mesmo dia até um mês depois.",
+ "intencoes": [
+  "processo",
+  "dado_temporal",
+  "narrativa_passado"
+ ],
+ "exemplos_sim": [
+  "Revise no dia seguinte, depois de uma semana e depois de um mês.",
+  "Para lembrar de um curso, revise em 1 dia, 7 dias e 30 dias.",
+  "A revisão espaçada ocorre em intervalos cada vez maiores.",
+  "Estudou hoje? Releia amanhã, na semana que vem e no mês que vem.",
+  "Quanto mais você espaça a revisão, mais o conteúdo fica na memória."
+ ],
+ "exemplos_nao": [
+  "Em 1990 a empresa abriu capital.",
+  "Estude oito horas por dia.",
+  "Faça um resumo de cada aula."
+ ],
+ "temas": [
+  "estudo",
+  "memória",
+  "produtividade"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Prazo (valor) e o que fazer (rótulo)",
+   "obrigatorio": true,
+   "max_car": 36,
+   "max_valor": 10,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Reveja os resumos",
+     "valor": "1 dia"
+    },
+    {
+     "rotulo": "Refaça exercícios",
+     "valor": "7 dias"
+    },
+    {
+     "rotulo": "Explique em voz alta",
+     "valor": "30 dias"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Revisão espaçada"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Curva do esquecimento"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "pares": "ding"
+ },
+ "notas": ""
+}

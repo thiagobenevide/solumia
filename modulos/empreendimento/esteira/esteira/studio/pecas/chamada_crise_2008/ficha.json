@@ -1,0 +1,79 @@
+{
+ "id": "chamada_crise_2008",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Convida o espectador a ver outro vídeo ou a agir, com uma frase grande de gancho e um botão que pulsa embaixo.",
+ "intencoes": [
+  "chamada"
+ ],
+ "exemplos_sim": [
+  "Quer entender como 2008 quase derrubou o mundo? Veja o vídeo completo.",
+  "O próximo vídeo mostra como a bolha das tulipas quebrou. Assista agora.",
+  "Se ficou com dúvida sobre o dólar, veja o vídeo ligado aqui.",
+  "Quer saber como proteger seu dinheiro da inflação? Veja o próximo.",
+  "Gostou da aula de história econômica? Inscreva-se no canal.",
+  "Deixe nos comentários qual crise você quer ver a seguir."
+ ],
+ "exemplos_nao": [
+  "Em 2008 o Lehman Brothers quebrou.",
+  "Quanto você pagaria por uma tulipa?",
+  "Os três passos são: poupar, investir e esperar."
+ ],
+ "temas": [
+  "chamada",
+  "crises"
+ ],
+ "neutra": true,
+ "tom": [
+  "leve",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 80,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quer entender como 2008 quase derrubou o mundo?"
+  },
+  {
+   "nome": "acao",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Veja o vídeo completo"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {
+  "acao": "pop"
+ },
+ "notas": ""
+}

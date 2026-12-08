@@ -1,0 +1,112 @@
+{
+ "id": "linha_tempo_do_instante",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Percorre marcos de tempo cada vez menores, da batida do coração à fração de segundo de um flash, para sentir quão curto é um instante.",
+ "intencoes": [
+  "dado_temporal",
+  "narrativa_passado",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Um segundo é um batimento do coração; uma piscada leva só 0,3 segundo.",
+  "A asa de um mosquito bate em cerca de dois milésimos de segundo.",
+  "Um flash de câmera dura mais ou menos um milésimo de segundo.",
+  "O instante em que o olho percebe uma imagem leva uns cem milissegundos.",
+  "Quanto menor o tempo, mais coisa acontece sem a gente perceber."
+ ],
+ "exemplos_nao": [
+  "Em 1969, o homem chegou à Lua.",
+  "O dia tem 24 horas e o ano tem 365 dias.",
+  "A primeira fotografia da história levou oito horas para ser feita."
+ ],
+ "temas": [
+  "tempo",
+  "corpo",
+  "fisica"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.5,
+ "duracao_max": 7.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Tempo (rótulo) e o que acontece nele (valor), do maior para o menor",
+   "obrigatorio": true,
+   "max_car": 12,
+   "max_valor": 40,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "1 s",
+     "valor": "Um batimento do coração"
+    },
+    {
+     "rotulo": "0,3 s",
+     "valor": "Uma piscada de olho"
+    },
+    {
+     "rotulo": "0,002 s",
+     "valor": "Uma batida de asa do mosquito"
+    },
+    {
+     "rotulo": "0,001 s",
+     "valor": "Um flash de câmera"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quanto dura um instante"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Fonte",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: estimativas de fisiologia"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "tick",
+  "ultimo": "click"
+ },
+ "notas": ""
+}

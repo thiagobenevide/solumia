@@ -110,8 +110,8 @@
         const mov = m.mov || "zoom_in";
         // força do movimento pela intensidade dos efeitos (zoom 0,5 = metade do deslocamento)
         const z = (o) => Object.fromEntries(Object.entries(o).map(([k, v]) => [k, k === "scale" ? 1 + (v - 1) * EF.zoom : v * EF.zoom]));
-        const de = z({ zoom_in: { scale: 1.02 }, zoom_out: { scale: 1.14 }, pan_esq: { scale: 1.12, x: 3 * U }, pan_dir: { scale: 1.12, x: -3 * U } }[mov] || { scale: 1.04 });
-        const ate = z({ zoom_in: { scale: 1.14 }, zoom_out: { scale: 1.02 }, pan_esq: { x: -3 * U }, pan_dir: { x: 3 * U } }[mov] || { scale: 1.1 });
+        const de = z({ parado: { scale: 1 }, zoom_in: { scale: 1.02 }, zoom_out: { scale: 1.14 }, pan_esq: { scale: 1.12, x: 3 * U }, pan_dir: { scale: 1.12, x: -3 * U } }[mov] || { scale: 1.04 });
+        const ate = z({ parado: { scale: 1 }, zoom_in: { scale: 1.14 }, zoom_out: { scale: 1.02 }, pan_esq: { x: -3 * U }, pan_dir: { x: 3 * U } }[mov] || { scale: 1.1 });
         tl.fromTo(el, de, { ...ate, duration: dur, ease: "none" }, m.ini);
       });
 

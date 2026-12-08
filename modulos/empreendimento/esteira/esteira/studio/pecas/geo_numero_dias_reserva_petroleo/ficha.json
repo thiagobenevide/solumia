@@ -1,0 +1,110 @@
+{
+ "id": "geo_numero_dias_reserva_petroleo",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Responde por quantos dias um país consegue sobreviver sem importar petróleo, com o número de dias de reserva estratégica revelado no fim.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Se o petróleo parar de chegar, por quantos dias o país aguenta? Os membros da AIE precisam guardar 90.",
+  "A regra da Agência Internacional de Energia: estoque para 90 dias de importação.",
+  "Três meses. É isso que separa um choque de oferta de um racionamento: 90 dias de reserva.",
+  "Quantos dias de petróleo cabem nas reservas estratégicas? No mínimo 90 para os países ricos.",
+  "Depois do choque de 1973, o mundo criou uma regra: guardar 90 dias de importação líquida.",
+  "O Japão guarda mais de 200 dias de petróleo; a meta mínima da agência é 90."
+ ],
+ "exemplos_nao": [
+  "O petróleo custava 3 dólares o barril em 1972.",
+  "A Arábia Saudita produz cerca de 10 milhões de barris por dia.",
+  "O preço da gasolina subiu 12% no ano passado.",
+  "A OPEP foi fundada em 1960 em Bagdá."
+ ],
+ "temas": [
+  "geopolítica",
+  "energia",
+  "petróleo"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "urgente"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "quantidade de dias",
+   "obrigatorio": true,
+   "max_car": 6,
+   "max_valor": 6,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "90"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "pergunta que abre a peça",
+   "obrigatorio": true,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quantos dias o país aguenta sem petróleo?"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "unidade/o que mede",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "dias de importação"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "quem fixa a regra",
+   "obrigatorio": false,
+   "max_car": 70,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Mínimo exigido dos membros da AIE"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {
+  "numero": "tick",
+  "fim": "stamp"
+ },
+ "notas": "Template numero. Vale para qualquer reserva medida em dias (gás, grãos, divisas)."
+}

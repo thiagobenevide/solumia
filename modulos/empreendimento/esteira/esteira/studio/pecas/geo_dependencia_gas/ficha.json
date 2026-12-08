@@ -1,0 +1,104 @@
+{
+ "id": "geo_dependencia_gas",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra o percentual de dependência de um país num anel que preenche conforme o valor, com uma marca de 50% e rastro visual.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "comparacao"
+ ],
+ "exemplos_sim": [
+  "A Alemanha chegou a depender da Rússia para 55% do seu gás.",
+  "O Japão importa 90% da sua energia.",
+  "A Europa importa 60% do que consome.",
+  "A Índia compra 40% do petróleo da Rússia.",
+  "A China depende de importação para 70% do seu petróleo.",
+  "A Hungria ainda recebe 80% do gás por um único gasoduto."
+ ],
+ "exemplos_nao": [
+  "A Alemanha tem 84 milhões de habitantes.",
+  "Em 2022 o gás ficou mais caro.",
+  "O gasoduto cruza o Báltico."
+ ],
+ "temas": [
+  "geopolitica",
+  "energia",
+  "dependencia"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "percentual",
+   "tipo": "pares",
+   "descricao": "O que mede e o percentual (0 a 100)",
+   "obrigatorio": true,
+   "max_car": 34,
+   "max_valor": 5,
+   "min_itens": 1,
+   "max_itens": 2,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Gás russo na Alemanha, 2021",
+     "valor": "55"
+    },
+    {
+     "rotulo": "Gás russo na Alemanha, 2023",
+     "valor": "0"
+    }
+   ]
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 34,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: Eurostat"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "DEPENDÊNCIA DE GÁS"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "percentual"
+ ],
+ "sfx": {
+  "percentual": "riser"
+ },
+ "notas": ""
+}

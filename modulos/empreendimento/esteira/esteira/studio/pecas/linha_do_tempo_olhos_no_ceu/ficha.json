@@ -1,0 +1,113 @@
+{
+ "id": "linha_do_tempo_olhos_no_ceu",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "A linha do tempo acelera visualmente conforme os marcos se aproximam, destacando o progresso tecnológico de Galileu ao James Webb.",
+ "intencoes": [
+  "narrativa_passado",
+  "dado_temporal",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Em 1609, Galileu aponta o telescópio para o céu. Em 1990, o Hubble vai para a órbita. Em 2021, o Webb é lançado.",
+  "Da luneta de Galileu ao Webb, foram mais de 400 anos de observação.",
+  "Em 1668, Newton construiu o primeiro telescópio de espelho.",
+  "O Hubble foi lançado em 1990, e o Webb, em 2021.",
+  "Em 1931, Karl Jansky capta as primeiras ondas de rádio do espaço."
+ ],
+ "exemplos_nao": [
+  "O Webb enxerga luz infravermelha.",
+  "A Terra tem 4,5 bilhões de anos.",
+  "Quais são os cinco maiores planetas?"
+ ],
+ "temas": [
+  "astronomia",
+  "telescópios",
+  "história da ciência"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Ano (valor) e o evento (rótulo)",
+   "obrigatorio": true,
+   "max_car": 34,
+   "max_valor": 8,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Galileu aponta a luneta",
+     "valor": "1609"
+    },
+    {
+     "rotulo": "Newton cria o espelho",
+     "valor": "1668"
+    },
+    {
+     "rotulo": "Rádio do espaço",
+     "valor": "1931"
+    },
+    {
+     "rotulo": "Hubble vai à órbita",
+     "valor": "1990"
+    },
+    {
+     "rotulo": "Webb é lançado",
+     "valor": "2021"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título",
+   "obrigatorio": false,
+   "max_car": 45,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "400 anos de olhos no céu"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Fonte",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: NASA / ESA"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "marco": "tick"
+ },
+ "notas": ""
+}

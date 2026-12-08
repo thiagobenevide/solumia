@@ -1,0 +1,119 @@
+{
+ "id": "dois_numeros_cuba_alfabetizacao",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Compara a taxa de analfabetismo em Cuba antes e depois da campanha de alfabetização de 1961, com o segundo número em destaque.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "narrativa_passado",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Cuba tinha cerca de 23% de analfabetos em 1953; depois da campanha de 1961, menos de 4%.",
+  "Em um ano, mais de 250 mil jovens foram ensinar a ler no campo.",
+  "A taxa de analfabetismo caiu de 23% para 4% em oito anos.",
+  "Antes da campanha, 23 em cada 100 não sabiam ler; depois, 4.",
+  "Veja o salto da alfabetização depois da revolução."
+ ],
+ "exemplos_nao": [
+  "Fidel Castro assumiu o poder em 1959.",
+  "A campanha mobilizou voluntários pelo país.",
+  "Qual país tinha a maior taxa de alfabetização?"
+ ],
+ "temas": [
+  "revolução cubana",
+  "educação",
+  "guerra fria"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título curto",
+   "obrigatorio": false,
+   "max_car": 45,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Analfabetismo em Cuba"
+  },
+  {
+   "nome": "numero_a",
+   "tipo": "numero",
+   "descricao": "Valor de antes",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 6,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "23%"
+  },
+  {
+   "nome": "numero_b",
+   "tipo": "numero",
+   "descricao": "Valor de depois, em destaque",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 6,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "4%"
+  },
+  {
+   "nome": "rotulo_a",
+   "tipo": "texto",
+   "descricao": "Rótulo do antes",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Censo de 1953"
+  },
+  {
+   "nome": "rotulo_b",
+   "tipo": "texto",
+   "descricao": "Rótulo do depois",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Após a campanha de 1961"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero_b"
+ ],
+ "sfx": {},
+ "notas": ""
+}

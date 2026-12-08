@@ -1,0 +1,104 @@
+{
+ "id": "ranking_maiores_valor",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Ordena empresas ou setores do maior para o menor valor, em barras deitadas finas, com a primeira em destaque.",
+ "intencoes": [
+  "comparacao",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "As cinco maiores empresas do mundo valem, juntas, mais que o PIB do Brasil.",
+  "Em valor de mercado: a primeira com 3 trilhões, a segunda com 2,8 e a terceira com 2,2.",
+  "Os setores que mais empregam: comércio, serviços e indústria.",
+  "Entre os bancos, o maior tem 120 milhões de clientes e o menor, 20 milhões.",
+  "O ranking de faturamento mostra a líder muito à frente das demais."
+ ],
+ "exemplos_nao": [
+  "A empresa nasceu em 2003 numa garagem.",
+  "Passo 1: registre o CNPJ.",
+  "O que acontece quando uma empresa quebra?"
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Nome da empresa e valor, do maior para o menor",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 12,
+   "min_itens": 3,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Empresa A",
+     "valor": "3,2 tri"
+    },
+    {
+     "rotulo": "Empresa B",
+     "valor": "2,8 tri"
+    },
+    {
+     "rotulo": "Empresa C",
+     "valor": "2,1 tri"
+    },
+    {
+     "rotulo": "Empresa D",
+     "valor": "1,6 tri"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título pequeno",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Valor de mercado, em dólares"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Fonte do dado",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: Bloomberg, 2024"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": ""
+}

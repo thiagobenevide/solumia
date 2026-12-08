@@ -1,0 +1,89 @@
+{
+ "id": "termo_vies_confirmacao",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Define o viés de confirmação: a tendência de procurar e valorizar só as informações que confirmam o que já pensamos.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Isso se chama viés de confirmação.",
+  "Viés de confirmação é buscar só o que concorda com a gente.",
+  "A mente filtra o que confirma e ignora o que contradiz: é o viés de confirmação.",
+  "Esse é o viés de confirmação, o mais comum de todos.",
+  "O nome disso é viés de confirmação."
+ ],
+ "exemplos_nao": [
+  "Em 1960, Peter Wason fez o experimento 2-4-6.",
+  "Você já ignorou uma notícia porque não gostou dela?",
+  "Quase 80% das pessoas têm esse comportamento."
+ ],
+ "temas": [
+  "psicologia",
+  "vieses"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "texto",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Viés de confirmação"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 150,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Tendência de buscar e lembrar só o que confirma o que já acreditamos."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Verbete · Psicologia"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "termo"
+ ],
+ "sfx": {},
+ "notas": ""
+}

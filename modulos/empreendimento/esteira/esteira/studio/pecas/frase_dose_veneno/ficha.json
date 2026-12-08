@@ -1,0 +1,90 @@
+{
+ "id": "frase_dose_veneno",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Frase forte sobre toxicologia, 'a dose faz o veneno', com barra de destaque que se desenha e a autoria embaixo.",
+ "intencoes": [
+  "citacao",
+  "destaque",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "A dose faz o veneno, já dizia Paracelso no século XVI.",
+  "Até a água, em excesso, pode intoxicar.",
+  "Quase tudo que cura também pode fazer mal na quantidade errada.",
+  "O mesmo remédio é tratamento ou perigo, dependendo da dose.",
+  "Não existe substância totalmente inofensiva: tudo depende da quantidade."
+ ],
+ "exemplos_nao": [
+  "Não tome remédio sem receita.",
+  "O fígado é o órgão que filtra as toxinas do corpo.",
+  "Segundo o estudo, 40% dos casos têm origem genética."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 80,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "A dose faz o veneno"
+  },
+  {
+   "nome": "autor",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Paracelso, século XVI"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Toxicologia"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {
+  "barra": "swoosh"
+ },
+ "notas": "template frase"
+}

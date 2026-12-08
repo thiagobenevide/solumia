@@ -1,0 +1,100 @@
+{
+ "id": "etapas_ponte_aerea_berlim",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Explica em etapas como funcionou a ponte aérea de Berlim em 1948–49, fechando com o volume entregue.",
+ "intencoes": [
+  "processo",
+  "lista",
+  "conceito",
+  "narrativa_passado"
+ ],
+ "exemplos_sim": [
+  "Como Berlim sobreviveu a um bloqueio de quase um ano? Pelo ar.",
+  "Em junho de 1948 Stálin cortou todas as estradas e ferrovias para Berlim Ocidental.",
+  "Os aviões americanos e britânicos chegavam a pousar a cada três minutos.",
+  "Os pilotos até jogavam doces de paraquedas para as crianças.",
+  "Em quinze meses, mais de 2 milhões de toneladas chegaram pelo ar."
+ ],
+ "exemplos_nao": [
+  "Berlim foi dividida em quatro setores depois da guerra.",
+  "O Muro de Berlim só foi construído em 1961.",
+  "Stálin morreu em 1953."
+ ],
+ "temas": [
+  "guerra fria",
+  "berlim",
+  "bloqueio"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 7.0,
+ "duracao_max": 14.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "Etapas em ordem; a última traz o dado",
+   "obrigatorio": true,
+   "max_car": 70,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 4,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Junho de 1948: Stálin bloqueia as estradas",
+    "Aviões aliados passam a abastecer a cidade",
+    "Um pouso a cada três minutos",
+    "Em 15 meses: 2,3 milhões de toneladas"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Pergunta",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Como Berlim resistiu ao bloqueio?"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Fonte",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Ponte aérea, 1948–1949"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {
+  "itens": "whoosh"
+ },
+ "notas": "O ritmo do último cartão deve parecer um pouso."
+}

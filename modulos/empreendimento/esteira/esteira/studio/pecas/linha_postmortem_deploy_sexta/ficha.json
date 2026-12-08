@@ -1,0 +1,111 @@
+{
+ "id": "linha_postmortem_deploy_sexta",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Conta em marcos de horário como um deploy de sexta à tarde virou incidente de fim de semana, do envio ao postmortem, com a hora em destaque.",
+ "intencoes": [
+  "narrativa_passado",
+  "dado_temporal",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Às 16h40 subimos o deploy; às 16h52 o erro 500 já estava em tudo.",
+  "O rollback falhou porque a migração não tinha volta, e só às 19h30 restauramos o backup.",
+  "Foi assim o incidente: deploy, alerta, tentativa de rollback, backup e, no sábado, o postmortem.",
+  "Em quatro horas, uma mudança de uma linha derrubou o checkout inteiro.",
+  "Relembrando a linha do tempo do incidente: quem fez o quê e a que horas."
+ ],
+ "exemplos_nao": [
+  "Em 1969 o homem chegou à Lua e em 1972 voltou pela última vez.",
+  "O pipeline tem cinco etapas: build, teste, lint, deploy e verificação.",
+  "Cuidado ao fazer deploy na sexta à tarde!"
+ ],
+ "temas": [
+  "programacao",
+  "incidentes",
+  "devops"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Cada marco: horário no rótulo, evento no valor, em ordem.",
+   "obrigatorio": true,
+   "max_car": 10,
+   "max_valor": 44,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "16:40",
+     "valor": "Deploy da sexta sem testar a migração"
+    },
+    {
+     "rotulo": "16:52",
+     "valor": "Erros 500 disparam o alerta"
+    },
+    {
+     "rotulo": "17:10",
+     "valor": "Rollback falha: migração não volta"
+    },
+    {
+     "rotulo": "19:30",
+     "valor": "Banco restaurado do backup"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Nome do incidente.",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Incidente de sexta"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Origem do relato.",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Relato de postmortem interno"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "marco": "tick"
+ },
+ "notas": "Os horários devem ser da mesma sequência de um evento só. Máximo de cinco marcos para caber em coluna no 9:16."
+}

@@ -1,0 +1,112 @@
+{
+ "id": "barras_pizza_de_sexta",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Compara o custo da mesma refeição de sexta à noite em quatro jeitos de obter, de fazer em casa ao delivery com taxas, para o espectador sentir o preço da comodidade.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "Uma pizza feita em casa custa uns 32 reais; no delivery com taxa e gorjeta passa de 95.",
+  "Retirar no balcão custa 58, pedir pelo app já vai a 79.",
+  "O mesmo jantar de sexta: em casa 32, retirada 58, app 79, app com taxa 96.",
+  "Quanto custa a preguiça? A diferença entre cozinhar e pedir é de mais de 60 reais.",
+  "Pedir comida duas vezes por semana pelo app soma uns 600 reais por mês só na comodidade.",
+  "Olha o mesmo almoço em quatro formas: marmita, restaurante, retirada e delivery."
+ ],
+ "exemplos_nao": [
+  "O delivery cresceu 30% no Brasil em cinco anos.",
+  "Antes de pedir, confira o cupom do aplicativo.",
+  "A pizza foi inventada em Nápoles, na Itália.",
+  "Delivery é sempre errado e você deve cancelar todos os apps."
+ ],
+ "temas": [
+  "delivery",
+  "hábitos",
+  "comodidade",
+  "orçamento"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "jeito de obter e custo em reais, do mais barato ao mais caro",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 10,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Em casa",
+     "valor": "R$ 32"
+    },
+    {
+     "rotulo": "Retirada",
+     "valor": "R$ 58"
+    },
+    {
+     "rotulo": "Pelo app",
+     "valor": "R$ 79"
+    },
+    {
+     "rotulo": "App + taxa",
+     "valor": "R$ 96"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "a situação",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "A pizza de sexta, quatro jeitos"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "origem das estimativas",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Estimativa com preços médios de capitais"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": "Template barras. Tom sem moralismo; o dado é a comodidade."
+}

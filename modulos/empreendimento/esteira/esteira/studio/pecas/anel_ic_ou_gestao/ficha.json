@@ -1,0 +1,97 @@
+{
+ "id": "anel_ic_ou_gestao",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra num anel quantos profissionais seniores seguem para a gestão e quantos ficam na trilha técnica, mostrando que gestão não é o único caminho.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "comparacao"
+ ],
+ "exemplos_sim": [
+  "Só 3 em cada 10 seniores migram para a gestão.",
+  "30% dos seniores escolhem liderar pessoas; o resto segue como especialista.",
+  "A maioria dos seniores, 70%, continua na trilha técnica.",
+  "Virar gestor é um caminho, mas não o único: só 30% o escolhem.",
+  "Menos de um terço dos seniores vira gestor de pessoas."
+ ],
+ "exemplos_nao": [
+  "Tech lead acumula decisão técnica e cuidado com o time.",
+  "Gestores ganham em média 25% a mais do que seniores técnicos.",
+  "Como saber se você tem perfil de gestão?"
+ ],
+ "temas": [
+  "gestão",
+  "trilha técnica",
+  "carreira"
+ ],
+ "neutra": true,
+ "tom": [
+  "calma",
+  "didatica"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "percentual",
+   "tipo": "pares",
+   "descricao": "Um ou dois anéis: rótulo e percentual",
+   "obrigatorio": true,
+   "max_car": 34,
+   "max_valor": 4,
+   "min_itens": 1,
+   "max_itens": 2,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Seniores que viram gestores",
+     "valor": "30"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título curto",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Para onde vai o sênior"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "De onde vêm os dados",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: levantamento de carreira em tecnologia"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "percentual"
+ ],
+ "sfx": {},
+ "notas": "Dado de exemplo."
+}

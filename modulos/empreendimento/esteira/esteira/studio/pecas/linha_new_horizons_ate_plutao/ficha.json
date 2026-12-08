@@ -1,0 +1,111 @@
+{
+ "id": "linha_new_horizons_ate_plutao",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Conta em quatro marcos a viagem da New Horizons, do lançamento ao encontro com Plutão e além, com o marco final em destaque.",
+ "intencoes": [
+  "narrativa_passado",
+  "dado_temporal",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "A New Horizons saiu da Terra em 2006 rumo a Plutão.",
+  "Em 2007 a sonda passou por Júpiter e ganhou um impulso de velocidade.",
+  "Em julho de 2015, depois de nove anos de viagem, a sonda sobrevoou Plutão.",
+  "Em 2019 ela ainda visitou Arrokoth, um mundo gelado depois de Plutão.",
+  "A viagem começou em 2006 e só chegou a Plutão quase dez anos depois."
+ ],
+ "exemplos_nao": [
+  "A sonda Voyager 1 já saiu do Sistema Solar.",
+  "Plutão é menor que a Lua.",
+  "A luz leva cinco horas para chegar de Plutão."
+ ],
+ "temas": [
+  "espaco",
+  "missoes",
+  "plutao"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 6.0,
+ "duracao_max": 14.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "rotulo é a data; valor é o evento",
+   "obrigatorio": true,
+   "max_car": 12,
+   "max_valor": 60,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "2006",
+     "valor": "Lançamento rumo a Plutão"
+    },
+    {
+     "rotulo": "2007",
+     "valor": "Passa por Júpiter e ganha impulso"
+    },
+    {
+     "rotulo": "2015",
+     "valor": "Sobrevoa Plutão"
+    },
+    {
+     "rotulo": "2019",
+     "valor": "Visita Arrokoth, mundo gelado além de Plutão"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada curta",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "New Horizons: 13 anos de viagem"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "origem",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: NASA"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "tick"
+ },
+ "notas": ""
+}

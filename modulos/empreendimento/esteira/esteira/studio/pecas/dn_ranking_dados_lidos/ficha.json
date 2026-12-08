@@ -1,0 +1,105 @@
+{
+ "id": "dn_ranking_dados_lidos",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Ordena as estratégias de consulta pela quantidade de dados que cada uma lê, da varredura completa até partição mais colunas, para mostrar o ganho de ler menos.",
+ "intencoes": [
+  "comparacao",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "Sem filtro a consulta lê 412 gigas; filtrando por partição, 14; escolhendo só as colunas, 2.",
+  "Quanto cada estratégia lê: varredura completa, partição por data, partição mais colunas, tabela agregada.",
+  "Escolher as colunas certas reduziu o dado lido de 14 para 2 gigas.",
+  "O SELECT asterisco leu 412 GB. A versão com partição leu 14.",
+  "No warehouse você paga pelo dado lido, então olha o ranking do que cada consulta varre."
+ ],
+ "exemplos_nao": [
+  "O mesmo relatório levava 12 minutos e passou para 4 segundos.",
+  "Particionar é dividir a tabela em pedaços por uma coluna, como a data.",
+  "Os dados de vendas dividem a fatura do warehouse em quatro partes."
+ ],
+ "temas": [
+  "particionamento",
+  "custo",
+  "warehouse"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "estratégia e dado lido, do maior para o menor",
+   "obrigatorio": true,
+   "max_car": 30,
+   "max_valor": 10,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "SELECT * sem filtro",
+     "valor": "412 GB"
+    },
+    {
+     "rotulo": "Filtro por partição",
+     "valor": "14 GB"
+    },
+    {
+     "rotulo": "Partição + colunas",
+     "valor": "2,1 GB"
+    },
+    {
+     "rotulo": "Tabela agregada",
+     "valor": "0,6 GB"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "o que o ranking mede",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quanto dado a consulta lê"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "origem do dado",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Plano de execução da consulta de vendas"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": "Valores em fM."
+}

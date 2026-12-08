@@ -1,0 +1,107 @@
+{
+ "id": "barras_estrelas_por_lugar",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Compara a visibilidade de estrelas em diferentes locais, destacando o céu escuro com um brilho dourado para enfatizar o impacto da poluição luminosa.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "No centro de uma grande cidade você enxerga umas cem estrelas, no sítio chegam a quatro mil.",
+  "Num bairro residencial dá para ver uns quinhentos pontinhos no céu.",
+  "Quanto mais longe das luzes, mais estrelas aparecem: de 100 no centro a mais de 4.000 no campo.",
+  "Em uma cidade pequena você já passa de mil estrelas visíveis.",
+  "A diferença entre o prédio onde você mora e a fazenda do avô é de dezenas de vezes mais estrelas."
+ ],
+ "exemplos_nao": [
+  "A Via Láctea tem de 100 a 400 bilhões de estrelas.",
+  "O Sol é a estrela mais próxima da Terra.",
+  "A estrela Sirius é a mais brilhante do céu noturno."
+ ],
+ "temas": [
+  "astronomia",
+  "poluicao_luminosa",
+  "cotidiano"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 14.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "rótulo = lugar; valor = estrelas visíveis (número)",
+   "obrigatorio": true,
+   "max_car": 18,
+   "max_valor": 8,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Centro de SP",
+     "valor": "100"
+    },
+    {
+     "rotulo": "Bairro",
+     "valor": "500"
+    },
+    {
+     "rotulo": "Cidade pequena",
+     "valor": "1.500"
+    },
+    {
+     "rotulo": "Sítio escuro",
+     "valor": "4.500"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Estrelas visíveis a olho nu"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Estimativas pela escala de Bortle"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": ""
+}

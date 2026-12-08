@@ -1,0 +1,95 @@
+{
+ "id": "frase_petrov_alarme_falso",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Conta como um oficial soviético desconfiou do alarme nuclear de 1983 e evitou uma guerra, com a autoria revelada por último.",
+ "intencoes": [
+  "citacao",
+  "destaque",
+  "pergunta",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Em 26 de setembro de 1983 o computador soviético acusou cinco mísseis americanos a caminho.",
+  "Quem evitou uma guerra nuclear em 1983? Um oficial que decidiu esperar.",
+  "O protocolo mandava avisar os chefes; ele achou que cinco mísseis eram poucos para um ataque.",
+  "Era um erro: o sistema confundiu o reflexo do sol nas nuvens com mísseis.",
+  "Por desconfiar de uma máquina, um homem poupou milhões de vidas."
+ ],
+ "exemplos_nao": [
+  "A crise dos mísseis de Cuba foi em 1962.",
+  "O Telefone Vermelho foi instalado em 1963.",
+  "A Guerra Fria terminou em 1991."
+ ],
+ "temas": [
+  "guerra fria",
+  "alarme nuclear",
+  "1983"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "A frase central, curta",
+   "obrigatorio": true,
+   "max_car": 110,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O computador disse cinco mísseis. Ele disse: alarme falso."
+  },
+  {
+   "nome": "autor",
+   "tipo": "texto",
+   "descricao": "Nome e data, revelados por último",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Stanislav Petrov, 26 de setembro de 1983"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "Chamada no alto, em pergunta",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quem evitou a guerra nuclear?"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {
+  "frase": "glitch"
+ },
+ "notas": "Frase curta; o nome é a revelação."
+}

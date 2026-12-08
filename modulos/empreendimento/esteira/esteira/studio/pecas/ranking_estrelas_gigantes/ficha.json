@@ -1,0 +1,110 @@
+{
+ "id": "ranking_estrelas_gigantes",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Ranking de estrelas com barras deitadas que mostram a queda drástica de tamanho em relação ao Sol.",
+ "intencoes": [
+  "comparacao",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "Betelgeuse é uns 760 vezes maior que o Sol.",
+  "Antares mede cerca de 680 sóis de diâmetro, e Rigel cerca de 79.",
+  "Perto de uma supergigante, o nosso Sol parece um pontinho.",
+  "Do maior para o menor: Betelgeuse, Antares, Rigel, Sirius e o Sol.",
+  "Se Betelgeuse estivesse no lugar do Sol, engoliria a órbita de Marte."
+ ],
+ "exemplos_nao": [
+  "O Sol tem 1,39 milhão de km de diâmetro.",
+  "Sirius é a estrela mais brilhante do céu.",
+  "Uma estrela anã branca tem o tamanho da Terra."
+ ],
+ "temas": [
+  "espaço",
+  "estrelas",
+  "tamanhos"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "estrela e o diâmetro em vezes o do Sol",
+   "obrigatorio": true,
+   "max_car": 14,
+   "max_valor": 10,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Betelgeuse",
+     "valor": "764 x"
+    },
+    {
+     "rotulo": "Antares",
+     "valor": "680 x"
+    },
+    {
+     "rotulo": "Rigel",
+     "valor": "79 x"
+    },
+    {
+     "rotulo": "Sirius",
+     "valor": "1,7 x"
+    },
+    {
+     "rotulo": "Sol",
+     "valor": "1 x"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Tamanho em sóis"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Valores aproximados"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": ""
+}

@@ -1,0 +1,92 @@
+{
+ "id": "termo_alucinacao_ia",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Define alucinação em IA: quando o modelo responde com total confiança algo que é falso, em verbete com o termo grande e a definição simples.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Alucinação é quando a IA inventa uma resposta falsa e a entrega com total segurança.",
+  "O modelo citou um artigo científico que não existe. Isso é alucinação.",
+  "Por que a IA inventa fatos? Alucinação: ela prevê palavras prováveis, não verdades.",
+  "A alucinação não é mentira de propósito: é o modelo preenchendo um buraco com algo que soa certo.",
+  "Quando o chatbot cria uma lei que nunca existiu, chamamos isso de alucinação."
+ ],
+ "exemplos_nao": [
+  "O modelo erra em 20% das respostas.",
+  "O número de erros caiu pela metade em um ano.",
+  "Três maneiras de checar uma resposta da IA.",
+  "Veja o antes e o depois da qualidade das respostas."
+ ],
+ "temas": [
+  "tecnologia",
+  "ia",
+  "conceito"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 11.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "O termo",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Alucinação"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "Definição simples; use *palavra* para marcar a parte que recebe a cor",
+   "obrigatorio": true,
+   "max_car": 170,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quando a IA inventa uma resposta falsa e a entrega *com total confiança*."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Termo de IA"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "termo",
+  "definicao"
+ ],
+ "sfx": {},
+ "notas": ""
+}

@@ -1,0 +1,107 @@
+{
+ "id": "rosca_divisao_renda",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra como um total se divide em partes proporcionais, com o total no furo e a legenda colorida ao lado.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "Da renda, 50% vão para gastos fixos, 30% para desejos e 20% para investir.",
+  "Quase metade da carteira está em renda fixa; o resto se divide entre ações e dólar.",
+  "O orçamento federal: 40% vão para a previdência, 25% para saúde e educação, o resto para outros gastos.",
+  "Dos R$ 5.000 do salário, R$ 2.000 vão só para a moradia.",
+  "A composição do ar: 78% nitrogênio, 21% oxigênio e 1% outros gases.",
+  "O Brasil Colônia: a Coroa ficava com 20% do ouro, o chamado quinto."
+ ],
+ "exemplos_nao": [
+  "Os gastos subiram 12% em um ano.",
+  "Poupar é importante para qualquer fase da vida.",
+  "Em 2008 a crise começou nos Estados Unidos.",
+  "Primeiro faça o orçamento, depois corte gastos e por fim invista."
+ ],
+ "temas": [
+  "finanças",
+  "orçamento",
+  "ciência",
+  "história"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Fatias: rótulo curto e valor numérico (soma próxima de 100 ou de um total)",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 8,
+   "min_itens": 2,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Gastos fixos",
+     "valor": "50"
+    },
+    {
+     "rotulo": "Desejos",
+     "valor": "30"
+    },
+    {
+     "rotulo": "Investir",
+     "valor": "20"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "O que vai no furo da rosca: o total ou a unidade",
+   "obrigatorio": false,
+   "max_car": 14,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Renda"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "O que está sendo dividido",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Regra 50-30-20"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "pares": "tick"
+ },
+ "notas": "Template rosca."
+}

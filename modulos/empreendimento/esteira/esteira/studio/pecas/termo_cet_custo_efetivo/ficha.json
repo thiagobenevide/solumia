@@ -1,0 +1,93 @@
+{
+ "id": "termo_cet_custo_efetivo",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Define o CET, custo efetivo total, como a taxa que soma juros, tarifas, seguros e IOF de um empréstimo, para comparar ofertas.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "CET, custo efetivo total: é o preço real do empréstimo, com juros, tarifas, seguros e imposto somados.",
+  "O banco anuncia juro de 1,8% ao mês, mas o que vale comparar é o CET, que inclui tudo.",
+  "Dois financiamentos com a mesma taxa de juros podem ter CET bem diferentes por causa do seguro obrigatório.",
+  "Antes de assinar, peça o CET por escrito. É ele que diz quanto você vai pagar de verdade.",
+  "CET significa custo efetivo total, e por lei toda oferta de crédito precisa mostrar esse número.",
+  "Quando um vendedor fala só da parcela, pergunte o CET: ele revela o que a parcela esconde."
+ ],
+ "exemplos_nao": [
+  "A Selic é a taxa básica de juros do país. (outro termo)",
+  "Juros compostos fazem o dinheiro crescer em ritmo acelerado. (explica um mecanismo, não define sigla de crédito)",
+  "Compare três bancos antes de contratar. (é um conselho, não um verbete)"
+ ],
+ "temas": [
+  "crédito",
+  "empréstimo",
+  "financiamento"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 12.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "CET"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 170,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Custo Efetivo Total: tudo o que o empréstimo custa de verdade, somando juros, tarifas, seguros e IOF numa taxa só."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 34,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Antes de assinar o contrato"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "termo",
+  "definicao"
+ ],
+ "sfx": {
+  "termo": "pop"
+ },
+ "notas": ""
+}

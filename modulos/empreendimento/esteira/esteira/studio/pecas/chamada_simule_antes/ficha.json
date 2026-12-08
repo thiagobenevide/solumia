@@ -1,0 +1,80 @@
+{
+ "id": "chamada_simule_antes",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Convida o espectador a simular o custo antes de contratar um crédito ou investimento, com um botão grande que pulsa.",
+ "intencoes": [
+  "chamada"
+ ],
+ "exemplos_sim": [
+  "Antes de assinar o contrato, simule o custo total e compare três propostas.",
+  "Faça a conta agora: use o simulador do Banco Central antes de parcelar.",
+  "Quer saber quanto sua reserva rende? Calcule no link da descrição.",
+  "Baixe a planilha da descrição e preencha seus gastos desta semana.",
+  "Antes de financiar, compare o CET de pelo menos três bancos."
+ ],
+ "exemplos_nao": [
+  "Em 2015 a inflação passou de 10%.",
+  "Os juros do rotativo chegam a 400% ao ano.",
+  "Primeiro passo: separe seus gastos fixos."
+ ],
+ "temas": [
+  "credito",
+  "simulacao",
+  "planejamento"
+ ],
+ "neutra": true,
+ "tom": [
+  "urgente",
+  "leve"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 7.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "frase que convida à ação, em tom de dever",
+   "obrigatorio": true,
+   "max_car": 80,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Antes de assinar, simule o custo total."
+  },
+  {
+   "nome": "acao",
+   "tipo": "texto",
+   "descricao": "o que está escrito no botão, em verbo",
+   "obrigatorio": true,
+   "max_car": 26,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Simular agora"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {
+  "frase": "swoosh",
+  "acao": "click"
+ },
+ "notas": "Template chamada. Nada de logotipos nem ícones."
+}

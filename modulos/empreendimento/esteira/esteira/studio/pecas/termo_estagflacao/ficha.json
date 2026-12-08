@@ -1,0 +1,92 @@
+{
+ "id": "termo_estagflacao",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Define a estagflação em um verbete: o termo gigante, um traço que o sublinha e a definição em linguagem simples.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Estagflação é a combinação de inflação alta com economia parada.",
+  "Nos anos 1970, a crise do petróleo trouxe a estagflação ao mundo.",
+  "O termo mistura estagnação e inflação, e é um pesadelo para o banco central.",
+  "Depois do choque do petróleo de 1973, os preços subiam e o emprego caía.",
+  "Antes de seguir, vale entender o que é estagflação."
+ ],
+ "exemplos_nao": [
+  "A Selic subiu e a bolsa caiu hoje.",
+  "Comparar a inflação de dois países.",
+  "Explicar toda a crise de 1973 em ordem cronológica."
+ ],
+ "temas": [
+  "conceitos",
+  "inflação",
+  "anos 1970"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "9:16",
+  "16:9"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "o termo, de preferência uma palavra",
+   "obrigatorio": true,
+   "max_car": 16,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Estagflação"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "definição em linguagem simples",
+   "obrigatorio": true,
+   "max_car": 110,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Preços subindo e a economia parada ao mesmo tempo."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "categoria ou origem do termo",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Termo de economia"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "termo"
+ ],
+ "sfx": {
+  "termo": "type"
+ },
+ "notas": ""
+}

@@ -1,0 +1,77 @@
+{
+ "id": "chamada_primeiro_emprego_comentarios",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Convida o espectador a contar nos comentários qual foi o primeiro emprego dele, com uma frase grande e um botão de ação que pulsa.",
+ "intencoes": [
+  "chamada"
+ ],
+ "exemplos_sim": [
+  "Qual foi o seu primeiro emprego? Conta aqui nos comentários.",
+  "Me conta: quanto você ganhou no seu primeiro salário?",
+  "Deixe nos comentários o que o seu primeiro trabalho te ensinou.",
+  "Qual foi o pior emprego que você já teve? Comenta aí.",
+  "Conte a sua história de primeiro emprego para a gente."
+ ],
+ "exemplos_nao": [
+  "Inscreva-se e ative o sininho.",
+  "Veja o próximo vídeo sobre carreira na tela.",
+  "Qual é a média salarial de quem tem o primeiro emprego?"
+ ],
+ "temas": [
+  "primeiro_emprego",
+  "engajamento"
+ ],
+ "neutra": true,
+ "tom": [
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "texto",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 70,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Qual foi o seu primeiro emprego?"
+  },
+  {
+   "nome": "acao",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Conte nos comentários"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {
+  "acao": "pop"
+ },
+ "notas": "Template chamada. Para o fim do vídeo."
+}

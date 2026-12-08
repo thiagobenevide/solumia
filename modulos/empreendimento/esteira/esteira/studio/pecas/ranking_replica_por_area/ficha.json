@@ -1,0 +1,108 @@
+{
+ "id": "ranking_replica_por_area",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Ordena áreas de pesquisa pela fatia de estudos que se repetiram com o mesmo resultado, em barras deitadas de porcentagem.",
+ "intencoes": [
+  "comparacao",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "Só cerca de 4 em cada 10 estudos de psicologia deram o mesmo resultado quando repetidos.",
+  "Em física, a maioria dos resultados se repete bem mais do que em outras áreas.",
+  "Veja quanto de cada área se repete: da que mais confirma à que menos.",
+  "Nem toda pesquisa se confirma quando outro laboratório tenta de novo.",
+  "As áreas variam muito na taxa de replicação."
+ ],
+ "exemplos_nao": [
+  "Em 2015, o projeto reuniu 270 pesquisadores.",
+  "Repita o experimento três vezes antes de concluir.",
+  "Qual é a sua área de pesquisa favorita?"
+ ],
+ "temas": [
+  "método científico",
+  "replicação",
+  "estatística"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 14.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título curto.",
+   "obrigatorio": false,
+   "max_car": 44,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quantos estudos se repetem (%)"
+  },
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Área e porcentagem que se replicou.",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 6,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Ciências físicas",
+     "valor": "70%"
+    },
+    {
+     "rotulo": "Economia",
+     "valor": "61%"
+    },
+    {
+     "rotulo": "Biologia do câncer",
+     "valor": "46%"
+    },
+    {
+     "rotulo": "Psicologia",
+     "valor": "39%"
+    }
+   ]
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Fonte do dado.",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: levantamentos de replicação"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "pares": "tick"
+ },
+ "notas": "Os valores do exemplo são ilustrativos; o roteiro deve fornecer os reais."
+}

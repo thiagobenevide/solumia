@@ -1,0 +1,108 @@
+{
+ "id": "numero_patrimonio_para_renda",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra quanto patrimônio é preciso juntar para viver de renda: um número grande que conta até a meta e um traço que mede o caminho.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Para receber cinco mil reais por mês só de rendimento, você precisa de cerca de seiscentos e vinte e cinco mil reais investidos.",
+  "Viver de renda parece mágica, mas é conta: o patrimônio é a renda que você quer dividida pela taxa mensal.",
+  "Quem quer mil reais por mês de dividendos precisa de uns cento e vinte e cinco mil reais aplicados a 0,8% ao mês.",
+  "A meta de independência financeira de muita gente é um milhão e duzentos mil reais.",
+  "Para cobrir um custo de vida de três mil reais, o número da liberdade é R$ 375 mil."
+ ],
+ "exemplos_nao": [
+  "Meu primeiro investimento foi em 2018, num CDB de um banco médio.",
+  "Quanto você acha que precisa para se aposentar?",
+  "Os juros compostos são a oitava maravilha do mundo."
+ ],
+ "temas": [
+  "financas",
+  "renda passiva",
+  "investimentos"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "patrimônio-meta em reais",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "R$ 625.000"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "o que o número mede",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "para render R$ 5 mil por mês"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "premissa da conta",
+   "obrigatorio": false,
+   "max_car": 80,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Rendimento líquido de 0,8% ao mês, sem tocar no principal"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada curta em caixa alta",
+   "obrigatorio": false,
+   "max_car": 32,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O número da renda passiva"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {
+  "numero": "tick",
+  "final": "ding"
+ },
+ "notas": ""
+}

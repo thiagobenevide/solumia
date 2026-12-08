@@ -1,0 +1,136 @@
+{
+ "fundo_tela_cheia": "tela",
+ "elementos": [
+  {
+   "tipo": "caixa",
+   "nome": "Topo",
+   "regiao": "topo",
+   "alinhar": "inicio",
+   "filhos": [
+    {
+     "tipo": "texto",
+     "nome": "Kicker",
+     "conteudo": "{{kicker}}",
+     "nivel": "rotulo",
+     "cor": "destaque",
+     "peso": 300,
+     "caps": true,
+     "tracking": 120,
+     "se": {
+      "encaixe": "kicker"
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "caixa",
+   "nome": "Centro",
+   "regiao": "centro",
+   "disposicao": "linha",
+   "pesos": [
+    0.04,
+    1,
+    0.25,
+    0.25
+   ],
+   "espaco": 0.03,
+   "alinhar": "inicio",
+   "filhos": [
+    {
+     "tipo": "retangulo",
+     "nome": "Barra",
+     "w": 0.012,
+     "cor": "destaque",
+     "raio": 0.004
+    },
+    {
+     "tipo": "texto",
+     "nome": "Frase",
+     "conteudo": "{{frase}}",
+     "nivel": "titulo",
+     "fonte": "fD",
+     "peso": 700,
+     "tam": 0.07,
+     "cor": "texto"
+    },
+    {
+     "nome": "Barra 1",
+     "tipo": "retangulo",
+     "h": 0.02,
+     "cor": "destaque",
+     "w": 0.3
+    },
+    {
+     "nome": "Barra 2",
+     "tipo": "retangulo",
+     "h": 0.02,
+     "cor": "destaque",
+     "escala_valor": 2.0,
+     "w": 0.3
+    }
+   ]
+  },
+  {
+   "tipo": "caixa",
+   "nome": "Base",
+   "regiao": "base",
+   "alinhar": "inicio",
+   "filhos": [
+    {
+     "tipo": "texto",
+     "nome": "Autor",
+     "conteudo": "{{autor}}",
+     "nivel": "corpo",
+     "cor": "apoio",
+     "se": {
+      "encaixe": "autor"
+     }
+    }
+   ]
+  }
+ ],
+ "animacoes": [
+  {
+   "anim": "entrar",
+   "alvo": "Kicker",
+   "de": "aparecer",
+   "t": 0.2,
+   "dur": "0.4v"
+  },
+  {
+   "anim": "tracar",
+   "alvo": "Barra",
+   "t": 0.1,
+   "dur": "0.6v",
+   "vertical": true
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Frase",
+   "de": "aparecer",
+   "t": 0.5,
+   "dur": "1.5v"
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Autor",
+   "de": "aparecer",
+   "t": 1.8,
+   "dur": "0.5v"
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Barra 1",
+   "de": "aparecer",
+   "t": 1.8,
+   "dur": "0.4v"
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Barra 2",
+   "de": "aparecer",
+   "t": 1.8,
+   "dur": "0.9v"
+  }
+ ]
+}

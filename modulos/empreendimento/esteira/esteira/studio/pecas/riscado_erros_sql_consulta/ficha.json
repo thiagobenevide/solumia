@@ -1,0 +1,85 @@
+{
+ "id": "riscado_erros_sql_consulta",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Lista erros comuns ao escrever consultas SQL, cada um entrando e sendo riscado por um traço, para mostrar o que evitar.",
+ "intencoes": [
+  "lista",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "Pare de escrever SELECT asterisco em tabela com 200 colunas.",
+  "Rodar UPDATE sem WHERE é o erro que todo mundo comete uma vez.",
+  "Cuidado: JOIN sem a chave certa multiplica as linhas e infla o faturamento.",
+  "Aplicar função na coluna do WHERE faz o banco ignorar o índice.",
+  "Não crie índice em toda coluna só por garantia.",
+  "Esses são os vícios que deixam a consulta lenta e o resultado errado."
+ ],
+ "exemplos_nao": [
+  "Com o índice certo, a consulta caiu de 38 segundos para 40 milissegundos.",
+  "O JOIN combina linhas de duas tabelas por uma chave em comum.",
+  "Quais cuidados você toma antes de rodar um DELETE?"
+ ],
+ "temas": [
+  "SQL",
+  "boas práticas",
+  "desempenho"
+ ],
+ "neutra": true,
+ "tom": [
+  "urgente",
+  "didatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "cada erro em uma frase curta, no imperativo negativo ou como prática errada",
+   "obrigatorio": true,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "SELECT * em tabela gigante",
+    "UPDATE ou DELETE sem WHERE",
+    "JOIN sem a chave certa",
+    "Função na coluna dentro do WHERE",
+    "Índice em toda coluna"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Erros de SQL que custam caro"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {},
+ "notas": ""
+}

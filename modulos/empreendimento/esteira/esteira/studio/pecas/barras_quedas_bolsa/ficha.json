@@ -1,0 +1,110 @@
+{
+ "id": "barras_quedas_bolsa",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Compara quanto as bolsas caíram do pico ao fundo em quatro grandes crashes, com as barras de queda crescendo uma a uma.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "dado_temporal",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "Na crise de 1929, a bolsa americana caiu cerca de 89% até 1932.",
+  "A Nasdaq perdeu mais de 78% depois do estouro da bolha da internet.",
+  "Em 2008, o S&P 500 caiu cerca de 57% do pico ao fundo.",
+  "Na pandemia, em março de 2020, a queda foi de 34% em apenas cinco semanas.",
+  "Compare as quedas: 1929, 2000, 2008 e 2020."
+ ],
+ "exemplos_nao": [
+  "O Ibovespa fechou em alta de 1% hoje.",
+  "Contar a história da quebra de 1929 em ordem cronológica.",
+  "Qual a diferença entre ação e título de renda fixa?"
+ ],
+ "temas": [
+  "crises",
+  "bolsas",
+  "crash"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "9:16",
+  "16:9"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "de 2 a 4 crashes: rótulo curto (ano ou nome) e queda em % (sem sinal)",
+   "obrigatorio": true,
+   "max_car": 14,
+   "max_valor": 8,
+   "min_itens": 2,
+   "max_itens": 4,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "1929",
+     "valor": "89%"
+    },
+    {
+     "rotulo": "2000",
+     "valor": "78%"
+    },
+    {
+     "rotulo": "2008",
+     "valor": "57%"
+    },
+    {
+     "rotulo": "2020",
+     "valor": "34%"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "o que as barras medem",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Queda do pico ao fundo"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "origem do dado",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: S&P Dow Jones, Nasdaq"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "pares": "tick"
+ },
+ "notas": ""
+}

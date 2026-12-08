@@ -36,6 +36,7 @@ class _OptionsTabState extends State<OptionsTab> {
       'episode_cap_usd': c['teto_episodio_usd'],
       'daily_cap_usd': c['teto_dia_usd'],
       'claude_fallback': o['claude_fallback'] == true,
+      'factory_claude_review': o['factory_claude_review'] == true,
       'operations': {
         for (final op in (d['operacoes'] as List).cast<Json>()) '${op['id']}': {...op['atual'] as Json},
       },
@@ -139,6 +140,16 @@ class _OptionsTabState extends State<OptionsTab> {
               ),
               value: f['claude_fallback'] == true,
               onChanged: (v) => setState(() => f['claude_fallback'] = v),
+            ),
+            SwitchListTile(
+              contentPadding: EdgeInsets.zero,
+              title: const Text('Revisão do Claude na fábrica de peças'),
+              subtitle: const Text(
+                'Desligado (padrão): a peça da IA local que passa no portão medido vai direto para a sua revisão, '
+                'sem custo. Ligado: o Claude revisa cada peça antes (caro e reprova quase tudo).',
+              ),
+              value: f['factory_claude_review'] == true,
+              onChanged: (v) => setState(() => f['factory_claude_review'] = v),
             ),
             const Section('Por operação'),
             Text(

@@ -1,0 +1,101 @@
+{
+ "id": "anel_fatia_misteriosa",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Uma porcentagem de algo ainda desconhecido ou pouco explorado, num anel que preenche com o número contando no furo.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "comparacao"
+ ],
+ "exemplos_sim": [
+  "Cerca de 73% do fundo do mar ainda não tem mapa detalhado.",
+  "Só 5% do universo é matéria que a gente enxerga.",
+  "Mais de 80% dos oceanos nunca foram explorados.",
+  "Cerca de 90% das espécies de insetos ainda não foram descritas.",
+  "Só 1% da água da Terra está disponível para beber.",
+  "As florestas cobrem 31% da terra do planeta."
+ ],
+ "exemplos_nao": [
+  "Em 2020 foram 12%, em 2024 foram 20%.",
+  "O oceano é fundo e escuro.",
+  "Dividimos o orçamento em 50, 30 e 20."
+ ],
+ "temas": [
+  "ciencia",
+  "misterio",
+  "oceanos"
+ ],
+ "neutra": true,
+ "tom": [
+  "calma",
+  "dramatica"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "9:16",
+  "16:9"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "percentual",
+   "tipo": "pares",
+   "descricao": "Rótulo explica o que a porcentagem mede; valor é o número inteiro.",
+   "obrigatorio": true,
+   "max_car": 44,
+   "max_valor": 5,
+   "min_itens": 1,
+   "max_itens": 2,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "do fundo do mar ainda não foi mapeado em detalhe",
+     "valor": "73"
+    }
+   ]
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: Seabed 2030"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O QUE A GENTE NÃO SABE"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "percentual"
+ ],
+ "sfx": {
+  "percentual": "riser",
+  "fim": "ding"
+ },
+ "notas": "No 9:16 o anel ocupa o centro e o texto desce para baixo dele."
+}

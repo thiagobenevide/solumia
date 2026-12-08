@@ -1,0 +1,104 @@
+{
+ "id": "rosca_dois_imperios_ano_1",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra quanta gente do mundo vivia sob dois grandes impérios no ano 1: duas fatias de rosca que juntas chegam perto da metade da humanidade.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "No ano 1, perto de metade da humanidade vivia sob Roma ou sob a dinastia Han.",
+  "Quanta gente do planeta era súdita de Roma? Cerca de uma em cada quatro pessoas.",
+  "Os dois impérios, um em cada ponta da Rota da Seda, somavam metade dos habitantes do mundo.",
+  "Do outro lado da Eurásia, a China dos Han tinha uma população do tamanho da romana.",
+  "O resto do planeta, da América à África subsaariana, dividia a outra metade."
+ ],
+ "exemplos_nao": [
+  "A dinastia Han durou mais de 400 anos.",
+  "Roma tinha cerca de 1 milhão de habitantes na capital.",
+  "A Rota da Seda ligava Xi'an ao Mediterrâneo."
+ ],
+ "temas": [
+  "imperios",
+  "populacao",
+  "historia antiga"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 6.0,
+ "duracao_max": 14.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Fatias em porcentagem; o resto do mundo é o último par",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 8,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Império Romano",
+     "valor": "24"
+    },
+    {
+     "rotulo": "Dinastia Han",
+     "valor": "26"
+    },
+    {
+     "rotulo": "Resto do mundo",
+     "valor": "50"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 16,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "~230 mi"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quem vivia sob Roma e sob os Han, no ano 1?"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": "Template rosca. Estimativas de população variam; o texto do roteiro deve dizer 'cerca de'."
+}

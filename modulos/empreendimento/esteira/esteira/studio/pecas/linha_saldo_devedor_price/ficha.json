@@ -1,0 +1,111 @@
+{
+ "id": "linha_saldo_devedor_price",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra a queda lenta do saldo devedor em marcos temporais, destacando o último período com escala e cor para enfatizar a amortização tardia.",
+ "intencoes": [
+  "narrativa_passado",
+  "dado_temporal",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Depois de um ano pagando, você ainda deve R$ 298 mil dos R$ 300 mil.",
+  "Em dez anos de parcelas, só R$ 29 mil da dívida foram amortizados.",
+  "No quinto ano, o saldo devedor ainda está em R$ 289 mil.",
+  "Só passando da metade do contrato o saldo começa a cair de verdade.",
+  "Veja como a dívida diminui ano a ano no financiamento de trinta anos."
+ ],
+ "exemplos_nao": [
+  "Primeiro simule, depois assine o contrato. (passos, sem valores no tempo)",
+  "A dívida do cartão cresce a 14% ao mês. (a dívida sobe, não cai)",
+  "A casa custou R$ 300 mil e a parcela é de R$ 2.544. (dois números fixos, sem marcos)"
+ ],
+ "temas": [
+  "financiamento",
+  "amortizacao",
+  "tabela price"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 6.0,
+ "duracao_max": 14.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "rótulo = tempo decorrido, valor = quanto ainda se deve",
+   "obrigatorio": true,
+   "max_car": 10,
+   "max_valor": 22,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Ano 1",
+     "valor": "deve R$ 298 mil"
+    },
+    {
+     "rotulo": "Ano 5",
+     "valor": "deve R$ 289 mil"
+    },
+    {
+     "rotulo": "Ano 10",
+     "valor": "deve R$ 271 mil"
+    },
+    {
+     "rotulo": "Ano 20",
+     "valor": "deve R$ 197 mil"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "contrato que está sendo mostrado",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Saldo devedor: R$ 300 mil em 30 anos"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "origem ou premissa",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Simulação Price, 0,8% ao mês"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "tick"
+ },
+ "notas": "Valores do exemplo: R$ 300 mil, 30 anos, 0,8% ao mês, parcela de R$ 2.544."
+}

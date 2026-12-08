@@ -1,0 +1,78 @@
+{
+ "id": "passo_tire_da_tomada",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Um passo prático para economizar energia ou emitir menos, com um círculo numerado e a frase da ação ao lado.",
+ "intencoes": [
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Passo 1: tire da tomada o que fica em espera.",
+  "Passo 2: troque as lâmpadas por LED.",
+  "Passo 3: use o chuveiro elétrico na posição morna.",
+  "Passo 1: separe o lixo seco do molhado.",
+  "Passo 2: compare o consumo em kWh na etiqueta dos aparelhos.",
+  "Passo 4: ligue o ar-condicionado em 23 graus."
+ ],
+ "exemplos_nao": [
+  "Em casa, 12% da conta vem do standby.",
+  "Será que vale trocar de geladeira?",
+  "Plantar árvores não compensa tudo."
+ ],
+ "temas": [
+  "economia",
+  "casa",
+  "hábitos"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "texto",
+   "descricao": "Número do passo",
+   "obrigatorio": true,
+   "max_car": 3,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "1"
+  },
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "Ação do passo, no imperativo",
+   "obrigatorio": true,
+   "max_car": 80,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Tire da tomada o que fica em espera."
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {},
+ "notas": ""
+}

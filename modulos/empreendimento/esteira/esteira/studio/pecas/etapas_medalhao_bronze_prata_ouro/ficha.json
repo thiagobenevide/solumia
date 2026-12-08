@@ -1,0 +1,95 @@
+{
+ "id": "etapas_medalhao_bronze_prata_ouro",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Explica a arquitetura em camadas do lakehouse, bronze, prata e ouro, mostrando como o dado fica mais refinado a cada camada.",
+ "intencoes": [
+  "processo",
+  "lista",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "No lakehouse o dado passa por três camadas: bronze, prata e ouro.",
+  "Na camada bronze o dado fica exatamente como chegou, sem limpeza.",
+  "A camada prata recebe o dado limpo, com tipos corretos e sem duplicados.",
+  "Na camada ouro ficam as tabelas agregadas, prontas para o painel.",
+  "Quanto mais perto do ouro, mais refinado e confiável é o dado.",
+  "Essa arquitetura medalhão separa o dado bruto do dado pronto para decisão."
+ ],
+ "exemplos_nao": [
+  "Data lake, warehouse e lakehouse guardam dados de maneiras diferentes, e cada um tem prós e contras.",
+  "O armazenamento no data lake custa em torno de 2 reais por terabyte.",
+  "Todo pipeline faz três coisas: extrair, limpar e carregar."
+ ],
+ "temas": [
+  "engenharia de dados",
+  "lakehouse",
+  "camadas"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "Uma camada por item no formato 'Camada: o que ela guarda', da mais bruta à mais refinada. A palavra antes dos dois-pontos vira o nome da camada em fonte técnica.",
+   "obrigatorio": true,
+   "max_car": 56,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 4,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Bronze: o dado bruto, do jeito que chegou",
+    "Prata: limpo, tipado e sem duplicados",
+    "Ouro: agregado e pronto para o painel"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título curto no alto.",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Arquitetura medalhão"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Linha discreta de contexto.",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Padrão usado em lakehouses"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": ""
+}

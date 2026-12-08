@@ -1,0 +1,123 @@
+{
+ "id": "dois_numeros_build_cache",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Compara o tempo de uma tarefa de desenvolvimento antes e depois de uma otimização, com o segundo número em destaque gigante e pulso de brilho.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "narrativa_passado",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "O build levava 14 minutos. Com cache de dependências, caiu para 48 segundos.",
+  "Antes, o deploy demorava 25 minutos; agora são 3.",
+  "Os testes rodavam em 9 minutos e, em paralelo, terminam em 2.",
+  "A consulta passava de 4 segundos e, com índice, responde em 40 milissegundos.",
+  "A imagem do Docker tinha 1,2 GB e ficou com 90 MB.",
+  "O bundle do site tinha 3 MB e agora tem 480 KB."
+ ],
+ "exemplos_nao": [
+  "Cache guarda o resultado de um trabalho caro para reaproveitar depois.",
+  "O pipeline tem quatro etapas: lint, teste, build e deploy.",
+  "Em 2019 a equipe migrou do Jenkins para o GitHub Actions."
+ ],
+ "temas": [
+  "programacao",
+  "ci_cd",
+  "otimizacao"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero_a",
+   "tipo": "numero",
+   "descricao": "Valor de antes, com unidade.",
+   "obrigatorio": true,
+   "max_car": 10,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "14 min"
+  },
+  {
+   "nome": "numero_b",
+   "tipo": "numero",
+   "descricao": "Valor de depois, com unidade.",
+   "obrigatorio": true,
+   "max_car": 10,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "48 s"
+  },
+  {
+   "nome": "rotulo_a",
+   "tipo": "texto",
+   "descricao": "O que era antes.",
+   "obrigatorio": false,
+   "max_car": 26,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "build sem cache"
+  },
+  {
+   "nome": "rotulo_b",
+   "tipo": "texto",
+   "descricao": "O que ficou depois.",
+   "obrigatorio": false,
+   "max_car": 26,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "build com cache"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Contexto curto no alto.",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Pipeline de CI do monorepo"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero_a",
+  "numero_b"
+ ],
+ "sfx": {
+  "numero_b": "ding"
+ },
+ "notas": "O segundo valor é menor, mas é o herói: o destaque é de tamanho e cor, não de grandeza."
+}

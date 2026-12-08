@@ -1,0 +1,95 @@
+{
+ "id": "etapas_cdc_captura_mudancas",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Explica em etapas como o CDC captura uma mudança no banco de origem e a leva até o warehouse sem recarregar a tabela inteira.",
+ "intencoes": [
+  "processo",
+  "lista",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "No CDC, tudo começa quando um cliente muda de endereço no banco de origem.",
+  "O banco registra essa alteração no log de transações.",
+  "Um conector lê o log e envia o evento para uma fila.",
+  "Na outra ponta, o warehouse atualiza só a linha que mudou.",
+  "Em vez de recarregar a tabela de 8 milhões de linhas, o CDC move apenas a mudança.",
+  "Assim o painel fica atualizado em segundos, e não só na carga da noite."
+ ],
+ "exemplos_nao": [
+  "A carga noturna começa à 1h e termina às 4h.",
+  "Uma consulta sem índice varre todas as linhas da tabela.",
+  "O CDC é melhor que a carga completa porque economiza processamento, em qualquer cenário."
+ ],
+ "temas": [
+  "engenharia de dados",
+  "CDC",
+  "streaming"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "Uma etapa por item no formato 'Quem: o que acontece', na ordem em que a mudança viaja.",
+   "obrigatorio": true,
+   "max_car": 52,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Banco: o cliente muda de endereço",
+    "Log: registra a alteração",
+    "Conector: envia o evento para a fila",
+    "Warehouse: atualiza só a linha alterada"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título curto no alto.",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "A mudança viaja sozinha"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Linha discreta de contexto.",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Captura de dados alterados (CDC)"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": ""
+}

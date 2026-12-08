@@ -1,0 +1,97 @@
+{
+ "id": "etapas_cdb_do_aporte_ao_resgate",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Explica em etapas o caminho de um investimento de renda fixa, do aporte ao resgate, passando pelo rendimento e pelo imposto.",
+ "intencoes": [
+  "processo",
+  "lista",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "No CDB você aplica, o dinheiro rende todo dia, o IR é descontado e então você resgata.",
+  "Do aporte ao resgate: aplicar, esperar o vencimento, pagar imposto e sacar o líquido.",
+  "A renda fixa funciona em quatro passos: aplicar, render, tributar e resgatar.",
+  "Primeiro você empresta ao banco, depois recebe juros, paga IR e recebe o dinheiro de volta.",
+  "No Tesouro Direto o caminho é comprar, esperar, pagar o IR e resgatar."
+ ],
+ "exemplos_nao": [
+  "Em 2008 a bolsa caiu 50% (evento, não processo).",
+  "O CDB paga 100% do CDI (um dado só).",
+  "Evite comprar por dica de amigo (o que não fazer)."
+ ],
+ "temas": [
+  "investimentos",
+  "renda fixa"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 32,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Aplica o dinheiro",
+    "Rende todo dia",
+    "Desconta o IR",
+    "Resgata o líquido"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 45,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O caminho do CDB"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": ""
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "etapa": "click",
+  "final": "ding"
+ },
+ "notas": ""
+}

@@ -1,0 +1,112 @@
+{
+ "id": "barras_circulos_dunbar",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "As barras crescem em degraus para mostrar o contraste entre os círculos sociais, culminando no grande salto do número de Dunbar.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "Quantos amigos o cérebro consegue manter? Cinco íntimos, quinze próximos, cinquenta bons amigos e cento e cinquenta conhecidos de verdade.",
+  "Dunbar descreveu círculos que crescem em degraus: 5, 15, 50 e 150 pessoas.",
+  "No centro da vida social ficam cinco pessoas; só no quarto círculo chegamos ao famoso 150.",
+  "A sua rede tem camadas: cada círculo é cerca de três vezes maior que o anterior.",
+  "Quantas pessoas cabem na sua vida de verdade? Cerca de 150, e só 5 são íntimos.",
+  "A maioria dos seus contatos está fora do número de Dunbar."
+ ],
+ "exemplos_nao": [
+  "Eu tenho 2 mil seguidores nas redes.",
+  "Robin Dunbar é antropólogo e psicólogo evolucionista.",
+  "Amizade é importante para a saúde mental."
+ ],
+ "temas": [
+  "psicologia",
+  "relações sociais",
+  "evolução"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 6.0,
+ "duracao_max": 13.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Círculo e número de pessoas, do menor ao maior; o dado-chave é o último.",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 5,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Íntimos",
+     "valor": "5"
+    },
+    {
+     "rotulo": "Próximos",
+     "valor": "15"
+    },
+    {
+     "rotulo": "Bons amigos",
+     "valor": "50"
+    },
+    {
+     "rotulo": "Conhecidos",
+     "valor": "150"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "A pergunta.",
+   "obrigatorio": true,
+   "max_car": 70,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quantas pessoas cabem de verdade na sua vida social?"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Fonte do dado.",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Robin Dunbar, antropólogo"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "pop"
+ },
+ "notas": "Números aproximados de Dunbar; não são medida exata e variam entre pessoas."
+}

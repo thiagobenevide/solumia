@@ -1,0 +1,122 @@
+{
+ "id": "dois_numeros_query_com_indice",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Compara o tempo de uma mesma consulta ao banco antes e depois de criar um índice, com o tempo curto em destaque como revelação.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "narrativa_passado",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "A query levava 4.200 milissegundos; com o índice, caiu para 38.",
+  "Antes do índice, a listagem de pedidos demorava 8 segundos. Depois, 90 milissegundos.",
+  "Sem índice o banco varria 2 milhões de linhas e levava 3,1 s; com índice, 12 ms.",
+  "O relatório mensal ia de 45 segundos para 2 segundos só com um índice composto.",
+  "Uma linha de CREATE INDEX trocou 1.500 ms por 25 ms."
+ ],
+ "exemplos_nao": [
+  "O banco tem 12 tabelas e 3 views.",
+  "Prefira índices B-tree para colunas de data.",
+  "Essa consulta junta três tabelas pelo id do cliente."
+ ],
+ "temas": [
+  "programacao",
+  "banco_de_dados",
+  "desempenho"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero_a",
+   "tipo": "numero",
+   "descricao": "tempo antes, sem índice",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 12,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "4.200 ms"
+  },
+  {
+   "nome": "numero_b",
+   "tipo": "numero",
+   "descricao": "tempo depois, com índice",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 12,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "38 ms"
+  },
+  {
+   "nome": "rotulo_a",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "sem índice"
+  },
+  {
+   "nome": "rotulo_b",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "com índice"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "A mesma query, 110× mais rápida"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero_a",
+  "numero_b"
+ ],
+ "sfx": {
+  "numero_b": "ding"
+ },
+ "notas": ""
+}

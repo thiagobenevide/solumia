@@ -1,0 +1,109 @@
+{
+ "id": "linha_destino_do_sol",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Percorre os marcos do futuro do Sol, do brilho crescente à gigante vermelha e à anã branca, com o tempo em destaque e o evento escrito embaixo.",
+ "intencoes": [
+  "dado_temporal",
+  "processo",
+  "narrativa_passado"
+ ],
+ "exemplos_sim": [
+  "Daqui a cerca de 1 bilhão de anos, o Sol estará brilhante o bastante para evaporar os oceanos.",
+  "Em 5 bilhões de anos o Sol vai ficar sem hidrogênio no núcleo e inchar até virar uma gigante vermelha.",
+  "Depois, o Sol vai soltar as camadas externas e o núcleo restante esfriará como uma anã branca.",
+  "Daqui a 4,5 bilhões de anos, a Via Láctea e Andrômeda devem colidir e se fundir.",
+  "Daqui a 250 milhões de anos, os continentes devem formar um novo supercontinente."
+ ],
+ "exemplos_nao": [
+  "O Sol tem 4,6 bilhões de anos.",
+  "Uma gigante vermelha é muito maior e mais fria na superfície do que o Sol de hoje.",
+  "A luz do Sol leva 8 minutos para chegar à Terra."
+ ],
+ "temas": [
+  "astronomia",
+  "sol",
+  "futuro"
+ ],
+ "neutra": true,
+ "tom": [
+  "calma",
+  "dramatica"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 9.0,
+ "duracao_max": 16.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "de 3 a 5 marcos: o rótulo é o tempo, o valor é o evento",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 44,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Hoje",
+     "valor": "O Sol queima hidrogênio, estável"
+    },
+    {
+     "rotulo": "+1 bilhão de anos",
+     "valor": "Mais brilho, oceanos evaporam"
+    },
+    {
+     "rotulo": "+5 bilhões de anos",
+     "valor": "Sol vira gigante vermelha"
+    },
+    {
+     "rotulo": "+8 bilhões de anos",
+     "valor": "Sobra uma anã branca"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada curta no alto",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O destino do Sol"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "de onde vem o dado",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Modelos de evolução estelar"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": "Diferente de linha_calendario_cosmico: aqui é só o futuro de uma estrela, em marcos de bilhões de anos."
+}

@@ -1,0 +1,79 @@
+{
+ "id": "passo_confira_o_cet",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Um passo do método para contratar crédito: comparar o CET, o custo efetivo total, e não só a taxa de juros anunciada.",
+ "intencoes": [
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Primeiro passo: peça o CET, não a taxa de juros.",
+  "A taxa anunciada é só uma parte; o CET soma tudo o que você paga.",
+  "Antes de assinar, compare o CET de pelo menos três propostas.",
+  "Passo um: ache o CET na simulação, ele é obrigatório por lei.",
+  "Taxa baixa com tarifa e seguro pode custar mais que taxa média limpa.",
+  "A regra é simples: a proposta mais barata é a de menor CET.",
+  "Se o atendente não mostra o CET, desconfie e peça por escrito."
+ ],
+ "exemplos_nao": [
+  "Segundo passo: guarde a reserva de emergência antes de investir.",
+  "O CET do financiamento caiu para 11% ao ano neste trimestre.",
+  "O que é o CET e de onde ele vem na história do crédito."
+ ],
+ "temas": [
+  "credito",
+  "cet",
+  "emprestimo"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "urgente"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "texto",
+   "descricao": "número do passo, no círculo",
+   "obrigatorio": true,
+   "max_car": 4,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "1"
+  },
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "o que fazer, em uma frase de ação",
+   "obrigatorio": true,
+   "max_car": 80,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Compare o CET, não só a taxa de juros anunciada"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {},
+ "notas": ""
+}

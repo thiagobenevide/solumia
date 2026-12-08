@@ -1,0 +1,117 @@
+{
+ "id": "dois_numeros_expectativa_vida",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Compara a expectativa de vida do passado com a de hoje: dois números lado a lado, com o segundo em destaque.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "narrativa_passado",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Em 1940, o brasileiro vivia em média 45 anos. Hoje, passa dos 75.",
+  "A expectativa de vida quase dobrou em menos de um século.",
+  "Antes dos antibióticos, uma infecção simples podia matar.",
+  "Na década de 1960, a mortalidade infantil era dez vezes maior que a de hoje.",
+  "Em 1900, o mundo vivia em média 32 anos, e hoje são 73."
+ ],
+ "exemplos_nao": [
+  "Viver mais não significa viver melhor.",
+  "Fumar reduz a expectativa de vida em dez anos.",
+  "O número de médicos por mil habitantes é de 2,5."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero_a",
+   "tipo": "numero",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 8,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "45,5"
+  },
+  {
+   "nome": "numero_b",
+   "tipo": "numero",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 8,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "75,5"
+  },
+  {
+   "nome": "rotulo_a",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "anos em 1940"
+  },
+  {
+   "nome": "rotulo_b",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "anos hoje"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 45,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Expectativa de vida no Brasil"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero_b"
+ ],
+ "sfx": {
+  "segundo": "boom"
+ },
+ "notas": "template dois_numeros"
+}

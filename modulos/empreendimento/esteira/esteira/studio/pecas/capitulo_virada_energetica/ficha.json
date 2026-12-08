@@ -1,0 +1,90 @@
+{
+ "id": "capitulo_virada_energetica",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Abertura de capítulo com número sequencial e título, para virar de bloco no vídeo sobre energia e clima, com um traço de progresso embaixo.",
+ "intencoes": [
+  "capitulo",
+  "transicao"
+ ],
+ "exemplos_sim": [
+  "Capítulo 1: de onde vem a energia da sua tomada.",
+  "Parte 2: o que o carvão ainda faz no Brasil.",
+  "Agora o outro lado: quem sai ganhando com a transição.",
+  "Bloco 4: o que você pode fazer em casa.",
+  "Capítulo 2: a conta que ninguém vê."
+ ],
+ "exemplos_nao": [
+  "O capítulo mais lido é o primeiro.",
+  "Qual é a sua pegada de carbono?",
+  "Em 2023 houve recorde de energia solar."
+ ],
+ "temas": [
+  "capítulo",
+  "energia"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "texto",
+   "descricao": "Número do capítulo",
+   "obrigatorio": true,
+   "max_car": 3,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "02"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título do capítulo",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "A conta que ninguém vê"
+  },
+  {
+   "nome": "subtitulo",
+   "tipo": "texto",
+   "descricao": "Apoio curto",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Os custos escondidos da energia suja"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "titulo"
+ ],
+ "sfx": {},
+ "notas": ""
+}

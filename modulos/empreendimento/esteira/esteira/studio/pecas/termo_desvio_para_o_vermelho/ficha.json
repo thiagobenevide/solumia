@@ -1,0 +1,92 @@
+{
+ "id": "termo_desvio_para_o_vermelho",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Define o desvio para o vermelho (redshift), a luz esticada de galáxias que se afastam, prova de que o universo se expande.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "O desvio para o vermelho é a luz de uma galáxia esticada quando ela se afasta de nós.",
+  "Quanto mais vermelha a luz, mais rápido a galáxia está se afastando.",
+  "Redshift: o jeito de o universo mostrar que está crescendo.",
+  "Foi o desvio para o vermelho que levou Hubble a concluir que o universo se expande.",
+  "Esse esticar da luz é o redshift, e é como os astrônomos medem a distância de galáxias muito antigas."
+ ],
+ "exemplos_nao": [
+  "A luz do Sol demora oito minutos para chegar aqui.",
+  "Vermelho é a cor de Marte por causa do óxido de ferro.",
+  "Compare o tamanho de Júpiter com o da Terra."
+ ],
+ "temas": [
+  "astronomia",
+  "cosmologia",
+  "vocabulário"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "O termo",
+   "obrigatorio": true,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Desvio para o vermelho"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "Definição simples",
+   "obrigatorio": true,
+   "max_car": 140,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "A luz de galáxias que se afastam fica esticada, e mais avermelhada."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "Nome em inglês ou categoria",
+   "obrigatorio": false,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Redshift"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "termo"
+ ],
+ "sfx": {
+  "traco": "shimmer"
+ },
+ "notas": ""
+}

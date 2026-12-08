@@ -1,0 +1,120 @@
+{
+ "id": "risco_relativo_absoluto",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra que um risco que 'dobrou' pode ser minúsculo em números absolutos, comparando o antes e o depois lado a lado.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "O risco dobrou: de 1 caso em mil para 2 em mil.",
+  "A manchete diz 50% a mais, mas o risco foi de 2 para 3 em 10 mil.",
+  "Antes eram 4 casos por 100 mil pessoas, agora são 6.",
+  "Quem come muita carne processada passou de 6 para 7 casos em cada 100.",
+  "O remédio reduziu o risco de 2% para 1%."
+ ],
+ "exemplos_nao": [
+  "O risco relativo compara dois grupos.",
+  "O estudo acompanhou dez mil pessoas por oito anos.",
+  "Fumar aumenta o risco de câncer."
+ ],
+ "temas": [
+  "saude",
+  "estudos",
+  "estatistica"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero_a",
+   "tipo": "numero",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 10,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "1 em mil"
+  },
+  {
+   "nome": "numero_b",
+   "tipo": "numero",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 10,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "2 em mil"
+  },
+  {
+   "nome": "rotulo_a",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "sem o fator"
+  },
+  {
+   "nome": "rotulo_b",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "com o fator"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Risco absoluto"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero_a",
+  "numero_b"
+ ],
+ "sfx": {
+  "numero_b": "boom"
+ },
+ "notas": ""
+}

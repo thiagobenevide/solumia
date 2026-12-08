@@ -1,0 +1,99 @@
+{
+ "id": "etapas_incidente_em_producao",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "As etapas de um incidente em produção, do alerta ao post-mortem, mostrando como times de plataforma e DevOps tratam falhas.",
+ "intencoes": [
+  "processo",
+  "lista",
+  "conceito",
+  "narrativa_passado"
+ ],
+ "exemplos_sim": [
+  "Tudo começa com o alerta: o monitoramento avisa que o site está fora do ar.",
+  "Segunda etapa: triagem, em que alguém assume o comando do incidente e define a gravidade.",
+  "Depois vem a mitigação, que é estancar o problema, nem que seja voltando a versão anterior.",
+  "Só então se investiga a causa raiz, com o sistema já estável.",
+  "Por fim, o post-mortem: um texto sem culpados que registra o que aprendemos."
+ ],
+ "exemplos_nao": [
+  "O tempo médio de recuperação de um incidente cai 40% em times maduros.",
+  "DevOps é uma cultura que une desenvolvimento e operações.",
+  "O que um engenheiro de confiabilidade faz no dia a dia?"
+ ],
+ "temas": [
+  "devops",
+  "confiabilidade",
+  "tecnologia"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 9.0,
+ "duracao_max": 20.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "nome curto de cada etapa do incidente",
+   "obrigatorio": true,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Alerta dispara",
+    "Triagem e comando",
+    "Mitigação",
+    "Causa raiz",
+    "Post-mortem sem culpa"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "título da sequência",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quando a produção cai"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "nota opcional",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Roteiro comum em times de plataforma"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {},
+ "notas": "Template etapas. A primeira etapa pode usar a cor de alerta e as seguintes esfriam para ciano."
+}

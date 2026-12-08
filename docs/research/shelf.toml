@@ -1,0 +1,120 @@
+# Shelf of the research papers in the app library (`infra/scripts/papers library`).
+# Every paper goes to "Artigos científicos/<folder>". The folder is the problem the paper solves,
+# not the Solumia stage: `[[shelf]]` lists title prefixes; a paper that matches none falls back to
+# the folder of its catalog problem in `[problems]`.
+
+root = "Artigos científicos"
+
+[problems]
+audience-research = "Pesquisa de público e ideias/Tópicos e intenções do público"
+ideation = "Pesquisa de público e ideias/Criatividade, ideias e roteiros com LLM"
+scientific-retrieval = "Pesquisa científica e roteiro/Busca e leitura de artigos (RAG)"
+factual-scriptwriting = "Pesquisa científica e roteiro/Checagem de fatos e alucinação"
+policy-compliance = "Pesquisa científica e roteiro/Moderação e políticas de conteúdo"
+media-retrieval = "Busca de mídia/Embeddings de imagem, texto e vídeo"
+speech-audio = "Voz e áudio/Transcrição e síntese de voz"
+procedural-audio = "Voz e áudio/Efeitos sonoros e Foley"
+vector-graphics = "Gráficos vetoriais/SVG gerado por LLM"
+motion-graphics = "Motion graphics e animação 2D/Animação vetorial e Lottie"
+animation-3d = "3D e Blender/Geração de objetos e materiais 3D"
+narration-to-animation = "Narração sincronizada com animação/Vídeos de dados e apresentações"
+video-editing = "Edição de vídeo/Edição automática com agentes"
+local-inference = "LLMs locais/Quantização"
+structured-output = "LLMs locais/Saída estruturada (JSON)"
+fine-tuning = "LLMs locais/Fine-tuning e destilação"
+screen-capture = "Captura, transmissão e armazenamento de vídeo/Captura de tela (screen content)"
+phone-streaming = "Captura, transmissão e armazenamento de vídeo/Transmissão de baixa latência"
+video-storage = "Captura, transmissão e armazenamento de vídeo/Compressão e armazenamento"
+technical-visualization = "3D e Blender/Visualização técnica de eletrônica"
+digital-humans = "3D e Blender/Pessoas digitais e movimento humano"
+asset-database = "3D e Blender/Bancos de assets 3D"
+
+[[shelf]]
+folder = "3D e Blender/Cenas e modelagem com LLM no Blender"
+papers = [
+  "3D-GPT", "BlenderAlchemy", "SceneCraft", "LL3M", "Holodeck", "Infinite Photorealistic Worlds",
+  "Cutscene Agent", "GPT4Motion", "BlenderLLM", "LayoutGPT",
+  "Open-Universe Indoor Scene Generation",
+]
+
+[[shelf]]
+folder = "3D e Blender/Geração de objetos e materiais 3D"
+papers = [
+  "DreamFusion", "Hunyuan3D 2.0", "Structured 3D Latents", "LLaMA-Mesh", "Make-it-Real", "MaPa",
+  "3D Gaussian Splatting",
+]
+
+[[shelf]]
+folder = "3D e Blender/Bancos de assets 3D"
+papers = ["Objaverse", "OpenShape"]
+
+[[shelf]]
+folder = "3D e Blender/Pessoas digitais e movimento humano"
+papers = [
+  "MotionGPT", "Multi-Track Timeline Control", "Human Motion Diffusion Model", "MotionDiffuse",
+  "Speech Gesture Generation", "MediaPipe Hands",
+]
+
+[[shelf]]
+folder = "Vídeo generativo/Modelos de vídeo e personagens"
+papers = [
+  "HunyuanVideo", "Wan", "Animate Anyone", "VideoDirectorGPT", "AniMaker", "Kubrick",
+]
+
+[[shelf]]
+folder = "Vídeo generativo/Profundidade e efeito de câmera a partir de foto"
+papers = ["3D Ken Burns Effect", "Depth Anything V2"]
+
+[[shelf]]
+folder = "Gráficos vetoriais/TikZ e figuras científicas"
+papers = ["AutomaTikZ", "DeTikZify", "TikZero"]
+
+[[shelf]]
+folder = "Gráficos vetoriais/Desenho e esboço por texto"
+papers = ["CLIPDraw", "SketchAgent"]
+
+[[shelf]]
+folder = "Motion graphics e animação 2D/Manim e vídeos educativos"
+papers = [
+  "Code2Video", "ManiBench", "TheoremExplainAgent",
+  "Training and Agentic Inference Strategies for LLM-based Manim", "VibeVideoAgent",
+]
+
+[[shelf]]
+folder = "Narração sincronizada com animação/Apresentação ao vivo e realidade aumentada"
+papers = [
+  "Augmented Chironomia", "Augmented Conversation with Embedded Speech", "RealityTalk",
+]
+
+[[shelf]]
+folder = "Edição de vídeo/Edição automática com agentes"
+papers = ["ExpressEdit", "Transcript to Video"]
+
+[[shelf]]
+folder = "Edição de vídeo/Compreensão de vídeo longo"
+papers = [
+  "VideoAgent - Long-form Video Understanding", "LAVE - Latent Visual Evidence", "QVHighlights",
+]
+
+[[shelf]]
+folder = "Busca de mídia/Modelos de visão e linguagem"
+papers = ["Qwen2.5-VL"]
+
+[[shelf]]
+folder = "LLMs locais/Roteamento entre modelo local e nuvem"
+papers = [
+  "Cluster, Route, Escalate", "Do I Need the Cloud", "Evaluating Escalation Signals", "FrugalGPT",
+  "RouteLLM", "Signed Recourse Routing", "Small Language Models are the Future of Agentic AI",
+]
+
+[[shelf]]
+folder = "LLMs locais/Modelos abertos (relatórios técnicos)"
+papers = ["Gemma 3 Technical Report", "Qwen2.5-Coder", "Qwen3 Technical Report"]
+
+[[shelf]]
+folder = "LLMs locais/Avaliação e LLM como juiz"
+papers = ["Judging LLM-as-a-Judge", "Prometheus 2"]
+
+[[shelf]]
+folder = "Captura, transmissão e armazenamento de vídeo/Transmissão de baixa latência"
+papers = ["Content Adaptive Encoding For Interactive Game Streaming"]

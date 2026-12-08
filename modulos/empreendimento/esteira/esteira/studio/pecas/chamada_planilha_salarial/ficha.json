@@ -1,0 +1,76 @@
+{
+ "id": "chamada_planilha_salarial",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Chamada para o espectador agir com frase grande e um botão de ação que pulsa embaixo.",
+ "intencoes": [
+  "chamada"
+ ],
+ "exemplos_sim": [
+  "Quer saber quanto vale a sua profissão? Compare o seu salário no link.",
+  "Conta nos comentários: qual curso mudou sua carreira?",
+  "Baixe a planilha de metas de carreira na descrição.",
+  "Salve este vídeo para montar seu plano de estudos.",
+  "Quer o próximo passo da carreira? Veja o vídeo na tela."
+ ],
+ "exemplos_nao": [
+  "Quanto ganha um engenheiro?",
+  "Em 2020, o salário médio era menor.",
+  "Passo 3: aprenda uma habilidade."
+ ],
+ "temas": [
+  "chamada",
+  "carreira"
+ ],
+ "neutra": true,
+ "tom": [
+  "leve",
+  "urgente"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "Frase que convida à ação",
+   "obrigatorio": true,
+   "max_car": 80,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Descubra quanto vale a sua profissão"
+  },
+  {
+   "nome": "acao",
+   "tipo": "texto",
+   "descricao": "Texto do botão",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Comparar agora"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "acao"
+ ],
+ "sfx": {},
+ "notas": ""
+}

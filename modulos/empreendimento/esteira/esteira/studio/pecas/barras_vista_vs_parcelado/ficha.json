@@ -1,0 +1,111 @@
+{
+ "id": "barras_vista_vs_parcelado",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra o custo extra do parcelamento através de barras que superam uma linha de referência, destacando o excesso pago em relação ao preço à vista.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "À vista custa mil reais, em 6 vezes sai por 1.180, em 12 vezes 1.420 e em 24 vezes 1.890.",
+  "Quanto mais parcelas, mais caro o mesmo celular fica no final.",
+  "O sofá de 2 mil à vista chega a 2.900 no parcelado em 18 vezes.",
+  "Compare o total pago: 3 vezes, 6 vezes, 12 vezes e 24 vezes.",
+  "Cada parcela parece pequena, mas o total passa muito do preço à vista.",
+  "Financiar a moto em 36 vezes faz você pagar quase o dobro."
+ ],
+ "exemplos_nao": [
+  "Parcelar é uma ótima ideia para quem não tem dinheiro.",
+  "Eu comprei meu celular em dez vezes no ano passado.",
+  "O Brasil tem 215 milhões de habitantes.",
+  "Em 2020 vendemos 30 mil unidades, em 2021 vendemos 45 mil."
+ ],
+ "temas": [
+  "crédito",
+  "parcelamento",
+  "juros"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "a forma de pagar e o total pago, a primeira à vista; o total cresce ao longo da lista",
+   "obrigatorio": true,
+   "max_car": 12,
+   "max_valor": 10,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "À vista",
+     "valor": "R$ 1.000"
+    },
+    {
+     "rotulo": "6x",
+     "valor": "R$ 1.180"
+    },
+    {
+     "rotulo": "12x",
+     "valor": "R$ 1.420"
+    },
+    {
+     "rotulo": "24x",
+     "valor": "R$ 1.890"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "o que está sendo comprado",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Total pago pelo mesmo celular"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "origem do cálculo",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Simulação com juros de 2,5% ao mês"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "pares": "pop"
+ },
+ "notas": "Template barras."
+}

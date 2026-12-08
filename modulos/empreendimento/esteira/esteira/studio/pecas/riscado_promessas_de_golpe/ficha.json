@@ -1,0 +1,87 @@
+{
+ "id": "riscado_promessas_de_golpe",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Frases típicas de golpe de investimento, riscadas uma a uma, para o espectador reconhecer os sinais de alerta antes de aplicar.",
+ "intencoes": [
+  "lista",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "Se alguém disser lucro garantido de 10% ao mês, desconfie.",
+  "Ganhe mais indicando amigos: isso tem cara de pirâmide.",
+  "Vaga só até hoje, decida agora, é pressão para você não pensar.",
+  "Sem risco e com retorno alto não existe no mercado financeiro.",
+  "Antes de aplicar, confira se a corretora tem registro na CVM."
+ ],
+ "exemplos_nao": [
+  "O Fundo Garantidor de Crédito protege até 250 mil reais por CPF.",
+  "A renda fixa paga menos do que a renda variável em média.",
+  "Muita gente perdeu dinheiro com criptomoedas em 2022."
+ ],
+ "temas": [
+  "golpe",
+  "piramide",
+  "investimento"
+ ],
+ "neutra": true,
+ "tom": [
+  "urgente",
+  "didatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 7.0,
+ "duracao_max": 18.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "Frases de golpe, como o golpista diria.",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Lucro garantido de 10% ao mês",
+    "Ganhe mais indicando amigos",
+    "Vaga só até hoje, decida agora",
+    "Sem risco e com retorno alto",
+    "Corretora sem registro na CVM"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Chamada de alerta.",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fuja de quem promete"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {
+  "item": "swoosh",
+  "risco": "stamp"
+ },
+ "notas": "Template riscado. Não é lista de mitos: são promessas de golpistas, no sentido de sinal de alerta."
+}

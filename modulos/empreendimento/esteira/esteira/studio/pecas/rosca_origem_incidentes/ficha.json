@@ -1,0 +1,114 @@
+{
+ "id": "rosca_origem_incidentes",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra de onde vêm os incidentes de um sistema em fatias de rosca com o total no furo, para apontar onde a arquitetura mais falha.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "Dos 100 incidentes do ano, 38 vieram da integração com o ERP, 24 do banco e 17 das filas.",
+  "Quase quatro em cada dez quedas começam num sistema que a gente nem controla.",
+  "Os incidentes se dividem em integração, banco de dados, fila, deploy ruim e gateway.",
+  "Das 52 quedas do trimestre, 31 foram por timeout em chamada externa.",
+  "A maior parte dos alertas de madrugada vem de duas fontes: filas travadas e consultas lentas."
+ ],
+ "exemplos_nao": [
+  "O banco de dados guarda os registros do sistema.",
+  "Cada serviço expõe uma API para os outros.",
+  "Um timeout é o tempo máximo de espera por uma resposta."
+ ],
+ "temas": [
+  "arquitetura de software",
+  "incidentes",
+  "confiabilidade"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "causa e quantidade ou percentual, da maior para a menor",
+   "obrigatorio": true,
+   "max_car": 28,
+   "max_valor": 8,
+   "min_itens": 3,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Integração com o ERP",
+     "valor": "38"
+    },
+    {
+     "rotulo": "Banco de dados",
+     "valor": "24"
+    },
+    {
+     "rotulo": "Fila travada",
+     "valor": "17"
+    },
+    {
+     "rotulo": "Deploy com erro",
+     "valor": "14"
+    },
+    {
+     "rotulo": "Gateway",
+     "valor": "7"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 16,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "100 incidentes"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "ORIGEM DAS QUEDAS EM 2026"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "tick"
+ },
+ "notas": "Os valores precisam somar o total dito."
+}

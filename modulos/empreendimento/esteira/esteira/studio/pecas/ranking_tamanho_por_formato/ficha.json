@@ -1,0 +1,108 @@
+{
+ "id": "ranking_tamanho_por_formato",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Ordena formatos de arquivo pelo tamanho que o mesmo conjunto de dados ocupa, do maior para o menor, para mostrar quanto o formato colunar economiza.",
+ "intencoes": [
+  "comparacao",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "O mesmo conjunto de dados ocupa 138 GB em JSON, 100 GB em CSV, 46 GB em Avro e 24 GB em Parquet.",
+  "Trocar o CSV por Parquet fez a tabela de vendas encolher de 100 para 24 GB.",
+  "Olha o tamanho do mesmo arquivo em cada formato: o JSON é o campeão do desperdício.",
+  "O formato colunar comprime muito mais porque guarda valores parecidos juntos.",
+  "Com a mesma tabela em quatro formatos, o menor ocupa menos de um quarto do CSV."
+ ],
+ "exemplos_nao": [
+  "Parquet é um formato colunar de código aberto.",
+  "De cada 100 reais da conta, 58 vão para computação.",
+  "O pipeline roda toda noite às duas da manhã."
+ ],
+ "temas": [
+  "Parquet",
+  "formatos de arquivo",
+  "compressão"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Formato e tamanho com unidade, do maior para o menor.",
+   "obrigatorio": true,
+   "max_car": 18,
+   "max_valor": 10,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "JSON",
+     "valor": "138 GB"
+    },
+    {
+     "rotulo": "CSV",
+     "valor": "100 GB"
+    },
+    {
+     "rotulo": "Avro",
+     "valor": "46 GB"
+    },
+    {
+     "rotulo": "Parquet",
+     "valor": "24 GB"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título em caixa alta.",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "A MESMA TABELA EM CADA FORMATO"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Origem do teste.",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "tabela de vendas, 600 milhões de linhas"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "pares": "swoosh"
+ },
+ "notas": ""
+}

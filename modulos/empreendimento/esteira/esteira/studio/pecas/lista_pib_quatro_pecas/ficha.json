@@ -1,0 +1,98 @@
+{
+ "id": "lista_pib_quatro_pecas",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Explica de que quatro partes o PIB é feito: consumo, investimento, gastos do governo e exportações líquidas, entrando em sequência.",
+ "intencoes": [
+  "lista",
+  "conceito",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "O PIB é a soma de quatro pedaços: consumo, investimento, governo e comércio exterior.",
+  "Mais de 60% do PIB vem do consumo das famílias.",
+  "Quando as empresas investem, uma parte do PIB cresce.",
+  "Os gastos do governo também entram na conta do PIB.",
+  "Exportações menos importações é a quarta peça do PIB.",
+  "Para o PIB crescer, ao menos uma dessas quatro peças precisa subir."
+ ],
+ "exemplos_nao": [
+  "O PIB per capita é o PIB dividido pelo número de habitantes.",
+  "O PIB cresceu 3,4% em 2024.",
+  "Aprenda a ler o PIB em três passos."
+ ],
+ "temas": [
+  "pib",
+  "conceito"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "9:16",
+  "16:9"
+ ],
+ "duracao_min": 4.5,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "Cada peça em poucas palavras",
+   "obrigatorio": true,
+   "max_car": 34,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Consumo das famílias",
+    "Investimento das empresas",
+    "Gastos do governo",
+    "Exportações menos importações"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título da lista",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O PIB tem 4 peças"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Fonte",
+   "obrigatorio": false,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: IBGE"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {
+  "item": "click"
+ },
+ "notas": "Serve para qualquer lista curta de componentes."
+}

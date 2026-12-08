@@ -1,0 +1,77 @@
+{
+ "id": "pergunta_mil_hoje_ou_depois",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Faz ao espectador a pergunta clássica entre receber um valor hoje ou um valor maior depois, para abrir o tema valor do dinheiro no tempo.",
+ "intencoes": [
+  "pergunta",
+  "chamada",
+  "destaque"
+ ],
+ "exemplos_sim": [
+  "Você prefere mil reais hoje ou 1.200 daqui a um ano?",
+  "Se te oferecessem 500 agora ou 560 no mês que vem, qual escolheria?",
+  "Pegar 10 mil já ou 12 mil em dois anos: o que vale mais?",
+  "Qual vale mais: 100 reais hoje ou 100 reais daqui a cinco anos?",
+  "Receber agora ou esperar? Quanto você cobraria para esperar?"
+ ],
+ "exemplos_nao": [
+  "A inflação anual foi de 4,6%.",
+  "Deixe seu comentário abaixo.",
+  "O Banco Central subiu a Selic."
+ ],
+ "temas": [
+  "valor_do_dinheiro_no_tempo"
+ ],
+ "neutra": true,
+ "tom": [
+  "leve",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 7.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pergunta",
+   "tipo": "texto",
+   "descricao": "a pergunta, com o valor e o prazo",
+   "obrigatorio": true,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Mil reais hoje ou 1.200 daqui a um ano?"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "chamada pequena no alto",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "TESTE DE PACIÊNCIA"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pergunta"
+ ],
+ "sfx": {},
+ "notas": "Pergunta com os números em peso forte."
+}

@@ -1,0 +1,107 @@
+{
+ "id": "rosca_composicao_ar",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra de que é feito algo curioso em fatias proporcionais de rosca, com o total no furo e a legenda colorida.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "O ar é 78% nitrogênio, 21% oxigênio e 1% outros gases.",
+  "O corpo humano é 65% oxigênio, 18% carbono e 10% hidrogênio em massa.",
+  "O Sol é 73% hidrogênio e 25% hélio.",
+  "O universo é 68% energia escura e 27% matéria escura.",
+  "A crosta da Terra tem 46% de oxigênio, 28% de silício e 8% de alumínio.",
+  "O chocolate ao leite tem cerca de 30% de cacau."
+ ],
+ "exemplos_nao": [
+  "Em 2020 o ar ficou mais limpo.",
+  "A rosca do cartão tem 12 fatias.",
+  "Veja quanto sobrou do salário."
+ ],
+ "temas": [
+  "ciencia",
+  "proporcoes"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "9:16",
+  "16:9"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 20,
+   "max_valor": 6,
+   "min_itens": 2,
+   "max_itens": 4,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Nitrogênio",
+     "valor": "78"
+    },
+    {
+     "rotulo": "Oxigênio",
+     "valor": "21"
+    },
+    {
+     "rotulo": "Outros gases",
+     "valor": "1"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 10,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "AR"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 32,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "DO QUE O AR É FEITO"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "swoosh",
+  "fim": "shimmer"
+ },
+ "notas": "Valores devem somar cerca de 100."
+}

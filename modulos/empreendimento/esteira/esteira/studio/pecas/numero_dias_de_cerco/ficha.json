@@ -1,0 +1,105 @@
+{
+ "id": "numero_dias_de_cerco",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra por quantos dias durou um cerco, batalha ou bloqueio: o número conta e um traço fino se estende para medir a duração.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "O cerco de Leningrado durou 872 dias.",
+  "A batalha de Verdun se arrastou por 300 dias.",
+  "O bloqueio de Berlim durou 322 dias, de junho de 1948 a maio de 1949.",
+  "Stalingrado resistiu por cerca de 200 dias.",
+  "A Guerra dos Seis Dias durou exatamente seis dias.",
+  "O cerco de Sarajevo, nos anos 90, passou de 1.400 dias."
+ ],
+ "exemplos_nao": [
+  "Entre 1914 e 1918, o mapa da Europa mudou por completo.",
+  "Compare as perdas da Alemanha e da França.",
+  "Primeiro veio o ultimato, depois a mobilização geral."
+ ],
+ "temas": [
+  "historia moderna",
+  "guerras"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "quantidade de dias (ou meses) da duração",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 6,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "872"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "o que o número mede",
+   "obrigatorio": true,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "dias de cerco"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "linha de contexto com lugar e datas",
+   "obrigatorio": false,
+   "max_car": 80,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Leningrado, de 1941 a 1944"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada curta no alto",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O mais longo"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {},
+ "notas": ""
+}

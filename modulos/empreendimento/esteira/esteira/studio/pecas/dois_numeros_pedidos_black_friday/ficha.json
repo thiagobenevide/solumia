@@ -1,0 +1,121 @@
+{
+ "id": "dois_numeros_pedidos_black_friday",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra o salto dramático de pedidos entre um dia normal e o pico da Black Friday para ilustrar a necessidade de escalabilidade.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Num dia normal chegam 50 pedidos por minuto; na Black Friday, três mil.",
+  "A loja recebia cinquenta pedidos por minuto e, às oito da noite da promoção, passou a receber três mil.",
+  "Terça-feira comum: 120 acessos por segundo. Meia-noite da promoção: 6 mil.",
+  "A fila do e-mail de confirmação tinha 200 mensagens e chegou a 40 mil em dez minutos.",
+  "De 50 para 3 mil pedidos por minuto: o sistema não foi feito para isso."
+ ],
+ "exemplos_nao": [
+  "O pedido passa pelo gateway, pela fila e pelo serviço de estoque.",
+  "Cache guarda a resposta e evita ir ao banco.",
+  "A empresa quebrou em 2019 porque não escalou o servidor."
+ ],
+ "temas": [
+  "escala",
+  "filas",
+  "e-commerce"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero_a",
+   "tipo": "numero",
+   "descricao": "Valor do dia normal.",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 10,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "50"
+  },
+  {
+   "nome": "numero_b",
+   "tipo": "numero",
+   "descricao": "Valor do pico, em destaque.",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 10,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "3.000"
+  },
+  {
+   "nome": "rotulo_a",
+   "tipo": "texto",
+   "descricao": "Quando é o primeiro valor.",
+   "obrigatorio": true,
+   "max_car": 34,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "pedidos/min num dia normal"
+  },
+  {
+   "nome": "rotulo_b",
+   "tipo": "texto",
+   "descricao": "Quando é o segundo valor.",
+   "obrigatorio": true,
+   "max_car": 34,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "pedidos/min na Black Friday"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título curto.",
+   "obrigatorio": false,
+   "max_car": 32,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Sexta-feira, 20h"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero_a",
+  "numero_b"
+ ],
+ "sfx": {
+  "numero_b": "boom"
+ },
+ "notas": "Base: template dois_numeros. O fator ×N só aparece se o separador for vezes e vem de numero_b/numero_a."
+}

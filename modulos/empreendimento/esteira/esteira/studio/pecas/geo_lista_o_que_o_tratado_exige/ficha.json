@@ -1,0 +1,97 @@
+{
+ "id": "geo_lista_o_que_o_tratado_exige",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Lista os requisitos de um tratado, destacando o último item com maior peso e cor para enfatizar o custo de adesão.",
+ "intencoes": [
+  "lista",
+  "processo",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Para entrar no bloco, o país precisa de moeda estável, déficit controlado, justiça independente e abertura comercial.",
+  "O tratado exige consultas prévias, troca de informações, gastos mínimos em defesa e apoio militar mútuo.",
+  "Para receber o empréstimo, o governo teve de cortar gastos, subir impostos e abrir mão de subsídios.",
+  "A cláusula de defesa pede que cada membro responda a um ataque como se fosse contra si.",
+  "Entrar na aliança significa aceitar quatro regras que mudam a política externa."
+ ],
+ "exemplos_nao": [
+  "Em 1949 a aliança foi criada.",
+  "O país produz 12 milhões de barris por dia.",
+  "E se o vizinho invadir?"
+ ],
+ "temas": [
+  "geopolitica",
+  "aliancas",
+  "tratados"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Moeda estável",
+    "Déficit abaixo de 3%",
+    "Justiça independente",
+    "Abrir mão da soberania em comércio"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Para entrar no bloco"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: tratado de adesão"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {},
+ "notas": "Template lista."
+}

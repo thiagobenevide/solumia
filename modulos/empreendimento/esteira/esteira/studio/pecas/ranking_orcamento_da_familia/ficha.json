@@ -1,0 +1,114 @@
+{
+ "id": "ranking_orcamento_da_familia",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Ordena as despesas das famílias brasileiras por fatia do orçamento, da maior para a menor, para mostrar onde o dinheiro realmente vai.",
+ "intencoes": [
+  "comparacao",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "Segundo o IBGE, 36,6% do gasto da família vai para a habitação, 18% para transporte e 17,5% para comida.",
+  "Olha para onde vai o orçamento do brasileiro: moradia em primeiro, depois transporte, depois alimentação.",
+  "Moradia sozinha engole mais de um terço do orçamento. Saúde e educação disputam fatias bem menores.",
+  "Antes de cortar o cafezinho, veja o tamanho de cada categoria: habitação, transporte, alimentação, saúde.",
+  "A pesquisa de orçamentos familiares mostra que lazer fica com só 2% do gasto total."
+ ],
+ "exemplos_nao": [
+  "Como dividir seu salário em essenciais, desejos e futuro? (pergunta, não ranking)",
+  "Seu gasto com lazer deveria ser 30% do salário. (regra de orçamento, não pesquisa)",
+  "O gasto médio mensal foi de R$ 5.505. (um só número)"
+ ],
+ "temas": [
+  "orçamento",
+  "despesas",
+  "IBGE"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 7.0,
+ "duracao_max": 14.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Categoria de despesa (rótulo) e a fatia do orçamento (valor), do maior para o menor.",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 8,
+   "min_itens": 4,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Habitação",
+     "valor": "36,6%"
+    },
+    {
+     "rotulo": "Transporte",
+     "valor": "18,1%"
+    },
+    {
+     "rotulo": "Alimentação",
+     "valor": "17,5%"
+    },
+    {
+     "rotulo": "Saúde",
+     "valor": "8,0%"
+    },
+    {
+     "rotulo": "Educação",
+     "valor": "4,7%"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 44,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Para onde vai o orçamento da família"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 44,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "IBGE, POF 2017-2018"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "swoosh"
+ },
+ "notas": ""
+}

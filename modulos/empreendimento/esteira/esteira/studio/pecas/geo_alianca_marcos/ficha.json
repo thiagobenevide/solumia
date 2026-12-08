@@ -1,0 +1,112 @@
+{
+ "id": "geo_alianca_marcos",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Uma linha do tempo cronológica onde um pulso luminoso percorre o trilho, destacando cada marco histórico com precisão.",
+ "intencoes": [
+  "narrativa_passado",
+  "dado_temporal",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "1949 nasce a Otan; 1955, o Pacto de Varsóvia; 1991, a União Soviética acaba.",
+  "A União Europeia cresceu de seis países em 1957 para 27 hoje.",
+  "Os Brics começaram em 2009 e entraram novos membros em 2024.",
+  "O Mercosul foi criado em 1991 com quatro países.",
+  "Da Guerra Fria à queda do Muro: 1947, 1961, 1989.",
+  "Em 1945 surgiu a ONU, depois vieram o FMI e o Banco Mundial."
+ ],
+ "exemplos_nao": [
+  "A Otan tem 32 membros.",
+  "Cada país paga uma cota ao bloco.",
+  "Quem comanda a aliança hoje?"
+ ],
+ "temas": [
+  "geopolitica",
+  "aliancas",
+  "historia"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Data (rótulo) e evento (valor)",
+   "obrigatorio": true,
+   "max_car": 10,
+   "max_valor": 28,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "1949",
+     "valor": "Nasce a Otan"
+    },
+    {
+     "rotulo": "1955",
+     "valor": "Pacto de Varsóvia"
+    },
+    {
+     "rotulo": "1991",
+     "valor": "Fim da URSS"
+    },
+    {
+     "rotulo": "2024",
+     "valor": "Otan chega a 32"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "ALIANÇAS DO SÉCULO XX"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: ONU"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "click"
+ },
+ "notas": ""
+}

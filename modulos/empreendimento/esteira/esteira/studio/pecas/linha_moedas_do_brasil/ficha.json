@@ -1,0 +1,117 @@
+{
+ "id": "linha_moedas_do_brasil",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Percorre as moedas que o Brasil já teve, do cruzeiro ao real, mostrando como a inflação foi trocando de dinheiro.",
+ "intencoes": [
+  "narrativa_passado",
+  "dado_temporal",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "O Brasil trocou de moeda seis vezes em pouco mais de 50 anos.",
+  "Antes do real, tivemos cruzeiro, cruzado, cruzado novo e cruzeiro real.",
+  "Em 1994, o real encerrou décadas de inflação fora de controle.",
+  "Em 1986, o governo cortou três zeros do dinheiro e criou o cruzado.",
+  "A inflação de 1993 passou de 2.000% ao ano.",
+  "Cada moeda nova prometia acabar com a inflação, e nenhuma conseguiu até o real."
+ ],
+ "exemplos_nao": [
+  "O dólar fechou o dia a 5,40.",
+  "O Plano Real foi lançado por uma equipe de economistas.",
+  "A inflação medida pelo IPCA está em 4,5%."
+ ],
+ "temas": [
+  "inflação",
+  "plano real",
+  "história"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "9:16",
+  "16:9"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 11.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Ano (rótulo) e nome da moeda ou evento (valor)",
+   "obrigatorio": true,
+   "max_car": 6,
+   "max_valor": 28,
+   "min_itens": 3,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "1942",
+     "valor": "Cruzeiro"
+    },
+    {
+     "rotulo": "1986",
+     "valor": "Cruzado"
+    },
+    {
+     "rotulo": "1989",
+     "valor": "Cruzado Novo"
+    },
+    {
+     "rotulo": "1993",
+     "valor": "Cruzeiro Real"
+    },
+    {
+     "rotulo": "1994",
+     "valor": "Real"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título curto",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "As moedas do Brasil"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Fonte",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: Banco Central"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "marco": "tick",
+  "ultimo": "stamp"
+ },
+ "notas": "Usar de 4 a 6 marcos; no 9:16 viram coluna."
+}

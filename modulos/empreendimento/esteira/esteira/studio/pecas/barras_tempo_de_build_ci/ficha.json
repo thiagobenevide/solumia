@@ -1,0 +1,110 @@
+{
+ "id": "barras_tempo_de_build_ci",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Compara em barras em pé o tempo de build do CI, destacando a redução drástica com otimizações e cache.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "dado_temporal",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "O pipeline levava 14 minutos sem cache, 6 com cache de dependências e 3 com cache mais paralelismo.",
+  "Com build incremental, o CI caiu de 14 minutos para 1.",
+  "Cada otimização cortou o tempo pela metade: 14, 6, 3 e 1 minuto.",
+  "Sem cache o build demorava 14 minutos; com cache das dependências, 6.",
+  "Rodar os testes em paralelo reduziu o pipeline de 6 para 3 minutos."
+ ],
+ "exemplos_nao": [
+  "O pipeline tem quatro etapas: lint, teste, build e deploy.",
+  "O GitHub Actions cobra por minuto de execução.",
+  "Configure o cache com a chave do arquivo de lock."
+ ],
+ "temas": [
+  "programacao",
+  "ci_cd",
+  "devops"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "estratégia e tempo, na mesma unidade",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 10,
+   "min_itens": 2,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "sem cache",
+     "valor": "14 min"
+    },
+    {
+     "rotulo": "cache de deps",
+     "valor": "6 min"
+    },
+    {
+     "rotulo": "cache + paralelo",
+     "valor": "3 min"
+    },
+    {
+     "rotulo": "incremental",
+     "valor": "1 min"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Tempo do pipeline no CI"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "média de 30 execuções"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "barra": "tick"
+ },
+ "notas": ""
+}

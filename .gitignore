@@ -44,3 +44,8 @@ node_modules/
 docs/wireframes-nd/
 docs/Mapeamento de Conteúdo.xlsx
 *.drawio (*)
+
+# --- Material de referência (artigos com direitos autorais; não versionar) ---
+docs/pdfs/
+docs/research/**/*.pdf
+docs/research/unsorted/

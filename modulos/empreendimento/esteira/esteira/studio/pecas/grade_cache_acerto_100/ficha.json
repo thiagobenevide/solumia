@@ -1,0 +1,107 @@
+{
+ "id": "grade_cache_acerto_100",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra quantas de cada 100 requisições o cache responde sem chegar ao banco, numa grade de 100 pontos que acendem ao lado do número.",
+ "intencoes": [
+  "numero",
+  "comparacao",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "De cada 100 consultas, 92 são respondidas pelo cache e só 8 chegam ao banco.",
+  "O cache absorve 9 em cada 10 leituras do catálogo.",
+  "Na home, 97% das requisições nunca encostam no banco de dados.",
+  "Só 3 de cada 100 pedidos de preço precisam ir ao ERP.",
+  "Depois do cache, apenas 15 em cada 100 consultas chegavam ao banco principal."
+ ],
+ "exemplos_nao": [
+  "O cache guarda uma cópia do dado perto de quem usa.",
+  "Invalidar cache é um dos problemas mais difíceis da computação.",
+  "O Redis responde em menos de um milissegundo."
+ ],
+ "temas": [
+  "arquitetura de software",
+  "cache",
+  "desempenho"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 7.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "percentual de acertos de 0 a 100",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 6,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "92"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "das consultas respondidas pelo cache"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 70,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Só 8 em cada 100 chegam ao banco"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "TAXA DE ACERTO DO CACHE"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {
+  "numero": "tick"
+ },
+ "notas": "Fala em atalho: os pontos acesos são as requisições que pegaram o atalho."
+}

@@ -1,0 +1,85 @@
+{
+ "id": "termo_pib_per_capita",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Define um conceito econômico em verbete (PIB per capita, PIB nominal, taxa de desocupação), com o termo grande e a definição simples.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "PIB per capita é o PIB dividido pelo número de habitantes.",
+  "Taxa de desocupação é o percentual de pessoas procurando emprego sem achar.",
+  "Carga tributária é quanto de tudo que o país produz vai para impostos.",
+  "Déficit primário é quando o governo gasta mais do que arrecada, sem contar os juros.",
+  "Informalidade é trabalhar sem carteira assinada nem CNPJ."
+ ],
+ "exemplos_nao": [
+  "O PIB per capita do Brasil é R$ 50 mil.",
+  "Quem ganha mais, SP ou DF?",
+  "Siga os passos abaixo.",
+  "Em 2020 a economia encolheu."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "Nome do conceito",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "PIB PER CAPITA"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "Definição curta",
+   "obrigatorio": true,
+   "max_car": 180,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O PIB dividido pelo número de habitantes. Mostra quanto cada pessoa teria, em média, se a riqueza fosse repartida igualmente."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "Categoria",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "INDICADOR"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": ""
+}

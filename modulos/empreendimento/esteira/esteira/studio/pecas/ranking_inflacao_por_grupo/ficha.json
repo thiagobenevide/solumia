@@ -1,0 +1,103 @@
+{
+ "id": "ranking_inflacao_por_grupo",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Ordena os grupos do IPCA pela alta de preços no ano, do que mais subiu ao que menos subiu, em barras deitadas com rótulo e valor em cima.",
+ "intencoes": [
+  "comparacao",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "No IPCA do ano, transportes subiu mais que alimentação e habitação.",
+  "Veja quais grupos da cesta mais pesaram na inflação do ano.",
+  "Ranking da inflação: saúde, transporte, alimentação, vestuário.",
+  "De que grupo veio a maior alta: comida, remédio ou aluguel?",
+  "O que mais subiu de preço neste ano, em ordem."
+ ],
+ "exemplos_nao": [
+  "A inflação do ano foi de 4,6%.",
+  "Compare a inflação do Brasil com a dos Estados Unidos.",
+  "O preço da gasolina subiu 8%."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 28,
+   "max_valor": 8,
+   "min_itens": 3,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Saúde e cuidados",
+     "valor": "6,0%"
+    },
+    {
+     "rotulo": "Transportes",
+     "valor": "4,3%"
+    },
+    {
+     "rotulo": "Habitação",
+     "valor": "3,6%"
+    },
+    {
+     "rotulo": "Alimentação",
+     "valor": "1,0%"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Inflação por grupo no ano"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: IBGE"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": ""
+}

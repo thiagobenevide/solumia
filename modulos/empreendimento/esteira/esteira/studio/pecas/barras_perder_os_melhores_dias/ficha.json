@@ -1,0 +1,111 @@
+{
+ "id": "barras_perder_os_melhores_dias",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "As barras decrescentes mostram o impacto drástico de perder os melhores dias, com o último cenário em destaque para enfatizar a perda quase total.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "Se você tivesse ficado de fora só nos dez melhores dias da bolsa, quanto teria perdido?",
+  "Tentar acertar a hora de sair e voltar custa caro, porque os melhores dias vêm junto com os piores.",
+  "Quem ficou investido o tempo todo, quem perdeu 10 dias e quem perdeu 30 dias: três resultados bem diferentes.",
+  "Perder poucos dias de alta destrói quase todo o retorno.",
+  "Quanto vale ficar quieto? Olhe o que sobra quando você perde os trinta melhores dias."
+ ],
+ "exemplos_nao": [
+  "Compare o CDB com a poupança.",
+  "A bolsa subiu 2% na semana.",
+  "Diversificar reduz o risco da carteira."
+ ],
+ "temas": [
+  "risco",
+  "longo prazo",
+  "market timing"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "cenário e retorno acumulado, do maior para o menor",
+   "obrigatorio": true,
+   "max_car": 28,
+   "max_valor": 8,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Sempre investido",
+     "valor": "410%"
+    },
+    {
+     "rotulo": "Sem os 10 melhores dias",
+     "valor": "190%"
+    },
+    {
+     "rotulo": "Sem os 20 melhores dias",
+     "valor": "90%"
+    },
+    {
+     "rotulo": "Sem os 30 melhores dias",
+     "valor": "20%"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "a pergunta",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quanto custa perder os melhores dias?"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "fonte e período",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: série histórica do índice, 2004 a 2024"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "tick"
+ },
+ "notas": "Os valores do exemplo são só ilustrativos; o roteiro dita os reais."
+}

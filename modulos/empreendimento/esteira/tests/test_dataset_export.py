@@ -45,3 +45,29 @@ def test_export_splits_by_group_removes_gold_and_builds_dpo():
     cases = bench.cases("n1_foto_tratar")
     assert cases and bench.score_n1("foto_tratar", cases[0],
                                      X.schema("foto_tratar").model_validate(cases[0]["referencia"])) == 1.0
+
+
+def test_gate_verified_piece_is_silver_and_feeds_repair_and_dpo():
+    piece = {"peca_n1": {"elementos": [{"tipo": "texto", "nome": "T", "conteudo": "{{titulo}}"}]}, "ficha": {}}
+    fixed = {"peca_n1": {"elementos": [{"tipo": "texto", "nome": "T", "conteudo": "{{valor}}"}]}, "ficha": {}}
+    bad = R.write("peca_animar", group="peca:p", context={"modo": "nova"}, output=piece, origin="local:t",
+                  gate={"ok": False, "erros": ["marcador literal"]})
+    good = R.write("peca_animar", group="peca:p", context={"modo": "nova"}, output=fixed, origin="local:t",
+                   parent=bad, gate={"ok": True, "erros": []})
+    uses = {r["id"]: r["uso"] for r in R.records("peca_animar")}
+    assert uses == {bad: "descartar", good: "prata"}
+    repairs = X._repairs("peca_animar")
+    assert [x["id"] for x in repairs] == [good]
+    assert "marcador literal" in repairs[0]["messages"][1]["content"]
+    assert len(X._silver("peca_animar")) == 1
+    assert len(X._dpo("peca_animar")) == 1
+    R.evaluate(good, "aprovada")
+    assert {r["id"]: r["uso"] for r in R.records("peca_animar")}[good] == "sft"
+
+
+def test_relation_errors_from_measured_overlaps_and_placeholders():
+    from esteira.studio import ec
+    out = "sobrepoe Titulo | Valor\nmarcador Rotulo\nok 4 camadas\n"
+    errors = ec.relation_errors(out, "clara 16:9")
+    assert len(errors) == 2 and "Titulo | Valor" in errors[0] and "Rotulo" in errors[1]
+    assert ec.relation_errors("ok 4 camadas\n", "clara 16:9") == []

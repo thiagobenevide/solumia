@@ -1,0 +1,99 @@
+{
+ "id": "anel_cobertura_vacinal",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra a cobertura vacinal em um anel que preenche até a porcentagem, para comparar com a meta de proteção coletiva.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "comparacao"
+ ],
+ "exemplos_sim": [
+  "Para proteger a população, a meta de cobertura da maioria das vacinas é de 95%.",
+  "Hoje, só 7 em cada 10 crianças estão com a vacinação em dia.",
+  "A cobertura da poliomielite caiu para perto de 80%.",
+  "Abaixo de 95%, o sarampo volta a circular.",
+  "A meta é cobrir 95%, e a cobertura real ficou em 71%."
+ ],
+ "exemplos_nao": [
+  "A vacina é segura e eficaz.",
+  "A BCG é aplicada ao nascer.",
+  "Em 1980, a campanha de polio vacinou milhões de crianças."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "percentual",
+   "tipo": "pares",
+   "descricao": "valor em porcentagem, só o número; cada anel preenche em sequência",
+   "obrigatorio": true,
+   "max_car": 30,
+   "max_valor": 5,
+   "min_itens": 1,
+   "max_itens": 2,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Meta de cobertura",
+     "valor": "95"
+    },
+    {
+     "rotulo": "Cobertura atual",
+     "valor": "71"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 45,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Cobertura vacinal infantil"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: Ministério da Saúde"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "percentual"
+ ],
+ "sfx": {
+  "anel": "swoosh"
+ },
+ "notas": "template anel"
+}

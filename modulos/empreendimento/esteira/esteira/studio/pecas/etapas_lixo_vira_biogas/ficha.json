@@ -1,0 +1,96 @@
+{
+ "id": "etapas_lixo_vira_biogas",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Explica em etapas como o lixo orgânico ou o esgoto vira biogás e depois energia, do resíduo à tomada.",
+ "intencoes": [
+  "processo",
+  "lista",
+  "conceito",
+  "narrativa_passado"
+ ],
+ "exemplos_sim": [
+  "O lixo orgânico é coletado, fermenta sem oxigênio, libera metano e esse gás gira uma turbina.",
+  "Primeiro o aterro é coberto, depois tubos captam o gás e por fim ele vira eletricidade.",
+  "O esgoto é tratado, o lodo fermenta e o biogás abastece a própria estação.",
+  "O bagaço da cana é queimado na caldeira, o vapor gira a turbina e a usina produz energia.",
+  "Os resíduos da granja vão para o biodigestor, que gera gás para cozinha e luz."
+ ],
+ "exemplos_nao": [
+  "O biogás é uma energia renovável.",
+  "Reciclar é importante para o planeta.",
+  "A matriz brasileira é limpa."
+ ],
+ "temas": [
+  "biogás",
+  "resíduos"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "etapas curtas, do resíduo ao resultado",
+   "obrigatorio": true,
+   "max_car": 48,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 4,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Lixo orgânico chega ao biodigestor",
+    "Bactérias fermentam sem oxigênio",
+    "O metano é captado em tubos",
+    "A turbina gira e gera eletricidade"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Do lixo à tomada"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: ABiogás"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {},
+ "notas": "última etapa herói"
+}

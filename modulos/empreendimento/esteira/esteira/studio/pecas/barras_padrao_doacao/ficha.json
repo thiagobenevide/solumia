@@ -1,0 +1,109 @@
+{
+ "id": "barras_padrao_doacao",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "As barras crescem em cinza e, após uma pausa, a maior ganha cor e destaque para enfatizar a disparidade entre os grupos.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "Na Alemanha só 12% doam órgãos, na Áustria são quase 100%.",
+  "A diferença não é cultura: é qual caixinha já vem marcada.",
+  "Quando o plano de aposentadoria é automático, 90% ficam. Quando exige cadastro, só 40%.",
+  "Mudou o formulário, mudou a decisão de milhões de pessoas.",
+  "O padrão decide por quem não decide."
+ ],
+ "exemplos_nao": [
+  "Em 2003 dois pesquisadores publicaram um artigo na Science.",
+  "Vou te mostrar a evolução ao longo dos anos.",
+  "Pare de adiar e comece hoje."
+ ],
+ "temas": [
+  "psicologia",
+  "decisao",
+  "economia comportamental"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Dois a quatro grupos com o percentual. Valor em %.",
+   "obrigatorio": true,
+   "max_car": 18,
+   "max_valor": 6,
+   "min_itens": 2,
+   "max_itens": 4,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Alemanha",
+     "valor": "12%"
+    },
+    {
+     "rotulo": "Áustria",
+     "valor": "99%"
+    },
+    {
+     "rotulo": "Dinamarca",
+     "valor": "4%"
+    },
+    {
+     "rotulo": "Suécia",
+     "valor": "86%"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Pergunta ou título.",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quem doa órgãos?"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Fonte do dado.",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Johnson e Goldstein, 2003"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": "Todas as barras ficam cinza e só uma ganha cor, a que carrega a lição."
+}

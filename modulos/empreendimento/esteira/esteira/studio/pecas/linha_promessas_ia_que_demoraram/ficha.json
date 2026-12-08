@@ -1,0 +1,111 @@
+{
+ "id": "linha_promessas_ia_que_demoraram",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Uma linha do tempo dramática onde promessas antigas perdem o brilho enquanto o tempo acelera até o cumprimento da promessa de IA.",
+ "intencoes": [
+  "narrativa_passado",
+  "dado_temporal",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Em 1956 acharam que bastava um verão para ensinar máquinas a pensar. Levou décadas.",
+  "Em 1966 prometeram tradução automática perfeita em cinco anos. Ela só ficou boa em 2016.",
+  "Em 1997 o computador venceu o campeão de xadrez; em 2016, o de Go; em 2022, passou a escrever.",
+  "Em 1970 diziam que em oito anos teríamos uma máquina tão esperta quanto uma pessoa. Não teve.",
+  "O carro autônomo era para 2020. Em 2025 ainda roda com restrição.",
+  "Cada inverno da IA veio depois de uma promessa que não se cumpriu."
+ ],
+ "exemplos_nao": [
+  "Em 2022 foram lançados três modelos, e em 2023, dez.",
+  "O processo de treinamento tem três fases.",
+  "Compare o número de usuários de quatro aplicativos.",
+  "A empresa foi fundada em 2015 e mudou de nome em 2019."
+ ],
+ "temas": [
+  "tecnologia",
+  "ia",
+  "historia"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 6.0,
+ "duracao_max": 13.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Data (valor) e o que se prometeu ou aconteceu (rótulo); o último é o marco do cumprimento",
+   "obrigatorio": true,
+   "max_car": 50,
+   "max_valor": 14,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Máquinas pensam em um verão",
+     "valor": "1956"
+    },
+    {
+     "rotulo": "Tradução perfeita em 5 anos",
+     "valor": "1966"
+    },
+    {
+     "rotulo": "Humano no xadrez cai",
+     "valor": "1997"
+    },
+    {
+     "rotulo": "A promessa finalmente se cumpre",
+     "valor": "2022"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Promessas da IA que demoraram"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: registros históricos"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": ""
+}

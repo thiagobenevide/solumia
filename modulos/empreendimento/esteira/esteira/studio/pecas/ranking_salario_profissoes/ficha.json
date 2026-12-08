@@ -1,0 +1,105 @@
+{
+ "id": "ranking_salario_profissoes",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Ordena profissões ou áreas pelo salário médio, do maior para o menor, em barras deitadas com rótulo e valor em cima.",
+ "intencoes": [
+  "comparacao",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "Entre as carreiras, medicina paga R$ 12 mil, engenharia R$ 7 mil e pedagogia R$ 3 mil.",
+  "Veja a ordem das áreas que mais pagam no início de carreira.",
+  "O ranking dos cursos com melhor retorno em cinco anos.",
+  "As profissões com maior crescimento de salário.",
+  "Quem ganha mais: programador, advogado, professor ou enfermeiro?"
+ ],
+ "exemplos_nao": [
+  "Em 2010, o salário médio era R$ 1.800.",
+  "Passo 1: escolha uma profissão.",
+  "Qual curso você escolheria?"
+ ],
+ "temas": [
+  "salário",
+  "profissões"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 14.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Profissão e salário médio, em ordem decrescente",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 9,
+   "min_itens": 3,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Medicina",
+     "valor": "R$ 12 mil"
+    },
+    {
+     "rotulo": "Engenharia",
+     "valor": "R$ 7 mil"
+    },
+    {
+     "rotulo": "Direito",
+     "valor": "R$ 6 mil"
+    },
+    {
+     "rotulo": "Pedagogia",
+     "valor": "R$ 3 mil"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título do ranking",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Salário médio por carreira"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Origem do dado",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: IBGE"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": ""
+}

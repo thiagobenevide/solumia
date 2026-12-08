@@ -1,0 +1,78 @@
+{
+ "id": "passo_replique_resultado",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "O círculo emite réplicas que se expandem para simbolizar a replicação do experimento, enquanto o número pulsa na batida da palavra principal.",
+ "intencoes": [
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Passo 5: repita o experimento, de preferência com outras pessoas.",
+  "Último passo: veja se outro laboratório chega ao mesmo resultado.",
+  "Um resultado só vale de verdade quando alguém consegue repeti-lo.",
+  "Cinco: refaça o teste e compare, se deu diferente, tem algo errado.",
+  "Antes de comemorar, replique."
+ ],
+ "exemplos_nao": [
+  "Em 2015, um estudo tentou repetir cem pesquisas de psicologia.",
+  "Anote a temperatura da sala a cada dez minutos.",
+  "Quanto custa montar um laboratório de química?"
+ ],
+ "temas": [
+  "método científico",
+  "replicação"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "urgente"
+ ],
+ "energia": "media",
+ "peso": "texto",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "Número do passo.",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "5"
+  },
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "A instrução do passo.",
+   "obrigatorio": true,
+   "max_car": 100,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Repita o teste. Se ninguém consegue repetir, ainda não é resultado."
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {
+  "numero": "click"
+ },
+ "notas": "Ideia visual: o círculo se repete três vezes."
+}

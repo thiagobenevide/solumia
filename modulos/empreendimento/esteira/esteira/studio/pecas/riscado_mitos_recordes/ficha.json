@@ -1,0 +1,86 @@
+{
+ "id": "riscado_mitos_recordes",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Desmente mitos populares sobre recordes e curiosidades: cada mito entra e um traço o risca por cima.",
+ "intencoes": [
+  "lista",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "Mitos: usamos só 10% do cérebro, morcegos são cegos, a Muralha se vê do espaço.",
+  "Não, o raio cai mais de uma vez no mesmo lugar.",
+  "Não é verdade que a língua tem zonas separadas para cada sabor.",
+  "Mito: o Everest é a montanha mais alta do mundo medida da base.",
+  "Mito: a Terra é perfeitamente redonda.",
+  "Mito: peixe-dourado só tem memória de três segundos."
+ ],
+ "exemplos_nao": [
+  "Os três passos para economizar.",
+  "O guepardo é o mais rápido.",
+  "Deixe de pagar essas taxas."
+ ],
+ "temas": [
+  "mitos",
+  "curiosidades"
+ ],
+ "neutra": true,
+ "tom": [
+  "urgente",
+  "leve"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "9:16",
+  "16:9"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 48,
+   "max_valor": 16,
+   "min_itens": 2,
+   "max_itens": 4,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Usamos só 10% do cérebro",
+    "Morcegos são cegos",
+    "A Muralha da China se vê do espaço",
+    "Raio não cai duas vezes no mesmo lugar"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "MITOS QUE VOCÊ ACREDITAVA"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {
+  "itens": "stamp",
+  "fim": "glitch"
+ },
+ "notas": "Cada item é uma afirmação falsa, curta."
+}

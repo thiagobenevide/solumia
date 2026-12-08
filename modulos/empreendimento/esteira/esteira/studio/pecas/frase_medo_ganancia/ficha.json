@@ -1,0 +1,95 @@
+{
+ "id": "frase_medo_ganancia",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Citação de um grande investidor sobre agir contra a multidão: comprar quando há medo e ter cautela quando há euforia.",
+ "intencoes": [
+  "citacao",
+  "destaque",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Seja ganancioso quando os outros tiverem medo, e medroso quando forem gananciosos.",
+  "Warren Buffett resume: o melhor momento de comprar é quando todos querem vender.",
+  "Quando o mercado entra em pânico, as boas empresas ficam em promoção.",
+  "Euforia é o aviso; pânico é a oportunidade.",
+  "O preço baixo de hoje é o retorno alto de amanhã."
+ ],
+ "exemplos_nao": [
+  "Em 2020 a bolsa caiu 46% (dado).",
+  "Abra a conta e faça seu primeiro aporte (chamada para ação).",
+  "Selic em 14,75% (número)."
+ ],
+ "temas": [
+  "investimentos",
+  "psicologia",
+  "risco"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "texto",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 7.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "A palavra entre asteriscos recebe a barra de destaque",
+   "obrigatorio": true,
+   "max_car": 110,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Seja ganancioso quando os outros tiverem medo"
+  },
+  {
+   "nome": "autor",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Warren Buffett"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Contra a multidão"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {
+  "frase": "whoosh",
+  "barra": "stamp"
+ },
+ "notas": ""
+}

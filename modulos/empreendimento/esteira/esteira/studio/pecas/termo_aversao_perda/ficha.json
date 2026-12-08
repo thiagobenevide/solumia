@@ -1,0 +1,91 @@
+{
+ "id": "termo_aversao_perda",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Define um termo de psicologia ou economia comportamental em verbete, com o termo grande, um traço que o sublinha e a definição simples.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Aversão à perda é perder 100 reais doer mais do que ganhar 100 reais alegra.",
+  "Viés de confirmação: buscar só o que confirma o que já acreditamos.",
+  "Efeito manada é seguir o grupo mesmo quando ele está errado.",
+  "Falácia do custo afundado é continuar por já ter investido tanto.",
+  "Heurística é um atalho mental que poupa esforço, mas pode errar."
+ ],
+ "exemplos_nao": [
+  "Em 1979 foi publicada a teoria do prospecto.",
+  "Siga estes quatro passos para decidir.",
+  "Mais de 90% se acham acima da média."
+ ],
+ "temas": [
+  "psicologia",
+  "vieses",
+  "definicao"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "O termo definido.",
+   "obrigatorio": true,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Aversão à perda"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "Definição em uma frase simples.",
+   "obrigatorio": true,
+   "max_car": 130,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Perder dói cerca de duas vezes mais do que ganhar a mesma coisa alegra."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "Rótulo pequeno acima.",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Economia comportamental"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "termo",
+  "definicao"
+ ],
+ "sfx": {},
+ "notas": "Termo em cor de destaque, definição em texto neutro."
+}

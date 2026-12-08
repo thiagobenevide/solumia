@@ -1,0 +1,76 @@
+{
+ "id": "chamada_teste_uma_tarefa",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Convida o espectador a testar uma tarefa com IA esta semana e contar o resultado, com botão que pulsa.",
+ "intencoes": [
+  "chamada"
+ ],
+ "exemplos_sim": [
+  "Teste uma tarefa com IA esta semana e conte o resultado nos comentários.",
+  "Se quiser a planilha do teste, o link está na descrição.",
+  "Quer ver como automatizar isso? O próximo vídeo está na tela.",
+  "Salve este vídeo para refazer o teste no domingo.",
+  "Conte qual tarefa você entregaria para a IA.",
+  "Inscreva-se para não perder o comparativo dos modelos."
+ ],
+ "exemplos_nao": [
+  "Em 2024 a IA ficou mais barata.",
+  "Quanto custa um token?",
+  "O número de usuários dobrou."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "leve",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 6.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 80,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Teste *uma tarefa* com IA esta semana."
+  },
+  {
+   "nome": "acao",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Conte nos comentários"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {
+  "acao": "click"
+ },
+ "notas": "template chamada"
+}

@@ -1,0 +1,103 @@
+{
+ "id": "rosca_aporte_vs_juros",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Divide o patrimônio final em quanto saiu do bolso do investidor e quanto foi juro, com a fatia dos juros em destaque.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "De um milhão no fim, só 400 mil saíram do seu bolso; o resto foi juro.",
+  "Depois de 30 anos, 60% do patrimônio veio dos rendimentos e 40% dos aportes.",
+  "Dos 200 mil que você tem, 120 mil nasceram dos juros sobre juros.",
+  "Quanto mais tempo passa, menor é a parte que você mesmo colocou.",
+  "Em 40 anos, a maior parte do dinheiro foi o tempo trabalhando por você.",
+  "Do total acumulado, o aporte foi a menor fatia e o rendimento a maior."
+ ],
+ "exemplos_nao": [
+  "A poupança rende 6,17% ao ano mais a TR.",
+  "O CDB do banco médio paga 100% do CDI.",
+  "Comente qual é o seu perfil de investidor.",
+  "A bolsa caiu 12% em um mês."
+ ],
+ "temas": [
+  "juros compostos",
+  "longo prazo",
+  "aporte"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "duas ou três partes do total: o que você aportou, o que rendeu (valor em %)",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 8,
+   "min_itens": 2,
+   "max_itens": 3,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Seu aporte",
+     "valor": "38"
+    },
+    {
+     "rotulo": "Juros",
+     "valor": "62"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 14,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "R$ 1 mi"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "De onde veio o dinheiro"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares",
+  "total"
+ ],
+ "sfx": {},
+ "notas": ""
+}

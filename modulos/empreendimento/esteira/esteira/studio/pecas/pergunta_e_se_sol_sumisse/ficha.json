@@ -1,0 +1,83 @@
+{
+ "id": "pergunta_e_se_sol_sumisse",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Uma pergunta hipotética dramática sobre o espaço, com um ponto de interrogação gigante pulsante ao fundo que cria uma atmosfera de mistério.",
+ "intencoes": [
+  "pergunta",
+  "chamada",
+  "destaque"
+ ],
+ "exemplos_sim": [
+  "E se o Sol desaparecesse agora, o que a gente veria primeiro?",
+  "Por que o espaço é escuro se existem bilhões de estrelas?",
+  "Será que existe outra Terra lá fora?",
+  "O que aconteceria se você caísse num buraco negro?",
+  "Quanto tempo uma mensagem leva para chegar a Marte?",
+  "Por que a Lua sempre mostra a mesma cara para nós?"
+ ],
+ "exemplos_nao": [
+  "A Lua fica a 384 mil quilômetros da Terra.",
+  "Inscreva-se no canal para ver mais vídeos de astronomia.",
+  "Primeiro, calcule a distância; depois, divida pelo tempo."
+ ],
+ "temas": [
+  "astronomia",
+  "espaço",
+  "hipótese"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pergunta",
+   "tipo": "texto",
+   "descricao": "A pergunta completa, terminando em ?",
+   "obrigatorio": true,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "E se o Sol desaparecesse agora, o que a gente veria primeiro?"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "Chamada curta acima da pergunta",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Imagine só"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pergunta"
+ ],
+ "sfx": {
+  "entrada": "swoosh",
+  "pulso": "shimmer"
+ },
+ "notas": ""
+}

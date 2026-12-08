@@ -1,0 +1,106 @@
+{
+ "id": "rosca_sol_composicao",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra de que o Sol é feito, em fatias de rosca: quase tudo é hidrogênio e hélio, e o resto é uma fatia mínima.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "O Sol é 73% hidrogênio, 25% hélio e só 2% de todo o resto.",
+  "Quase toda a massa do Sol é hidrogênio e hélio.",
+  "Ferro, oxigênio e carbono juntos formam só 2% do Sol.",
+  "A estrela que ilumina a Terra é feita basicamente dos dois elementos mais leves.",
+  "O combustível do Sol, o hidrogênio, é quase três quartos de tudo o que ele tem."
+ ],
+ "exemplos_nao": [
+  "O Sol gira uma vez a cada 25 dias.",
+  "A fusão no núcleo chega a 15 milhões de graus.",
+  "A Terra é feita de ferro, oxigênio, silício e magnésio."
+ ],
+ "temas": [
+  "espaco",
+  "sol",
+  "composicao"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "componentes e porcentagem da massa, somando 100",
+   "obrigatorio": true,
+   "max_car": 20,
+   "max_valor": 6,
+   "min_itens": 2,
+   "max_itens": 4,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Hidrogênio",
+     "valor": "73"
+    },
+    {
+     "rotulo": "Hélio",
+     "valor": "25"
+    },
+    {
+     "rotulo": "Outros elementos",
+     "valor": "2"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "o que fica no furo",
+   "obrigatorio": false,
+   "max_car": 12,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "100%"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada curta",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Do que o Sol é feito"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "swoosh"
+ },
+ "notas": ""
+}

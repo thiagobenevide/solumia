@@ -1,0 +1,85 @@
+{
+ "id": "riscado_so_uma_teoria",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Lista de usos errados de palavras da ciência no dia a dia, com frases riscadas para mostrar o sentido correto.",
+ "intencoes": [
+  "lista",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "É só uma teoria",
+  "A ciência provou 100%",
+  "Cientista nunca erra",
+  "Uma pesquisa já resolve tudo",
+  "Se mudou de ideia, a ciência falhou",
+  "Teoria é um palpite sem base",
+  "Hipótese é a mesma coisa que teoria"
+ ],
+ "exemplos_nao": [
+  "Em 1859, Darwin publicou A Origem das Espécies.",
+  "A teoria da relatividade explica a gravidade como curvatura do espaço-tempo.",
+  "Faça sempre três medições antes de anotar o resultado."
+ ],
+ "temas": [
+  "método científico",
+  "divulgação",
+  "ciência"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "texto",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 14.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título curto da lista.",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Frases que a ciência não diz"
+  },
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "Frases erradas, cada uma curta, entre três e cinco.",
+   "obrigatorio": true,
+   "max_car": 42,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "É só uma teoria",
+    "A ciência provou 100%",
+    "Cientista nunca erra",
+    "Mudou de ideia, falhou"
+   ]
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "itens": "stamp"
+ },
+ "notas": "Diferente de riscado_mitos_ciencia: aqui são frases de linguagem, não fatos."
+}

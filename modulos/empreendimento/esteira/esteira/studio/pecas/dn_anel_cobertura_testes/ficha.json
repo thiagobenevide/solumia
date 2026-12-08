@@ -1,0 +1,99 @@
+{
+ "id": "dn_anel_cobertura_testes",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Compara a fatia de tabelas com teste de qualidade antes e depois de adotar testes automáticos, em dois anéis que preenchem um depois do outro.",
+ "intencoes": [
+  "numero",
+  "comparacao",
+  "destaque"
+ ],
+ "exemplos_sim": [
+  "Antes, só 18% das tabelas tinham teste de qualidade; hoje são 92%.",
+  "Cobertura de testes no catálogo: 18% em março, 92% em setembro.",
+  "Depois de adotar testes no pipeline, quase todas as tabelas críticas passaram a ser validadas.",
+  "Em seis meses, saímos de 18% de tabelas testadas para 92%.",
+  "Antes quase nada era validado. Hoje, 92% das tabelas têm teste de nulos e duplicatas."
+ ],
+ "exemplos_nao": [
+  "Um teste de qualidade verifica nulos, duplicatas e valores fora da faixa.",
+  "O pipeline falhou às 3 horas da manhã.",
+  "A fatura do warehouse fechou em 38 mil reais."
+ ],
+ "temas": [
+  "qualidade de dados",
+  "governança",
+  "testes"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "percentual",
+   "tipo": "pares",
+   "descricao": "momento e percentual, do antes ao depois",
+   "obrigatorio": true,
+   "max_car": 20,
+   "max_valor": 5,
+   "min_itens": 2,
+   "max_itens": 3,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Março",
+     "valor": "18"
+    },
+    {
+     "rotulo": "Setembro",
+     "valor": "92"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "o que o anel mede",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Tabelas com teste de qualidade"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "origem do dado",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Catálogo de dados da empresa"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": "Percentuais em fM."
+}

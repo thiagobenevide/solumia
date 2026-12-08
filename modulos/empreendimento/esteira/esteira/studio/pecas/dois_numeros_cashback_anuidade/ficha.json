@@ -1,0 +1,119 @@
+{
+ "id": "dois_numeros_cashback_anuidade",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Contrapõe o benefício com o custo para mostrar que a anuidade pode anular o ganho do cashback.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Esse cartão devolveu R$ 180 de cashback no ano, mas cobrou R$ 540 de anuidade.",
+  "Os pontos viraram uns R$ 90 em passagem, e a anuidade foi de R$ 400.",
+  "Você ganha R$ 25 por mês de volta e paga R$ 70 por mês pelo cartão premium.",
+  "O benefício parece grande, mas a anuidade come tudo o que ele devolve.",
+  "Cashback de R$ 120 contra tarifa de R$ 360: quem ganhou foi o banco.",
+  "Cartão que cobra caro só compensa para quem gasta muito mais do que você."
+ ],
+ "exemplos_nao": [
+  "O Pix parcelado ainda não existe em todos os bancos.",
+  "O limite do cartão aumentou de 3 mil para 5 mil reais.",
+  "Em 2015 a anuidade média era menor do que agora."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 11.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero_a",
+   "tipo": "numero",
+   "descricao": "O que o cartão devolve (primeiro número, discreto).",
+   "obrigatorio": true,
+   "max_car": 14,
+   "max_valor": 12,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "R$ 180"
+  },
+  {
+   "nome": "numero_b",
+   "tipo": "numero",
+   "descricao": "O que o cartão cobra (segundo número, em destaque).",
+   "obrigatorio": true,
+   "max_car": 14,
+   "max_valor": 12,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "R$ 540"
+  },
+  {
+   "nome": "rotulo_a",
+   "tipo": "texto",
+   "descricao": "O que é o primeiro número.",
+   "obrigatorio": true,
+   "max_car": 32,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "de cashback no ano"
+  },
+  {
+   "nome": "rotulo_b",
+   "tipo": "texto",
+   "descricao": "O que é o segundo número.",
+   "obrigatorio": true,
+   "max_car": 32,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "de anuidade no ano"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Chamada curta no alto.",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Cartão 'com benefícios'"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero_a",
+  "numero_b"
+ ],
+ "sfx": {
+  "primeiro": "tick",
+  "segundo": "boom"
+ },
+ "notas": "Template dois_numeros. Usar quando B > A e a revelação é que o custo vence o benefício."
+}

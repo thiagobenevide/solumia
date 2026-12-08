@@ -1,0 +1,112 @@
+{
+ "id": "rosca_pacote_do_senior",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Divide o pacote anual de um profissional sênior em salário base, bônus, ações e benefícios, para mostrar que o salário é só parte da remuneração.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "Num pacote de sênior, o salário base é só 62% do total.",
+  "Bônus e PLR somam 14% do que o sênior leva para casa no ano.",
+  "Em empresa grande, quase 1 real em cada 10 vem em ações.",
+  "Antes de comparar duas ofertas, separe salário base, bônus, ações e benefícios.",
+  "Benefícios como plano de saúde e vale-refeição são 8% do pacote."
+ ],
+ "exemplos_nao": [
+  "O salário médio de um sênior em São Paulo é de R$ 15 mil.",
+  "Júnior ganha 5 mil e sênior ganha 15 mil, três vezes mais.",
+  "Passos para negociar uma oferta: pesquise, peça mais e compare."
+ ],
+ "temas": [
+  "salário",
+  "remuneração",
+  "carreira"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Componentes do pacote e a porcentagem de cada um",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 4,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Salário base",
+     "valor": "62"
+    },
+    {
+     "rotulo": "Bônus e PLR",
+     "valor": "14"
+    },
+    {
+     "rotulo": "Ações e opções",
+     "valor": "11"
+    },
+    {
+     "rotulo": "Benefícios",
+     "valor": "8"
+    },
+    {
+     "rotulo": "Outros",
+     "valor": "5"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "Valor total do pacote no furo",
+   "obrigatorio": false,
+   "max_car": 22,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "R$ 420 mil por ano"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título curto",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "De que é feito o pacote de um sênior"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": "Dados de exemplo."
+}

@@ -1,0 +1,106 @@
+{
+ "id": "grade_cem_comida_jogada",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Uma grade de 100 pontos ilustra visualmente o percentual de desperdício, com os pontos acendendo em ritmo de 'tique' sincronizados ao contador numérico.",
+ "intencoes": [
+  "numero",
+  "comparacao"
+ ],
+ "exemplos_sim": [
+  "Cerca de 30% de todo alimento produzido no mundo vai para o lixo.",
+  "De cada 100 quilos de comida, uns 30 nunca chegam a ser comidos.",
+  "Um terço da comida produzida é jogado fora, e apodrecendo ela solta metano.",
+  "Em cada 100 pratos produzidos, 30 acabam na lixeira.",
+  "O desperdício de comida responde por cerca de 8% das emissões do mundo."
+ ],
+ "exemplos_nao": [
+  "O Brasil produz mais de 300 milhões de toneladas de grãos por ano.",
+  "Compostagem é o processo de transformar restos em adubo.",
+  "Quanto custa uma cesta básica em 2024?"
+ ],
+ "temas": [
+  "desperdício",
+  "emissões",
+  "alimentos"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "9:16",
+  "16:9"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "percentual ou quantidade em 100",
+   "obrigatorio": true,
+   "max_car": 8,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "30%"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "o que o número mede",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "da comida produzida vai para o lixo"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "consequência ambiental",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "e, apodrecendo, solta metano"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada no alto",
+   "obrigatorio": false,
+   "max_car": 32,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "De cada 100 pratos"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {
+  "pontos": "tick"
+ },
+ "notas": ""
+}

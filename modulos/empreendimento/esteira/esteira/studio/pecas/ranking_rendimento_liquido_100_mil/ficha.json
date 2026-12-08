@@ -1,0 +1,108 @@
+{
+ "id": "ranking_rendimento_liquido_100_mil",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Ranking de investimentos com barras deitadas que crescem da esquerda para a direita, destacando a diferença de rendimento entre a melhor opção e a poupança.",
+ "intencoes": [
+  "comparacao",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "Com cem mil reais por um ano, a LCI rende R$ 12.400 líquidos e a poupança só R$ 8.100.",
+  "Descontado o imposto, o CDB paga R$ 11.900 e o Tesouro Selic, R$ 11.300.",
+  "Veja quanto sobra no bolso depois do imposto de renda em cada opção.",
+  "A diferença entre a melhor opção e a poupança é de mais de quatro mil reais por ano.",
+  "Cem mil reais, um ano, quatro lugares: o ranking do que sobra depois do leão."
+ ],
+ "exemplos_nao": [
+  "A rentabilidade da poupança depende da Selic.",
+  "O imposto de renda cai conforme o prazo do investimento.",
+  "Qual desses você usa hoje?"
+ ],
+ "temas": [
+  "financas",
+  "investimentos",
+  "renda fixa"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "investimento e rendimento líquido em reais em um ano, do maior para o menor",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 12,
+   "min_itens": 3,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "LCI 90% do CDI",
+     "valor": "R$ 12.400"
+    },
+    {
+     "rotulo": "CDB 110% do CDI",
+     "valor": "R$ 11.900"
+    },
+    {
+     "rotulo": "Tesouro Selic",
+     "valor": "R$ 11.300"
+    },
+    {
+     "rotulo": "Poupança",
+     "valor": "R$ 8.100"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada",
+   "obrigatorio": false,
+   "max_car": 44,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O que sobra de R$ 100 mil em 1 ano"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "fonte e data dos dados",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: simulação com taxas de 2026, líquido de IR"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "barras": "swoosh"
+ },
+ "notas": ""
+}

@@ -1,0 +1,108 @@
+{
+ "id": "barras_guerra_ou_gripe_1918",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Compara o número de mortos da guerra civil russa, da Primeira Guerra e da gripe espanhola, com a gripe como revelação final.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "dado_temporal",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "O que matou mais em 1918: a guerra ou a gripe? A gripe espanhola, com cerca de 50 milhões.",
+  "A Primeira Guerra deixou perto de 20 milhões de mortos; a gripe que veio junto matou mais que o dobro.",
+  "Os soldados voltavam das trincheiras e levavam a gripe para casa.",
+  "Em quatro anos de guerra morreram 20 milhões; em um ano de gripe, algo como 50 milhões.",
+  "Entre as piores tragédias do século, a menos lembrada foi a maior."
+ ],
+ "exemplos_nao": [
+  "A gripe espanhola não veio da Espanha, mas a imprensa espanhola a noticiava.",
+  "O armistício foi em novembro de 1918.",
+  "A vacina contra gripe surgiu décadas depois."
+ ],
+ "temas": [
+  "1918",
+  "gripe espanhola",
+  "primeira guerra"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 6.0,
+ "duracao_max": 12.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Rótulo e valor em milhões, em ordem crescente",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 8,
+   "min_itens": 2,
+   "max_itens": 4,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Guerra civil russa",
+     "valor": "8"
+    },
+    {
+     "rotulo": "Primeira Guerra",
+     "valor": "20"
+    },
+    {
+     "rotulo": "Gripe espanhola",
+     "valor": "50"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Pergunta",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O que matou mais em 1918?"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Fonte e ressalva",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Milhões de mortos, estimativas de historiadores"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "swoosh"
+ },
+ "notas": "Valores são estimativas; manter a ressalva em fonte."
+}

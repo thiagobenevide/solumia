@@ -1,0 +1,97 @@
+{
+ "id": "etapas_deploy_de_sexta_2",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Conta em quatro etapas como um 'ajuste rápido' feito na sexta no fim do dia vira um fim de semana de plantão, do deploy sem teste ao rollback.",
+ "intencoes": [
+  "processo",
+  "lista",
+  "narrativa_passado"
+ ],
+ "exemplos_sim": [
+  "Sexta, 17h50: 'é só uma linha'. Às 22h você estava fazendo rollback.",
+  "Todo mundo conhece o caminho: ajuste rápido, deploy sem teste, alerta no celular, fim de semana perdido.",
+  "Por que não se faz deploy na sexta? Olha o que costuma acontecer.",
+  "Primeiro vem a confiança, depois o deploy, depois o alarme, depois o rollback.",
+  "Foi assim que um deploy das seis da tarde virou plantão de sábado."
+ ],
+ "exemplos_nao": [
+  "O deploy é o processo de colocar o código em produção.",
+  "Quantos deploys sua equipe faz por semana?",
+  "O CI roda os testes automaticamente a cada push."
+ ],
+ "temas": [
+  "deploy",
+  "produção",
+  "dia a dia do dev"
+ ],
+ "neutra": true,
+ "tom": [
+  "leve",
+  "dramatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 14.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "de 3 a 4 etapas curtas na ordem em que acontecem, cada uma com hora ou momento",
+   "obrigatorio": true,
+   "max_car": 44,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 4,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "17h50: 'é só uma linha'",
+    "17h58: deploy sem testar",
+    "18h10: alerta no celular",
+    "22h40: rollback e sábado perdido"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada curta no alto",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Deploy na sexta"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "rodapé opcional",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "relato comum em equipes de software"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "itens": "pop"
+ },
+ "notas": "Template etapas."
+}

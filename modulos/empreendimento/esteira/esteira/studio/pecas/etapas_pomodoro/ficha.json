@@ -1,0 +1,98 @@
+{
+ "id": "etapas_pomodoro",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "A técnica Pomodoro em etapas: foco, pausa curta, repetir quatro vezes e pausa longa.",
+ "intencoes": [
+  "processo",
+  "lista",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Pomodoro: 25 minutos de foco e 5 de pausa, quatro vezes.",
+  "Para produzir mais, alterne foco e descanso em ciclos curtos.",
+  "Trabalhe 25 minutos sem distração, pare 5 e repita.",
+  "Depois de quatro ciclos, faça uma pausa de 20 minutos.",
+  "O método começa com uma tarefa e um cronômetro."
+ ],
+ "exemplos_nao": [
+  "Trabalhe sem parar até acabar.",
+  "O Pomodoro foi criado em 1987.",
+  "Faça horas extras."
+ ],
+ "temas": [
+  "produtividade",
+  "estudo",
+  "método"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "Etapas na ordem",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Escolha uma tarefa",
+    "25 min de foco total",
+    "5 min de pausa",
+    "Repita 4 vezes",
+    "Pausa longa de 20 min"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Técnica Pomodoro"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Ciclos de foco"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "itens": "click"
+ },
+ "notas": ""
+}

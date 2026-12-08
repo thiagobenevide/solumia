@@ -1,0 +1,76 @@
+{
+ "id": "chamada_proxima_aula_historia",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Convida o espectador a ver a próxima parte da série ou o próximo vídeo, com uma frase grande e um botão discreto que pulsa.",
+ "intencoes": [
+  "chamada"
+ ],
+ "exemplos_sim": [
+  "No próximo vídeo: como a Guerra Fria começou em Berlim.",
+  "Quer entender a Revolução Russa? Veja a parte 2 da série.",
+  "Se inscreva para não perder o episódio sobre a descolonização.",
+  "Deixe nos comentários qual guerra você quer ver a seguir.",
+  "Veja agora como a Segunda Guerra terminou no Pacífico."
+ ],
+ "exemplos_nao": [
+  "O Muro de Berlim caiu em 1989.",
+  "Por que a guerra começou?",
+  "Primeiro vieram as alianças, depois a crise."
+ ],
+ "temas": [
+  "chamada",
+  "serie"
+ ],
+ "neutra": true,
+ "tom": [
+  "leve",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 7.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "o convite, em tom de editorial",
+   "obrigatorio": true,
+   "max_car": 80,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Próximo episódio: como a Guerra Fria começou em Berlim"
+  },
+  {
+   "nome": "acao",
+   "tipo": "texto",
+   "descricao": "texto do botão",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Ver episódio 2"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {},
+ "notas": ""
+}

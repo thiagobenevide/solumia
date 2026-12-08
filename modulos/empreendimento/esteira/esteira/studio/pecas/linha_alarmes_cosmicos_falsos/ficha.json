@@ -1,0 +1,109 @@
+{
+ "id": "linha_alarmes_cosmicos_falsos",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Uma linha do tempo elegante que percorre os alarmes cósmicos, culminando no descarte do risco de Apophis com um destaque visual no desfecho.",
+ "intencoes": [
+  "narrativa_passado",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Em 1910 a Terra atravessou a cauda do Halley e vendiam pílulas contra o gás do cometa",
+  "Em 2004 Apophis chegou ao nível 4 da escala de Turim e depois foi descartado",
+  "Em 21 de dezembro de 2012, o suposto fim do mundo maia passou sem nada acontecer",
+  "Em 2021, novos radares descartaram o risco de Apophis por 100 anos",
+  "Quatro vezes que o céu prometeu o fim e não cumpriu"
+ ],
+ "exemplos_nao": [
+  "O Halley volta em 2061",
+  "O Sputnik foi lançado em 1957",
+  "Os maias tinham um calendário de contagem longa"
+ ],
+ "temas": [
+  "alarmes falsos",
+  "Halley",
+  "Apophis",
+  "história da astronomia"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Rótulo é a data; valor é o evento em até 60 caracteres",
+   "obrigatorio": true,
+   "max_car": 12,
+   "max_valor": 60,
+   "min_itens": 3,
+   "max_itens": 4,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "1910",
+     "valor": "Terra cruza a cauda do Halley; vendem pílulas anticometa"
+    },
+    {
+     "rotulo": "2004",
+     "valor": "Apophis chega ao nível 4 da escala de Turim"
+    },
+    {
+     "rotulo": "2012",
+     "valor": "O fim do calendário maia passa em branco"
+    },
+    {
+     "rotulo": "2021",
+     "valor": "Radar descarta o risco de Apophis por 100 anos"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Alarmes do céu que não deram em nada"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: NASA, CNEOS"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "marco": "tick"
+ },
+ "notas": ""
+}

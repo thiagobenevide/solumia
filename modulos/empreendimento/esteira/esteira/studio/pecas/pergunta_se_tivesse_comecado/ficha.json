@@ -1,0 +1,81 @@
+{
+ "id": "pergunta_se_tivesse_comecado",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Pergunta retórica concreta que faz o espectador imaginar o que teria hoje se tivesse começado a investir um valor pequeno há anos.",
+ "intencoes": [
+  "pergunta",
+  "chamada",
+  "destaque"
+ ],
+ "exemplos_sim": [
+  "E se você tivesse investido 100 reais por mês há dez anos?",
+  "Quanto você teria hoje se tivesse começado aos 20?",
+  "Você sabe quanto o seu dinheiro rendeu na poupança nos últimos cinco anos?",
+  "E se o melhor dia para começar tivesse sido ontem?",
+  "Quantos anos você ainda pode deixar o dinheiro trabalhar?"
+ ],
+ "exemplos_nao": [
+  "Hoje vou mostrar três tipos de investimento (anúncio, sem pergunta).",
+  "Em 2008 a bolsa caiu 50% (dado).",
+  "Se inscreva no canal e ative o sino (chamada para ação)."
+ ],
+ "temas": [
+  "investimentos",
+  "longo prazo"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 7.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pergunta",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "E se você tivesse investido 100 reais por mês há dez anos?"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Faça a conta"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pergunta"
+ ],
+ "sfx": {
+  "pergunta": "swoosh",
+  "fim": "shimmer"
+ },
+ "notas": ""
+}

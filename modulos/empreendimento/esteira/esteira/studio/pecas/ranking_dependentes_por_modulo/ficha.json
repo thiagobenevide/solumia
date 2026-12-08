@@ -1,0 +1,109 @@
+{
+ "id": "ranking_dependentes_por_modulo",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Ordena os módulos do monólito pelo número de outros módulos que dependem deles, revelando o núcleo que prende todo o resto.",
+ "intencoes": [
+  "comparacao",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "O módulo de clientes é usado por 17 outros: mexer nele é mexer no sistema inteiro.",
+  "Ranking de acoplamento: clientes, pedidos, estoque, faturamento e relatórios.",
+  "Quantos módulos dependem de cada um? Essa é a pergunta antes de separar em serviços.",
+  "O módulo de relatórios não é usado por ninguém, é o mais fácil de extrair.",
+  "Quem tem mais dependentes é quem a gente deve cortar por último.",
+  "Em nosso grafo de dependências, três módulos concentram 80% das ligações."
+ ],
+ "exemplos_nao": [
+  "Acoplamento é o grau de dependência entre dois módulos.",
+  "O time dividiu o sistema em cinco squads.",
+  "A API de clientes responde em 120 milissegundos."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Módulo e quantos módulos dependem dele, do maior para o menor.",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 14,
+   "min_itens": 3,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Clientes",
+     "valor": "17 dependentes"
+    },
+    {
+     "rotulo": "Pedidos",
+     "valor": "12 dependentes"
+    },
+    {
+     "rotulo": "Estoque",
+     "valor": "8 dependentes"
+    },
+    {
+     "rotulo": "Faturamento",
+     "valor": "5 dependentes"
+    },
+    {
+     "rotulo": "Relatórios",
+     "valor": "0 dependentes"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quem depende de quem no monólito"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Grafo de dependências do código"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": ""
+}

@@ -1,0 +1,77 @@
+{
+ "id": "passo_regra_das_24_horas",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Um passo do método para decidir melhor: esperar 24 horas antes de qualquer compra ou decisão impulsiva, com o prazo no círculo.",
+ "intencoes": [
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Espere 24 horas antes de comprar o que não estava planejado.",
+  "Passo 1: deixe a vontade esfriar por um dia.",
+  "Antes de responder aquela mensagem irritada, durma sobre ela.",
+  "Anote o que quer comprar e só decida no dia seguinte.",
+  "Se depois de 24 horas ainda fizer sentido, compre."
+ ],
+ "exemplos_nao": [
+  "Em 2011, juízes decidiram mais a favor após o almoço.",
+  "Quantas decisões você toma por dia?",
+  "Compre agora com 30% de desconto."
+ ],
+ "temas": [
+  "psicologia",
+  "decisões",
+  "autocontrole"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "texto",
+   "descricao": "O que vai no círculo: número do passo ou o prazo.",
+   "obrigatorio": true,
+   "max_car": 6,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "24h"
+  },
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "A ação do passo.",
+   "obrigatorio": true,
+   "max_car": 100,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Espere um dia inteiro antes de comprar o que não estava planejado."
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {},
+ "notas": ""
+}

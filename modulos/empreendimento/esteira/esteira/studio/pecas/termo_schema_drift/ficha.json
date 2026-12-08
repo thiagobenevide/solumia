@@ -1,0 +1,92 @@
+{
+ "id": "termo_schema_drift",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Define schema drift: a origem muda colunas ou tipos sem aviso e o pipeline quebra, ou pior, segue rodando e grava dado errado.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Isso tem nome: schema drift, quando a origem muda e ninguém avisa o pipeline.",
+  "A equipe de produto renomeou preco para valor_unitario, e a carga continuou verde, gravando nulos.",
+  "Schema drift é a coluna que mudou de inteiro para texto numa sexta à noite.",
+  "Chamamos de schema drift qualquer mudança de estrutura na origem que o destino não esperava.",
+  "O pior drift não derruba o job: ele só enche a tabela de valores vazios."
+ ],
+ "exemplos_nao": [
+  "Um data lake guarda arquivos brutos em formato aberto.",
+  "O JOIN sem condição gera um produto cartesiano.",
+  "Reduza o tempo da consulta criando um índice."
+ ],
+ "temas": [
+  "qualidade de dados",
+  "contratos",
+  "ingestão"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "urgente"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 12.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "O termo técnico, mantido em inglês",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "schema drift"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "Definição em linguagem simples, incluindo o risco",
+   "obrigatorio": true,
+   "max_car": 190,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quando a origem muda uma coluna ou um tipo sem avisar. O pipeline quebra ou, pior, segue rodando e grava dado errado."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Aviso de pipeline"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "termo"
+ ],
+ "sfx": {
+  "termo": "type"
+ },
+ "notas": "Termo na fonte técnica monoespaçada."
+}

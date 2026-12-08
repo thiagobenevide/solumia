@@ -1,0 +1,105 @@
+{
+ "id": "numero_regra_dos_72",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra em quantos anos um investimento dobra pela regra dos 72: o resultado em destaque e a conta pequena embaixo.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "A 6% ao ano, seu dinheiro dobra em 12 anos.",
+  "Divida 72 pela taxa e você sabe quanto tempo leva para dobrar.",
+  "Com 12% ao ano, o capital dobra em apenas 6 anos.",
+  "Na poupança, a 0,5% ao mês, dobrar leva uns 12 anos.",
+  "São 18 anos para dobrar a 4% ao ano."
+ ],
+ "exemplos_nao": [
+  "O dividendo médio é de 5% do preço da ação.",
+  "Comece pelo Tesouro Selic.",
+  "Em 1994 foi criado o Plano Real."
+ ],
+ "temas": [
+  "juros",
+  "longo prazo",
+  "retorno"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 5,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "12"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "ANOS PARA DOBRAR"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "72 ÷ 6% ao ano"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "REGRA DOS 72"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {},
+ "notas": ""
+}

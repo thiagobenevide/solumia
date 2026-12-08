@@ -1,0 +1,104 @@
+{
+ "id": "barras_agua_por_idade",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Compara a porcentagem de água no corpo em fases da vida, em barras em pé que mostram o quanto ela diminui com a idade.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "dado_temporal",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "O bebê é cerca de 75% água, o adulto 60% e o idoso 50%.",
+  "Com a idade, o corpo guarda menos água.",
+  "A água é maior parte do corpo humano, mas a proporção muda com os anos.",
+  "Os músculos têm mais água do que a gordura.",
+  "Por isso o idoso desidrata mais rápido."
+ ],
+ "exemplos_nao": [
+  "Beba dois litros de água por dia.",
+  "O cérebro é cerca de 75% água.",
+  "A desidratação causa dor de cabeça e cansaço."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "valor em porcentagem, só o número",
+   "obrigatorio": true,
+   "max_car": 20,
+   "max_valor": 4,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Bebê",
+     "valor": "75"
+    },
+    {
+     "rotulo": "Adulto",
+     "valor": "60"
+    },
+    {
+     "rotulo": "Idoso",
+     "valor": "50"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 45,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "% do corpo que é água"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Referência: fisiologia humana"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "barra": "swoosh"
+ },
+ "notas": "template barras"
+}

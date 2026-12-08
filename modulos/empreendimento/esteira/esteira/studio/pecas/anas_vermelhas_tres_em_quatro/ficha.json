@@ -1,0 +1,105 @@
+{
+ "id": "anas_vermelhas_tres_em_quatro",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Uma grade de 100 pontos onde a maioria acende para ilustrar o percentual de anãs vermelhas na galáxia.",
+ "intencoes": [
+  "numero",
+  "comparacao",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Cerca de 75% das estrelas da Via Láctea são anãs vermelhas.",
+  "Três em cada quatro estrelas da nossa galáxia são pequenas e frias, as anãs vermelhas.",
+  "A maior parte das estrelas é bem menor e mais fraca que o Sol.",
+  "Nenhuma anã vermelha dá para ver a olho nu, apesar de serem a maioria.",
+  "De cada cem estrelas, só uma minoria brilha como o Sol."
+ ],
+ "exemplos_nao": [
+  "O Sol é uma estrela amarela de tamanho médio.",
+  "A estrela mais próxima fica a 4,2 anos-luz.",
+  "A Via Láctea tem entre 100 e 400 bilhões de estrelas."
+ ],
+ "temas": [
+  "espaço",
+  "estrelas",
+  "via lactea"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "percentual de 0 a 100",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 6,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "75%"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "o que o percentual mede",
+   "obrigatorio": true,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "das estrelas são anãs vermelhas"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 80,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "E nenhuma delas dá para ver sem telescópio"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "A maioria é pequena"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {},
+ "notas": ""
+}

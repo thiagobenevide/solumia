@@ -1,0 +1,90 @@
+{
+ "id": "geo_termo_petrodolar",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Define o petrodólar em verbete: o termo grande, um traço fino e a definição em linguagem simples.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Petrodólar é o petróleo vendido em dólar, o que mantém a moeda americana em demanda no mundo todo.",
+  "O sistema do petrodólar nasceu nos anos 1970, quando a Arábia Saudita aceitou vender petróleo só em dólar.",
+  "Quando um país compra petróleo em dólar, ele precisa antes ter dólares guardados.",
+  "Petrodólar: o acordo que ligou o petróleo à moeda dos Estados Unidos.",
+  "Se parte do petróleo passar a ser vendido em yuan, o petrodólar perde força."
+ ],
+ "exemplos_nao": [
+  "O dólar fechou a R$ 5,20 nesta sexta.",
+  "O barril de petróleo Brent subiu 3%.",
+  "Quem manda no preço do petróleo?"
+ ],
+ "temas": [
+  "geopolitica",
+  "energia",
+  "moeda"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "texto",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Petrodólar"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 180,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Petróleo negociado em dólares, o que obriga o mundo a ter a moeda americana guardada para comprar energia."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Economia e poder"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "termo"
+ ],
+ "sfx": {},
+ "notas": ""
+}

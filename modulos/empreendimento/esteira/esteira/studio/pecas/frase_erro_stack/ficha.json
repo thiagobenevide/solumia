@@ -1,0 +1,95 @@
+{
+ "id": "frase_erro_stack",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Destaca a linha de erro de um stack trace, com a mensagem em fonte técnica, a palavra-chave do erro marcada e o arquivo e a linha embaixo.",
+ "intencoes": [
+  "alerta",
+  "destaque",
+  "conceito",
+  "citacao"
+ ],
+ "exemplos_sim": [
+  "O erro diz tudo: cannot read properties of undefined, lendo 'map'.",
+  "Leia o stack trace de baixo para cima e olhe a primeira linha do seu código.",
+  "TypeError: undefined is not a function, na linha 42 do app.js.",
+  "Esse é o erro mais comum em JavaScript: tentar usar algo que ainda não existe.",
+  "Quando a tela fica branca, o console mostra: Uncaught ReferenceError, variável não definida."
+ ],
+ "exemplos_nao": [
+  "Um stack trace é a lista das chamadas de função até o erro.",
+  "Primeiro abra o console, depois copie o erro e pesquise.",
+  "O sistema registrou 1.200 erros 500 em uma hora."
+ ],
+ "temas": [
+  "programacao",
+  "depuracao",
+  "javascript"
+ ],
+ "neutra": true,
+ "tom": [
+  "urgente",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "A mensagem de erro. Marque a palavra-chave com asteriscos.",
+   "obrigatorio": true,
+   "max_car": 80,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Cannot read properties of *undefined* (reading 'map')"
+  },
+  {
+   "nome": "autor",
+   "tipo": "texto",
+   "descricao": "Local do erro: função, arquivo e linha.",
+   "obrigatorio": false,
+   "max_car": 46,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "at renderLista (app.js:42:17)"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "Tipo do erro, no alto.",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Uncaught TypeError"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {
+  "frase": "glitch"
+ },
+ "notas": "Frase em fonte técnica. A mensagem de erro vai em inglês porque é o texto real do console."
+}

@@ -1,0 +1,121 @@
+{
+ "id": "barras_saldo_dia_a_dia",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "O saldo da conta ao longo do mês em barras que encolhem dia após dia, até a última, quase vazia, que mostra o salário acabando antes do fim.",
+ "intencoes": [
+  "dado_temporal",
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "No dia 5 você tinha 4.200 na conta, no dia 10 já eram 2.900, e no dia 30 sobravam 40 reais.",
+  "O salário cai no dia 5 e, a cada semana, a conta mostra menos.",
+  "Olha o saldo ao longo do mês: 3.500, 2.400, 1.300, 600 e 80 reais.",
+  "Em 15 dias, metade do salário já tinha ido embora.",
+  "A conta de quem vive no limite: começa cheia e termina zerada antes do próximo pagamento.",
+  "Veja o saldo semana a semana depois do pagamento."
+ ],
+ "exemplos_nao": [
+  "A Selic subiu para 13,75%.",
+  "Reserva de emergência são seis meses de gastos.",
+  "O Brasil tem 70 milhões de endividados.",
+  "Compare a rentabilidade do CDB e da poupança."
+ ],
+ "temas": [
+  "salário",
+  "orçamento",
+  "fim do mês"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "rótulo = dia ou semana; valor = saldo em reais, decrescente",
+   "obrigatorio": true,
+   "max_car": 14,
+   "max_valor": 8,
+   "min_itens": 4,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Dia 5",
+     "valor": "4200"
+    },
+    {
+     "rotulo": "Dia 10",
+     "valor": "2900"
+    },
+    {
+     "rotulo": "Dia 15",
+     "valor": "1800"
+    },
+    {
+     "rotulo": "Dia 20",
+     "valor": "900"
+    },
+    {
+     "rotulo": "Dia 25",
+     "valor": "350"
+    },
+    {
+     "rotulo": "Dia 30",
+     "valor": "40"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "título do gráfico",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Saldo da conta depois do salário"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "origem ou aviso do dado",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Exemplo ilustrativo, em reais"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "tick"
+ },
+ "notas": ""
+}

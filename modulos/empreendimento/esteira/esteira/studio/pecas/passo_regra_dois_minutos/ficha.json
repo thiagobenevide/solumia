@@ -1,0 +1,78 @@
+{
+ "id": "passo_regra_dois_minutos",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Ensina a regra dos dois minutos: se uma tarefa leva menos de dois minutos, faça na hora em vez de adiar.",
+ "intencoes": [
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Se leva menos de dois minutos, faça agora.",
+  "Regra dos dois minutos: tarefa rápida não vai para a lista, vai para o já.",
+  "Responder aquele e-mail curto leva dois minutos; adiar custa muito mais.",
+  "Passo um: separe o que cabe em dois minutos e resolva na hora.",
+  "Tudo o que demora menos de dois minutos se resolve antes de virar pendência."
+ ],
+ "exemplos_nao": [
+  "A regra 20-20-20 descansa os olhos de telas.",
+  "Divida seu dia em blocos de 25 minutos.",
+  "Quanto tempo você perde por dia com pequenas tarefas?"
+ ],
+ "temas": [
+  "produtividade",
+  "habitos"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "texto",
+   "descricao": "número do passo ou valor do círculo",
+   "obrigatorio": true,
+   "max_car": 4,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "2"
+  },
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "a ação do passo",
+   "obrigatorio": true,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Se leva menos de dois minutos, faça agora."
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {
+  "numero": "pop"
+ },
+ "notas": "Template passo."
+}

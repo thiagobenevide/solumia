@@ -1,0 +1,106 @@
+{
+ "id": "ranking_sodio_alimentos",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Ordena alimentos comuns pela quantidade de sódio por porção, do mais salgado ao menos, para mostrar onde o sal se esconde.",
+ "intencoes": [
+  "comparacao",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "Um pacote de macarrão instantâneo tem mais sódio do que o limite de um dia inteiro.",
+  "O sal escondido está no presunto, no molho pronto e no caldo em cubo.",
+  "Veja quanto sódio cada alimento traz numa porção.",
+  "A OMS recomenda no máximo 2 gramas de sódio por dia, e o brasileiro passa disso.",
+  "Entre os embutidos, a salsicha é a que mais pesa no sódio."
+ ],
+ "exemplos_nao": [
+  "O sal sobe a pressão porque o corpo retém água.",
+  "Reduzir o sal em casa é o primeiro passo.",
+  "Em 2010, o consumo era de 4 g, e hoje é de 4,7 g."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "urgente"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "valor em mg de sódio por porção, só o número",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 6,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Macarrão instantâneo",
+     "valor": "1800"
+    },
+    {
+     "rotulo": "Caldo em cubo",
+     "valor": "1200"
+    },
+    {
+     "rotulo": "Presunto",
+     "valor": "900"
+    },
+    {
+     "rotulo": "Pão francês",
+     "valor": "300"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 45,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Sódio por porção (mg)"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: rótulos nutricionais"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "barra": "swoosh"
+ },
+ "notas": "template ranking"
+}

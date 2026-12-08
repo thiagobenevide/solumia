@@ -1,0 +1,93 @@
+{
+ "id": "termo_anomalia",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Define anomalia como o dado que não cabe na teoria atual e que muitas vezes abre caminho para uma nova descoberta.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Anomalia é o dado que não cabe na teoria que temos.",
+  "Quando a medida não bate com o modelo, os cientistas chamam de anomalia.",
+  "A órbita estranha de Mercúrio era uma anomalia da física de Newton.",
+  "Uma anomalia pode ser só um erro de medida ou o começo de uma revolução.",
+  "Toda grande descoberta começou com um resultado que ninguém esperava.",
+  "Anomalia: aquilo que a teoria não consegue explicar."
+ ],
+ "exemplos_nao": [
+  "A anomalia magnética do Atlântico Sul afeta satélites.",
+  "Colete três amostras e anote o resultado.",
+  "Mercúrio leva 88 dias para dar uma volta no Sol."
+ ],
+ "temas": [
+  "método científico",
+  "epistemologia",
+  "física"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "texto",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 12.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "Contexto curto.",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Método científico"
+  },
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "O termo.",
+   "obrigatorio": true,
+   "max_car": 20,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Anomalia"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "Definição simples.",
+   "obrigatorio": true,
+   "max_car": 150,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Um resultado que a teoria atual não consegue explicar. Pode ser erro de medida, ou o começo de uma descoberta."
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "termo"
+ ],
+ "sfx": {
+  "termo": "glitch"
+ },
+ "notas": "Visual do vão no traço reforça a ideia de falha."
+}

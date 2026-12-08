@@ -1,0 +1,94 @@
+{
+ "id": "etapas_rodadas_capital",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Explica o caminho de uma empresa que busca capital, em etapas lado a lado: ideia, semente, série A e assim por diante.",
+ "intencoes": [
+  "processo",
+  "lista",
+  "conceito",
+  "narrativa_passado"
+ ],
+ "exemplos_sim": [
+  "Uma startup passa por ideia, semente, série A e abertura de capital.",
+  "Para abrir uma empresa, você escolhe o tipo, registra o CNPJ, abre a conta e emite a primeira nota.",
+  "O crescimento acontece em três fases: validar, escalar e consolidar.",
+  "A recuperação judicial tem pedido, plano, votação e cumprimento.",
+  "Primeiro vem o produto mínimo, depois os primeiros clientes e só então o investimento."
+ ],
+ "exemplos_nao": [
+  "O faturamento caiu 40% em doze meses.",
+  "A empresa foi fundada em 1990.",
+  "Você consegue imaginar uma empresa sem dívidas?"
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "Etapas curtas, em ordem",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Ideia",
+    "Semente",
+    "Série A",
+    "Abertura de capital"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título pequeno",
+   "obrigatorio": false,
+   "max_car": 32,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O caminho do capital"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Fonte ou nota",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Modelo típico de startups"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {},
+ "notas": ""
+}

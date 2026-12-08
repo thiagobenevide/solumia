@@ -1,0 +1,89 @@
+{
+ "id": "capitulo_sistema_1_e_2",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Abre a parte do vídeo sobre os dois modos de pensar, o rápido e automático (sistema 1) e o lento e deliberado (sistema 2).",
+ "intencoes": [
+  "capitulo",
+  "transicao"
+ ],
+ "exemplos_sim": [
+  "Parte 1: o piloto automático, o sistema 1.",
+  "Agora o sistema 2: o pensamento lento que exige esforço.",
+  "Capítulo 1: quando a intuição decide por você.",
+  "Parte 2: pensar devagar custa caro ao cérebro.",
+  "Vamos ver os dois modos de pensar, um de cada vez."
+ ],
+ "exemplos_nao": [
+  "Segundo Kahneman, o sistema 1 responde em milissegundos.",
+  "Se inscreva para ver o próximo vídeo.",
+  "Compare os dois sistemas em barras."
+ ],
+ "temas": [
+  "psicologia",
+  "kahneman",
+  "sistema 1 e 2"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "texto",
+   "descricao": "Número ou marca do capítulo.",
+   "obrigatorio": true,
+   "max_car": 6,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "S1"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título do capítulo.",
+   "obrigatorio": true,
+   "max_car": 46,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O piloto automático"
+  },
+  {
+   "nome": "subtitulo",
+   "tipo": "texto",
+   "descricao": "Linha de apoio.",
+   "obrigatorio": false,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Rápido, intuitivo e quase sem esforço"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": ""
+}

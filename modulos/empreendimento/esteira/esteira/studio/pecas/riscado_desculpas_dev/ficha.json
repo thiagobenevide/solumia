@@ -1,0 +1,85 @@
+{
+ "id": "riscado_desculpas_dev",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Frases clássicas de quem programa, como 'funciona na minha máquina', que viram problema no time, cada uma entrando e sendo riscada.",
+ "intencoes": [
+  "lista",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "Funciona na minha máquina: a frase que todo dev já falou e todo dev já ouviu.",
+  "Depois eu escrevo o teste, aquela promessa que nunca chega.",
+  "É só uma gambiarra temporária, e ela está em produção há três anos.",
+  "Eu documento na próxima sprint, e a próxima sprint nunca tem tempo.",
+  "Ninguém vai mexer nesse código, até alguém precisar mexer.",
+  "Vamos listar as desculpas que atrasam o time e riscar uma por uma."
+ ],
+ "exemplos_nao": [
+  "Para entrar na área, estude lógica de programação e prática de projetos.",
+  "O salário de um dev júnior gira em torno de cinco mil reais.",
+  "Código limpo é aquele fácil de entender e de manter."
+ ],
+ "temas": [
+  "equipe",
+  "boas praticas",
+  "humor"
+ ],
+ "neutra": true,
+ "tom": [
+  "leve",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 14.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "Frases ditas, curtas, entre aspas na fala",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Funciona na minha máquina",
+    "Depois eu escrevo o teste",
+    "Eu documento na próxima sprint",
+    "É só uma gambiarra temporária",
+    "Ninguém vai mexer nisso"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título no alto",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Frases que todo time já ouviu"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "itens": "swoosh"
+ },
+ "notas": "Template riscado. Diferente de riscado_erros_de_curriculo_dev: aqui são falas do dia a dia da equipe."
+}

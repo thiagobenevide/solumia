@@ -1,0 +1,98 @@
+{
+ "id": "lista_o_que_muda_do_pleno_ao_senior",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "O que muda de verdade na passagem do pleno para o sênior: mais escopo, mais influência e menos código, em itens curtos.",
+ "intencoes": [
+  "lista",
+  "conceito",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Ser sênior é pensar no sistema inteiro, não só na tarefa que caiu no seu quadro.",
+  "O sênior ensina: revisar o código dos outros passa a ser parte do trabalho.",
+  "Você passa a dizer não, e a explicar o custo de cada atalho.",
+  "Cresce o escopo: em vez de uma tarefa, você responde por um problema inteiro.",
+  "E o sênior escreve menos código e mais decisões, documentos e conversas."
+ ],
+ "exemplos_nao": [
+  "Júnior costuma ganhar entre 3 e 5 mil reais por mês.",
+  "Os cinco erros que mais derrubam candidatos em entrevistas técnicas.",
+  "Dev sênior precisa saber mais linguagens do que o pleno?"
+ ],
+ "temas": [
+  "carreira",
+  "senioridade",
+  "tecnologia"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 8.0,
+ "duracao_max": 18.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "cada mudança em frase curta, começando pelo verbo ou pelo conceito",
+   "obrigatorio": true,
+   "max_car": 52,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Pensa no sistema, não só na tarefa",
+    "Revisa e ensina o código dos outros",
+    "Diz não e explica o custo do atalho",
+    "Responde por um problema inteiro",
+    "Escreve mais decisões e menos código"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "título da lista",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "De pleno a sênior, o que muda"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "observação opcional",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Descrição típica, varia entre empresas"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {},
+ "notas": "Template lista. O último item deve ser o ponto mais forte para o destaque funcionar."
+}

@@ -1,0 +1,96 @@
+{
+ "fundo_tela_cheia": "tela",
+ "elementos": [
+  {
+   "tipo": "caixa",
+   "nome": "Centro",
+   "regiao": "centro",
+   "disposicao": "linha",
+   "pesos": [
+    0.1,
+    1.0
+   ],
+   "espaco": 0.03,
+   "alinhar": "inicio",
+   "filhos": [
+    {
+     "tipo": "retangulo",
+     "nome": "Barra",
+     "w": 0.012,
+     "cor": "destaque",
+     "raio": 0.004
+    },
+    {
+     "tipo": "texto",
+     "nome": "Frase",
+     "conteudo": "{{frase}}",
+     "nivel": "titulo",
+     "fonte": "fD",
+     "peso": 700,
+     "tam": 0.065,
+     "caps": false
+    }
+   ]
+  },
+  {
+   "tipo": "caixa",
+   "nome": "Base",
+   "regiao": "base",
+   "alinhar": "inicio",
+   "filhos": [
+    {
+     "tipo": "texto",
+     "nome": "Autor",
+     "conteudo": "{{acao}}",
+     "nivel": "corpo",
+     "cor": "apoio",
+     "caps": true,
+     "italico": false
+    },
+    {
+     "nome": "Botao",
+     "tipo": "retangulo",
+     "cor": "destaque",
+     "raio": 0.005,
+     "escala_valor": 1.03,
+     "h": 0.006,
+     "w": 0.3
+    }
+   ],
+   "pesos": [
+    1.0,
+    0.25
+   ]
+  }
+ ],
+ "animacoes": [
+  {
+   "anim": "tracar",
+   "alvo": "Barra",
+   "t": 0.1,
+   "dur": "0.6v",
+   "vertical": true
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Frase",
+   "de": "baixo",
+   "t": 0.7,
+   "dur": "0.4v"
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Autor",
+   "de": "escala",
+   "t": 1.4,
+   "dur": "0.5v"
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Botao",
+   "t": 1.8,
+   "de": "escala",
+   "dur": "1.2v"
+  }
+ ]
+}

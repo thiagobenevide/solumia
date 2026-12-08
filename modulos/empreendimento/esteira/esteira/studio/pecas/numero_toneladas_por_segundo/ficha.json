@@ -1,0 +1,116 @@
+{
+ "id": "numero_toneladas_por_segundo",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Um número colossal de emissões por unidade de tempo, contando rápido, com traço que mede o intervalo e uma linha de contexto.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "alerta",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "O mundo lança cerca de 1.200 toneladas de CO₂ a cada segundo.",
+  "O Brasil perde um campo de futebol de floresta a cada poucos segundos.",
+  "Uma usina a carvão grande emite mais de 10 milhões de toneladas por ano.",
+  "Em um minuto, o mundo queima o equivalente a 70 mil barris de petróleo.",
+  "A cada hora, o planeta consome o que 1,3 milhão de casas gastariam."
+ ],
+ "exemplos_nao": [
+  "Em 2022, o Brasil gerou 88% da energia de fontes renováveis.",
+  "Compare o carvão com a energia solar.",
+  "Tire o carregador da tomada."
+ ],
+ "temas": [
+  "emissões",
+  "tempo",
+  "alerta"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "urgente"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "Número do ritmo, sem a unidade",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 10,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "1.200"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "O que o número mede, com a unidade",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "toneladas de CO₂ lançadas"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "Intervalo de tempo ou comparação",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "a cada segundo"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Chamada pequena em cima",
+   "obrigatorio": false,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "AGORA MESMO"
+  }
+ ],
+ "botoes": [
+  {
+   "nome": "contagem",
+   "valores": [
+    "rapida",
+    "lenta"
+   ],
+   "padrao": "rapida",
+   "descricao": "rapida: número sobe em 0,8 s; lenta: em 1,8 s"
+  }
+ ],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {},
+ "notas": ""
+}

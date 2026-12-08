@@ -1,0 +1,114 @@
+{
+ "id": "rosca_destino_plano_marshall",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra para onde foi o dinheiro do Plano Marshall em fatias de rosca, com a fatia da Alemanha derrotada como surpresa.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "Dos 13 bilhões de dólares do Plano Marshall, quem ficou com mais? Reino Unido e França.",
+  "A Alemanha, a grande derrotada, recebeu só cerca de 11% da ajuda americana.",
+  "Para onde foi o dinheiro do Plano Marshall? Quase metade foi para britânicos e franceses.",
+  "Os Estados Unidos reconstruíram a Europa para ter clientes e para frear o comunismo.",
+  "Dos 13 bilhões, a Alemanha Ocidental levou algo como 1,4 bilhão."
+ ],
+ "exemplos_nao": [
+  "O Plano Marshall foi anunciado em 1947.",
+  "George Marshall era general e secretário de Estado.",
+  "A União Soviética recusou a ajuda para seus aliados."
+ ],
+ "temas": [
+  "plano marshall",
+  "guerra fria",
+  "reconstrução"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 6.0,
+ "duracao_max": 12.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "País e percentual da ajuda, com o último sendo a revelação",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 6,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Reino Unido",
+     "valor": "26%"
+    },
+    {
+     "rotulo": "França",
+     "valor": "21%"
+    },
+    {
+     "rotulo": "Itália",
+     "valor": "10%"
+    },
+    {
+     "rotulo": "Outros países",
+     "valor": "32%"
+    },
+    {
+     "rotulo": "Alemanha Ocid.",
+     "valor": "11%"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "Total no furo",
+   "obrigatorio": false,
+   "max_car": 14,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "US$ 13 bi"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Pergunta",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Para onde foi o dinheiro?"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "pop"
+ },
+ "notas": "Valores aproximados; o último par é a fatia-surpresa."
+}

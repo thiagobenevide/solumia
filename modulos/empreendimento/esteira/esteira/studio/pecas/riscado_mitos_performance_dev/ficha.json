@@ -1,0 +1,85 @@
+{
+ "id": "riscado_mitos_performance_dev",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Desmente crenças comuns de programadores sobre desempenho de software, cada uma riscada em sequência.",
+ "intencoes": [
+  "lista",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "Três mitos de performance em que quase todo dev júnior acredita, e nenhum deles é verdade.",
+  "Mito número um: mais threads sempre deixam o programa mais rápido. Não deixam.",
+  "Pare de acreditar que reescrever em Rust resolve a lentidão: quase sempre o gargalo é o banco.",
+  "Dizem que otimizar cedo é boa prática, mas Knuth já avisava que é a raiz de todo mal.",
+  "Cachear tudo parece de graça, até o dia em que o cache serve um dado velho para o cliente.",
+  "Mito clássico: if/else é lento. Ninguém nunca perdeu um segundo por causa disso."
+ ],
+ "exemplos_nao": [
+  "A consulta sem índice demorou 4 segundos e a com índice, 8 milissegundos.",
+  "Primeiro você abre o terminal e roda npm install.",
+  "Pergunta: o que é cache e quando vale usar?"
+ ],
+ "temas": [
+  "programacao",
+  "performance"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "Cada mito ou crença errada, escrito como o dev diria, em uma frase curta.",
+   "obrigatorio": true,
+   "max_car": 56,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Otimizar cedo deixa o sistema rápido",
+    "Mais threads sempre aceleram",
+    "Reescrever em Rust resolve a lentidão",
+    "Cachear tudo não tem custo"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Chamada curta acima da lista.",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Mitos de performance"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {
+  "riscar": "swoosh"
+ },
+ "notas": "Mitos de desempenho, não erros de sintaxe. Distinto de riscado_mitos_ciencia e riscado_erros_de_curriculo_dev."
+}

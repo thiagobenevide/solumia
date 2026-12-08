@@ -1,0 +1,108 @@
+{
+ "id": "mundo_ao_mesmo_tempo",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra civilizações diferentes que viviam seus momentos ao mesmo tempo, com datas próximas lado a lado.",
+ "intencoes": [
+  "narrativa_passado",
+  "dado_temporal",
+  "comparacao"
+ ],
+ "exemplos_sim": [
+  "Em 1066 os normandos conquistavam a Inglaterra, enquanto a China da dinastia Song imprimia papel-moeda.",
+  "Por volta do ano 1000, Leif Erikson chegava à América, os Chola dominavam o sul da Índia e Angkor crescia no Camboja.",
+  "Em 476 Roma caía no Ocidente, enquanto a China vivia dividida e o Império Persa se fortalecia.",
+  "No século XIII Gengis Khan avançava pela Ásia e a Magna Carta limitava o rei da Inglaterra.",
+  "Em 800, Carlos Magno era coroado, Bagdá virava a maior cidade do mundo e os maias entravam em declínio."
+ ],
+ "exemplos_nao": [
+  "Roma caiu em 476.",
+  "Os vikings eram navegadores.",
+  "Primeiro vieram os romanos, depois os bárbaros."
+ ],
+ "temas": [
+  "historia antiga",
+  "idade media"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "valor é a data; rótulo é o evento com a região",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 10,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Inglaterra: conquista normanda",
+     "valor": "1066"
+    },
+    {
+     "rotulo": "China: papel-moeda Song",
+     "valor": "1060"
+    },
+    {
+     "rotulo": "Camboja: Angkor Wat em obras",
+     "valor": "1113"
+    },
+    {
+     "rotulo": "Bagdá: casa da sabedoria",
+     "valor": "1050"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 45,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O mundo por volta do ano 1066"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Datas aproximadas"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "pares": "tick"
+ },
+ "notas": ""
+}

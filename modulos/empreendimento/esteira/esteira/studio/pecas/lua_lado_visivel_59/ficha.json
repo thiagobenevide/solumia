@@ -1,0 +1,107 @@
+{
+ "id": "lua_lado_visivel_59",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra quanto da superfície da Lua dá para ver da Terra, acendendo uma grade de 100 pontos até o percentual revelado no fim.",
+ "intencoes": [
+  "numero",
+  "comparacao",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Quanto da Lua a gente consegue ver daqui? Cerca de 59%.",
+  "A Lua mostra sempre a mesma face, mas balança e deixa ver um pouco mais da metade.",
+  "Dos 100 pontos da superfície lunar, só 59 já foram vistos da Terra.",
+  "41% da Lua nunca aparece para quem está aqui embaixo.",
+  "Metade? Na verdade dá para ver 59% da Lua, por causa da libração."
+ ],
+ "exemplos_nao": [
+  "A Lua fica a 384 mil quilômetros da Terra.",
+  "A Lua se afasta 3,8 centímetros por ano.",
+  "A Apollo 11 pousou na Lua em 1969."
+ ],
+ "temas": [
+  "astronomia",
+  "lua",
+  "proporcao"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "percentual de 0 a 100",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 6,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "59%"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "o que o percentual mede",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "da superfície da Lua dá para ver daqui"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "complemento curto",
+   "obrigatorio": false,
+   "max_car": 80,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Os outros 41% ficam sempre escondidos."
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "a pergunta do espectador",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quanto da Lua dá para ver da Terra?"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {
+  "numero": "ding"
+ },
+ "notas": "template percentual_grade"
+}

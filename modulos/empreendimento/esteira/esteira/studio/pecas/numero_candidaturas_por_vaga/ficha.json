@@ -1,0 +1,113 @@
+{
+ "id": "numero_candidaturas_por_vaga",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra quantas pessoas disputam uma única vaga de tecnologia: um número grande que conta e uma régua em que só um segmento é a vaga.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "Uma vaga de desenvolvedor júnior abre e recebe, em média, mais de 250 candidaturas em dois dias.",
+  "Para cada vaga anunciada, quase 300 currículos chegam ao recrutador antes de qualquer entrevista.",
+  "Em vagas de entrada em tecnologia, a concorrência passa fácil de 200 candidatos por posição.",
+  "O recrutador gasta uns seis segundos por currículo, e são 250 currículos por vaga.",
+  "Na primeira semana, a vaga de estágio em TI já tinha 480 inscritos."
+ ],
+ "exemplos_nao": [
+  "Um desenvolvedor sênior ganha em média 14 mil reais por mês.",
+  "Em 2019, a empresa tinha 40 mil funcionários e hoje tem 25 mil.",
+  "Metade dos candidatos é aprovada na triagem."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "urgente"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 7.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "quantidade de candidaturas por vaga",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 8,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "250"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "o que o número mede",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "candidaturas para uma vaga de júnior"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "linha de apoio com período ou fonte",
+   "obrigatorio": false,
+   "max_car": 70,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "nos dois primeiros dias de anúncio"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada curta no alto",
+   "obrigatorio": false,
+   "max_car": 32,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "A fila da primeira vaga"
+  }
+ ],
+ "botoes": [
+  {
+   "nome": "contagem",
+   "valores": [
+    "rapida",
+    "lenta"
+   ],
+   "padrao": "rapida",
+   "descricao": "duração da contagem"
+  }
+ ],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {
+  "numero": "tick"
+ },
+ "notas": ""
+}

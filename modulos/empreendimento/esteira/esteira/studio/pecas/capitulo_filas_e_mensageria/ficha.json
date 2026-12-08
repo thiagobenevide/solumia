@@ -1,0 +1,92 @@
+{
+ "id": "capitulo_filas_e_mensageria",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Abre uma parte do vídeo sobre arquitetura de software, com número em bloco colorido, título do tema e uma linha de apoio.",
+ "intencoes": [
+  "capitulo",
+  "transicao"
+ ],
+ "exemplos_sim": [
+  "Parte três: filas e mensageria, como o sistema segura o tráfego.",
+  "Agora vamos ao capítulo dois: do monólito aos microsserviços.",
+  "Capítulo quatro: cache, o atalho que salva o banco de dados.",
+  "Seguimos para a integração com o ERP.",
+  "Na próxima parte, vamos ver onde os sistemas quebram: os gargalos."
+ ],
+ "exemplos_nao": [
+  "Vamos agora para o monólito.",
+  "O pedido passa pelo gateway e vai para a fila.",
+  "Se você curtiu, se inscreva no canal."
+ ],
+ "temas": [
+  "arquitetura de software",
+  "capítulo",
+  "transição"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 2.5,
+ "duracao_max": 6.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "texto",
+   "descricao": "Número do capítulo.",
+   "obrigatorio": true,
+   "max_car": 4,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "03"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título do capítulo.",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Filas e mensageria"
+  },
+  {
+   "nome": "subtitulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Como o sistema segura o tráfego quando todo mundo chega ao mesmo tempo"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "bloco": "whoosh",
+  "titulo": "tick"
+ },
+ "notas": ""
+}

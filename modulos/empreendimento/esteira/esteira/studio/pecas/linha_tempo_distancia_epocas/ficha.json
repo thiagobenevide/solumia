@@ -1,0 +1,105 @@
+{
+ "id": "linha_tempo_distancia_epocas",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Dá a dimensão do tempo entre três marcos, mostrando que dois eventos distantes no calendário estão mais perto do que parecem, ou o contrário.",
+ "intencoes": [
+  "narrativa_passado",
+  "dado_temporal",
+  "comparacao"
+ ],
+ "exemplos_sim": [
+  "Cleópatra viveu mais perto do pouso na Lua do que da construção da Pirâmide de Quéops.",
+  "Oxford é mais antiga que o Império Asteca: a universidade já ensinava quando Tenochtitlán nasceu.",
+  "Os últimos mamutes ainda viviam quando as pirâmides do Egito já estavam prontas.",
+  "Entre Carlos Magno e Napoleão há mais de mil anos, mas entre Napoleão e nós, só dois séculos.",
+  "Quando Colombo chegou à América, o Império Bizantino já tinha caído havia quase quarenta anos."
+ ],
+ "exemplos_nao": [
+  "Primeiro Roma foi uma monarquia, depois virou república e por fim império.",
+  "O faraó Tutancâmon morreu muito jovem.",
+  "Os vikings usavam barcos de casco estreito."
+ ],
+ "temas": [
+  "cronologia",
+  "egito",
+  "tempo historico"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "3 ou 4 marcos em ordem cronológica: rótulo é a data e valor é o evento",
+   "obrigatorio": true,
+   "max_car": 14,
+   "max_valor": 36,
+   "min_itens": 3,
+   "max_itens": 4,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "2560 a.C.",
+     "valor": "Pirâmide de Quéops"
+    },
+    {
+     "rotulo": "69 a.C.",
+     "valor": "Nasce Cleópatra"
+    },
+    {
+     "rotulo": "1969",
+     "valor": "Pouso na Lua"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "a surpresa que a peça mostra",
+   "obrigatorio": false,
+   "max_car": 70,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quem está mais perto de Cleópatra?"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "fonte das datas",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Datas aproximadas"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": ""
+}

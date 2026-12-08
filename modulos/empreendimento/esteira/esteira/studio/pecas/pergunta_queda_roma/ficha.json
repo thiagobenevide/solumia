@@ -1,0 +1,80 @@
+{
+ "id": "pergunta_queda_roma",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Faz ao espectador uma pergunta de gancho sobre um mistério histórico, com um ponto de interrogação gigante pulsando atrás.",
+ "intencoes": [
+  "pergunta",
+  "chamada",
+  "destaque"
+ ],
+ "exemplos_sim": [
+  "Por que um império de mil anos desmoronou em poucas décadas?",
+  "Como Gengis Khan conquistou metade do mundo com um exército tão pequeno?",
+  "Quem construiu as pirâmides, escravos ou trabalhadores pagos?",
+  "Por que o Egito durou tanto tempo?",
+  "O que realmente aconteceu na Biblioteca de Alexandria?"
+ ],
+ "exemplos_nao": [
+  "Roma caiu em 476.",
+  "Aqui estão três causas da queda de Roma.",
+  "Se inscreva para ver o próximo vídeo."
+ ],
+ "temas": [
+  "historia antiga",
+  "idade media"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 2.5,
+ "duracao_max": 6.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pergunta",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Por que o maior império da Antiguidade caiu?"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Mistério histórico"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pergunta"
+ ],
+ "sfx": {
+  "pergunta": "swoosh"
+ },
+ "notas": ""
+}

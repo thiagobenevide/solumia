@@ -1,0 +1,112 @@
+{
+ "id": "barras_quem_emite_menos",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Compara a emissão de CO2 por passageiro através de barras que crescem sequencialmente, destacando o menor emissor ao final.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "dado_temporal",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "Por passageiro e por quilômetro, o avião emite bem mais CO2 do que o ônibus ou o trem.",
+  "Um carro com uma pessoa só emite mais por passageiro do que um ônibus cheio.",
+  "O trem elétrico é um dos meios que menos emitem por passageiro.",
+  "A bicicleta não emite nada no uso, e esse é o ponto de partida da comparação.",
+  "Comparando em gramas de CO2 por quilômetro, a diferença entre avião e trem é enorme.",
+  "Cada meio de transporte tem um custo de carbono diferente por pessoa."
+ ],
+ "exemplos_nao": [
+  "Ordene os países do maior para o menor emissor.",
+  "Em 2015 foi assinado o Acordo de Paris.",
+  "A matriz elétrica tem 60% de hidrelétricas."
+ ],
+ "temas": [
+  "emissoes",
+  "transporte"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "A pergunta que as barras respondem.",
+   "obrigatorio": false,
+   "max_car": 70,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Qual transporte emite menos por passageiro?"
+  },
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Rótulo do meio e valor em g CO2 por passageiro-km.",
+   "obrigatorio": true,
+   "max_car": 14,
+   "max_valor": 6,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Avião",
+     "valor": "250"
+    },
+    {
+     "rotulo": "Carro",
+     "valor": "170"
+    },
+    {
+     "rotulo": "Ônibus",
+     "valor": "100"
+    },
+    {
+     "rotulo": "Trem",
+     "valor": "35"
+    }
+   ]
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Fonte e unidade.",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "g de CO2 por passageiro por km, valores médios"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "barra": "pop",
+  "destaque": "ding"
+ },
+ "notas": "Valores do exemplo são médias aproximadas; usar sempre o que o roteiro disser."
+}

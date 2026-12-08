@@ -1,0 +1,110 @@
+{
+ "id": "rosca_latencia_por_camada",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra onde vão os milissegundos de uma requisição, repartidos entre rede, gateway, serviço, banco e fila, com o banco como gargalo.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "Dos 600 milissegundos que o cliente espera, 420 ficam só no banco de dados.",
+  "Olha para onde o tempo de uma requisição vai: rede, gateway, serviço, banco e fila.",
+  "A maior parte da lentidão não está no código novo, está na consulta sem índice.",
+  "Se você somar tudo, o gateway gasta só 25 milissegundos, o resto é outra camada.",
+  "Antes de otimizar, meça: o tempo de resposta se divide em cinco pedaços bem desiguais.",
+  "Quase 70% da espera de um pedido no checkout acontece dentro do banco.",
+  "Quando a gente abriu o trace, a fila era uma fatia pequena e o serviço de estoque uma fatia enorme."
+ ],
+ "exemplos_nao": [
+  "O gateway recebe a requisição e repassa para o serviço de pedidos.",
+  "Latência é o tempo entre pedir e receber a resposta.",
+  "A API ficou 3 vezes mais rápida depois do cache."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Camadas e o tempo gasto em cada uma, com unidade.",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 8,
+   "min_itens": 3,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Rede",
+     "valor": "40 ms"
+    },
+    {
+     "rotulo": "Gateway",
+     "valor": "25 ms"
+    },
+    {
+     "rotulo": "Serviço",
+     "valor": "90 ms"
+    },
+    {
+     "rotulo": "Banco de dados",
+     "valor": "420 ms"
+    },
+    {
+     "rotulo": "Fila",
+     "valor": "25 ms"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "Tempo total no furo da rosca.",
+   "obrigatorio": false,
+   "max_car": 12,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "600 ms"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Para onde vai o tempo de uma requisição"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "total"
+ ],
+ "sfx": {},
+ "notas": "Vermelho só na fatia do gargalo."
+}

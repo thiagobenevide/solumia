@@ -1,0 +1,72 @@
+{
+ "fundo_tela_cheia": "tela",
+ "elementos": [
+  {
+   "tipo": "caixa",
+   "nome": "Centro",
+   "regiao": "centro",
+   "disposicao": "linha",
+   "pesos": [
+    0.04,
+    1
+   ],
+   "espaco": 0.03,
+   "alinhar": "inicio",
+   "filhos": [
+    {
+     "tipo": "retangulo",
+     "nome": "Barra",
+     "w": 0.012,
+     "cor": "destaque",
+     "raio": 0.004
+    },
+    {
+     "tipo": "texto",
+     "nome": "Frase",
+     "conteudo": "{{frase}}",
+     "nivel": "destaque",
+     "fonte": "fD",
+     "peso": 700
+    }
+   ]
+  },
+  {
+   "tipo": "caixa",
+   "nome": "Base",
+   "regiao": "base",
+   "alinhar": "inicio",
+   "filhos": [
+    {
+     "tipo": "texto",
+     "nome": "Autor",
+     "conteudo": "{{acao}}",
+     "nivel": "corpo",
+     "cor": "apoio"
+    }
+   ]
+  }
+ ],
+ "animacoes": [
+  {
+   "anim": "tracar",
+   "alvo": "Barra",
+   "t": 0.1,
+   "dur": "0.6v",
+   "vertical": true
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Frase",
+   "de": "baixo",
+   "t": 0.25,
+   "dur": "0.7v"
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Autor",
+   "de": "aparecer",
+   "t": 0.9,
+   "dur": "0.5v"
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "id": "ranking_batalhas_baixas",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Ordena as batalhas mais mortais das guerras mundiais por baixas, revelando Stalingrado como a maior.",
+ "intencoes": [
+  "comparacao",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "Qual foi a batalha mais mortal da história moderna? Stalingrado, com cerca de 2 milhões de baixas.",
+  "O Somme deixou mais de um milhão de mortos e feridos, e ainda assim ficou atrás.",
+  "Verdun durou dez meses e consumiu cerca de 700 mil homens.",
+  "Passchendaele, na lama, fez cerca de meio milhão de baixas.",
+  "Mortos, feridos e desaparecidos: Stalingrado supera todas as outras."
+ ],
+ "exemplos_nao": [
+  "Stalingrado foi a virada da guerra na frente leste.",
+  "A Primeira Guerra teve guerra de trincheiras.",
+  "O Dia D foi o maior desembarque anfíbio da história."
+ ],
+ "temas": [
+  "guerras mundiais",
+  "batalhas",
+  "baixas"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 6.0,
+ "duracao_max": 12.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Batalha e baixas em milhares, do menor para o maior na entrada",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 10,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Passchendaele",
+     "valor": "500 mil"
+    },
+    {
+     "rotulo": "Verdun",
+     "valor": "700 mil"
+    },
+    {
+     "rotulo": "Somme",
+     "valor": "1,2 milhão"
+    },
+    {
+     "rotulo": "Stalingrado",
+     "valor": "2 milhões"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Pergunta",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Qual foi a batalha mais mortal?"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Ressalva",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Baixas = mortos, feridos e desaparecidos (estimativas)"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "swoosh"
+ },
+ "notas": "Estimativas; manter a ressalva."
+}

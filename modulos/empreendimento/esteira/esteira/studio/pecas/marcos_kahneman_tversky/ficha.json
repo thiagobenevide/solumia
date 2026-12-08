@@ -1,0 +1,109 @@
+{
+ "id": "marcos_kahneman_tversky",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Percorre em ordem os marcos da pesquisa sobre vieses e decisões, de 1974 até o Nobel, com data em destaque e o evento escrito.",
+ "intencoes": [
+  "narrativa_passado",
+  "dado_temporal",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Em 1974 saiu o artigo sobre heurísticas e vieses, em 1979 a teoria do prospecto, em 2002 o Nobel.",
+  "A ideia levou quase trinta anos para virar prêmio.",
+  "Tudo começou com dois psicólogos israelenses e uma pergunta sobre erro.",
+  "Em 2011 o livro Rápido e Devagar levou o assunto ao público geral.",
+  "Primeiro vieram os testes, depois a teoria, por fim o reconhecimento."
+ ],
+ "exemplos_nao": [
+  "Metade das pessoas errou a pergunta.",
+  "Compare os dois valores lado a lado.",
+  "Você já se perguntou por que adia tudo?"
+ ],
+ "temas": [
+  "psicologia",
+  "historia da ciencia",
+  "vieses"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 14.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Três a cinco marcos: rótulo é a data, valor é o evento.",
+   "obrigatorio": true,
+   "max_car": 12,
+   "max_valor": 40,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "1974",
+     "valor": "Heurísticas e vieses"
+    },
+    {
+     "rotulo": "1979",
+     "valor": "Teoria do prospecto"
+    },
+    {
+     "rotulo": "2002",
+     "valor": "Nobel de Economia"
+    },
+    {
+     "rotulo": "2011",
+     "valor": "Rápido e Devagar"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título curto.",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "De 1974 ao Nobel"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Fonte discreta.",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Kahneman e Tversky"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": "Cor de destaque só no marco que fecha a história."
+}

@@ -1,0 +1,94 @@
+{
+ "id": "termo_era_escura_cosmica",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Define a era escura cósmica como o intervalo sem estrelas entre a primeira luz do universo e o acender das primeiras estrelas.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Depois que a luz se soltou, o universo passou centenas de milhões de anos sem nenhuma estrela: é a era escura cósmica.",
+  "Entre o brilho do Big Bang e as primeiras estrelas houve um longo período de escuridão.",
+  "O Webb procura o fim da era escura, quando as primeiras estrelas começaram a brilhar.",
+  "Nesse tempo havia só gás de hidrogênio esfriando e se juntando aos poucos.",
+  "Era um universo transparente, mas completamente apagado.",
+  "Os astrônomos chamam esse intervalo de idade das trevas do cosmos."
+ ],
+ "exemplos_nao": [
+  "A Idade Média foi chamada de idade das trevas por muito tempo.",
+  "A matéria escura não emite nem reflete luz.",
+  "O universo tem 13,8 bilhões de anos.",
+  "Do Big Bang até a primeira estrela, o que aconteceu primeiro?"
+ ],
+ "temas": [
+  "cosmologia",
+  "universo_primordial"
+ ],
+ "neutra": true,
+ "tom": [
+  "calma",
+  "didatica"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 6.0,
+ "duracao_max": 12.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "O termo definido, em destaque.",
+   "obrigatorio": true,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Era escura cósmica"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "Definição em linguagem simples, de uma a três frases.",
+   "obrigatorio": true,
+   "max_car": 170,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O intervalo entre a primeira luz do universo, aos 380 mil anos, e as primeiras estrelas: centenas de milhões de anos de gás sem nada brilhando."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "Chamada pequena acima do termo.",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Cosmologia"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "termo"
+ ],
+ "sfx": {
+  "termo": "type",
+  "ponto": "shimmer"
+ },
+ "notas": ""
+}

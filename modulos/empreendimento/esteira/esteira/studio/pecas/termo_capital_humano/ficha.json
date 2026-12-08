@@ -1,0 +1,92 @@
+{
+ "id": "termo_capital_humano",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Define capital humano como o conjunto de conhecimentos e habilidades de uma pessoa que rende ganhos ao longo da vida de trabalho.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Capital humano é tudo o que você sabe fazer e que alguém paga para você fazer.",
+  "Estudar é investir em capital humano: o retorno vem em salário nos anos seguintes.",
+  "Os economistas chamam de capital humano a soma de educação, experiência e saúde.",
+  "Diferente de uma casa, o capital humano vai com você para qualquer emprego.",
+  "Cada ano de estudo aumenta o seu capital humano e, em média, o que você ganha."
+ ],
+ "exemplos_nao": [
+  "Quanto vale um ano de estudo em salário?",
+  "Gary Becker ganhou o Nobel em 1992.",
+  "A empresa investiu em máquinas novas na fábrica."
+ ],
+ "temas": [
+  "educacao",
+  "economia",
+  "carreira"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Capital humano"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "definição em linguagem simples",
+   "obrigatorio": true,
+   "max_car": 160,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Tudo o que você sabe e sabe fazer, e que rende dinheiro ao longo da vida de trabalho."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "ECONOMIA DO TRABALHO"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "termo"
+ ],
+ "sfx": {
+  "termo": "stamp"
+ },
+ "notas": "Template termo."
+}

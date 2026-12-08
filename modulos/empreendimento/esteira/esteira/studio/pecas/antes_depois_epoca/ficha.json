@@ -1,0 +1,126 @@
+{
+ "id": "antes_depois_epoca",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Dois números lado a lado mostram quanto uma medida mudou entre uma época e outra, com o segundo em destaque e uma ponte visual conectando o passado ao presente.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "narrativa_passado",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Em 1900, o mundo tinha 1,6 bilhão de pessoas. Hoje, são mais de 8 bilhões.",
+  "A expectativa de vida no Brasil era de 34 anos em 1900. Hoje passa dos 75.",
+  "O CO2 na atmosfera era de 280 partes por milhão antes da Revolução Industrial. Hoje está em 420.",
+  "Em 1994, um dólar valia 0,64 real. Em 2002, já valia 3,53.",
+  "Um sequenciamento de genoma custava 100 milhões de dólares em 2001. Hoje custa menos de mil.",
+  "Em 1970, a inflação anual chegou a 20%. Em 2020, ficou em 4,5%.",
+  "A Terra tinha 3 mil satélites em 2015. Hoje são mais de 10 mil."
+ ],
+ "exemplos_nao": [
+  "A inflação passou de 4% para 6% e depois para 9% em três anos. (são três valores, use barras)",
+  "Setenta por cento dos brasileiros não poupam. (número só, sem comparação)",
+  "Descobrimos a penicilina em 1928 e a usamos em larga escala na guerra. (sem dois números)",
+  "Compare o rendimento do Tesouro Selic com o da poupança em porcentagem ao ano. (use versus ou barras)"
+ ],
+ "temas": [
+  "historia",
+  "ciencia",
+  "financas"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero_a",
+   "tipo": "numero",
+   "descricao": "valor da época anterior (o antes)",
+   "obrigatorio": true,
+   "max_car": 14,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "1,6 bi"
+  },
+  {
+   "nome": "numero_b",
+   "tipo": "numero",
+   "descricao": "valor da época atual (o depois), em destaque",
+   "obrigatorio": true,
+   "max_car": 14,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "8 bi"
+  },
+  {
+   "nome": "rotulo_a",
+   "tipo": "texto",
+   "descricao": "época ou condição do primeiro número",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "1900"
+  },
+  {
+   "nome": "rotulo_b",
+   "tipo": "texto",
+   "descricao": "época ou condição do segundo número",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Hoje"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "o que está sendo medido",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "População mundial"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero_a",
+  "numero_b"
+ ],
+ "sfx": {
+  "numero_b": "ding"
+ },
+ "notas": "template dois_numeros"
+}

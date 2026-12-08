@@ -1,0 +1,92 @@
+{
+ "id": "termo_nocebo",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Define o efeito nocebo: quando a expectativa de um efeito ruim faz a pessoa senti-lo, mesmo com uma pílula sem princípio ativo.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "O efeito nocebo é o contrário do placebo: você espera passar mal e passa.",
+  "Quem lê a bula e espera dor de cabeça tem mais dor de cabeça, até com pílula de farinha.",
+  "Nocebo é quando a expectativa negativa causa sintomas reais.",
+  "Em estudos, quem tomou pílula inativa também relatou náusea, só por ter sido avisado.",
+  "Esse nome vem do latim e quer dizer 'eu prejudicarei'."
+ ],
+ "exemplos_nao": [
+  "Tomar o remédio no horário certo é essencial.",
+  "Um em cada três pacientes melhora com placebo.",
+  "Os sintomas começaram há duas semanas."
+ ],
+ "temas": [
+  "saude",
+  "placebo",
+  "mente"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "o termo definido",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Efeito nocebo"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "definição em linguagem simples",
+   "obrigatorio": true,
+   "max_car": 140,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quando esperar um efeito ruim faz a pessoa sentir esse efeito, mesmo com uma pílula sem princípio ativo."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "chamada pequena no alto",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O primo mau do placebo"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "termo"
+ ],
+ "sfx": {
+  "termo": "stamp"
+ },
+ "notas": ""
+}

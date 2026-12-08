@@ -159,8 +159,9 @@ def normalize_image(origin, destination, w, h):
             "-frames:v", "1", "-q:v", 2, destination)
 
 
-def normalize_video(origin, destination, w, h, fps, seconds):
-    """Recorta/estica o vídeo para cobrir a cena (+1 s de folga para as transições), sem áudio."""
+def normalize_video(origin, destination, w, h, fps, seconds, start=None):
+    """Recorta/estica o vídeo para cobrir a cena (+1 s de folga para as transições), sem áudio.
+    `start`: segundo escolhido por `moments.best_start` (sem ele, pula só o começo)."""
     target = seconds + 1.0
     duration = duration_media(origin)
     filters = [f"scale={w}:{h}:force_original_aspect_ratio=increase", f"crop={w}:{h}", f"fps={fps}"]
@@ -171,6 +172,8 @@ def normalize_video(origin, destination, w, h, fps, seconds):
             filters.insert(0, f"setpts={factor:.4f}*PTS")  # câmera lenta, até 2×
         else:
             entry = ["-stream_loop", "-1", "-i", origin]
+    elif start is not None and duration > target:
+        entry = ["-ss", f"{min(start, duration - target):.2f}", "-i", origin]
     elif duration > target + 2:
         entry = ["-ss", f"{min(1.0, duration - target):.2f}", "-i", origin]  # pula o começo, muitas vezes tremido
     _ffmpeg(*entry, "-t", f"{target:.3f}", "-vf", ",".join(filters), "-an", "-c:v", "libx264", "-preset",
@@ -272,6 +275,18 @@ def sort(cands, key, require=False):
     return sorted(cands, key=lambda c: (-c["relevancia"], not c.get("arquivo")))
 
 
+def _moment_start(cand, scene, seconds):
+    """Best second of the clip for this scene (moments described on first use)."""
+    from esteira import moments
+    item = library.item(cand["id"])
+    if not item or item.get("tipo") != "video":
+        return None
+    if not library.moments(cand["id"]):
+        moments.describe_video(item)
+    query = " ".join(x for x in (scene.get("busca_en"), scene.get("texto")) if x)
+    return moments.best_start(cand["id"], query, seconds, item.get("duracao") or 0)
+
+
 def _prepare(cand, scene, folder, w, h, fps, duration, term=""):
     """Baixa um candidato para o acervo (ou usa o arquivo que já está lá) e converte para a cena;
     devolve o arquivo final ou None se falhar."""
@@ -286,7 +301,8 @@ def _prepare(cand, scene, folder, w, h, fps, duration, term=""):
             _download(cand["url"], raw)
             origin = library.register(cand, raw, term)
         if video:
-            normalize_video(origin, final, w, h, fps, duration)
+            start = _moment_start(cand, scene, duration)
+            normalize_video(origin, final, w, h, fps, duration, start)
         else:
             normalize_image(origin, final, w, h)
         return final

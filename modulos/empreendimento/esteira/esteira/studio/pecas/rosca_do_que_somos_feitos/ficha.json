@@ -1,0 +1,109 @@
+{
+ "id": "rosca_do_que_somos_feitos",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "A composição utiliza uma rosca de fatias com o total em destaque no centro, criando uma hierarquia clara entre as proporções do corpo e o valor total de 100%.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "O corpo adulto é feito de cerca de 60% de água.",
+  "Do nosso peso, uns 16% são proteínas e uns 18% são gordura.",
+  "Os ossos e minerais respondem por cerca de 6% do corpo.",
+  "O cérebro tem em torno de 75% de água.",
+  "Metade do nosso peso é músculo e água, o resto é gordura e ossos."
+ ],
+ "exemplos_nao": [
+  "Beba água ao longo do dia.",
+  "O coração bate mais de cem mil vezes por dia.",
+  "A pele é o maior órgão do corpo."
+ ],
+ "temas": [
+  "saude",
+  "corpo_humano"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 20,
+   "max_valor": 6,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Água",
+     "valor": "60"
+    },
+    {
+     "rotulo": "Gordura",
+     "valor": "18"
+    },
+    {
+     "rotulo": "Proteínas",
+     "valor": "16"
+    },
+    {
+     "rotulo": "Minerais",
+     "valor": "6"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 10,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "100%"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Do que somos feitos"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "swoosh"
+ },
+ "notas": ""
+}

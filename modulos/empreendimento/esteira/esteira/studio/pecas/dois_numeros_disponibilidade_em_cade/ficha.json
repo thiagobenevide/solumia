@@ -1,0 +1,118 @@
+{
+ "id": "dois_numeros_disponibilidade_em_cade",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra que serviços encadeados somam suas falhas: cada um com 99,9% de disponibilidade, mas os cinco juntos caem para cerca de 99,5%.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "Cada serviço tem 99,9% de disponibilidade, mas o checkout depende de cinco deles.",
+  "Multiplique: 99,9% elevado a cinco dá uns 99,5% para o sistema inteiro.",
+  "Parece pouco, mas 99,5% são mais de quarenta horas fora do ar por ano.",
+  "Quanto mais serviços na cadeia, pior fica a disponibilidade do todo.",
+  "Sozinho o serviço de pagamento é ótimo, o problema é a soma de todos."
+ ],
+ "exemplos_nao": [
+  "A disponibilidade do banco subiu de 99% para 99,9% depois da migração.",
+  "Antes eram 12 servidores, hoje são 40 em três regiões.",
+  "A latência média do gateway é de 12 milissegundos."
+ ],
+ "temas": [
+  "arquitetura de software",
+  "disponibilidade",
+  "SLA"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 12.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero_a",
+   "tipo": "numero",
+   "descricao": "Disponibilidade de um serviço sozinho.",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 8,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "99,9%"
+  },
+  {
+   "nome": "numero_b",
+   "tipo": "numero",
+   "descricao": "Disponibilidade do conjunto em cadeia, menor que a primeira.",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 8,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "99,5%"
+  },
+  {
+   "nome": "rotulo_a",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "1 serviço: ~8,8 h fora/ano"
+  },
+  {
+   "nome": "rotulo_b",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "5 em cadeia: ~44 h fora/ano"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Disponibilidade em cadeia"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero_a",
+  "numero_b"
+ ],
+ "sfx": {},
+ "notas": ""
+}

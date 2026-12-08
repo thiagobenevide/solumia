@@ -1,0 +1,81 @@
+{
+ "id": "pergunta_oito_copos",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Abre um quadro de mito ou fato com uma pergunta ao espectador sobre um hábito de saúde, com o ponto de interrogação gigante pulsando atrás.",
+ "intencoes": [
+  "pergunta",
+  "chamada",
+  "destaque"
+ ],
+ "exemplos_sim": [
+  "Será que precisamos mesmo beber oito copos de água por dia?",
+  "Você realmente dorme as horas que acha que dorme?",
+  "Gordura faz mal ou depende do tipo?",
+  "Existe a hora certa para treinar?",
+  "Por que você boceja quando alguém boceja?"
+ ],
+ "exemplos_nao": [
+  "Beba oito copos de água por dia.",
+  "O número de horas ideal é sete.",
+  "Vamos ver o que a ciência diz."
+ ],
+ "temas": [
+  "saude",
+  "mitos",
+  "habitos"
+ ],
+ "neutra": true,
+ "tom": [
+  "leve",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 7.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pergunta",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Oito copos de água por dia: mito ou fato?"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Você sabia?"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pergunta"
+ ],
+ "sfx": {
+  "pergunta": "pop"
+ },
+ "notas": ""
+}

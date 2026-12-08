@@ -1,0 +1,109 @@
+{
+ "id": "numero_fatura_por_segundo",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "O valor surge com impacto após um relógio de tiques que gera expectativa no espectador.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Quanto a Apple fatura por segundo? Cerca de doze mil reais a cada tique do relógio.",
+  "Enquanto você lê esta frase, o Mercado Livre já vendeu centenas de produtos.",
+  "Quanto a Petrobras fatura por minuto? Dá para comprar uma casa a cada poucos segundos.",
+  "Em um piscar de olhos a Amazon fatura mais do que muita padaria faz em um ano.",
+  "Quanto o Walmart vende por segundo no mundo todo? Mais de 20 mil dólares."
+ ],
+ "exemplos_nao": [
+  "A receita anual da empresa passou de 400 bilhões.",
+  "A empresa foi fundada em 1976 numa garagem.",
+  "Quanto sobra de lucro em cada venda?",
+  "Compare a receita de cinco gigantes do varejo."
+ ],
+ "temas": [
+  "negocios",
+  "receita",
+  "grandes empresas"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Pergunta sobre quanto a empresa fatura em um instante.",
+   "obrigatorio": true,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quanto a Apple fatura enquanto você pisca?"
+  },
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "Valor faturado no intervalo, com símbolo da moeda se houver.",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "R$ 12.000"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "A unidade de tempo medida.",
+   "obrigatorio": true,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "por segundo"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "Equivalência ou fonte curta.",
+   "obrigatorio": false,
+   "max_car": 70,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Receita de 2023 dividida por 31,5 milhões de segundos."
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {
+  "tique": "tick",
+  "numero": "boom"
+ },
+ "notas": "Template numero."
+}

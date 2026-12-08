@@ -1,0 +1,105 @@
+{
+ "id": "numero_horas_sem_dormir",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "O recorde é exibido por um número gigante que conta, acompanhado por um traço que se divide em dias e pulsa ao final.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Em 1964, um estudante de 17 anos ficou 264 horas sem dormir.",
+  "O recorde documentado de vigília passa de onze dias seguidos.",
+  "Randy Gardner aguentou 264 horas acordado para uma feira de ciências.",
+  "Quanto tempo um ser humano consegue ficar sem dormir? Onze dias.",
+  "São 264 horas de olhos abertos, e o cérebro cobrou a conta."
+ ],
+ "exemplos_nao": [
+  "O sono ideal para um adulto é de sete a nove horas por noite.",
+  "Quem dorme mal tem 40% mais chance de ter pressão alta.",
+  "Primeiro vem a fase de sono leve, depois a de sono profundo."
+ ],
+ "temas": [
+  "curiosidades",
+  "recordes",
+  "corpo"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "o número do recorde, sem unidade",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 8,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "264"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "o que o número mede, em poucas palavras",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "horas sem dormir"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Randy Gardner, 1964, aos 17 anos"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Recorde de vigília"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {},
+ "notas": ""
+}

@@ -1,0 +1,91 @@
+{
+ "id": "geo_termo_estado_tampao",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Define um conceito de geopolítica em verbete: o termo grande, um traço e a definição curta em linguagem simples.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Estado-tampão é um país pequeno entre duas potências que evita o choque direto entre elas.",
+  "Soft power é a capacidade de influenciar os outros sem usar a força, pela cultura e pela imagem.",
+  "Desacoplamento é quando duas economias reduzem de propósito a dependência uma da outra.",
+  "Dissuasão é convencer o adversário de que atacar vai custar mais do que ele ganharia.",
+  "Zona de influência é a região onde uma potência espera que ninguém mais interfira.",
+  "Bloqueio é o corte de acesso por mar ou terra para sufocar a economia do outro lado."
+ ],
+ "exemplos_nao": [
+  "Em 1945, o mundo mudou para sempre.",
+  "A Rússia tem a maior área do mundo.",
+  "E você, concorda?"
+ ],
+ "temas": [
+  "geopolitica",
+  "conceitos"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Estado-tampão"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 180,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "País pequeno entre duas potências que evita que elas se choquem diretamente."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "CONCEITO"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "termo",
+  "definicao"
+ ],
+ "sfx": {},
+ "notas": "Template termo. Difere de geo_termo_poder pelo tema do termo."
+}

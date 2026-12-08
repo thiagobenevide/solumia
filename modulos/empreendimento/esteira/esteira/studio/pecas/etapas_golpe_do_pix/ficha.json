@@ -1,0 +1,100 @@
+{
+ "id": "etapas_golpe_do_pix",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "aprovada",
+ "comunica": "Mostra em etapas o que fazer nos primeiros minutos depois de cair num golpe do Pix, da ligação ao banco à contestação pelo MED.",
+ "intencoes": [
+  "processo",
+  "lista",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "Caiu no golpe do Pix? O relógio já está correndo, aja na hora.",
+  "Primeiro, ligue para o banco e avise que foi golpe.",
+  "Depois, abra a contestação do Pix no app, pelo MED.",
+  "O MED é o mecanismo que tenta recuperar o dinheiro na conta do golpista.",
+  "Registre o boletim de ocorrência e guarde prints e comprovantes.",
+  "Quanto mais rápido, maior a chance de o valor ainda estar na conta destino.",
+  "Nenhum passo substitui o primeiro: avisar o banco imediatamente."
+ ],
+ "exemplos_nao": [
+  "Dicas de segurança para usar o Pix sem medo no dia a dia.",
+  "O Pix já é usado por mais de cem milhões de brasileiros.",
+  "Como funciona a taxa do Pix para empresas."
+ ],
+ "temas": [
+  "pix",
+  "golpe",
+  "seguranca"
+ ],
+ "neutra": true,
+ "tom": [
+  "urgente",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 7.0,
+ "duracao_max": 13.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "3 a 5 ações em ordem de urgência, começando pelo que se faz primeiro",
+   "obrigatorio": true,
+   "max_car": 44,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Ligue para o banco na hora",
+    "Abra a contestação do Pix (MED) no app",
+    "Registre o boletim de ocorrência",
+    "Guarde prints e comprovantes",
+    "Acompanhe o prazo de análise"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada no alto",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Caiu no golpe do Pix? Faça nesta ordem"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "origem da regra",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Banco Central: MED em até 80 dias"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {},
+ "notas": ""
+}

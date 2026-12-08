@@ -1,0 +1,79 @@
+{
+ "id": "passo_vencimento_depois_do_salario",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Um passo do método de organizar o cartão: mudar o vencimento da fatura para logo depois do dia em que o salário cai.",
+ "intencoes": [
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Passo dois: ponha o vencimento do cartão dois dias depois do salário.",
+  "Se o salário cai dia cinco, a fatura deve vencer dia sete.",
+  "Assim você paga a fatura com o dinheiro que acabou de entrar.",
+  "O banco deixa trocar a data do vencimento direto pelo app.",
+  "Fatura vencendo antes do salário é convite para o rotativo.",
+  "Alinhar o vencimento ao salário evita atraso sem esforço.",
+  "Um clique no app e a data de pagar passa a ser a do dinheiro entrar."
+ ],
+ "exemplos_nao": [
+  "O melhor dia de compra é o dia seguinte ao fechamento da fatura.",
+  "Quanto custa o rotativo do cartão por ano.",
+  "Como funciona o limite do cartão e de onde ele vem."
+ ],
+ "temas": [
+  "cartao",
+  "salario",
+  "organizacao"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "texto",
+   "descricao": "número do passo, no círculo",
+   "obrigatorio": true,
+   "max_car": 4,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "2"
+  },
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "a ação do passo em uma frase",
+   "obrigatorio": true,
+   "max_car": 80,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Mude o vencimento do cartão para 2 dias depois do salário"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {},
+ "notas": ""
+}

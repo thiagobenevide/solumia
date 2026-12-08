@@ -1,0 +1,117 @@
+{
+ "id": "dois_numeros_sal_recomendado",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Contrapõe a recomendação ao consumo real, destacando o segundo número com escala e cor de destaque.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "A OMS recomenda no máximo cinco gramas de sal por dia, e o brasileiro consome mais de nove.",
+  "Seriam necessárias 150 minutos de atividade por semana, mas a média fica em 60.",
+  "A recomendação é de 25 gramas de fibra por dia, e a maioria come apenas 15.",
+  "Dormir sete horas seria o mínimo, mas muita gente fica nas seis.",
+  "O limite sugerido de açúcar é 25 gramas, e uma lata de refrigerante já passa de 35."
+ ],
+ "exemplos_nao": [
+  "Em 1980 eram 30 milhões e hoje são 60 milhões.",
+  "Quanto isso custaria por mês?",
+  "A pesquisa foi feita em três países."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero_a",
+   "tipo": "numero",
+   "descricao": "valor de referência ou recomendado",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 10,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "5 g"
+  },
+  {
+   "nome": "numero_b",
+   "tipo": "numero",
+   "descricao": "valor real, o destaque",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 10,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "9,3 g"
+  },
+  {
+   "nome": "rotulo_a",
+   "tipo": "texto",
+   "descricao": "o que é o primeiro número",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "limite recomendado"
+  },
+  {
+   "nome": "rotulo_b",
+   "tipo": "texto",
+   "descricao": "o que é o segundo número",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "consumo médio no Brasil"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada miúda",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Sal por dia"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero_a",
+  "numero_b"
+ ],
+ "sfx": {
+  "numero_b": "tick"
+ },
+ "notas": ""
+}

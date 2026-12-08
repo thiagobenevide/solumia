@@ -1,0 +1,81 @@
+{
+ "id": "passo_pague_se_primeiro",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra um passo de método financeiro em destaque, com o círculo do número do passo e a frase que diz o que fazer.",
+ "intencoes": [
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Passo um: no dia em que o salário cair, separe o seu investimento antes de pagar qualquer conta.",
+  "Passo dois: automatize a transferência para a reserva, para não depender de força de vontade.",
+  "Passo três: revise as assinaturas do cartão e cancele o que você não usa.",
+  "Passo quatro: aumente o aporte toda vez que o salário aumentar.",
+  "Primeiro, liste todas as dívidas em ordem de taxa de juros."
+ ],
+ "exemplos_nao": [
+  "Em 2022 a inflação de alimentos subiu 13%.",
+  "Você sabe o que é CDI?",
+  "O Tesouro Selic rende quase o mesmo que a taxa básica."
+ ],
+ "temas": [
+  "metodo",
+  "planejamento",
+  "habitos"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "número do passo",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 3,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "1"
+  },
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "o que fazer neste passo, em verbo no imperativo",
+   "obrigatorio": true,
+   "max_car": 100,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Pague-se primeiro: separe o investimento no dia em que o salário cair."
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero",
+  "frase"
+ ],
+ "sfx": {
+  "numero": "pop",
+  "frase": "swoosh"
+ },
+ "notas": "Template passo."
+}

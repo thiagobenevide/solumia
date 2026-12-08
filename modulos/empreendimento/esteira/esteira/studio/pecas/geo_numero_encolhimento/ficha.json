@@ -1,0 +1,107 @@
+{
+ "id": "geo_numero_encolhimento",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Um número grande de queda ou perda, em destaque, mostrando quanto um país, uma população ou um estoque deve encolher ou já perdeu.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "alerta",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "A população do Japão pode cair 30% até 2070.",
+  "O país perdeu 40% do seu estoque de gás em um inverno.",
+  "A Rússia perdeu 12 milhões de pessoas desde 1991.",
+  "A frota naval encolheu 18% em dez anos.",
+  "O comércio entre os dois países despencou 60% em um ano.",
+  "A reserva do banco central caiu 25 bilhões de dólares."
+ ],
+ "exemplos_nao": [
+  "O país tem a quarta maior população do mundo.",
+  "Passo 1: assinar o tratado.",
+  "Compare os dois blocos."
+ ],
+ "temas": [
+  "geopolitica",
+  "populacao",
+  "perda"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "urgente"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 10,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "-30%"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "da população do Japão até 2070"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Hoje são 124 milhões de pessoas."
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "ENCOLHIMENTO"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {},
+ "notas": "Template numero. Difere de geo_numero_estreito: aqui o número é de perda, não de fluxo."
+}

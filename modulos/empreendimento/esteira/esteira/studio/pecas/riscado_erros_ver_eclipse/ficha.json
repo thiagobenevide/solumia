@@ -1,0 +1,85 @@
+{
+ "id": "riscado_erros_ver_eclipse",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Lista os erros que colocam a visão em risco ao observar um eclipse solar, cada um entrando e sendo riscado por um traço.",
+ "intencoes": [
+  "lista",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "Num eclipse parcial, nunca olhe para o Sol a olho nu.",
+  "Óculos de sol comuns não protegem os olhos num eclipse.",
+  "Não filme o Sol com o celular sem filtro, porque a câmera e o olho podem sofrer.",
+  "Não use binóculo ou luneta sem filtro solar adequado.",
+  "Não confie em chapa de raio X ou CD velho como filtro."
+ ],
+ "exemplos_nao": [
+  "O eclipse solar ocorre quando a Lua passa entre a Terra e o Sol.",
+  "O próximo eclipse total no Brasil será em 2045.",
+  "O eclipse lunar pode ser visto sem proteção nenhuma."
+ ],
+ "temas": [
+  "espaco",
+  "eclipse",
+  "seguranca"
+ ],
+ "neutra": true,
+ "tom": [
+  "urgente",
+  "didatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 12.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "erros curtos, no infinitivo",
+   "obrigatorio": true,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Olhar o Sol a olho nu",
+    "Usar óculos de sol comum",
+    "Filmar com o celular sem filtro",
+    "Olhar por binóculo sem filtro"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada da lista",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Ao ver um eclipse parcial, não:"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {
+  "itens": "stamp"
+ },
+ "notas": ""
+}

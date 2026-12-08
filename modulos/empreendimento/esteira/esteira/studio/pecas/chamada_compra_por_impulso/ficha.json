@@ -1,0 +1,74 @@
+{
+ "id": "chamada_compra_por_impulso",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Convida o espectador a contar nos comentários qual foi a última compra por impulso de que se arrependeu.",
+ "intencoes": [
+  "chamada"
+ ],
+ "exemplos_sim": [
+  "Qual foi a última compra por impulso de que você se arrependeu?",
+  "Conta nos comentários: o que você comprou sem precisar?",
+  "Qual desculpa você mais usa para gastar? Escreve aqui embaixo.",
+  "Se esse vídeo te fez rever uma compra, comenta qual.",
+  "Marque alguém que compra no impulso."
+ ],
+ "exemplos_nao": [
+  "O gasto por impulso representa 40% das compras.",
+  "Aprenda a esperar 24 horas antes de comprar.",
+  "Como funciona o marketing de escassez?"
+ ],
+ "temas": [
+  "psicologia",
+  "consumo",
+  "engajamento"
+ ],
+ "neutra": true,
+ "tom": [
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "Pergunta ou convite ao espectador.",
+   "obrigatorio": true,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Qual foi sua última compra por impulso?"
+  },
+  {
+   "nome": "acao",
+   "tipo": "texto",
+   "descricao": "Texto do botão.",
+   "obrigatorio": true,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Conta nos comentários"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": ""
+}

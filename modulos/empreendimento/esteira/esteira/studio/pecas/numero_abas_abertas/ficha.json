@@ -1,0 +1,106 @@
+{
+ "id": "numero_abas_abertas",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra o caos de abas abertas com um número gigante que conta enquanto uma fileira de marcas acende em sincronia.",
+ "intencoes": [
+  "numero",
+  "destaque"
+ ],
+ "exemplos_sim": [
+  "Na hora de caçar o bug eu tinha 47 abas abertas e não achava a documentação.",
+  "Abri a pesquisa com uma aba e, duas horas depois, estavam 47 abertas.",
+  "Meu navegador chegou a 63 abas só para entender uma mensagem de erro.",
+  "Todo dev tem aquele dia: 30 abas do Stack Overflow e nenhuma resposta.",
+  "Contei: 52 abas abertas, e eu só queria saber como formatar uma data."
+ ],
+ "exemplos_nao": [
+  "Cerca de 65% das pessoas usam o Chrome como navegador.",
+  "Antes eu tinha 3 abas abertas, agora tenho 47.",
+  "Por que o navegador fica tão lento quando abrimos muita coisa?"
+ ],
+ "temas": [
+  "programação",
+  "produtividade",
+  "dia a dia do dev"
+ ],
+ "neutra": true,
+ "tom": [
+  "leve",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 7.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "quantidade de abas abertas",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 6,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "47"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "o que o número mede",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "abas abertas para um único bug"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "linha curta de situação",
+   "obrigatorio": false,
+   "max_car": 70,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "e a resposta estava na terceira"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada curta no alto",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Caçando um bug"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {
+  "numero": "tick"
+ },
+ "notas": "Template numero. Marcas com no máximo 80 unidades; acima disso, usar a régua."
+}

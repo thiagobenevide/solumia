@@ -1,0 +1,78 @@
+{
+ "id": "chamada_conte_antes_depois_ia",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Convida o espectador a comentar como era uma tarefa dele antes e depois de usar IA, com frase grande e um botão que pulsa.",
+ "intencoes": [
+  "chamada"
+ ],
+ "exemplos_sim": [
+  "Conte nos comentários: como era sua tarefa antes da IA e como ficou depois?",
+  "Qual tarefa a IA encurtou na sua rotina? Escreva o antes e o depois.",
+  "Me diga quanto tempo você gastava e quanto gasta agora.",
+  "Já sentiu que a IA prometeu mais do que entregou? Conte o seu caso.",
+  "Comenta aí a tarefa que mais mudou desde que você começou a usar IA."
+ ],
+ "exemplos_nao": [
+  "Se inscreva no canal e ative o sino.",
+  "Veja o próximo vídeo sobre juros compostos.",
+  "O custo caiu 90% em dois anos.",
+  "Cuidado com golpes que usam IA."
+ ],
+ "temas": [
+  "tecnologia",
+  "ia",
+  "engajamento"
+ ],
+ "neutra": true,
+ "tom": [
+  "leve",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "A pergunta ou convite, em tom direto",
+   "obrigatorio": true,
+   "max_car": 110,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Como era sua tarefa antes da IA, e como ficou depois?"
+  },
+  {
+   "nome": "acao",
+   "tipo": "texto",
+   "descricao": "Texto do botão",
+   "obrigatorio": true,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Conte nos comentários"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {},
+ "notas": ""
+}

@@ -1,0 +1,81 @@
+{
+ "id": "pergunta_vikings_antes_colombo",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Abre um trecho sobre a chegada dos vikings à América com uma pergunta de gancho que guarda a diferença de quase 500 anos para o fim.",
+ "intencoes": [
+  "pergunta",
+  "chamada",
+  "destaque"
+ ],
+ "exemplos_sim": [
+  "Quem pisou na América quase 500 anos antes de Colombo?",
+  "Será que Colombo foi mesmo o primeiro europeu a chegar à América?",
+  "Quem chegou ao continente por volta do ano 1000, bem antes das caravelas?",
+  "Que povo do norte da Europa já cruzava o Atlântico em barcos abertos de madeira?",
+  "E se a América já tivesse sido visitada por europeus quinhentos anos antes de 1492?"
+ ],
+ "exemplos_nao": [
+  "Colombo partiu de Palos de la Frontera em agosto de 1492.",
+  "Os vikings usavam barcos chamados drakkar.",
+  "Leif Eriksson era filho de Érico, o Vermelho."
+ ],
+ "temas": [
+  "vikings",
+  "exploracao",
+  "idade media"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pergunta",
+   "tipo": "texto",
+   "descricao": "Pergunta com o dado-chave ao fim, entre asteriscos",
+   "obrigatorio": true,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quem pisou na América *quase 500 anos* antes de Colombo?"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Antes de 1492"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pergunta"
+ ],
+ "sfx": {
+  "pergunta": "riser"
+ },
+ "notas": "Template pergunta. Resposta do roteiro: vikings em L'Anse aux Meadows, por volta do ano 1000."
+}

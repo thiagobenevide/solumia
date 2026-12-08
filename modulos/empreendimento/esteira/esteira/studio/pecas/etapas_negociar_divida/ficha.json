@@ -1,0 +1,98 @@
+{
+ "id": "etapas_negociar_divida",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra em quatro passos curtos como negociar uma dívida atrasada, do levantamento do total até o acordo por escrito.",
+ "intencoes": [
+  "processo",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "Para negociar a dívida, primeiro levante o total, depois veja o desconto, proponha o valor e peça tudo por escrito.",
+  "Passo um: descubra quanto você deve. Passo dois: veja se há feirão. Passo três: faça sua proposta. Passo quatro: guarde o contrato.",
+  "Para sair do vermelho, siga esta ordem: listar, pesquisar, propor e formalizar.",
+  "Antes de aceitar a primeira oferta, calcule quanto cabe na sua parcela.",
+  "O caminho para renegociar é simples, em quatro etapas.",
+  "Veja como o acordo acontece: lista, desconto, proposta e comprovante."
+ ],
+ "exemplos_nao": [
+  "Nunca deixe de pagar o cartão.",
+  "Quais dívidas são mais caras?",
+  "A taxa de juros de 14% ao mês é muito alta.",
+  "A ordem de prioridade é: dívida cara, reserva, investimento."
+ ],
+ "temas": [
+  "dívida",
+  "renegociação",
+  "processo"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 12.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "quatro etapas, cada uma começando com verbo",
+   "obrigatorio": true,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Levante quanto deve",
+    "Pesquise descontos",
+    "Proponha o que cabe",
+    "Peça tudo por escrito"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "o objetivo do processo",
+   "obrigatorio": false,
+   "max_car": 34,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Como negociar uma dívida"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "origem opcional",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Procon e Desenrola"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "itens": "click"
+ },
+ "notas": "Template etapas. Cada item começa com verbo."
+}

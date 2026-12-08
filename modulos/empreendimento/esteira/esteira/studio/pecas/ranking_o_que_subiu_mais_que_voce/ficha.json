@@ -1,0 +1,116 @@
+{
+ "id": "ranking_o_que_subiu_mais_que_voce",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "O ranking mostra as altas de preços em cinza, destacando o salário em cor vibrante e com pulso ao final para enfatizar que ele subiu menos.",
+ "intencoes": [
+  "comparacao",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "Em um ano, o seguro do carro subiu 18%, o aluguel 12%, o mercado 9% e o seu salário, 5%.",
+  "Veja o que subiu mais do que o seu salário nos últimos doze meses.",
+  "Plano de saúde, aluguel e comida subiram mais do que a renda.",
+  "Os preços do que você compra todo dia correram na frente do contracheque.",
+  "Energia aumentou 14%, alimentos 9%, e o reajuste do salário ficou em 4%.",
+  "Ordenando as altas, o seu salário aparece por último."
+ ],
+ "exemplos_nao": [
+  "O IPCA acumulado em dez anos foi de 70%.",
+  "Reajuste o preço dos seus serviços.",
+  "Em 1994, a inflação chegou a mil por cento.",
+  "Cuidado com golpes em promoções."
+ ],
+ "temas": [
+  "inflação",
+  "salário",
+  "custo de vida"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "rótulo = item; valor = alta em %, do maior para o menor; o último é o salário",
+   "obrigatorio": true,
+   "max_car": 28,
+   "max_valor": 6,
+   "min_itens": 3,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Seguro do carro",
+     "valor": "18"
+    },
+    {
+     "rotulo": "Energia elétrica",
+     "valor": "14"
+    },
+    {
+     "rotulo": "Aluguel",
+     "valor": "12"
+    },
+    {
+     "rotulo": "Supermercado",
+     "valor": "9"
+    },
+    {
+     "rotulo": "Seu salário",
+     "valor": "5"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "título",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O que subiu em 12 meses"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "fonte ou aviso",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Valores ilustrativos, em %"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "swoosh"
+ },
+ "notas": ""
+}

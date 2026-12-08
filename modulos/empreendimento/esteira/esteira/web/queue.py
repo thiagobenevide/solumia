@@ -48,7 +48,10 @@ def add(ep, command, args=(), engine="local"):
         queue = _read()
         if any(t["ep"] == ep and t["comando"] == command and t["estado"] in ("na fila", "rodando") for t in queue):
             return None  # já está na fila
-        t = {"id": int(time.time() * 1000), "ep": ep, "comando": command, "args": args, "vaga": v,
+        tid = int(time.time() * 1000)
+        while any(x["id"] == tid for x in queue):  # several adds in the same millisecond
+            tid += 1
+        t = {"id": tid, "ep": ep, "comando": command, "args": args, "vaga": v,
              "estado": "na fila", "criado": datetime.now().isoformat(timespec="seconds")}
         queue.append(t)
         _save(queue)

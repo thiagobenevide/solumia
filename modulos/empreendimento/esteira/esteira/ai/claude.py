@@ -126,7 +126,9 @@ def query(dossier, schema: type[BaseModel], cfg, ep, reason, image=None):
         dossier = f"Read the image {image} (only once) and then answer.\n\n" + dossier
         tools = ["--tools", "Read", "--allowedTools", "Read"]
         cwd = str(Path(image).parent)
-    cmd = ["claude", "-p", dossier, "--model", model, "--output-format", "stream-json",
+    # Prompt on stdin: as an argument, a long dossier passes Linux's
+    # 128 KiB per-argument limit ("Argument list too long").
+    cmd = ["claude", "-p", "--model", model, "--output-format", "stream-json",
            "--verbose", *tools, "--no-session-persistence", "--setting-sources", "", "--strict-mcp-config",
            "--system-prompt", SYSTEM, "--json-schema", json.dumps(schema.model_json_schema()),
            "--max-budget-usd", f"{c.get('teto_chamada_usd', 0.30):.2f}"]
@@ -134,7 +136,8 @@ def query(dossier, schema: type[BaseModel], cfg, ep, reason, image=None):
     trace.call_start("claude", reason, model, dossier, schema_name=schema.__name__,
                      json_schema=schema.model_json_schema(), image=bool(image))
     try:
-        out = subprocess.run(cmd, capture_output=True, text=True, timeout=300, env=_subscription_env(), cwd=cwd)
+        out = subprocess.run(cmd, input=dossier, capture_output=True, text=True, timeout=300,
+                             env=_subscription_env(), cwd=cwd)
         result = None
         for line in out.stdout.splitlines():
             event = json.loads(line) if line.startswith("{") else {}
@@ -144,7 +147,7 @@ def query(dossier, schema: type[BaseModel], cfg, ep, reason, image=None):
                 result = event
         if result is None:
             raise ValueError(f"no result: {out.stderr[-120:]}")
-    except (subprocess.TimeoutExpired, ValueError) as e:
+    except (subprocess.TimeoutExpired, ValueError, OSError) as e:
         trace.call_end(ok=False, error=str(e)[:200])
         events.warning(f"Claude failed ({reason}): {str(e)[:120]}")
         return None

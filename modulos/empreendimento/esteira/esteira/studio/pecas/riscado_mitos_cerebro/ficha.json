@@ -1,0 +1,81 @@
+{
+ "id": "riscado_mitos_cerebro",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Desfaz mitos populares sobre o cérebro e a mente, como usar só 10% ou ser do lado direito, riscando cada um em sequência.",
+ "intencoes": [
+  "lista",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "Você usa só 10% do cérebro.",
+  "Quem é criativo usa mais o lado direito.",
+  "Cada pessoa tem um estilo de aprendizagem fixo.",
+  "Ouvir Mozart deixa o bebê mais inteligente.",
+  "Quando a gente esquece, a memória foi apagada para sempre.",
+  "Multitarefa é fazer várias coisas bem ao mesmo tempo."
+ ],
+ "exemplos_nao": [
+  "Em 1998, um estudo tratou da memória de curto prazo.",
+  "O cérebro gasta cerca de 20% da energia do corpo.",
+  "Como estudar melhor em três passos."
+ ],
+ "temas": [
+  "psicologia",
+  "mitos",
+  "cérebro"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "Cada mito escrito como a pessoa o diria.",
+   "obrigatorio": true,
+   "max_car": 52,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Você usa só 10% do cérebro",
+    "Existe cérebro de lado direito e esquerdo",
+    "Cada um tem um único estilo de aprendizagem"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título curto do quadro.",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Mitos sobre o cérebro"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": ""
+}

@@ -1,0 +1,108 @@
+{
+ "id": "linha_reforma_tributaria_marcos",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Percorre os marcos da transição da reforma tributária, da emenda aprovada ao fim dos impostos antigos, com o último marco em evidência.",
+ "intencoes": [
+  "narrativa_passado",
+  "dado_temporal",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "A reforma tributária foi promulgada em 2023, começa a ser testada em 2026 e só termina em 2033.",
+  "Em 2027 a CBS entra no lugar do PIS e da Cofins.",
+  "A transição dura sete anos: de 2026 a 2033.",
+  "O ICMS e o ISS vão sendo trocados aos poucos até o fim da transição.",
+  "Veja o calendário: aprovação, teste, substituição e fim dos impostos antigos."
+ ],
+ "exemplos_nao": [
+  "O Brasil tem uma das maiores cargas tributárias da América Latina.",
+  "O imposto sobre consumo é regressivo.",
+  "A reforma vai baratear os alimentos."
+ ],
+ "temas": [
+  "impostos",
+  "reforma"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 12.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "ano no rótulo e evento no valor",
+   "obrigatorio": true,
+   "max_car": 10,
+   "max_valor": 40,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "2023",
+     "valor": "Emenda da reforma é promulgada"
+    },
+    {
+     "rotulo": "2026",
+     "valor": "Ano de teste das novas alíquotas"
+    },
+    {
+     "rotulo": "2027",
+     "valor": "CBS substitui PIS e Cofins"
+    },
+    {
+     "rotulo": "2033",
+     "valor": "Fim do ICMS e do ISS"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 44,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Reforma tributária: o calendário"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: EC 132/2023"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": "Template linha_do_tempo."
+}

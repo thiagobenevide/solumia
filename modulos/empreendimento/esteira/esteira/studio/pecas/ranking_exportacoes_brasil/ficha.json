@@ -1,0 +1,111 @@
+{
+ "id": "ranking_exportacoes_brasil",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Ordena os produtos que mais rendem dólares nas exportações do Brasil, em barras deitadas com a primeira ocupando 62% da largura.",
+ "intencoes": [
+  "comparacao",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "Soja, petróleo e minério de ferro são os que mais rendem dólares ao Brasil.",
+  "O produto número 1 das exportações é a soja, com cerca de 50 bilhões de dólares.",
+  "Em segundo vem o petróleo, e em terceiro o minério de ferro.",
+  "A carne bovina já passa de 15 bilhões de dólares em vendas externas.",
+  "Veja o que o Brasil vende ao mundo, do mais ao menos valioso."
+ ],
+ "exemplos_nao": [
+  "A balança comercial teve superávit de 70 bilhões.",
+  "O dólar ficou em 5,40 reais.",
+  "O Brasil importa mais fertilizantes que a maioria dos países."
+ ],
+ "temas": [
+  "exportações",
+  "comércio exterior"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "produto e valor exportado, do maior para o menor",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 12,
+   "min_itens": 3,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Soja",
+     "valor": "US$ 50 bi"
+    },
+    {
+     "rotulo": "Petróleo",
+     "valor": "US$ 45 bi"
+    },
+    {
+     "rotulo": "Minério de ferro",
+     "valor": "US$ 30 bi"
+    },
+    {
+     "rotulo": "Carne bovina",
+     "valor": "US$ 15 bi"
+    },
+    {
+     "rotulo": "Milho",
+     "valor": "US$ 8 bi"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 44,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O que o Brasil vende ao mundo"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: Comex Stat"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": "Template ranking."
+}

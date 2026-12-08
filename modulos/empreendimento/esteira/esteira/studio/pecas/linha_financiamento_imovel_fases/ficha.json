@@ -1,0 +1,115 @@
+{
+ "id": "linha_financiamento_imovel_fases",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra em marcos de prazo as fases de um financiamento de imóvel, da simulação e da análise de crédito até a liberação do dinheiro.",
+ "intencoes": [
+  "narrativa_passado",
+  "dado_temporal",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Financiar um imóvel não acontece de uma vez: são cinco fases em cerca de um mês e meio.",
+  "Na primeira semana você simula e o banco analisa seu crédito.",
+  "Depois o banco manda um engenheiro avaliar o imóvel que você escolheu.",
+  "A assinatura do contrato vem só depois da avaliação aprovada.",
+  "O registro em cartório é o que faz o imóvel passar para o seu nome.",
+  "Só então o banco libera o dinheiro para o vendedor.",
+  "Cada fase tem prazo, e uma pendência de documento atrasa tudo."
+ ],
+ "exemplos_nao": [
+  "Quanto custa a parcela de um financiamento de 300 mil reais.",
+  "Comprar à vista ou financiar: qual compensa mais.",
+  "O preço médio do metro quadrado nas capitais."
+ ],
+ "temas": [
+  "financiamento",
+  "imovel",
+  "prazo"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 8.0,
+ "duracao_max": 15.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "3 a 5 fases com prazo: rótulo é o prazo em destaque e valor é o que acontece",
+   "obrigatorio": true,
+   "max_car": 12,
+   "max_valor": 38,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Semana 1",
+     "valor": "Simulação e análise de crédito"
+    },
+    {
+     "rotulo": "Semana 2",
+     "valor": "Banco avalia o imóvel"
+    },
+    {
+     "rotulo": "Semana 4",
+     "valor": "Assinatura do contrato"
+    },
+    {
+     "rotulo": "Semana 6",
+     "valor": "Registro em cartório"
+    },
+    {
+     "rotulo": "Semana 7",
+     "valor": "Dinheiro liberado ao vendedor"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada no alto",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O caminho do financiamento"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "origem dos prazos",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Prazos médios, variam por banco"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": ""
+}

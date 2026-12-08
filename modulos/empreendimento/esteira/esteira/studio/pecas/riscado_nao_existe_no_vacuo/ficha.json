@@ -1,0 +1,83 @@
+{
+ "id": "riscado_nao_existe_no_vacuo",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Lista o que não existe no espaço (som, ar, céu azul, em cima e embaixo), cada item entrando e sendo riscado.",
+ "intencoes": [
+  "lista",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "No espaço não existe som, não tem céu azul, não tem vento, não tem cima nem baixo.",
+  "Esqueça o que você viu em filme: não há explosão barulhenta no vácuo.",
+  "Lá fora você não sente cheiro de nada e nem consegue gritar.",
+  "Em órbita não existe peso, nem pé no chão, nem gota de água caindo.",
+  "No vácuo não existe nem vento, nem nuvem, nem chuva."
+ ],
+ "exemplos_nao": [
+  "Netuno leva 165 anos para dar uma volta no Sol.",
+  "Os cinco passos para lançar um foguete, em ordem.",
+  "Qual é o planeta mais quente do Sistema Solar?"
+ ],
+ "temas": [
+  "astronomia",
+  "vácuo",
+  "curiosidades"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "Coisas que não existem no vácuo, em poucas palavras",
+   "obrigatorio": true,
+   "max_car": 34,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Som",
+    "Céu azul",
+    "Vento",
+    "Cima e baixo"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título curto no alto",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O que não existe no espaço"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "risco": "stamp"
+ },
+ "notas": ""
+}

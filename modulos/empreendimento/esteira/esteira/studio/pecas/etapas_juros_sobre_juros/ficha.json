@@ -1,0 +1,96 @@
+{
+ "id": "etapas_juros_sobre_juros",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Explica em quatro etapas como o juro composto cresce: no começo o juro vem só do que foi guardado, depois o juro também rende juro.",
+ "intencoes": [
+  "processo",
+  "lista",
+  "conceito",
+  "narrativa_passado"
+ ],
+ "exemplos_sim": [
+  "No primeiro ano o juro rende só sobre o que você guardou.",
+  "No segundo ano, o juro do primeiro ano também passa a render.",
+  "Cada ano a base de cálculo cresce e o juro vem em cima de tudo.",
+  "Depois de dez anos, a maior parte do rendimento é juro sobre juro.",
+  "É assim que o juro composto vira bola de neve: base, juro, nova base, mais juro."
+ ],
+ "exemplos_nao": [
+  "Sua dívida cresce 12% ao mês.",
+  "Qual banco paga mais na renda fixa?",
+  "Em 2008 o crédito acabou."
+ ],
+ "temas": [
+  "juros_compostos",
+  "educacao_financeira"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 12.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "etapas curtas, cada uma com ano e efeito",
+   "obrigatorio": true,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 4,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Ano 1: o juro vem só do que você guardou",
+    "Ano 2: o juro do ano 1 também rende",
+    "Ano 5: a base já cresceu quase 30%",
+    "Ano 20: o juro rende mais que o seu aporte"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada",
+   "obrigatorio": false,
+   "max_car": 32,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "COMO O JURO VIRA BOLA DE NEVE"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "premissa",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Exemplo a 10% ao ano"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {},
+ "notas": "Cada cartão sem moldura, só um número de etapa fino e o texto."
+}

@@ -73,8 +73,9 @@ def cut_camera(project, duration):
     output.parent.mkdir(parents=True, exist_ok=True)
     mark = output.with_suffix(".json")
     key = {"corridas": runs, "camera": str(cam.resolve()), "mtime": cam.resolve().stat().st_mtime_ns}
+    from esteira import hand_overlay  # objects asked for by voice ("IA, coloca na minha mão ...")
     if output.exists() and mark.exists() and json.loads(mark.read_text()) == key:
-        return output
+        return hand_overlay.with_hands(project, output)
     parts = [f"[0:v]trim=start={s:.4f}:end={s + q / FPS:.4f},setpts=PTS-STARTPTS,fps={FPS},"
               f"tpad=stop=2:stop_mode=clone,trim=end_frame={q}[v{i}];" for i, (s, q) in enumerate(runs)]
     parts.append("".join(f"[v{i}]" for i in range(len(runs))) + f"concat=n={len(runs)}:v=1:a=0,"
@@ -87,7 +88,7 @@ def cut_camera(project, duration):
         subprocess.run(base + ["-c:v", "libx264", "-preset", "veryfast", "-crf", "20", str(output)], check=True)
     mark.write_text(json.dumps(key))
     print(f"  câmera cortada: {len(runs)} trechos · {duration:.0f} s → {output.name}")
-    return output
+    return hand_overlay.with_hands(project, output)
 
 
 def face(video, samples=24):
@@ -150,6 +151,10 @@ def layouts(scenes, media, rules, duration, variations=("split",)):
     # B-roll: itens de mídia longos fora das cenas de motion, um sim um não, até o teto
     broll, alterna = 0.0, False
     for m in media:
+        if m.get("voz"):  # asked for by voice: always shown, outside the budget
+            marks.append({"t": m["ini"], "ate": m["fim"], "layout": "broll", "punch": False,
+                          "voz": True})
+            continue
         free = not any(x["t"] < m["fim"] and x["ate"] > m["ini"] and x["layout"] != "full" for x in marks)
         if m["fim"] - m["ini"] < 1.5 or not free or m["ini"] < 2.0:
             continue
@@ -165,7 +170,8 @@ def layouts(scenes, media, rules, duration, variations=("split",)):
         if b - a < 1e-3:
             continue
         active = [x for x in marks if x["t"] <= a and x["ate"] >= b]
-        top = max(active, key=lambda x: weight[x["layout"]], default={"layout": "full", "punch": False})
+        top = max(active, key=lambda x: weight[x["layout"]] + (5 if x.get("voz") else 0),
+                  default={"layout": "full", "punch": False})
         lay, punch = top["layout"], top["punch"] if top["layout"] == "full" else False
         if segs and segs[-1]["layout"] == lay and segs[-1]["punch"] == punch:
             segs[-1]["ate"] = round(b, 3)

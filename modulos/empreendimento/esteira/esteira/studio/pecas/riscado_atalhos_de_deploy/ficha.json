@@ -1,0 +1,82 @@
+{
+ "id": "riscado_atalhos_de_deploy",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Lista o que não fazer ao publicar código (deploy na sexta, senha no repositório, force push), cada item entrando e sendo riscado por um traço.",
+ "intencoes": [
+  "lista",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "Não faça deploy na sexta às 18h, não comite a senha do banco e nunca use force push na main.",
+  "Esqueça estas gambiarras: testar só em produção, pular o code review e editar o servidor na mão.",
+  "Três erros que derrubam o sistema: migração sem backup, variável de ambiente no código e deploy sem rollback.",
+  "Pare de fazer isso: console.log em produção, merge sem teste e config copiada de projeto antigo.",
+  "O que não fazer antes de uma entrega: mexer no banco direto, desligar o linter para passar e ignorar o aviso do CI."
+ ],
+ "exemplos_nao": [
+  "O fluxo certo é branch, commit, pull request e merge.",
+  "O deploy levou 12 minutos.",
+  "Escreva testes antes de subir o código."
+ ],
+ "temas": [
+  "programacao",
+  "deploy",
+  "boas_praticas"
+ ],
+ "neutra": true,
+ "tom": [
+  "urgente",
+  "dramatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 6.0,
+ "duracao_max": 14.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "3 a 5 práticas ruins, curtas, em forma de ação",
+   "obrigatorio": true,
+   "max_car": 48,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Deploy na sexta às 18h",
+    "Senha do banco no repositório",
+    "git push --force na main",
+    "Testar só em produção",
+    "Pular o code review"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 45,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Nunca faça isso no deploy"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": "Itens em fonte mono lembram linhas de código; o traço usa a cor de alerta."
+}

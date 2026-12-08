@@ -1,0 +1,92 @@
+{
+ "id": "capitulo_depois_da_euforia",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Abre a parte do vídeo que mostra o que aconteceu depois da euforia com a IA, quando a promessa encontra a realidade.",
+ "intencoes": [
+  "capitulo",
+  "transicao"
+ ],
+ "exemplos_sim": [
+  "Parte 2: depois da euforia, o que a IA realmente entregou.",
+  "Agora vamos ao outro lado da história: a conta chegou.",
+  "Capítulo 3: quando a promessa encontra a realidade.",
+  "Depois do hype, vem a pergunta que importa: deu certo?",
+  "Na segunda parte, olhamos o que sobrou depois da empolgação."
+ ],
+ "exemplos_nao": [
+  "Hoje o assunto é inteligência artificial.",
+  "Se inscreva e ative o sino.",
+  "O modelo tem 70 bilhões de parâmetros.",
+  "Em 2023 foram 100 milhões de usuários."
+ ],
+ "temas": [
+  "tecnologia",
+  "ia",
+  "hype"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 7.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "texto",
+   "descricao": "Número ou marca do capítulo",
+   "obrigatorio": true,
+   "max_car": 8,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "02"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título do capítulo",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Depois da euforia"
+  },
+  {
+   "nome": "subtitulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 80,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quando a promessa encontra a realidade"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "titulo"
+ ],
+ "sfx": {},
+ "notas": ""
+}

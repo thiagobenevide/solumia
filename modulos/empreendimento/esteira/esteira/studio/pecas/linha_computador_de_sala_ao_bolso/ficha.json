@@ -1,0 +1,112 @@
+{
+ "id": "linha_computador_de_sala_ao_bolso",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Percorre marcos em que o poder de computação saiu de uma sala inteira até o bolso, com data em destaque e o feito escrito embaixo.",
+ "intencoes": [
+  "narrativa_passado",
+  "dado_temporal",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Em 1946, o ENIAC pesava 27 toneladas e ocupava uma sala.",
+  "Em 1969, o computador da Apollo guiou o homem à Lua com muito menos poder que um celular.",
+  "Em 1997, o Deep Blue venceu Kasparov usando uma máquina do tamanho de armários.",
+  "Em 2007, o iPhone colocou um computador no bolso de todo mundo.",
+  "Hoje, um celular roda modelos de IA sem precisar da nuvem."
+ ],
+ "exemplos_nao": [
+  "A computação evoluiu muito nas últimas décadas.",
+  "Quanto custa um chip moderno?",
+  "O número de usuários de smartphones cresce todo ano."
+ ],
+ "temas": [
+  "história da computação",
+  "antes e depois"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "data em destaque e o marco",
+   "obrigatorio": true,
+   "max_car": 10,
+   "max_valor": 40,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "1946",
+     "valor": "ENIAC: 27 toneladas numa sala"
+    },
+    {
+     "rotulo": "1969",
+     "valor": "Apollo leva o homem à Lua"
+    },
+    {
+     "rotulo": "1997",
+     "valor": "Deep Blue vence Kasparov"
+    },
+    {
+     "rotulo": "2007",
+     "valor": "O iPhone cabe no bolso"
+    },
+    {
+     "rotulo": "hoje",
+     "valor": "IA rodando no celular"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "DA SALA AO BOLSO"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "origem",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: história da computação"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "pares": "tick"
+ },
+ "notas": ""
+}

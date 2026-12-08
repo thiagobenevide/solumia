@@ -1,0 +1,113 @@
+{
+ "id": "rosca_regime_contratacao",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra como os profissionais de tecnologia se dividem por regime de contratação (CLT, PJ, trabalho para o exterior, freelancer).",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "Entre quem trabalha com tecnologia no Brasil, 58% são CLT.",
+  "Mais de um quarto dos devs atua como PJ.",
+  "Só 8% dos profissionais já trabalham para empresas do exterior, em dólar.",
+  "A CLT ainda é maioria, mas o PJ já pesa bastante no setor.",
+  "Freelancer é uma fatia pequena: cerca de 5% dos profissionais."
+ ],
+ "exemplos_nao": [
+  "O PJ costuma render 30% a mais no bruto, mas sem férias nem FGTS.",
+  "A reforma trabalhista de 2017 mudou as regras de contratação.",
+  "Para trabalhar para o exterior, abra um CNPJ e aprenda inglês."
+ ],
+ "temas": [
+  "contratação",
+  "CLT",
+  "PJ",
+  "carreira"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Regimes e porcentagem de profissionais",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 4,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "CLT",
+     "valor": "58"
+    },
+    {
+     "rotulo": "PJ",
+     "valor": "27"
+    },
+    {
+     "rotulo": "Exterior em dólar",
+     "valor": "8"
+    },
+    {
+     "rotulo": "Freelancer",
+     "valor": "5"
+    },
+    {
+     "rotulo": "Outros",
+     "valor": "2"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "O que o furo representa",
+   "obrigatorio": false,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "100% dos profissionais"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título curto",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Como o dev é contratado"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": "Dados de exemplo."
+}

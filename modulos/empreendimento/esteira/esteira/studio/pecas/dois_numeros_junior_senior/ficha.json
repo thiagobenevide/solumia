@@ -1,0 +1,123 @@
+{
+ "id": "dois_numeros_junior_senior",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra quanto o salário de dev sobe do início da carreira ao nível sênior, com o valor sênior em destaque como revelação.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Um dev júnior começa perto de 4.800 reais por mês e um sênior passa de 14 mil.",
+  "Em sete anos, o salário médio de quem fica na área pode triplicar.",
+  "O primeiro salário em tecnologia é só o ponto de partida: a diferença para o sênior é enorme.",
+  "Um analista de dados júnior ganha em torno de 5 mil e um sênior chega a 15 mil.",
+  "Entre o primeiro emprego e o cargo sênior, o contracheque quase triplica.",
+  "Quem entra como estagiário de TI ganha pouco, mas quem vira especialista multiplica esse valor.",
+  "Um dev pleno de 9 mil ainda está longe dos 14 mil de um sênior."
+ ],
+ "exemplos_nao": [
+  "Dos cinco cargos de tecnologia, o mais bem pago é o de arquiteto de nuvem.",
+  "A carreira em tecnologia começou nos anos 1950 e hoje emprega milhões.",
+  "Júnior, pleno e sênior se diferenciam por responsabilidade, não só por anos de casa."
+ ],
+ "temas": [
+  "carreira",
+  "tecnologia",
+  "salario"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero_a",
+   "tipo": "numero",
+   "descricao": "Salário do nível inicial",
+   "obrigatorio": true,
+   "max_car": 14,
+   "max_valor": 14,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "R$ 4.800"
+  },
+  {
+   "nome": "numero_b",
+   "tipo": "numero",
+   "descricao": "Salário do nível sênior, o destaque",
+   "obrigatorio": true,
+   "max_car": 14,
+   "max_valor": 14,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "R$ 14.500"
+  },
+  {
+   "nome": "rotulo_a",
+   "tipo": "texto",
+   "descricao": "Quem recebe o primeiro valor",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Júnior, 1º ano"
+  },
+  {
+   "nome": "rotulo_b",
+   "tipo": "texto",
+   "descricao": "Quem recebe o segundo valor",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Sênior, 7+ anos"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "O que está sendo medido",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Salário médio CLT por nível"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero_b"
+ ],
+ "sfx": {
+  "numero_b": "riser",
+  "pulso": "ding"
+ },
+ "notas": "Valores de exemplo; o roteiro deve trazer o dado real e citar a fonte falada."
+}

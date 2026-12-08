@@ -1,0 +1,108 @@
+{
+ "id": "cem_reais_salario",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra quanto de cada 100 reais do salário já nasce comprometido, usando uma grade de 100 pontos em que cada ponto é um real.",
+ "intencoes": [
+  "numero",
+  "comparacao",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "De cada 100 reais que você ganha, 32 vão embora só em parcelas e juros.",
+  "Quase 30% do salário do brasileiro já está comprometido com dívidas.",
+  "Se você ganha 100, pelo menos 20 deveriam virar investimento.",
+  "A inflação de 5% tira 5 reais de cada 100 do seu poder de compra.",
+  "Os juros do cartão devoram 15% do que sobra da renda da família."
+ ],
+ "exemplos_nao": [
+  "O Tesouro Selic paga a taxa básica de juros do país.",
+  "Em 2022 os preços subiram bastante em todo o Brasil.",
+  "Cada pessoa precisa montar um orçamento do seu jeito."
+ ],
+ "temas": [
+  "salario",
+  "divida",
+  "orcamento"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "Percentual de 0 a 100 que acende os primeiros pontos.",
+   "obrigatorio": true,
+   "max_car": 6,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "32%"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "O que esse percentual mede, em relação ao salário.",
+   "obrigatorio": false,
+   "max_car": 44,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "do salário vira parcela e juros"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "Linha de apoio com a leitura em reais.",
+   "obrigatorio": false,
+   "max_car": 48,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Cada ponto vale R$ 1 de R$ 100"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título curto no alto.",
+   "obrigatorio": false,
+   "max_car": 34,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Para onde vai seu salário"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {
+  "acende": "tick",
+  "fim": "ding"
+ },
+ "notas": "Grade ocupa cerca de 62% da largura; número no terço direito."
+}

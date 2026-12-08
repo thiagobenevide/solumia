@@ -1,0 +1,104 @@
+{
+ "id": "coracao_cem_mil_batidas",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra quantas vezes o coração bate por dia, com o número grande e um traço que pulsa como um batimento.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "O seu coração bate cerca de 100 mil vezes por dia, sem você pedir.",
+  "Em uma vida inteira, são mais de 2,5 bilhões de batimentos.",
+  "O coração bombeia por volta de 7 mil litros de sangue todo dia.",
+  "Os rins filtram cerca de 180 litros de sangue por dia.",
+  "Você pisca em média 15 mil vezes por dia."
+ ],
+ "exemplos_nao": [
+  "A pressão ideal é 12 por 8, e acima disso há risco.",
+  "O coração tem quatro câmaras: dois átrios e dois ventrículos.",
+  "Em 1990, a taxa era de 30%, e hoje é de 18%."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "o número dito, com a unidade abreviada (mil, bi)",
+   "obrigatorio": true,
+   "max_car": 10,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "100 mil"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "batimentos por dia"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 110,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Em repouso, um adulto saudável tem de 60 a 100 batimentos por minuto."
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Seu coração não para"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {
+  "numero": "tick",
+  "traco": "pop"
+ },
+ "notas": "template numero"
+}

@@ -1,0 +1,96 @@
+{
+ "fundo_tela_cheia": "tela",
+ "elementos": [
+  {
+   "tipo": "caixa",
+   "nome": "Topo",
+   "regiao": "topo",
+   "alinhar": "inicio",
+   "filhos": [
+    {
+     "tipo": "texto",
+     "nome": "Kicker",
+     "conteudo": "{{kicker}}",
+     "nivel": "rotulo",
+     "cor": "destaque",
+     "peso": 700,
+     "caps": true,
+     "tracking": 120,
+     "se": {
+      "encaixe": "kicker"
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "caixa",
+   "nome": "Centro",
+   "regiao": "centro",
+   "disposicao": "linha",
+   "pesos": [
+    0.04,
+    1,
+    0.25
+   ],
+   "espaco": 0.03,
+   "alinhar": "inicio",
+   "filhos": [
+    {
+     "tipo": "retangulo",
+     "nome": "Barra",
+     "w": 0.012,
+     "cor": "destaque",
+     "raio": 0.004
+    },
+    {
+     "tipo": "texto",
+     "nome": "Frase",
+     "conteudo": "{{pergunta}}",
+     "nivel": "destaque",
+     "fonte": "fD",
+     "peso": 700,
+     "cor": "texto",
+     "alinhar": "centro"
+    },
+    {
+     "nome": "Interrogacao",
+     "tipo": "elipse",
+     "cor": "apoio",
+     "contorno": 0.0,
+     "fatia": false,
+     "d": 0.04
+    }
+   ]
+  }
+ ],
+ "animacoes": [
+  {
+   "anim": "entrar",
+   "alvo": "Kicker",
+   "de": "escala",
+   "t": 1.8,
+   "dur": 0.6
+  },
+  {
+   "anim": "tracar",
+   "alvo": "Barra",
+   "t": 0.1,
+   "dur": "0.6v",
+   "vertical": true
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Frase",
+   "de": "aparecer",
+   "t": 0.4,
+   "dur": "0.12v"
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Interrogacao",
+   "de": "escala",
+   "t": 0.1,
+   "dur": "1.6v"
+  }
+ ]
+}

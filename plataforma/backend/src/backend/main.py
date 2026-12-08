@@ -35,6 +35,7 @@ from backend.core.worker_registry import (
 )
 from backend.files.api import router as arquivos_router
 from backend.files.library import Collection
+from backend.files.literature import router as literatura_router
 from backend.files.mapping import router as mapeamento_router
 from backend.files.rewrite import Rewrite, text_of_document
 from backend.files.rewrite import router as reescrita_router
@@ -835,6 +836,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
     app.include_router(notas_router)
     app.include_router(reescrita_router)  # first: /reescrita must not fall into /{id_}
     app.include_router(mapeamento_router)  # reading project document → citations
+    app.include_router(literatura_router)  # before arquivos: /literatura is not a file id
     app.include_router(arquivos_router)
     app.include_router(wopi_router)
     app.include_router(

@@ -1,0 +1,91 @@
+{
+ "id": "frase_dialogo_de_melos",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Destaca uma frase antiga sobre poder ou conquista, com a barra de acento sublinhando o contraste central da frase e a autoria embaixo.",
+ "intencoes": [
+  "citacao",
+  "destaque",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Os fortes fazem o que podem e os fracos sofrem o que devem. Tucídides, Diálogo de Melos.",
+  "Se queres a paz, prepara-te para a guerra. Vegécio.",
+  "Chegamos, vimos, vencemos. Júlio César.",
+  "Eles fazem um deserto e chamam isso de paz. Tácito, sobre Roma.",
+  "Conhece o teu inimigo e conhece-te a ti mesmo. Sun Tzu.",
+  "Roma não foi construída num dia. Provérbio medieval."
+ ],
+ "exemplos_nao": [
+  "Tucídides viveu entre 460 e 400 a.C.",
+  "Atenas atacou a ilha de Melos em 416 a.C.",
+  "Essa frase é muito citada por estudiosos."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "A frase; use *asteriscos* nas palavras a sublinhar.",
+   "obrigatorio": true,
+   "max_car": 120,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Os fortes fazem *o que podem* e os fracos sofrem *o que devem*."
+  },
+  {
+   "nome": "autor",
+   "tipo": "texto",
+   "descricao": "Autor e obra.",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Tucídides, Diálogo de Melos"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "Chamada curta em cima com o lugar e a data.",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Atenas diante de Melos, 416 a.C."
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {
+  "frase": "stamp"
+ },
+ "notas": "Template frase."
+}

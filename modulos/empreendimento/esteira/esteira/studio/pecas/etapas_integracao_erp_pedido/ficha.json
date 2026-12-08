@@ -1,0 +1,102 @@
+{
+ "id": "etapas_integracao_erp_pedido",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Explica em etapas como um pedido da loja chega ao ERP: fila, adaptador que traduz o formato, gravação no ERP e confirmação de volta.",
+ "intencoes": [
+  "processo",
+  "lista",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Quando o cliente fecha o pedido, a loja não chama o ERP direto: joga a mensagem numa fila.",
+  "Um adaptador pega a mensagem e traduz o JSON para o formato que o ERP entende.",
+  "O ERP grava o pedido, reserva o estoque e devolve o número oficial.",
+  "O serviço guarda esse número e avisa o cliente que o pedido foi confirmado.",
+  "Se o ERP estiver fora do ar, o adaptador tenta de novo sem perder o pedido.",
+  "É assim que sistemas modernos conversam com um ERP antigo sem travar a loja."
+ ],
+ "exemplos_nao": [
+  "O ERP custou 4 milhões de reais e levou dois anos para ser implantado.",
+  "Existem 3 tipos de integração: arquivo, banco compartilhado e API.",
+  "A empresa trocou o ERP em 2021 e a nota fiscal passou a sair mais rápido."
+ ],
+ "temas": [
+  "arquitetura de software",
+  "ERP",
+  "integração",
+  "filas"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 6.0,
+ "duracao_max": 16.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "Etapas do fluxo do pedido até o ERP, em ordem.",
+   "obrigatorio": true,
+   "max_car": 65,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Loja publica o pedido na fila",
+    "Adaptador traduz o JSON para o formato do ERP",
+    "ERP grava o pedido e reserva o estoque",
+    "ERP devolve o número oficial do pedido",
+    "Cliente recebe a confirmação"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 45,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Do pedido da loja ao ERP"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Padrão de integração assíncrona com fila"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {
+  "cartao": "pop",
+  "final": "ding"
+ },
+ "notas": ""
+}

@@ -1,0 +1,105 @@
+{
+ "id": "numero_trilhoes_divida",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "O número herói domina a tela com uma contagem dramática, acompanhado por um rótulo minimalista e um traço que enfatiza a magnitude da cifra.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "A dívida global passou de 300 trilhões de dólares.",
+  "Os bancos centrais injetaram 10 trilhões de dólares na economia depois de 2008.",
+  "O mercado de derivativos soma mais de 600 trilhões de dólares.",
+  "A dívida pública dos Estados Unidos já passa de 35 trilhões.",
+  "O mundo deve hoje mais de três vezes o que produz num ano inteiro."
+ ],
+ "exemplos_nao": [
+  "Em 1929 a bolsa caiu 89% até o fundo.",
+  "A crise começou em setembro de 2008 e durou anos.",
+  "Só 8 em cada 10 pessoas confiam no banco."
+ ],
+ "temas": [
+  "economia",
+  "dívida",
+  "crise"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "valor com a unidade (ex.: 300 tri)",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 10,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "315 tri"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "o que o número mede, curto",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "dívida global em dólares"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Mais de três vezes tudo o que o mundo produz em um ano."
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "A conta do mundo"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {},
+ "notas": "Só o número é herói; rótulo em caixa alta com espaçamento largo."
+}

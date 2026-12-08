@@ -1,0 +1,108 @@
+{
+ "id": "rosca_quem_paga_a_faculdade",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "De onde vem o dinheiro para pagar a faculdade: família, trabalho do próprio aluno, bolsa e financiamento, em fatias de rosca.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "Metade da faculdade é paga pela família, o resto vem de bolsa e financiamento.",
+  "De onde vem o dinheiro dos estudantes: trabalho, família, bolsa e crédito.",
+  "Quase 40% dos alunos pagam o curso com o próprio salário.",
+  "A bolsa cobre 25% dos estudantes, o financiamento 15%.",
+  "Veja como os universitários bancam a mensalidade."
+ ],
+ "exemplos_nao": [
+  "A mensalidade média é de 900 reais.",
+  "O número de matrículas cresceu em 2020.",
+  "Faculdade pública é gratuita."
+ ],
+ "temas": [
+  "educação",
+  "financiamento",
+  "faculdade"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Fonte de pagamento e percentual",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 5,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Família",
+     "valor": "45%"
+    },
+    {
+     "rotulo": "Trabalho próprio",
+     "valor": "30%"
+    },
+    {
+     "rotulo": "Bolsa",
+     "valor": "15%"
+    },
+    {
+     "rotulo": "Financiamento",
+     "valor": "10%"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 10,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "100%"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quem paga a faculdade"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "pares": "swoosh"
+ },
+ "notas": ""
+}

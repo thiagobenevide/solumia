@@ -1,0 +1,76 @@
+{
+ "id": "geo_chamada_proximo_mapa",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Convida o espectador a comentar qual país ou região quer ver explicado no próximo vídeo, com botão que pulsa.",
+ "intencoes": [
+  "chamada"
+ ],
+ "exemplos_sim": [
+  "Qual país você quer ver explicado no próximo vídeo? Conta aqui nos comentários.",
+  "Quer entender por que esse estreito importa tanto? Comente o nome do próximo lugar.",
+  "Se esse vídeo te ajudou a entender a disputa, escolha o próximo país nos comentários.",
+  "Qual aliança você quer ver desmontada? Deixe o nome aí embaixo.",
+  "Siga o canal para não perder a próxima análise de geopolítica."
+ ],
+ "exemplos_nao": [
+  "A Otan tem 32 membros.",
+  "Por que esse país é tão importante?",
+  "Em 2022 o gás russo foi cortado."
+ ],
+ "temas": [
+  "geopolitica",
+  "engajamento"
+ ],
+ "neutra": true,
+ "tom": [
+  "leve",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Qual país você quer ver no próximo vídeo?"
+  },
+  {
+   "nome": "acao",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 32,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Comente o país"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {},
+ "notas": ""
+}

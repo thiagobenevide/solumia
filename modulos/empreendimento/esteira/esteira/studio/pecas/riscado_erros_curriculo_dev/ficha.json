@@ -1,0 +1,84 @@
+{
+ "id": "riscado_erros_curriculo_dev",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Erros comuns de currículo de quem busca vaga em tecnologia, cada um entrando na tela e sendo riscado por um traço.",
+ "intencoes": [
+  "lista",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "Parem de colocar no currículo todas as tecnologias que você já abriu uma vez.",
+  "Nada de foto, estado civil e CPF: o recrutador não precisa disso.",
+  "Descrever tarefas em vez de resultados é o erro mais comum de quem é júnior.",
+  "Currículo de três páginas ninguém lê, e não é por falta de experiência.",
+  "Linkar um GitHub vazio é pior do que não linkar nenhum."
+ ],
+ "exemplos_nao": [
+  "Como montar um currículo que passa na triagem automática?",
+  "Em 2023, o número de vagas de tecnologia caiu bastante no Brasil.",
+  "Seu perfil do LinkedIn precisa ter foto, título e um resumo claro."
+ ],
+ "temas": [
+  "carreira",
+  "currículo",
+  "tecnologia"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "urgente"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 8.0,
+ "duracao_max": 18.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "cada erro escrito como o recrutador o leria, em frase curta",
+   "obrigatorio": true,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Listar toda tecnologia que já abriu",
+    "Currículo com três páginas",
+    "Descrever tarefas em vez de resultados",
+    "GitHub vazio como portfólio",
+    "Foto, CPF e estado civil"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "título da lista de erros",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Tire do currículo"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {},
+ "notas": "Template riscado. Na escrita, itens são erros, nunca a versão correta."
+}

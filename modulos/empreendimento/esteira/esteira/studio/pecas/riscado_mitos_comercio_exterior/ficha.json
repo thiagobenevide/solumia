@@ -1,0 +1,85 @@
+{
+ "id": "riscado_mitos_comercio_exterior",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Risca mitos comuns sobre comércio internacional e câmbio, como o de que exportar é sempre bom e déficit comercial é sempre prejuízo.",
+ "intencoes": [
+  "lista",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "Mito: dólar alto é bom para todo mundo, quando só ajuda quem exporta.",
+  "Mito: déficit comercial significa que o país está falindo.",
+  "Mito: tarifa de importação é paga pelo país exportador.",
+  "Mito: imprimir mais dinheiro enriquece um país.",
+  "Mito: uma moeda forte sempre indica uma economia forte."
+ ],
+ "exemplos_nao": [
+  "Em 1944 foi criado o FMI.",
+  "A China é a maior exportadora do mundo.",
+  "Os principais parceiros do Brasil são China e Estados Unidos.",
+  "Uma tarifa é um imposto sobre produtos importados."
+ ],
+ "temas": [
+  "comércio exterior",
+  "câmbio",
+  "mitos"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Dólar alto é bom para todos",
+    "Déficit comercial é sempre prejuízo",
+    "Quem exporta paga a tarifa",
+    "Imprimir dinheiro enriquece",
+    "Moeda forte é economia forte"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "MITOS DO COMÉRCIO MUNDIAL"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {},
+ "notas": ""
+}

@@ -1,0 +1,94 @@
+{
+ "id": "termo_salario_de_reserva",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Define salário de reserva, o menor valor pelo qual a pessoa aceitaria um emprego, em verbete com o termo grande e a definição simples.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Salário de reserva é o menor valor que você aceitaria para topar um emprego.",
+  "Todo candidato tem um salário de reserva: abaixo dele, prefere continuar procurando.",
+  "O salário de reserva explica por que há vagas abertas e gente desempregada ao mesmo tempo.",
+  "Quando o salário de reserva sobe, a pessoa fica mais tempo escolhendo.",
+  "Antes de entrevistar, descubra o seu salário de reserva.",
+  "Economistas chamam de salário de reserva o piso que faz alguém aceitar trabalhar."
+ ],
+ "exemplos_nao": [
+  "Seu salário caiu 10% em termos reais.",
+  "Os três tipos de contrato de trabalho no Brasil.",
+  "Pare de aceitar qualquer salário por medo."
+ ],
+ "temas": [
+  "economia",
+  "emprego",
+  "salário"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "9:16",
+  "16:9"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 26,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Salário de reserva"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 170,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O menor valor pelo qual alguém aceita um emprego. Abaixo dele, a pessoa prefere seguir procurando."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Economia do trabalho"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "termo",
+  "definicao"
+ ],
+ "sfx": {
+  "traco": "swoosh"
+ },
+ "notas": "Molde: termo. Difere de termo_premio_salarial e termo_produtividade_hora."
+}

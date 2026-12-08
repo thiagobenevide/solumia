@@ -1,0 +1,82 @@
+{
+ "id": "riscado_erros_estrela_cadente",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Lista os erros comuns de quem tenta ver estrela cadente, cada um riscado, para a pessoa saber o que deixar de fazer na hora.",
+ "intencoes": [
+  "lista",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "Para ver estrela cadente, não fique olhando o celular a cada minuto.",
+  "Não desista depois de cinco minutos: os olhos ainda estão se acostumando.",
+  "Não escolha um lugar embaixo do poste de luz.",
+  "Não olhe fixo para um pontinho: deixe os olhos abertos para o céu inteiro.",
+  "Não vá na noite de Lua cheia, porque a claridade apaga os meteoros mais fracos."
+ ],
+ "exemplos_nao": [
+  "Estrela cadente é um pedacinho de poeira que queima na atmosfera.",
+  "A chuva de Perseidas acontece em agosto.",
+  "Cada estrela cadente dura menos de um segundo."
+ ],
+ "temas": [
+  "astronomia",
+  "meteoros",
+  "cotidiano"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 16.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "3 a 5 erros, frase curta no infinitivo",
+   "obrigatorio": true,
+   "max_car": 48,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Ficar checando o celular",
+    "Desistir em cinco minutos",
+    "Escolher o lugar sob o poste",
+    "Olhar fixo para um ponto só",
+    "Ir na noite de Lua cheia"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Para ver estrela cadente, não faça"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": ""
+}

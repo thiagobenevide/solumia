@@ -1,0 +1,113 @@
+{
+ "id": "rosca_semana_dados",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra em fatias de rosca como se divide uma semana de 40 horas de quem trabalha com dados, com a limpeza pesando mais que o resto.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "Numa semana de 40 horas, mais de um terço vai só em limpar e corrigir dados.",
+  "Montar o pipeline novo ocupa 10 horas; consertar o que quebrou de madrugada, mais cinco.",
+  "Reuniões e pedidos de relatório comem 8 horas da semana.",
+  "Documentar, que todo mundo diz que é importante, fica com três horas.",
+  "A parte glamourosa, modelar e analisar, cabe numa fatia menor do que a gente imagina.",
+  "É assim que a semana de uma pessoa de engenharia de dados costuma se dividir, num exemplo."
+ ],
+ "exemplos_nao": [
+  "Dados ruins custam milhões de reais por ano às empresas.",
+  "Uma rosca tem um buraco no meio.",
+  "O pipeline roda todo dia às seis da manhã."
+ ],
+ "temas": [
+  "engenharia de dados",
+  "rotina",
+  "qualidade de dados"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 7.0,
+ "duracao_max": 18.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "3 a 6 fatias: rótulo da atividade e horas na semana; os valores somam o total",
+   "obrigatorio": true,
+   "max_car": 28,
+   "max_valor": 8,
+   "min_itens": 3,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Limpar e corrigir dados",
+     "valor": "14"
+    },
+    {
+     "rotulo": "Montar pipelines",
+     "valor": "10"
+    },
+    {
+     "rotulo": "Reuniões e pedidos",
+     "valor": "8"
+    },
+    {
+     "rotulo": "Consertar o que quebrou",
+     "valor": "5"
+    },
+    {
+     "rotulo": "Documentar",
+     "valor": "3"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "Total no furo, com unidade",
+   "obrigatorio": false,
+   "max_car": 8,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "40 h"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Situação medida",
+   "obrigatorio": false,
+   "max_car": 45,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Uma semana de quem trabalha com dados"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "fatia": "tick"
+ },
+ "notas": "Template rosca. Os valores do exemplo são ilustrativos; o roteiro deve fornecer os números."
+}

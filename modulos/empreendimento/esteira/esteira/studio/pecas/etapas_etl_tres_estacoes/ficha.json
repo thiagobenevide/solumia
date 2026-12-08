@@ -1,0 +1,95 @@
+{
+ "id": "etapas_etl_tres_estacoes",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Explica as três estações de um pipeline ETL, extrair, limpar e carregar, mostrando o que acontece com o dado em cada uma.",
+ "intencoes": [
+  "processo",
+  "lista",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Todo pipeline de dados faz três coisas: extrai, limpa e carrega.",
+  "Primeiro a gente extrai os pedidos do banco de vendas, depois limpa e só então grava no warehouse.",
+  "O ETL começa lendo a fonte, passa pela transformação e termina na carga.",
+  "Na extração o pipeline copia os dados brutos, sem mexer em nada.",
+  "Na limpeza entram os duplicados removidos, as datas corrigidas e os nulos tratados.",
+  "Por fim a carga grava a tabela pronta, que o painel vai consultar de manhã."
+ ],
+ "exemplos_nao": [
+  "ETL e ELT diferem na ordem em que o dado é transformado, e cada um tem vantagens.",
+  "O pipeline processou 4,2 milhões de linhas em 38 minutos.",
+  "Em 2004 o conceito de ETL foi popularizado pelas grandes ferramentas de BI."
+ ],
+ "temas": [
+  "engenharia de dados",
+  "ETL",
+  "pipeline"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "Uma etapa por item, no formato 'Verbo: o que acontece', na ordem do pipeline. A palavra antes dos dois-pontos vira o nome da estação em fonte técnica.",
+   "obrigatorio": true,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 4,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Extrair: lê os pedidos do banco de vendas",
+    "Limpar: remove duplicados e corrige datas",
+    "Carregar: grava fato_pedidos no warehouse"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título curto no alto.",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O caminho do dado"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Linha discreta de origem ou contexto, ex.: nome do sistema.",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Pipeline noturno de vendas"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": ""
+}

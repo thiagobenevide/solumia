@@ -1,0 +1,93 @@
+{
+ "id": "etapas_trocar_divida_cara",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Explica em etapas curtas como trocar uma dívida de juro alto por uma de juro menor, da lista das taxas até quitar a mais cara.",
+ "intencoes": [
+  "processo",
+  "lista",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Para trocar a dívida cara, liste as taxas, compare o CET, peça a troca e quite a mais cara primeiro.",
+  "Passo a passo da portabilidade: do levantamento até o contrato novo.",
+  "Primeiro descubra quanto cada dívida cobra por mês.",
+  "Em quatro passos você sai do cartão e vai para um crédito mais barato.",
+  "O caminho é simples: comparar, trocar e quitar."
+ ],
+ "exemplos_nao": [
+  "Dívida é quando você deve dinheiro a alguém.",
+  "O juro do cartão chega a 450% ao ano.",
+  "Nunca parcele no cartão."
+ ],
+ "temas": [
+  "dívida",
+  "portabilidade"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "uma etapa por item",
+   "obrigatorio": true,
+   "max_car": 44,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Liste cada dívida e sua taxa",
+    "Compare o CET de crédito mais barato",
+    "Peça a troca ou a portabilidade",
+    "Quite primeiro a mais cara"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 44,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Como trocar a dívida cara"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Sempre compare o CET, não só a parcela"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": ""
+}

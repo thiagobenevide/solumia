@@ -1,0 +1,90 @@
+{
+ "id": "termo_extremofilo",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Define um termo curioso de ciência em verbete: o termo grande, um traço e a definição em linguagem simples, com uma chamada curta no alto.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Extremófilo é o ser vivo que prospera onde quase nada sobrevive.",
+  "Tardígrado é um bicho de 1 milímetro que aguenta o vácuo do espaço.",
+  "Endêmica é a espécie que só existe em um único lugar do mundo.",
+  "Poliglota é quem fala vários idiomas; o recorde registrado passa de 50.",
+  "Biodiversidade é a variedade de seres vivos em um lugar."
+ ],
+ "exemplos_nao": [
+  "Os extremófilos vivem em fontes a mais de 100 graus.",
+  "Primeiro, ferva a água, depois adicione o sal.",
+  "Você já ouviu falar de tardígrados?"
+ ],
+ "temas": [
+  "ciencia",
+  "curiosidades",
+  "vocabulario"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "texto",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "o termo definido",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Extremófilo"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "definição em linguagem simples",
+   "obrigatorio": true,
+   "max_car": 140,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Ser vivo que prospera onde quase nada sobrevive: no gelo, em água fervendo ou em ácido."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Os campeões da resistência"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "termo"
+ ],
+ "sfx": {},
+ "notas": ""
+}

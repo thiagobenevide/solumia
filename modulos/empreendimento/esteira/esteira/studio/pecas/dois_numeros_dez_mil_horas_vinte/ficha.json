@@ -1,0 +1,120 @@
+{
+ "id": "dois_numeros_dez_mil_horas_vinte",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Contrapõe o mito das 10 mil horas para ser bom em algo às 20 horas de prática focada que bastam para sair do zero.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "Dizem que são 10 mil horas, mas para o básico bastam 20.",
+  "O mito pede 10.000 horas; a prática focada pede só 20 para começar.",
+  "Para ser mestre, 10 mil horas; para se virar, 20 horas bem usadas.",
+  "Não precisa de 10 mil horas de violão: 20 horas já tiram você do zero.",
+  "A regra das 10 mil horas assusta, mas 20 horas bem dirigidas já mudam o jogo."
+ ],
+ "exemplos_nao": [
+  "Estudei 20 anos e fiquei pior.",
+  "Ganhei 10 mil reais por mês.",
+  "Em 2020 eram 10 mil e em 2024 passou a 20 mil."
+ ],
+ "temas": [
+  "aprendizado",
+  "carreira",
+  "mitos"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero_a",
+   "tipo": "numero",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 8,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "10000"
+  },
+  {
+   "nome": "numero_b",
+   "tipo": "numero",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 8,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "20"
+  },
+  {
+   "nome": "rotulo_a",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "horas para virar mestre"
+  },
+  {
+   "nome": "rotulo_b",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "horas para sair do zero"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quanto custa aprender?"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero_a",
+  "numero_b"
+ ],
+ "sfx": {
+  "numero_b": "stamp"
+ },
+ "notas": ""
+}

@@ -1,0 +1,94 @@
+{
+ "id": "frase_concorrente_e_o_habito",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Frase forte de que o maior concorrente de um negócio costuma ser o cliente não fazer nada, com a palavra-chave sublinhada.",
+ "intencoes": [
+  "citacao",
+  "destaque",
+  "conceito",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "Seu maior concorrente não é a outra empresa: é o cliente não fazer nada.",
+  "Quase toda startup morre sem concorrente: morre de indiferença.",
+  "Ninguém perde o cliente para o rival, perde para o costume.",
+  "O que mata o negócio não é a concorrência, é a inércia do cliente.",
+  "A planilha velha concorre mais forte que o seu concorrente."
+ ],
+ "exemplos_nao": [
+  "A empresa lidera o mercado com 40% de participação.",
+  "Em 2020 o setor foi o que mais cresceu.",
+  "Concorrência é boa para o consumidor.",
+  "Veja os três principais rivais da marca."
+ ],
+ "temas": [
+  "concorrencia",
+  "estrategia",
+  "clientes"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "texto",
+ "formatos": [
+  "9:16",
+  "16:9"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "frase com *palavra-chave* entre asteriscos",
+   "obrigatorio": true,
+   "max_car": 110,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Seu maior concorrente não é a outra empresa: é o cliente não fazer nada."
+  },
+  {
+   "nome": "autor",
+   "tipo": "texto",
+   "descricao": "autoria ou origem",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Lição de quem fundou e quebrou"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "chamada curta no alto",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Pense nisto"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "frase": "swoosh"
+ },
+ "notas": ""
+}

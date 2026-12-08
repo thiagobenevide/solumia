@@ -1,0 +1,93 @@
+{
+ "id": "frase_risco_retorno",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Uma frase-princípio sobre risco e retorno, com as palavras-chave em peso 800 e o resto em peso 400, e uma barra que sublinha o par.",
+ "intencoes": [
+  "citacao",
+  "destaque",
+  "conceito",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "Quem foge de todo risco também foge do retorno.",
+  "Retorno alto sem risco alto não existe: desconfie.",
+  "O tempo no mercado vale mais do que adivinhar o momento certo.",
+  "Não existe almoço grátis: todo ganho extra cobra um risco.",
+  "A inflação é o risco de quem não corre nenhum.",
+  "Diversificar é a única coisa de graça nos investimentos."
+ ],
+ "exemplos_nao": [
+  "A bolsa caiu 3% hoje.",
+  "Primeiro compare as taxas, depois escolha o fundo.",
+  "Em 2018 a taxa Selic chegou a 6,5% ao ano."
+ ],
+ "temas": [
+  "investimentos",
+  "risco e retorno"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "a frase; as palavras-chave vão entre asteriscos e recebem peso 800 e a cor de destaque",
+   "obrigatorio": true,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quem foge de todo *risco* também foge do *retorno*"
+  },
+  {
+   "nome": "autor",
+   "tipo": "texto",
+   "descricao": "autoria ou origem, em caixa alta pequena",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "PRINCÍPIO BÁSICO DAS FINANÇAS"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "chamada curta acima da frase",
+   "obrigatorio": false,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "REGRA DE OURO"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {},
+ "notas": ""
+}

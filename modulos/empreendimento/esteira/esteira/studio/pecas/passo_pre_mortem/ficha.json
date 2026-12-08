@@ -1,0 +1,76 @@
+{
+ "id": "passo_pre_mortem",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Apresenta um passo do método pré-mortem: imaginar que a decisão deu errado e listar os motivos antes de decidir.",
+ "intencoes": [
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Primeiro passo: imagine que o projeto fracassou e escreva por quê.",
+  "Passo um: finja que deu tudo errado e liste as causas.",
+  "O pré-mortem começa assim: assuma que a decisão falhou.",
+  "Antes de decidir, imagine o fracasso e anote os motivos.",
+  "Passo dois: ordene os motivos do mais provável ao menos provável."
+ ],
+ "exemplos_nao": [
+  "Gary Klein popularizou essa técnica nos anos 2000.",
+  "Quase metade dos projetos estoura o prazo.",
+  "Você é otimista demais com seus planos?"
+ ],
+ "temas": [
+  "decisao",
+  "metodo"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.5,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 3,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "1"
+  },
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 110,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Imagine que o projeto fracassou. Escreva por quê."
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {},
+ "notas": ""
+}

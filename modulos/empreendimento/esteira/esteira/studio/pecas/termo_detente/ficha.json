@@ -1,0 +1,87 @@
+{
+ "id": "termo_detente",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Define détente como o período de relaxamento das tensões entre EUA e URSS nos anos 1970, sem fim da rivalidade.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Détente é a palavra francesa para o relaxamento das tensões entre EUA e URSS.",
+  "Nos anos 1970, a détente levou a acordos para limitar armas nucleares.",
+  "Détente não é amizade: é rivalidade com regras.",
+  "A détente começou a morrer com a invasão soviética do Afeganistão.",
+  "O que foi a détente na Guerra Fria?"
+ ],
+ "exemplos_nao": [
+  "A Guerra Fria durou de 1947 a 1991.",
+  "Nixon visitou Pequim em 1972.",
+  "Os EUA e a URSS acumularam milhares de ogivas."
+ ],
+ "temas": [
+  "guerra fria",
+  "diplomacia"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "Termo do verbete",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Détente"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "Definição em linguagem simples",
+   "obrigatorio": true,
+   "max_car": 150,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Período em que EUA e URSS baixaram a tensão e assinaram acordos, sem deixar de ser rivais."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "Contexto de época",
+   "obrigatorio": false,
+   "max_car": 35,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Guerra Fria, anos 1970"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": ""
+}

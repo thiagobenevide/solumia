@@ -1,0 +1,112 @@
+{
+ "id": "geo_linha_bilhoes_humanos",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "A linha do tempo acelera visualmente conforme os bilhões de pessoas surgem em intervalos cada vez menores.",
+ "intencoes": [
+  "dado_temporal",
+  "narrativa_passado",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Quando chegamos a 1 bilhão de pessoas? Só em 1804. E a 8 bilhões? Em 2022.",
+  "A humanidade levou toda a história até 1804 para chegar a 1 bilhão; o oitavo bilhão veio em 12 anos.",
+  "1804, 1927, 1974, 2022: as datas em que a população mundial dobrou.",
+  "Do quarto ao oitavo bilhão foram só 48 anos.",
+  "Quanto tempo levamos para dobrar de novo e de novo? 123 anos, 47 anos e 48 anos.",
+  "Cada bilhão extra chegou mais rápido, até a população mundial bater 8 bilhões em 2022."
+ ],
+ "exemplos_nao": [
+  "A Índia ultrapassou a China em população em 2023.",
+  "Em 2100 a população mundial deve parar de crescer.",
+  "A taxa de fecundidade global caiu para cerca de 2,3 filhos.",
+  "A peste negra matou cerca de um terço da Europa."
+ ],
+ "temas": [
+  "geopolítica",
+  "população",
+  "história"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 6.0,
+ "duracao_max": 14.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "ano (rótulo) e o que aconteceu (valor), em ordem cronológica",
+   "obrigatorio": true,
+   "max_car": 8,
+   "max_valor": 28,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "1804",
+     "valor": "1 bilhão"
+    },
+    {
+     "rotulo": "1927",
+     "valor": "2 bilhões"
+    },
+    {
+     "rotulo": "1974",
+     "valor": "4 bilhões"
+    },
+    {
+     "rotulo": "2022",
+     "valor": "8 bilhões"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "pergunta de abertura",
+   "obrigatorio": false,
+   "max_car": 55,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quando a Terra chegou a cada bilhão?"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "fonte",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: ONU"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "marco": "tick",
+  "ultimo": "stamp"
+ },
+ "notas": "Template linha_do_tempo. Pode ser reutilizada com qualquer sequência de marcos populacionais."
+}

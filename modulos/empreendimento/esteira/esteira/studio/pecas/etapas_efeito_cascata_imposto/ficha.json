@@ -1,0 +1,93 @@
+{
+ "id": "etapas_efeito_cascata_imposto",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Explica em etapas como o imposto em cascata engorda o preço, a cada elo da cadeia, da matéria-prima à prateleira.",
+ "intencoes": [
+  "processo",
+  "lista",
+  "conceito",
+  "narrativa_passado"
+ ],
+ "exemplos_sim": [
+  "Imposto em cascata: a matéria-prima paga, a fábrica paga de novo sobre o valor com imposto, e assim até a loja.",
+  "O tributo entra no insumo, depois na indústria, no atacado e no varejo, e vai somando.",
+  "Cada etapa da produção cobra imposto sobre o imposto da etapa anterior.",
+  "A reforma tributária quer acabar com a cobrança sobre cobrança.",
+  "Do campo ao supermercado, o preço engorda em quatro elos."
+ ],
+ "exemplos_nao": [
+  "Compare a carga tributária do Brasil com a da Dinamarca.",
+  "O imposto de renda sobe para quem ganha mais.",
+  "Quanto você paga de imposto por segundo?"
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Matéria-prima: o produtor vende com imposto",
+    "Fábrica: paga imposto sobre o valor já taxado",
+    "Atacado: o imposto engorda o preço outra vez",
+    "Loja: o consumidor paga o acumulado"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Imposto sobre imposto"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": ""
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {},
+ "notas": ""
+}

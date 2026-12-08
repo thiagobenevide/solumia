@@ -1,0 +1,86 @@
+{
+ "id": "riscado_cobrancas_da_fatura",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Lista as cobranças pequenas que aparecem na fatura do cartão e podem ser canceladas, cada uma entrando com o valor e sendo riscada.",
+ "intencoes": [
+  "lista",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "Abre a fatura e procura: anuidade de R$ 39,90, seguro fatura protegida e aquela assinatura que você nem abre.",
+  "Tem coisa na sua fatura que você nunca pediu: seguro de R$ 12,90, pacote de serviços e uma assinatura repetida.",
+  "Antes de pagar a fatura, cancele a anuidade, o seguro e o clube de pontos que você não usa.",
+  "São três cobranças que o banco adora que você esqueça: a tarifa de pacote, o seguro e o app de streaming parado.",
+  "Ninguém te avisa, mas anuidade dá para negociar a zero, e o seguro avulso você pode cancelar com um clique.",
+  "Revise a fatura todo mês: assinatura duplicada, seguro embutido e tarifa de saque no exterior."
+ ],
+ "exemplos_nao": [
+  "O cartão de crédito deve ser pago por inteiro todo mês. (regra geral, não lista de cobranças)",
+  "Quando o rotativo vira dívida, o juro explode. (explica um mecanismo, não itens a cancelar)",
+  "Em 2023 o governo limitou os juros do rotativo. (fato histórico)"
+ ],
+ "temas": [
+  "cartão de crédito",
+  "fatura",
+  "gastos escondidos"
+ ],
+ "neutra": true,
+ "tom": [
+  "urgente",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 6.0,
+ "duracao_max": 14.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "Cada cobrança que dá para cancelar, com o valor quando houver.",
+   "obrigatorio": true,
+   "max_car": 44,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Anuidade do cartão: R$ 39,90",
+    "Seguro fatura protegida: R$ 12,90",
+    "Assinatura de streaming parada: R$ 29,90",
+    "Pacote de serviços do banco: R$ 24,00"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Cancele hoje da sua fatura"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {
+  "itens": "stamp"
+ },
+ "notas": ""
+}

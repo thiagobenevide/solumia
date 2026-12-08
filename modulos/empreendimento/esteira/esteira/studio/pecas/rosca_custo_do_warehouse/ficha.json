@@ -1,0 +1,108 @@
+{
+ "id": "rosca_custo_do_warehouse",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra para onde vai a conta mensal de um data warehouse na nuvem, em fatias de rosca com o total no furo, deixando a fatia de computação à vista.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "De cada 100 reais da conta do warehouse, 58 vão para computação.",
+  "A fatura de 84 mil por mês se divide entre computação, armazenamento, transferência e licenças.",
+  "Armazenar os dados é barato: só 17% da conta; o que pesa é rodar consulta.",
+  "A transferência entre regiões leva 14% do custo e quase ninguém olha.",
+  "Quando abrimos a fatura, mais da metade era consulta mal escrita."
+ ],
+ "exemplos_nao": [
+  "O data lake guarda dados brutos e o warehouse guarda dados tratados.",
+  "23 de cada 100 linhas chegam com problema.",
+  "A limpeza leva 52 minutos do pipeline."
+ ],
+ "temas": [
+  "custo",
+  "nuvem",
+  "FinOps de dados"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Destino do custo e a parcela (soma 100).",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 8,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Computação",
+     "valor": "58"
+    },
+    {
+     "rotulo": "Armazenamento",
+     "valor": "17"
+    },
+    {
+     "rotulo": "Transferência",
+     "valor": "14"
+    },
+    {
+     "rotulo": "Licenças",
+     "valor": "11"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "O total mensal que fica no furo.",
+   "obrigatorio": false,
+   "max_car": 14,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "R$ 84 mil"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título em caixa alta.",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "PARA ONDE VAI A CONTA DO WAREHOUSE"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "pares": "pop"
+ },
+ "notas": ""
+}

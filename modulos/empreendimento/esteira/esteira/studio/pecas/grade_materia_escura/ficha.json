@@ -1,0 +1,107 @@
+{
+ "id": "grade_materia_escura",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Uma pequena porcentagem de um todo (ex.: 5% do universo é matéria comum) vira uma grade de 100 pontos em que só poucos acendem.",
+ "intencoes": [
+  "numero",
+  "comparacao",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Só 5% do universo é feito da matéria que conhecemos.",
+  "Cerca de 71% da superfície da Terra é coberta por água.",
+  "Apenas 1% da água do planeta é doce e acessível.",
+  "Os humanos compartilham 98% do DNA com os chimpanzés.",
+  "Só 10% das espécies de insetos já foram descritas."
+ ],
+ "exemplos_nao": [
+  "O experimento durou 45 dias.",
+  "Quanto mais você estuda, mais descobre.",
+  "Foram 3 as etapas do estudo."
+ ],
+ "temas": [
+  "ciência",
+  "cosmologia"
+ ],
+ "neutra": true,
+ "tom": [
+  "calma",
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "Percentual de 0 a 100",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 8,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "5%"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "do universo é matéria comum"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 80,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O resto é energia e matéria escuras."
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Composição do universo"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {
+  "numero": "tick"
+ },
+ "notas": ""
+}

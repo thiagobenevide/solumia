@@ -1,0 +1,111 @@
+{
+ "id": "linha_muro_ate_alemanha_unida",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "A linha do tempo acelera conforme os marcos se aproximam, culminando na revelação rápida do prazo total de unificação.",
+ "intencoes": [
+  "narrativa_passado",
+  "dado_temporal",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Em 9 de novembro de 1989 o Muro foi aberto; em 3 de outubro de 1990 a Alemanha já era um país só.",
+  "Quanto tempo levou do Muro caindo até a reunificação? Menos de onze meses.",
+  "Em março de 1990 os alemães do leste votaram pela primeira vez em eleições livres.",
+  "Em julho de 1990 o marco ocidental passou a valer também no leste.",
+  "Em 328 dias, quarenta anos de divisão acabaram."
+ ],
+ "exemplos_nao": [
+  "O Muro de Berlim foi construído em 1961.",
+  "Helmut Kohl era chanceler da Alemanha Ocidental.",
+  "A União Soviética acabou em 1991."
+ ],
+ "temas": [
+  "guerra fria",
+  "muro de berlim",
+  "reunificação"
+ ],
+ "neutra": true,
+ "tom": [
+  "calma",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 7.0,
+ "duracao_max": 14.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Data e evento; o último marco é o desfecho",
+   "obrigatorio": true,
+   "max_car": 50,
+   "max_valor": 14,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "9 nov 1989",
+     "valor": "O Muro é aberto"
+    },
+    {
+     "rotulo": "18 mar 1990",
+     "valor": "Eleição livre no leste"
+    },
+    {
+     "rotulo": "1 jul 1990",
+     "valor": "Moeda única"
+    },
+    {
+     "rotulo": "3 out 1990",
+     "valor": "Alemanha unida"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Pergunta",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quanto tempo levou para unir a Alemanha?"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Prazo total, só no fim",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "328 dias entre o primeiro e o último marco"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "tick"
+ },
+ "notas": "A fonte é usada para o prazo total, que fecha a peça."
+}

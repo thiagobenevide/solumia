@@ -1,0 +1,123 @@
+{
+ "id": "dois_numeros_deploys_mes",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Contrapõe a baixa frequência de deploys do monólito com a alta escala dos microsserviços, destacando o salto de produtividade.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "narrativa_passado",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "No monólito a gente fazia 2 deploys por mês; hoje, com microsserviços, são 120.",
+  "Antes, subir uma mudança levava 45 minutos; agora leva 4.",
+  "A equipe saiu de uma versão a cada seis semanas para 40 versões por dia.",
+  "Antes da migração eram 3 incidentes por deploy; depois, menos de 1 a cada 20.",
+  "O tempo de build caiu de 38 minutos para 2 depois que o código foi separado em módulos."
+ ],
+ "exemplos_nao": [
+  "Um microsserviço é um serviço pequeno e independente.",
+  "O monólito concentra todo o código num único processo.",
+  "Cada módulo tem seu próprio banco de dados."
+ ],
+ "temas": [
+  "arquitetura de software",
+  "monólito",
+  "microsserviços",
+  "deploy"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero_a",
+   "tipo": "numero",
+   "descricao": "valor antes, no monólito",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 10,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "2"
+  },
+  {
+   "nome": "numero_b",
+   "tipo": "numero",
+   "descricao": "valor depois, nos microsserviços",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 10,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "120"
+  },
+  {
+   "nome": "rotulo_a",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "deploys por mês no monólito"
+  },
+  {
+   "nome": "rotulo_b",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "deploys por mês em 14 serviços"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "FREQUÊNCIA DE DEPLOY"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero_a",
+  "numero_b"
+ ],
+ "sfx": {
+  "numero_b": "boom"
+ },
+ "notas": "Os dois números têm a mesma unidade; o rótulo diz qual."
+}

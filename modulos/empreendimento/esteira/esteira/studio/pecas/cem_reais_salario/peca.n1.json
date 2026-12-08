@@ -1,0 +1,147 @@
+{
+ "fundo_tela_cheia": "tela",
+ "elementos": [
+  {
+   "tipo": "caixa",
+   "nome": "Topo",
+   "regiao": "topo",
+   "filhos": [
+    {
+     "tipo": "texto",
+     "nome": "Titulo",
+     "conteudo": "{{titulo}}",
+     "nivel": "destaque",
+     "fonte": "fD",
+     "peso": 700,
+     "se": {
+      "encaixe": "titulo"
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "caixa",
+   "nome": "Grade",
+   "regiao": "esquerda",
+   "disposicao": "grade",
+   "colunas": 10,
+   "espaco": 0.006,
+   "filhos": [
+    {
+     "tipo": "repetir",
+     "nome": "Pontos",
+     "quantidade": 100,
+     "ativos": "numero",
+     "cor_ativa": "destaque",
+     "intervalo": 0.008,
+     "elementos": [
+      {
+       "tipo": "elipse",
+       "nome": "Ponto",
+       "cor": "fundo2"
+      }
+     ],
+     "animacoes": [
+      {
+       "anim": "entrar",
+       "alvo": "Ponto",
+       "de": "escala",
+       "t": 0.1,
+       "dur": 0.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "caixa",
+   "nome": "Leitura",
+   "regiao": "direita",
+   "disposicao": "coluna",
+   "pesos": [
+    2.0,
+    1.0,
+    0.8
+   ],
+   "alinhar": "inicio",
+   "filhos": [
+    {
+     "tipo": "texto",
+     "nome": "Numero",
+     "conteudo": "{{numero}}",
+     "nivel": "numero",
+     "fonte": "fD",
+     "peso": 800,
+     "cor": "destaque",
+     "numero": true,
+     "tam": 0.2,
+     "alinhar": "centro"
+    },
+    {
+     "tipo": "texto",
+     "nome": "Rotulo",
+     "conteudo": "{{rotulo}}",
+     "nivel": "corpo",
+     "peso": 600,
+     "se": {
+      "encaixe": "rotulo"
+     },
+     "tam": 0.045
+    },
+    {
+     "tipo": "texto",
+     "nome": "Contexto",
+     "conteudo": "{{contexto}}",
+     "nivel": "rotulo",
+     "se": {
+      "encaixe": "contexto"
+     },
+     "tam": 0.035
+    }
+   ]
+  }
+ ],
+ "animacoes": [
+  {
+   "anim": "entrar",
+   "alvo": "Titulo",
+   "de": "escala",
+   "t": 0.6,
+   "dur": 0.4
+  },
+  {
+   "anim": "contar",
+   "alvo": "Numero",
+   "t": 0.8,
+   "dur": "1.0v"
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Numero",
+   "de": "aparecer",
+   "t": 0.8,
+   "dur": "1.8v"
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Rotulo",
+   "de": "baixo",
+   "t": 1.8,
+   "dur": 0.5
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Contexto",
+   "de": "aparecer",
+   "t": 1.8,
+   "dur": 0.5
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Pontos",
+   "de": "escala",
+   "t": 0.1,
+   "dur": 0.5
+  }
+ ]
+}

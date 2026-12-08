@@ -1,0 +1,111 @@
+{
+ "id": "linha_datas_do_dividendo",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "A linha do tempo destaca cronologicamente as datas do dividendo, com um halo pulsante no marco selecionado para guiar a atenção do investidor.",
+ "intencoes": [
+  "narrativa_passado",
+  "dado_temporal",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "A empresa anuncia o dividendo, mas quem decide se você recebe é a data com.",
+  "Para receber, você precisa ter a ação até o fim da data com.",
+  "Na data ex, a ação já negocia sem direito ao dividendo e costuma cair o valor pago.",
+  "Comprou na data ex? Perdeu este dividendo, o próximo é que conta.",
+  "O dinheiro só cai na conta da corretora na data de pagamento, semanas depois.",
+  "Quatro datas separam o anúncio do dinheiro na conta.",
+  "Dividendo não é só ter a ação: é ter na data certa."
+ ],
+ "exemplos_nao": [
+  "Quanto a empresa distribui de lucro aos acionistas por ano, em porcentagem.",
+  "O que é uma ação e como funciona a bolsa de valores.",
+  "Comparar o dividend yield dos bancos com o das elétricas."
+ ],
+ "temas": [
+  "dividendos",
+  "acoes",
+  "calendario"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 8.0,
+ "duracao_max": 14.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "3 a 5 marcos em ordem cronológica: rótulo é a data em destaque e valor é o que acontece nela",
+   "obrigatorio": true,
+   "max_car": 10,
+   "max_valor": 40,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "18 mar",
+     "valor": "Anúncio: a empresa aprova o dividendo"
+    },
+    {
+     "rotulo": "31 mar",
+     "valor": "Data com: último dia para ter a ação"
+    },
+    {
+     "rotulo": "1 abr",
+     "valor": "Data ex: quem compra agora fica sem"
+    },
+    {
+     "rotulo": "15 abr",
+     "valor": "Pagamento cai na corretora"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada no alto",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "As datas do dividendo"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "origem das datas",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Exemplo ilustrativo"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": ""
+}

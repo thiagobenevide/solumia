@@ -1,0 +1,136 @@
+{
+ "fundo_tela_cheia": "tela",
+ "elementos": [
+  {
+   "tipo": "caixa",
+   "nome": "Topo",
+   "regiao": "topo",
+   "filhos": [
+    {
+     "tipo": "texto",
+     "nome": "Titulo",
+     "conteudo": "{{titulo}}",
+     "nivel": "destaque",
+     "fonte": "fD",
+     "peso": 700,
+     "se": {
+      "encaixe": "titulo"
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "caixa",
+   "nome": "Centro",
+   "regiao": "centro",
+   "disposicao": "coluna",
+   "pesos": [
+    1.0,
+    0.2,
+    0.8,
+    0.25
+   ],
+   "espaco": 0.015,
+   "filhos": [
+    {
+     "tipo": "texto",
+     "nome": "Numero",
+     "conteudo": "{{numero}}",
+     "nivel": "numero",
+     "fonte": "fM",
+     "peso": 800,
+     "cor": "destaque",
+     "numero": true,
+     "alinhar": "centro"
+    },
+    {
+     "tipo": "retangulo",
+     "nome": "Traco",
+     "w": 0.35,
+     "h": 0.008,
+     "cor": "destaque"
+    },
+    {
+     "tipo": "texto",
+     "nome": "Rotulo",
+     "conteudo": "{{rotulo}}",
+     "nivel": "corpo",
+     "peso": 400
+    },
+    {
+     "nome": "Grade",
+     "tipo": "elipse",
+     "d": 0.12,
+     "contorno": 0.02,
+     "fatia": true
+    }
+   ]
+  },
+  {
+   "tipo": "caixa",
+   "nome": "Base",
+   "regiao": "base",
+   "filhos": [
+    {
+     "tipo": "texto",
+     "nome": "Contexto",
+     "conteudo": "{{contexto}}",
+     "nivel": "corpo",
+     "se": {
+      "encaixe": "contexto"
+     },
+     "peso": 400
+    }
+   ]
+  }
+ ],
+ "animacoes": [
+  {
+   "anim": "entrar",
+   "alvo": "Titulo",
+   "de": "aparecer",
+   "t": 0,
+   "dur": "0.5v"
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Numero",
+   "de": "escala",
+   "t": "@numero",
+   "dur": 0.1
+  },
+  {
+   "anim": "contar",
+   "alvo": "Numero",
+   "t": "@numero",
+   "dur": "1.1v"
+  },
+  {
+   "anim": "tracar",
+   "alvo": "Traco",
+   "t": 0.6,
+   "dur": "0.6v"
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Rotulo",
+   "de": "baixo",
+   "t": 0.7,
+   "dur": "0.5v"
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Contexto",
+   "de": "aparecer",
+   "t": 1.2,
+   "dur": 0.6
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Grade",
+   "de": "escala",
+   "t": 0.2,
+   "dur": 0.6
+  }
+ ]
+}

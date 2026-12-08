@@ -1,0 +1,92 @@
+{
+ "id": "frase_lei_do_martelo",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Destaca a lei do instrumento: quem só tem um martelo tende a ver todo problema como um prego.",
+ "intencoes": [
+  "citacao",
+  "destaque",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Se a única ferramenta que você tem é um martelo, tudo começa a parecer um prego.",
+  "Quem só conhece uma solução enxerga um único tipo de problema.",
+  "Cada especialista tende a ver o mundo pela própria ferramenta.",
+  "Não é que o problema seja um prego; é que o martelo já está na mão.",
+  "Maslow resumiu: a ferramenta molda o olhar."
+ ],
+ "exemplos_nao": [
+  "Defina o que é lei do instrumento.",
+  "Em 1966, Abraham Maslow publicou um livro de psicologia.",
+  "Quanto você pagaria por um martelo?"
+ ],
+ "temas": [
+  "psicologia",
+  "vieses",
+  "maslow"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "A frase, com a palavra-chave entre asteriscos.",
+   "obrigatorio": true,
+   "max_car": 110,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Se a única ferramenta é um *martelo*, tudo parece um prego."
+  },
+  {
+   "nome": "autor",
+   "tipo": "texto",
+   "descricao": "Autoria.",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Abraham Maslow, 1966"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "Chamada no alto.",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Lei do instrumento"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {},
+ "notas": ""
+}

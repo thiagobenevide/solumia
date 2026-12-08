@@ -1,0 +1,93 @@
+{
+ "id": "termo_duplo_cego",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Define o termo 'duplo-cego' em um verbete, com o termo gigante, um traço sob ele e a explicação em linguagem simples.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Um estudo duplo-cego é aquele em que nem o paciente nem o médico sabem quem recebe o remédio.",
+  "Placebo é uma pílula sem princípio ativo usada como comparação.",
+  "Metanálise junta vários estudos num só resultado.",
+  "Randomizado quer dizer que as pessoas são sorteadas para cada grupo.",
+  "Efeito nocebo: sentir males só por esperar que o remédio os cause."
+ ],
+ "exemplos_nao": [
+  "O estudo foi feito com 3 mil pessoas.",
+  "Tome o remédio duas vezes por dia.",
+  "O médico explicou o tratamento ao paciente."
+ ],
+ "temas": [
+  "saude",
+  "ciencia",
+  "estudos"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Duplo-cego"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 140,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Estudo em que nem o paciente nem o pesquisador sabem quem recebe o remédio de verdade."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Como ler um estudo"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "termo",
+  "definicao"
+ ],
+ "sfx": {
+  "termo": "type"
+ },
+ "notas": ""
+}

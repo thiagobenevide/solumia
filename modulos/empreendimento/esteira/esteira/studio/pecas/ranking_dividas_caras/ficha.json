@@ -1,0 +1,111 @@
+{
+ "id": "ranking_dividas_caras",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Ordena as dívidas pelo custo dos juros, do mais caro ao mais barato, com a primeira barra gigante contra as outras, bem menores.",
+ "intencoes": [
+  "comparacao",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "O rotativo do cartão cobra mais de 400% ao ano, bem mais que qualquer outra dívida.",
+  "O cheque especial cobra 134% ao ano, o segundo mais caro dessa lista.",
+  "Entre as dívidas, o crédito pessoal vem depois, com uns 98% ao ano.",
+  "O financiamento do carro custa 30% ao ano, muito menos que o cartão.",
+  "O consignado é o mais barato, com 25% ao ano."
+ ],
+ "exemplos_nao": [
+  "Dívida boa é a que financia algo que valoriza.",
+  "Negocie sempre antes de parcelar uma dívida.",
+  "Os juros compostos funcionam a favor ou contra você."
+ ],
+ "temas": [
+  "divida",
+  "juros",
+  "cartao_de_credito"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "De 3 a 5 dívidas: rotulo é o tipo e valor é a taxa anual, da maior para a menor.",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 8,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Rotativo do cartão",
+     "valor": "438%"
+    },
+    {
+     "rotulo": "Cheque especial",
+     "valor": "134%"
+    },
+    {
+     "rotulo": "Crédito pessoal",
+     "valor": "98%"
+    },
+    {
+     "rotulo": "Financiamento",
+     "valor": "30%"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título curto no alto.",
+   "obrigatorio": false,
+   "max_car": 34,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Juros ao ano das dívidas"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Origem do dado, discreta.",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: Banco Central"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "barra": "swoosh",
+  "topo": "boom"
+ },
+ "notas": "A primeira linha é maior e mais alta que as outras para marcar o herói."
+}

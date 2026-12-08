@@ -1,0 +1,98 @@
+{
+ "id": "anel_adesao_tratamento",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra que só cerca de metade dos pacientes com doenças crônicas segue o tratamento como prescrito, num anel que preenche até 50%.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "comparacao"
+ ],
+ "exemplos_sim": [
+  "Só metade dos pacientes com doença crônica toma o remédio como o médico mandou.",
+  "Cerca de 50% abandonam o tratamento no primeiro ano.",
+  "Hipertensão: perto de metade não controla a pressão.",
+  "Quase 3 em cada 4 pessoas esquecem uma dose alguma vez.",
+  "Apenas 60% concluem o antibiótico."
+ ],
+ "exemplos_nao": [
+  "Tome o remédio no mesmo horário todos os dias.",
+  "O número de consultas dobrou em cinco anos.",
+  "Antibióticos não curam gripe."
+ ],
+ "temas": [
+  "saude",
+  "tratamento"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "percentual",
+   "tipo": "pares",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 36,
+   "max_valor": 6,
+   "min_itens": 1,
+   "max_itens": 2,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "seguem o tratamento certo",
+     "valor": "50"
+    }
+   ]
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: OMS"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Adesão ao tratamento"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "percentual"
+ ],
+ "sfx": {
+  "percentual": "riser"
+ },
+ "notas": ""
+}

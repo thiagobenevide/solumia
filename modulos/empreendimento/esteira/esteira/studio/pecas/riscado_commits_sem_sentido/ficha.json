@@ -1,0 +1,84 @@
+{
+ "id": "riscado_commits_sem_sentido",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Lista as mensagens de commit que não explicam nada, as que todo mundo já escreveu com pressa, cada uma entrando em fonte de código e sendo riscada.",
+ "intencoes": [
+  "lista",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "Pare de escrever commit assim: 'fix', 'ajustes', 'asdf', 'agora vai'.",
+  "Na hora do commit, evite mensagens como 'mudanças' ou 'teste final v2'.",
+  "Seis meses depois ninguém entende o 'arrumei' que você mandou às 23h.",
+  "O histórico do Git vira lixo quando todo commit se chama 'update'.",
+  "Mensagens que não ajudam: 'wip', 'coisas', 'conserto' e 'final_agora_sim'."
+ ],
+ "exemplos_nao": [
+  "Uma boa mensagem de commit começa com um verbo e diz o que mudou.",
+  "Quantos commits o projeto teve neste mês?",
+  "O Git guarda cada versão do código com um identificador único."
+ ],
+ "temas": [
+  "git",
+  "boas práticas",
+  "dia a dia do dev"
+ ],
+ "neutra": true,
+ "tom": [
+  "leve",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 12.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "mensagens de commit ruins, curtas, como seriam digitadas",
+   "obrigatorio": true,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "fix",
+    "ajustes",
+    "asdf",
+    "agora vai",
+    "final_v2_agora_sim"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "o que a lista mostra",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Mensagens de commit que não dizem nada"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "itens": "stamp"
+ },
+ "notas": "Template riscado."
+}

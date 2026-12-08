@@ -1,0 +1,87 @@
+{
+ "id": "riscado_mitos_microsservicos",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Risca, um a um, mitos comuns sobre microsserviços e monólitos, para desfazer a ideia de que dividir em serviços resolve tudo.",
+ "intencoes": [
+  "lista",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "Pare de achar que microsserviço sempre escala melhor que o monólito.",
+  "Mito um: mais serviços significa menos problemas. Na prática, são mais pontos de falha.",
+  "Não, cada tabela do banco não merece o seu próprio serviço.",
+  "Monólito não é código ruim; muitas empresas grandes ainda rodam um monólito bem feito.",
+  "Cache também não resolve qualquer lentidão, e pode servir dado velho.",
+  "Dividir o sistema sem mexer no banco só espalha o acoplamento."
+ ],
+ "exemplos_nao": [
+  "Microsserviços são pequenos serviços independentes que se comunicam por rede.",
+  "Na Netflix, a migração levou sete anos.",
+  "Os serviços da empresa são três: pagamentos, estoque e pedidos."
+ ],
+ "temas": [
+  "microsserviços",
+  "monólito",
+  "mitos"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "urgente"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "Crenças erradas, cada uma como frase curta",
+   "obrigatorio": true,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Microsserviço sempre escala melhor",
+    "Mais serviços, menos problemas",
+    "Cada tabela merece um serviço",
+    "Monólito é sinal de código ruim",
+    "Cache resolve qualquer lentidão"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Chamada no alto",
+   "obrigatorio": false,
+   "max_car": 45,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Mitos de arquitetura"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {
+  "itens": "stamp"
+ },
+ "notas": ""
+}

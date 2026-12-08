@@ -1,0 +1,92 @@
+{
+ "id": "frase_ferro_do_sangue",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Uma frase forte sobre a origem dos elementos: o ferro do corpo humano foi feito dentro de estrelas, com a palavra central sublinhada por uma barra.",
+ "intencoes": [
+  "citacao",
+  "destaque",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "O ferro do seu sangue nasceu numa estrela que explodiu.",
+  "Somos poeira de estrelas: quase todo átomo do seu corpo foi forjado no céu.",
+  "O cálcio dos seus ossos e o ferro do sangue vieram de estrelas que morreram.",
+  "Nada do que você é foi feito na Terra; os átomos vieram das estrelas.",
+  "Cada átomo de oxigênio que você respira foi feito dentro de uma estrela."
+ ],
+ "exemplos_nao": [
+  "O Sol tem 4,6 bilhões de anos.",
+  "A Terra tem 71% da superfície coberta de água.",
+  "O corpo humano tem cerca de 70% de água."
+ ],
+ "temas": [
+  "espaço",
+  "estrelas",
+  "astrofísica"
+ ],
+ "neutra": true,
+ "tom": [
+  "calma",
+  "dramatica"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "a frase; a palavra entre asteriscos recebe a barra",
+   "obrigatorio": true,
+   "max_car": 110,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O ferro do seu sangue nasceu numa estrela que explodiu."
+  },
+  {
+   "nome": "autor",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Astrofísica, nucleossíntese"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Você é feito de"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {},
+ "notas": ""
+}

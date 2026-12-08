@@ -1,0 +1,107 @@
+{
+ "id": "numero_horas_dobra_precos",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra em quantas horas os preços dobravam durante uma hiperinflação, com o número grande contando e um traço que mede o tempo.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "alerta",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Na Hungria de 1946, os preços chegaram a dobrar a cada 15 horas.",
+  "Em plena hiperinflação, o preço do café mudava três vezes antes do almoço.",
+  "Na Alemanha de 1923, o dinheiro perdia metade do valor em poucos dias.",
+  "No auge da crise venezuelana, os preços dobravam em pouco mais de três semanas.",
+  "Quem recebia salário de manhã já tinha perdido boa parte dele à noite."
+ ],
+ "exemplos_nao": [
+  "A inflação do ano passado foi de 4,5%.",
+  "O Banco Central subiu os juros em março.",
+  "Em 1929 a bolsa de Nova York quebrou em outubro.",
+  "A Hungria foi um dos países mais afetados pela Segunda Guerra."
+ ],
+ "temas": [
+  "hiperinflação",
+  "moedas",
+  "inflação"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "urgente"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "tempo que os preços levavam para dobrar",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 10,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "15 horas"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "para os preços dobrarem"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 70,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Hungria, 1946: o pior caso já registrado"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "HIPERINFLAÇÃO"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {},
+ "notas": ""
+}

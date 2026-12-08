@@ -1,0 +1,77 @@
+{
+ "id": "riscado_mitos_pib",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Lista de mitos ou crenças erradas sobre economia (PIB, inflação, juros), cada um entrando e sendo riscado, para desmentir ideias comuns.",
+ "intencoes": [
+  "lista",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "Pare de achar que PIB alto significa população rica.",
+  "Mito: aumentar o salário mínimo sempre gera inflação.",
+  "Mito: imprimir dinheiro resolve a dívida do país.",
+  "Mito: juro alto só prejudica quem compra a prazo.",
+  "Quem fala que dólar caro é bom para todo mundo está mentindo."
+ ],
+ "exemplos_nao": [
+  "Os três maiores PIBs do Brasil são SP, RJ e MG.",
+  "Primeiro, entenda o conceito de inflação.",
+  "Compare as taxas antes de contratar.",
+  "A Selic está em 15%."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "urgente"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "Cada mito em uma linha curta",
+   "obrigatorio": true,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 2,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "PIB alto = povo rico",
+    "Dólar caro é bom pra todos",
+    "Juro alto só afeta quem deve"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título acima da lista",
+   "obrigatorio": false,
+   "max_car": 32,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "MITOS DA ECONOMIA"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": ""
+}

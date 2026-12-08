@@ -1,0 +1,105 @@
+{
+ "id": "rosca_dia_do_coala",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra como um animal gasta as 24 horas do dia em fatias de rosca, com a fatia do sono dominando e o total de 24 h no furo.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "O coala passa 20 das 24 horas do dia dormindo.",
+  "Um gato dorme 14 horas, caça 2 e descansa o resto.",
+  "A preguiça gasta 15 horas dormindo e quase nada se mexendo.",
+  "O dia de um leão: 20 horas de descanso e só 4 de ação.",
+  "Um adulto gasta cerca de um terço do dia dormindo.",
+  "A girafa dorme só duas horas e passa o resto comendo."
+ ],
+ "exemplos_nao": [
+  "O coala vive na Austrália e come eucalipto.",
+  "Sobraram 5% das florestas originais.",
+  "Será que você dorme tanto quanto um coala?"
+ ],
+ "temas": [
+  "animais",
+  "tempo",
+  "curiosidades"
+ ],
+ "neutra": true,
+ "tom": [
+  "leve",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "atividades e horas, somando 24",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 6,
+   "min_itens": 2,
+   "max_itens": 4,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Dormindo",
+     "valor": "20"
+    },
+    {
+     "rotulo": "Descansando acordado",
+     "valor": "3"
+    },
+    {
+     "rotulo": "Comendo",
+     "valor": "1"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 10,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "24 h"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Um dia de coala"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": ""
+}

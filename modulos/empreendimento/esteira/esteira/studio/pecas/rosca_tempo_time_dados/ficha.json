@@ -1,0 +1,115 @@
+{
+ "id": "rosca_tempo_time_dados",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra em fatias de rosca onde realmente vai o tempo de um time de engenharia de dados, com a limpeza de dados dominando a semana.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "Quase 40% do tempo de um engenheiro de dados vai só para limpar e corrigir dados.",
+  "Só 8% da semana sobra para construir projetos novos; o resto é manutenção.",
+  "De cada 100 horas do time, 24 vão para manter pipelines que quebram.",
+  "Se você somar tudo, limpeza, suporte e reunião comem mais de dois terços da semana.",
+  "A pesquisa perguntou onde o time gasta o tempo: limpar, manter, atender pedidos, modelar e criar."
+ ],
+ "exemplos_nao": [
+  "A limpeza de dados levou 38% a mais de tempo do que no ano passado.",
+  "Primeiro você extrai, depois limpa e depois carrega.",
+  "O time cresceu de 4 para 11 pessoas em dois anos."
+ ],
+ "temas": [
+  "engenharia de dados",
+  "produtividade",
+  "pipelines"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Atividades e a porcentagem do tempo de cada uma; a soma deve dar 100.",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 6,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Limpar dados",
+     "valor": "38"
+    },
+    {
+     "rotulo": "Manter pipelines",
+     "valor": "24"
+    },
+    {
+     "rotulo": "Pedidos de consulta",
+     "valor": "18"
+    },
+    {
+     "rotulo": "Modelar tabelas",
+     "valor": "12"
+    },
+    {
+     "rotulo": "Projetos novos",
+     "valor": "8"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "O que o círculo inteiro representa, no furo.",
+   "obrigatorio": false,
+   "max_car": 16,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "100% do tempo"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 44,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Onde vai o tempo do time de dados"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "fatia": "tick",
+  "destaque": "pop"
+ },
+ "notas": ""
+}

@@ -1,0 +1,100 @@
+{
+ "id": "anel_meses_reserva",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra quanto da reserva de emergência já foi montada em relação à meta de seis meses, com um anel dividido em seis marcas, uma por mês.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "comparacao"
+ ],
+ "exemplos_sim": [
+  "Você já juntou 4 dos 6 meses de reserva, ou seja, 67% da meta.",
+  "Sua reserva cobre só 33% dos gastos de seis meses.",
+  "A meta é seis meses de despesas e só metade está pronta.",
+  "Com 83% da reserva montada, falta um mês para a meta.",
+  "Ainda não chegou a 100%: a reserva cobre 50% do que você precisa."
+ ],
+ "exemplos_nao": [
+  "Reserva de emergência deve ficar em investimento com liquidez diária.",
+  "Imprevistos acontecem quando menos esperamos.",
+  "O CDB paga 12% ao ano, e a poupança bem menos."
+ ],
+ "temas": [
+  "reserva_de_emergencia",
+  "meta",
+  "financas_pessoais"
+ ],
+ "neutra": true,
+ "tom": [
+  "calma",
+  "didatica"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 7.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "percentual",
+   "tipo": "pares",
+   "descricao": "Um único par: rotulo é o que o anel mede; valor é a porcentagem.",
+   "obrigatorio": true,
+   "max_car": 38,
+   "max_valor": 6,
+   "min_itens": 1,
+   "max_itens": 1,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "da reserva de 6 meses montada",
+     "valor": "67%"
+    }
+   ]
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Base do cálculo, discreta.",
+   "obrigatorio": false,
+   "max_car": 44,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Meta: 6 meses de despesas fixas"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título curto no alto.",
+   "obrigatorio": false,
+   "max_car": 34,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Sua reserva de emergência"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "percentual"
+ ],
+ "sfx": {
+  "anel": "shimmer",
+  "fim": "ding"
+ },
+ "notas": "Anel grande no ponto de terços, com texto na coluna menor."
+}

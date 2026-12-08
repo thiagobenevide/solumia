@@ -1,0 +1,111 @@
+{
+ "id": "linha_lake_warehouse_lakehouse",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Percorre em marcos como o armazenamento de dados evoluiu: do data warehouse ao data lake e ao lakehouse.",
+ "intencoes": [
+  "narrativa_passado",
+  "dado_temporal",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Nos anos 90 nasceu o data warehouse, com dados organizados e prontos para relatório.",
+  "Em 2010 surgiu o termo data lake: guardar tudo, sem estrutura prévia.",
+  "O lakehouse, de 2020, tenta juntar a flexibilidade do lake com a organização do warehouse.",
+  "Do warehouse ao lakehouse, cada geração resolveu o problema da anterior.",
+  "Primeiro vieram as tabelas estruturadas, depois o depósito de arquivos brutos e, por fim, a camada que une os dois.",
+  "Veja a ordem em que essas três arquiteturas apareceram."
+ ],
+ "exemplos_nao": [
+  "No lakehouse, o dado bruto, o limpo e o agregado ficam em camadas.",
+  "O warehouse custa mais caro por terabyte que o lake.",
+  "Qual arquitetura a sua empresa usa hoje?"
+ ],
+ "temas": [
+  "data lake",
+  "warehouse",
+  "lakehouse",
+  "arquitetura"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "rótulo é a data; valor é o marco, curto",
+   "obrigatorio": true,
+   "max_car": 12,
+   "max_valor": 50,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "1990",
+     "valor": "Data warehouse (Inmon)"
+    },
+    {
+     "rotulo": "1996",
+     "valor": "Modelo dimensional (Kimball)"
+    },
+    {
+     "rotulo": "2010",
+     "valor": "Data lake: guarde tudo bruto"
+    },
+    {
+     "rotulo": "2020",
+     "valor": "Lakehouse: lake com tabelas"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Onde guardar o dado"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Marcos aproximados"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": ""
+}

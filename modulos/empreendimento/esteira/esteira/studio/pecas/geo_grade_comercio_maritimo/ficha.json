@@ -1,0 +1,104 @@
+{
+ "id": "geo_grade_comercio_maritimo",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra que a maior parte do comércio mundial viaja por mar, numa grade de 100 pontos em que os primeiros acendem ao lado do número.",
+ "intencoes": [
+  "numero",
+  "comparacao",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Cerca de 80% do comércio mundial, em volume, viaja de navio.",
+  "De cada 100 toneladas de mercadoria no mundo, 80 passam por um porto.",
+  "Mais de 90% das exportações brasileiras de minério saem por mar.",
+  "Dos 100 produtos que você compra de fora, quase todos vieram num contêiner.",
+  "Só 1% do comércio mundial em volume viaja de avião."
+ ],
+ "exemplos_nao": [
+  "O Canal de Suez foi aberto em 1869.",
+  "Um navio encalhou e bloqueou o canal por seis dias.",
+  "Qual é o maior porto do mundo?"
+ ],
+ "temas": [
+  "geopolitica",
+  "comercio"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 8,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "80%"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 70,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "do comércio mundial viaja de navio"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 100,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "em volume de carga"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O mar como estrada"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {},
+ "notas": ""
+}

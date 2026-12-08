@@ -1,0 +1,90 @@
+{
+ "id": "termo_cdi_regua_do_mercado",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Define o CDI como a régua de rendimento da renda fixa: a taxa que os bancos pagam entre si e que serve de referência para CDBs e fundos.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "O CDI é a régua da renda fixa: quando um CDB paga 100% do CDI, ele acompanha essa taxa.",
+  "Antes de comparar investimentos, entenda o CDI, a taxa que os bancos cobram entre si no dia a dia.",
+  "Quando o fundo diz que rende 110% do CDI, ele está falando de uma porcentagem dessa taxa de referência.",
+  "O CDI anda quase colado na Selic e é o ponto de partida para medir a renda fixa.",
+  "Chamamos de CDI o certificado de depósito interbancário: o empréstimo de um dia entre bancos.",
+  "Se você não sabe o que é CDI, não consegue saber se um CDB está pagando bem."
+ ],
+ "exemplos_nao": [
+  "A Selic é a taxa básica de juros definida pelo Copom a cada 45 dias.",
+  "O CDI subiu 0,9% no mês passado, em comparação com 0,8% no anterior.",
+  "Existem três passos para abrir conta numa corretora: cadastro, envio de documentos e Pix."
+ ],
+ "temas": [
+  "investimentos",
+  "renda fixa"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "A palavra ou sigla definida",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "CDI"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "Definição em linguagem simples",
+   "obrigatorio": true,
+   "max_car": 180,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "A taxa que os bancos cobram entre si por empréstimos de um dia. É a régua usada para medir quanto rende a renda fixa."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "Etiqueta curta no alto",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "RENDA FIXA"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "termo"
+ ],
+ "sfx": {},
+ "notas": ""
+}

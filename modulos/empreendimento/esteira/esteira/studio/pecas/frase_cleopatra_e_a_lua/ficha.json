@@ -1,0 +1,92 @@
+{
+ "id": "frase_cleopatra_e_a_lua",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Uma frase de impacto sobre a distância no tempo: Cleópatra viveu mais perto da chegada à Lua do que da construção da Grande Pirâmide.",
+ "intencoes": [
+  "citacao",
+  "destaque",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Cleópatra viveu mais perto da chegada do homem à Lua do que da construção da Grande Pirâmide.",
+  "A Grande Pirâmide já tinha 2.500 anos quando Cleópatra nasceu.",
+  "O tempo engana: a Pirâmide era antiga até para os egípcios antigos.",
+  "A história é mais comprida do que a gente imagina.",
+  "Entre a Pirâmide e Cleópatra, passou mais tempo do que entre ela e nós."
+ ],
+ "exemplos_nao": [
+  "A Grande Pirâmide de Gizé tem cerca de 140 metros de altura.",
+  "Cleópatra foi a última rainha do Egito ptolomaico.",
+  "Apolo 11 pousou na Lua em 20 de julho de 1969."
+ ],
+ "temas": [
+  "curiosidades",
+  "historia",
+  "tempo"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "a frase; a expressão-chave vai entre asteriscos",
+   "obrigatorio": true,
+   "max_car": 120,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Cleópatra viveu *mais perto* da chegada à Lua do que da construção da Grande Pirâmide."
+  },
+  {
+   "nome": "autor",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Cronologia da história"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Pense nisso"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {},
+ "notas": ""
+}

@@ -1,0 +1,96 @@
+{
+ "id": "frase_junior_pergunta_como",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Resume em uma frase a diferença de postura entre um dev júnior e um sênior: o júnior busca como fazer, o sênior busca por quê e a que custo.",
+ "intencoes": [
+  "citacao",
+  "destaque",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Júnior pergunta como. Sênior pergunta por quê e quanto custa.",
+  "O júnior entrega a tarefa. O sênior questiona se a tarefa deveria existir.",
+  "O pleno resolve o problema. O sênior evita que ele aconteça.",
+  "Júnior escreve código. Sênior apaga código que não precisava existir.",
+  "Quem cresce na carreira troca a pergunta 'como faço' por 'vale a pena fazer'.",
+  "O sênior não sabe mais linguagens. Ele sabe o que pesa em cada decisão.",
+  "Subir de nível é trocar a resposta pela pergunta certa."
+ ],
+ "exemplos_nao": [
+  "Em 2026, o mercado de tecnologia pediu mais vagas de dados.",
+  "Um sênior costuma ter mais de sete anos de experiência.",
+  "Peça feedback ao seu líder antes da avaliação."
+ ],
+ "temas": [
+  "carreira",
+  "tecnologia",
+  "senioridade"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "Frase com *palavra* nas partes que ganham destaque",
+   "obrigatorio": true,
+   "max_car": 110,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Júnior pergunta *como*. Sênior pergunta *por quê* e quanto custa."
+  },
+  {
+   "nome": "autor",
+   "tipo": "texto",
+   "descricao": "Autoria ou origem da frase",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Regra de bolso entre tech leads"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "Chamada pequena no alto",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Do júnior ao sênior"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {
+  "barra": "swoosh"
+ },
+ "notas": "Não inventar autoria de pessoa real; usar origem genérica ou deixar vazio."
+}

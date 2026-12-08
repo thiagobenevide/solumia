@@ -1,0 +1,107 @@
+{
+ "id": "barras_tempo_para_reserva",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Compara em quantos meses se junta a reserva de emergência guardando 5%, 10%, 20% ou 30% do salário, com as barras encolhendo.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "dado_temporal",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "Guardando 5% do salário, a reserva leva oito anos; guardando 30%, pouco mais de um.",
+  "Quanto mais você guarda por mês, menos meses leva para ficar seguro.",
+  "Com 10% do salário, são quatro anos para juntar seis meses de gastos.",
+  "Dobrar o aporte corta o tempo pela metade.",
+  "Em quanto tempo sai a reserva? Depende só de quanto você separa."
+ ],
+ "exemplos_nao": [
+  "A reserva de emergência deve cobrir de seis a doze meses de gastos.",
+  "Em 2024, a poupança rendeu 7,5%.",
+  "Meu aporte mensal é de 500 reais."
+ ],
+ "temas": [
+  "reserva de emergência",
+  "poupança"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "percentual guardado e meses para juntar a reserva",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 14,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "5% do salário",
+     "valor": "96 meses"
+    },
+    {
+     "rotulo": "10% do salário",
+     "valor": "48 meses"
+    },
+    {
+     "rotulo": "20% do salário",
+     "valor": "24 meses"
+    },
+    {
+     "rotulo": "30% do salário",
+     "valor": "16 meses"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 44,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Meses para juntar a reserva"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Cálculo: reserva de 6 meses de gastos"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": ""
+}

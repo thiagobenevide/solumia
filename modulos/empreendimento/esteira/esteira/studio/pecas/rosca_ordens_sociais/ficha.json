@@ -1,0 +1,103 @@
+{
+ "id": "rosca_ordens_sociais",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra como uma sociedade antiga ou medieval se dividia em grupos, em fatias de rosca, com o grupo majoritário ocupando quase tudo.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "Na Europa feudal, nove em cada dez pessoas eram camponeses.",
+  "O clero era uma pequena fatia, mas controlava terras enormes.",
+  "A nobreza somava poucos por cento da população.",
+  "No Egito antigo, a maioria vivia da agricultura às margens do Nilo.",
+  "Na Roma imperial, a população se dividia entre livres, libertos e escravizados.",
+  "Nas cidades gregas, só uma minoria tinha direito de cidadania."
+ ],
+ "exemplos_nao": [
+  "O rei concedia terras em troca de lealdade militar.",
+  "Entre 1100 e 1300 a população da Europa dobrou.",
+  "O feudalismo se espalhou da França para outras regiões."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Grupo e sua parte do total, em porcentagem",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 8,
+   "min_itens": 2,
+   "max_itens": 4,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Camponeses",
+     "valor": "90"
+    },
+    {
+     "rotulo": "Clero",
+     "valor": "6"
+    },
+    {
+     "rotulo": "Nobreza",
+     "valor": "4"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 14,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "100%"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Europa feudal (estimativa)"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "swoosh"
+ },
+ "notas": ""
+}

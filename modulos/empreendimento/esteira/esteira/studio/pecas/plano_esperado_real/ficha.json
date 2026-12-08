@@ -1,0 +1,122 @@
+{
+ "id": "plano_esperado_real",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra a distância entre o prazo que a pessoa previu e o prazo que realmente levou, o erro típico da falácia do planejamento.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "narrativa_passado"
+ ],
+ "exemplos_sim": [
+  "Os estudantes previram 34 dias para terminar a tese, mas levaram 55.",
+  "Você acha que arruma a casa em duas horas. Gasta o dia inteiro.",
+  "A obra estava prevista para 14 meses e durou 26.",
+  "Eu planejei escrever o roteiro em uma semana. Levei um mês.",
+  "O orçamento previsto era de 7 milhões, o gasto final foi de 15 milhões.",
+  "A gente sempre acha que desta vez vai ser mais rápido."
+ ],
+ "exemplos_nao": [
+  "Em 1979 Kahneman e Tversky publicaram a teoria do prospecto.",
+  "Oito em cada dez pessoas se acham acima da média.",
+  "Primeiro defina a meta, depois quebre em tarefas."
+ ],
+ "temas": [
+  "psicologia",
+  "vieses",
+  "planejamento"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero_a",
+   "tipo": "numero",
+   "descricao": "Valor previsto, o lado apagado.",
+   "obrigatorio": true,
+   "max_car": 12,
+   "max_valor": 8,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "34 dias"
+  },
+  {
+   "nome": "numero_b",
+   "tipo": "numero",
+   "descricao": "Valor real, o lado em destaque.",
+   "obrigatorio": true,
+   "max_car": 12,
+   "max_valor": 8,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "55 dias"
+  },
+  {
+   "nome": "rotulo_a",
+   "tipo": "texto",
+   "descricao": "O que o primeiro número mede.",
+   "obrigatorio": false,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Previsto"
+  },
+  {
+   "nome": "rotulo_b",
+   "tipo": "texto",
+   "descricao": "O que o segundo número mede.",
+   "obrigatorio": false,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Levou de verdade"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título curto no alto.",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Falácia do planejamento"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero_a",
+  "numero_b"
+ ],
+ "sfx": {
+  "numero_b": "stamp"
+ },
+ "notas": "O número previsto fica em cor neutra, o real recebe todo o destaque."
+}

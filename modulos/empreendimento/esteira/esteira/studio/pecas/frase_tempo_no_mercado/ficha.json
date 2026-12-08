@@ -1,0 +1,92 @@
+{
+ "id": "frase_tempo_no_mercado",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Frase forte sobre o longo prazo, com a palavra-chave gigante em peso 800 e o resto da frase pequeno em peso 400.",
+ "intencoes": [
+  "citacao",
+  "destaque",
+  "conceito",
+  "chamada"
+ ],
+ "exemplos_sim": [
+  "O que enriquece é o *tempo* no mercado, não o momento certo de entrar.",
+  "Investir é esperar: o juro composto só trabalha para quem *fica*.",
+  "Quem tenta acertar o fundo geralmente perde o *trem*.",
+  "A pressa é inimiga do *retorno*.",
+  "Paciência é o ativo mais *subestimado* da bolsa."
+ ],
+ "exemplos_nao": [
+  "Compre ações da empresa X agora.",
+  "A taxa Selic está em 10,5%.",
+  "Inscreva-se no canal para ver mais."
+ ],
+ "temas": [
+  "longo prazo",
+  "comportamento"
+ ],
+ "neutra": true,
+ "tom": [
+  "calma",
+  "dramatica"
+ ],
+ "energia": "baixa",
+ "peso": "texto",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "use *asteriscos* na palavra herói",
+   "obrigatorio": true,
+   "max_car": 100,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O que enriquece é o *tempo* no mercado, não o momento certo de entrar."
+  },
+  {
+   "nome": "autor",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Princípio do investidor de longo prazo"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "LONGO PRAZO"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {},
+ "notas": ""
+}

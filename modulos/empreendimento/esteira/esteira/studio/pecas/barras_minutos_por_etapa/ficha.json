@@ -1,0 +1,110 @@
+{
+ "id": "barras_minutos_por_etapa",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra quanto tempo cada etapa de um pipeline de dados consome, em barras em pé por etapa, para revelar qual delas é o gargalo.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "dado_temporal",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "No pipeline noturno, a extração leva 14 minutos, a limpeza 52, a transformação 23 e a carga 11.",
+  "Quase metade do tempo do ETL vai na limpeza, não na carga.",
+  "Repare quanto cada etapa demora: a limpeza é o gargalo.",
+  "A carga no warehouse leva só 11 minutos; o que pesa é tratar os dados antes.",
+  "Dividindo o tempo total de uma hora e meia entre as quatro etapas, uma delas domina."
+ ],
+ "exemplos_nao": [
+  "Primeiro a gente extrai, depois limpa e por fim carrega.",
+  "O custo mensal do warehouse é de 84 mil reais.",
+  "A consulta caiu de 42 segundos para 0,3 segundo."
+ ],
+ "temas": [
+  "ETL",
+  "gargalo",
+  "pipeline"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Etapa e minutos gastos (só o número).",
+   "obrigatorio": true,
+   "max_car": 16,
+   "max_valor": 8,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Extração",
+     "valor": "14"
+    },
+    {
+     "rotulo": "Limpeza",
+     "valor": "52"
+    },
+    {
+     "rotulo": "Transform.",
+     "valor": "23"
+    },
+    {
+     "rotulo": "Carga",
+     "valor": "11"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título em caixa alta.",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "MINUTOS POR ETAPA DO ETL NOTURNO"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Origem da medição.",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "medição de 30 execuções, média"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "pares": "tick"
+ },
+ "notas": ""
+}

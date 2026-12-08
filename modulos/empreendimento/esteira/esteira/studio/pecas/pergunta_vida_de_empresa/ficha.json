@@ -1,0 +1,78 @@
+{
+ "id": "pergunta_vida_de_empresa",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Pergunta de gancho sobre quanto tempo uma grande empresa dura de verdade, antes de revelar o dado.",
+ "intencoes": [
+  "pergunta",
+  "chamada",
+  "destaque"
+ ],
+ "exemplos_sim": [
+  "Quanto tempo você acha que uma empresa grande dura no topo?",
+  "Você sabe quantas empresas de 1990 ainda existem na lista das maiores?",
+  "Por que empresas enormes quebram sem ninguém ver?",
+  "Quantos anos leva para um negócio deixar de ser startup?",
+  "Será que ser grande protege uma empresa de falir?"
+ ],
+ "exemplos_nao": [
+  "A média de vida das empresas do S&P 500 é de 18 anos.",
+  "Inscreva-se no canal para mais vídeos.",
+  "Em 1998 a Kodak tinha 170 mil funcionários."
+ ],
+ "temas": [
+  "negocios",
+  "empresas"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 2.5,
+ "duracao_max": 6.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pergunta",
+   "tipo": "texto",
+   "descricao": "pergunta curta, com a palavra-chave entre asteriscos",
+   "obrigatorio": true,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quantos anos uma empresa gigante dura no *topo*?"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "chamada curta no alto",
+   "obrigatorio": false,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Será?"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pergunta"
+ ],
+ "sfx": {},
+ "notas": ""
+}

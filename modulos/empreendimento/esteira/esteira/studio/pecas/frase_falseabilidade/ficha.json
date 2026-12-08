@@ -1,0 +1,94 @@
+{
+ "id": "frase_falseabilidade",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Apresenta o critério que separa ciência de opinião: uma ideia só é científica se algum resultado puder mostrar que ela está errada.",
+ "intencoes": [
+  "citacao",
+  "conceito",
+  "pergunta",
+  "destaque"
+ ],
+ "exemplos_sim": [
+  "Como saber se algo é ciência? Uma hipótese que nada pode refutar não é científica.",
+  "Uma teoria que explica tudo não explica nada.",
+  "Ciência não é ter certeza; é saber como mudar de ideia.",
+  "Um único contraexemplo derruba mil confirmações.",
+  "Se não existe resultado que te faça mudar de ideia, não é ciência."
+ ],
+ "exemplos_nao": [
+  "Karl Popper nasceu em Viena em 1902.",
+  "A ciência é muito importante para a sociedade.",
+  "Acompanhe a série até o fim."
+ ],
+ "temas": [
+  "ciencia",
+  "filosofia_da_ciencia"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "Frase-regra, direta. A palavra-chave ao final recebe o grifo.",
+   "obrigatorio": true,
+   "max_car": 110,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Uma hipótese que nada pode refutar não é ciência"
+  },
+  {
+   "nome": "autor",
+   "tipo": "texto",
+   "descricao": "Autoria ou nome do princípio.",
+   "obrigatorio": false,
+   "max_car": 45,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Princípio da falseabilidade, Karl Popper"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "Pergunta curta no alto.",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Como saber se algo é ciência?"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {
+  "frase": "stamp"
+ },
+ "notas": "Não inventar citação literal; usar o nome do princípio quando for paráfrase."
+}

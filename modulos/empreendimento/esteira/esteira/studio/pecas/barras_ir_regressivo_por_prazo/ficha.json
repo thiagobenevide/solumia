@@ -1,0 +1,113 @@
+{
+ "id": "barras_ir_regressivo_por_prazo",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Barras com a alíquota de imposto de renda sobre a renda fixa conforme o prazo, para decidir quando resgatar.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "dado_temporal",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "Quanto mais tempo o dinheiro fica, menos imposto você paga sobre o rendimento.",
+  "Até 180 dias a alíquota é 22,5%; acima de 720 dias, cai para 15%.",
+  "Resgatar antes dos seis meses custa quase oito pontos a mais de imposto.",
+  "O imposto da renda fixa diminui conforme o prazo, em quatro degraus.",
+  "Esperar mais um pouco pode economizar muito no imposto do CDB."
+ ],
+ "exemplos_nao": [
+  "O IOF só incide sobre resgates nos primeiros 30 dias.",
+  "A poupança é isenta de imposto para pessoa física.",
+  "O FGC cobre até 250 mil reais por CPF."
+ ],
+ "temas": [
+  "imposto",
+  "renda_fixa",
+  "prazo"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 7.0,
+ "duracao_max": 16.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Faixas de prazo e a alíquota, do prazo mais curto ao mais longo.",
+   "obrigatorio": true,
+   "max_car": 18,
+   "max_valor": 8,
+   "min_itens": 3,
+   "max_itens": 4,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Até 180 dias",
+     "valor": "22,5%"
+    },
+    {
+     "rotulo": "181 a 360 dias",
+     "valor": "20%"
+    },
+    {
+     "rotulo": "361 a 720 dias",
+     "valor": "17,5%"
+    },
+    {
+     "rotulo": "Acima de 720",
+     "valor": "15%"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "O que as barras medem.",
+   "obrigatorio": false,
+   "max_car": 34,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Imposto sobre o rendimento"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Fonte da tabela.",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Receita Federal"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "barra": "tick",
+  "destaque": "ding"
+ },
+ "notas": "Template barras. As barras partem de zero e as diferenças são moderadas: o destaque deve carregar a leitura."
+}

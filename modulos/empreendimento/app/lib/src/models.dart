@@ -294,3 +294,19 @@ class Machine {
 
   bool get collecting => gpu != null || cpu != null;
 }
+
+/// One step of the episode's whole path, demand to final video (`/research/funnel/{ep}`).
+class FunnelStep {
+  FunnelStep.fromJson(Json j)
+    : id = j['id'] as String,
+      nome = j['nome'] as String? ?? j['id'] as String,
+      status = j['status'] as String? ?? 'pending',
+      detail = j['detalhe'] as String? ?? '';
+
+  final String id;
+  final String nome;
+
+  /// ok, warn, running, error or pending.
+  final String status;
+  final String detail;
+}

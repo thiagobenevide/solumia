@@ -1,0 +1,89 @@
+{
+ "id": "termo_liquidez",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Define liquidez como a rapidez com que um investimento vira dinheiro na conta sem perder valor, ligando ao uso da reserva de emergência.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Liquidez é a rapidez com que você transforma um investimento em dinheiro.",
+  "Uma reserva precisa de liquidez diária: dinheiro disponível quando a emergência chega.",
+  "Imóvel tem baixa liquidez: vender leva meses.",
+  "O que é liquidez? É a facilidade de resgatar sem perder valor.",
+  "Liquidez diária significa pedir o resgate hoje e ter o dinheiro hoje ou amanhã."
+ ],
+ "exemplos_nao": [
+  "Compre ações de empresas sólidas.",
+  "A liquidez do mercado caiu em 2008 por causa do pânico.",
+  "Veja o gráfico de rentabilidade."
+ ],
+ "temas": [
+  "reserva_de_emergencia",
+  "investimento"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "o termo definido",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Liquidez"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "definição em linguagem simples",
+   "obrigatorio": true,
+   "max_car": 140,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "A rapidez com que um investimento vira dinheiro na sua conta, sem perder valor no caminho."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "área do termo",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "RESERVA DE EMERGÊNCIA"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "termo"
+ ],
+ "sfx": {},
+ "notas": "Estilo verbete de revista: termo em serifa se a pele permitir."
+}

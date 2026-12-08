@@ -1,0 +1,89 @@
+{
+ "id": "capitulo_exames_rotina",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "aprovada",
+ "comunica": "Abre um capítulo do vídeo sobre prevenção e exames de rotina, com bloco numerado, título e linha de apoio.",
+ "intencoes": [
+  "capitulo",
+  "transicao"
+ ],
+ "exemplos_sim": [
+  "Agora vamos ao capítulo três: o que o exame de sangue revela.",
+  "Passando para a prevenção: quais exames fazer a cada idade.",
+  "Parte dois: os hábitos que mais pesam na saúde do coração.",
+  "Capítulo final: como transformar o que aprendemos em rotina.",
+  "Vamos ao próximo bloco: os mitos mais comuns sobre alimentação."
+ ],
+ "exemplos_nao": [
+  "Cuidado, essa dieta pode fazer mal.",
+  "Se inscreva no canal e ative o sino.",
+  "O colesterol alto atinge 4 em cada 10 adultos."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "calma",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 3,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "03"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O que o check-up revela"
+  },
+  {
+   "nome": "subtitulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 70,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Exames simples que avisam antes dos sintomas"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "titulo"
+ ],
+ "sfx": {
+  "bloco": "whoosh"
+ },
+ "notas": "template capitulo"
+}

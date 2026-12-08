@@ -1,0 +1,102 @@
+{
+ "id": "anel_mes_sem_dinheiro",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Um anel de progresso mostra o percentual do mês gasto, destacando o restante em alerta quando o dinheiro acaba.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "comparacao"
+ ],
+ "exemplos_sim": [
+  "O salário acaba no dia 21: 70% do mês já passou e faltam nove dias no vermelho.",
+  "Em muitas famílias o dinheiro dura só dois terços do mês.",
+  "No dia 20 o dinheiro some, quando o mês ainda tem dez dias.",
+  "Só 60% do mês é coberto pelo salário; o resto é cartão e cheque especial.",
+  "O dinheiro dura 25 dias, mas o mês tem 30: faltam 17% do mês.",
+  "O salário cobre metade do mês e a outra metade vai no crédito."
+ ],
+ "exemplos_nao": [
+  "O IPCA fechou o ano em 4,5%.",
+  "Gaste menos do que ganha.",
+  "Quanto custa um café por dia durante um ano?",
+  "A Selic é a taxa básica de juros."
+ ],
+ "temas": [
+  "salário",
+  "fim do mês",
+  "orçamento"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "percentual",
+   "tipo": "pares",
+   "descricao": "rótulo = o que o anel mede; valor = percentual de 0 a 100",
+   "obrigatorio": true,
+   "max_car": 50,
+   "max_valor": 3,
+   "min_itens": 1,
+   "max_itens": 1,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "do mês já passou quando o dinheiro acaba",
+     "valor": "70"
+    }
+   ]
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "complemento em corpo secundário",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Dinheiro acaba no dia 21"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "título",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O mês é maior que o salário"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "percentual"
+ ],
+ "sfx": {
+  "percentual": "tick",
+  "fim": "stamp"
+ },
+ "notas": ""
+}

@@ -1,0 +1,89 @@
+{
+ "id": "termo_pax_romana",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Define um termo histórico com tipografia de impacto, um filete elegante e uma definição clara, mantendo um respiro sofisticado no layout.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Pax Romana: cerca de 200 anos de estabilidade dentro do império, mantidos por legiões e não por uma paz de verdade.",
+  "Feudo: terra que o senhor dava ao vassalo em troca de fidelidade e serviço militar.",
+  "Satrapia: cada província do Império Persa, governada por um sátrapa em nome do rei.",
+  "Dízimo: a décima parte da colheita que o camponês entregava à Igreja.",
+  "Pólis: a cidade-Estado grega, com cidadãos, leis e território próprios.",
+  "Jihad, no sentido original: esforço, luta, e não só guerra."
+ ],
+ "exemplos_nao": [
+  "A Pax Romana começou com Augusto em 27 a.C.",
+  "Esse termo apareceu várias vezes nos livros.",
+  "O império era muito grande e poderoso."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "O termo definido.",
+   "obrigatorio": true,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Pax Romana"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "A definição em uma ou duas frases.",
+   "obrigatorio": true,
+   "max_car": 160,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Cerca de 200 anos de estabilidade dentro do império, mantida pelas legiões, não por uma paz de verdade."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "Época ou origem do termo.",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Roma, 27 a.C. a 180 d.C."
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "termo"
+ ],
+ "sfx": {
+  "termo": "type"
+ },
+ "notas": "Template termo."
+}

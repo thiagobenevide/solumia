@@ -1,0 +1,124 @@
+{
+ "id": "dois_numeros_horas_trabalho",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Compara o esforço de trabalho necessário para comprar um item entre o passado e o presente, destacando o aumento atual.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "narrativa_passado",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Em 2010 você trabalhava 40 horas para pagar o aluguel, hoje são 62.",
+  "Um botijão de gás custava 3 horas de salário mínimo e agora custa 7.",
+  "Antes, a cesta básica pesava 90 horas de trabalho, hoje pesa 120.",
+  "Para comprar o mesmo celular, a pessoa trabalhava 80 horas e agora trabalha 140.",
+  "A conta de luz levava 5 horas do mês e hoje leva 11.",
+  "Há vinte anos o supermercado custava 18 horas, hoje custa 29."
+ ],
+ "exemplos_nao": [
+  "A inflação subiu em 2022.",
+  "O salário mínimo é reajustado todo ano.",
+  "Comprar um carro custa 120 mil reais.",
+  "Em 2010 o IPCA foi de 5,9% e em 2020 foi de 4,5%."
+ ],
+ "temas": [
+  "inflação",
+  "salário",
+  "poder de compra"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.5,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero_a",
+   "tipo": "numero",
+   "descricao": "horas de trabalho no passado",
+   "obrigatorio": true,
+   "max_car": 8,
+   "max_valor": 8,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "40 h"
+  },
+  {
+   "nome": "numero_b",
+   "tipo": "numero",
+   "descricao": "horas de trabalho hoje",
+   "obrigatorio": true,
+   "max_car": 8,
+   "max_valor": 8,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "62 h"
+  },
+  {
+   "nome": "rotulo_a",
+   "tipo": "texto",
+   "descricao": "época ou situação do primeiro número",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Aluguel em 2010"
+  },
+  {
+   "nome": "rotulo_b",
+   "tipo": "texto",
+   "descricao": "época ou situação do segundo número",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Aluguel hoje"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "o item medido em horas de trabalho",
+   "obrigatorio": false,
+   "max_car": 44,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Horas de trabalho para pagar o aluguel"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero_a",
+  "numero_b"
+ ],
+ "sfx": {
+  "numero_b": "stamp"
+ },
+ "notas": "Template dois_numeros. Medida em horas, não em reais."
+}

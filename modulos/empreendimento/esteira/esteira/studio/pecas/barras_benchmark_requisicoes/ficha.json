@@ -1,0 +1,111 @@
+{
+ "id": "barras_benchmark_requisicoes",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Compara quantas requisições por segundo cada linguagem ou framework aguenta no mesmo teste, em barras em pé que crescem até a campeã.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "No mesmo teste, o Express serve 14 mil requisições por segundo e o Axum passa de 118 mil.",
+  "Comparando quatro servidores: Node, Fastify, Go e Rust, quantas requisições cada um aguenta.",
+  "Na mesma máquina, o Go entregou cinco vezes mais requisições que o Node puro.",
+  "Testamos três bancos com a mesma carga: o Postgres fez 9 mil consultas por segundo, o Redis, 80 mil.",
+  "Cada runtime de JavaScript teve um desempenho bem diferente no benchmark."
+ ],
+ "exemplos_nao": [
+  "Benchmark é um teste que mede o desempenho de um sistema.",
+  "A latência da API caiu de 800 para 200 milissegundos depois do deploy.",
+  "O Rust garante segurança de memória sem coletor de lixo."
+ ],
+ "temas": [
+  "programacao",
+  "desempenho",
+  "benchmark"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Cada tecnologia (rótulo) e o valor medido, do menor para o maior.",
+   "obrigatorio": true,
+   "max_car": 16,
+   "max_valor": 9,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Node (Express)",
+     "valor": "14.800"
+    },
+    {
+     "rotulo": "Node (Fastify)",
+     "valor": "48.200"
+    },
+    {
+     "rotulo": "Go (net/http)",
+     "valor": "71.300"
+    },
+    {
+     "rotulo": "Rust (Axum)",
+     "valor": "118.600"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "O que está sendo medido.",
+   "obrigatorio": false,
+   "max_car": 44,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Requisições por segundo, mesma máquina"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Origem ou condição do teste.",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "teste interno, 4 vCPUs, 64 conexões"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "pop"
+ },
+ "notas": "Dados do exemplo são ilustrativos."
+}

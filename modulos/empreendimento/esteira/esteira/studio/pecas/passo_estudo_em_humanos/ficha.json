@@ -1,0 +1,77 @@
+{
+ "id": "passo_estudo_em_humanos",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Apresenta o primeiro passo para ler uma notícia de saúde: conferir se o estudo foi feito em pessoas, e não só em ratos ou células.",
+ "intencoes": [
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Passo um: veja se o estudo foi feito em pessoas, e não só em ratos.",
+  "Antes de acreditar na manchete, confira em quem foi testado.",
+  "Primeiro passo para ler uma notícia de saúde: descubra se houve teste em humanos.",
+  "Passo dois: olhe o tamanho da amostra, porque dez pessoas não provam nada.",
+  "Passo três: procure se alguém repetiu o resultado em outro estudo."
+ ],
+ "exemplos_nao": [
+  "O estudo publicado em 2021 acompanhou 12 mil pessoas.",
+  "Beba bastante água ao longo do dia.",
+  "O fígado é o maior órgão interno do corpo."
+ ],
+ "temas": [
+  "saude",
+  "estudos",
+  "metodo"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "texto",
+   "descricao": "número do passo",
+   "obrigatorio": true,
+   "max_car": 3,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "1"
+  },
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "o que fazer neste passo",
+   "obrigatorio": true,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Veja se o estudo foi feito em *pessoas*, e não só em ratos ou células."
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "numero": "click"
+ },
+ "notas": ""
+}

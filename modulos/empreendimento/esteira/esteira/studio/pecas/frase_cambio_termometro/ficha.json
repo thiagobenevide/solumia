@@ -1,0 +1,89 @@
+{
+ "id": "frase_cambio_termometro",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Uma frase forte com a palavra-chave em destaque gigante e uma barra que surge como um termômetro, acompanhando o ritmo da fala.",
+ "intencoes": [
+  "citacao",
+  "destaque",
+  "conceito",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "O câmbio é o termômetro da confiança no país.",
+  "O dólar sobe quando o medo cresce.",
+  "Quando o dólar dispara, alguém perdeu a confiança.",
+  "O real não é o problema; a dúvida sobre o futuro é.",
+  "Moeda forte é promessa cumprida."
+ ],
+ "exemplos_nao": [
+  "O dólar fechou a 5,10 reais nesta quarta.",
+  "Compare o dólar de 2015 com o de 2020.",
+  "Veja quanto custa uma viagem a Miami."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "Use *palavra* para marcar a palavra herói.",
+   "obrigatorio": true,
+   "max_car": 110,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O câmbio é o termômetro da *confiança*."
+  },
+  {
+   "nome": "autor",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Regra de bolso dos economistas"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "câmbio"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {},
+ "notas": ""
+}

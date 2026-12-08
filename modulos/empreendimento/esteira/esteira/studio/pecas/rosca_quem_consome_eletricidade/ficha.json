@@ -1,0 +1,106 @@
+{
+ "id": "rosca_quem_consome_eletricidade",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra como o consumo de eletricidade se divide entre indústria, residências, comércio e outros usos, em fatias proporcionais de rosca.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "A indústria consome 37% da eletricidade do Brasil, as casas, 29%.",
+  "De toda a energia elétrica, 29% vai para residências, 18% para comércio.",
+  "Um terço da eletricidade do mundo vai para a indústria pesada.",
+  "O ar-condicionado já responde por 10% da eletricidade global.",
+  "Em casa, 25% da conta de luz vai só para o chuveiro."
+ ],
+ "exemplos_nao": [
+  "O consumo de energia vem crescendo.",
+  "O Brasil quer ampliar a oferta de energia limpa.",
+  "Veja quanto custa cada kWh."
+ ],
+ "temas": [
+  "consumo",
+  "eletricidade"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "rotulo = setor; valor = percentual",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 6,
+   "min_itens": 2,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Indústria",
+     "valor": "37"
+    },
+    {
+     "rotulo": "Residências",
+     "valor": "29"
+    },
+    {
+     "rotulo": "Comércio",
+     "valor": "18"
+    },
+    {
+     "rotulo": "Outros",
+     "valor": "16"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "texto no furo",
+   "obrigatorio": false,
+   "max_car": 14,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "100%"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quem usa a eletricidade"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": "rosca ~62% da altura"
+}

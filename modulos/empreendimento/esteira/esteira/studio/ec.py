@@ -94,6 +94,27 @@ def assemble(id_, d, ecproj, skin=None):
     return re.findall(r"^estouro (.+)$", output, re.M), output
 
 
+def relation_errors(output, where):
+    """Measured relations from `_ec/fim.jsx` (texts overlapping, literal {{placeholder}} on screen) as gate errors.
+    Checked in code so the local LLM gets them for free instead of a paid review finding them."""
+    errors = []
+    overlaps = re.findall(r"^sobrepoe (.+)$", output, re.M)
+    if overlaps:
+        errors.append(f"{where}: textos um sobre o outro com o texto máximo: {overlaps[:4]} (separe-os em "
+                      "células diferentes da caixa com `disposicao`, dê mais `pesos` à célula do texto maior ou "
+                      "reduza o `nivel`)")
+    markers = re.findall(r"^marcador (.+)$", output, re.M)
+    if markers:
+        errors.append(f"{where}: marcador literal {{{{...}}}} aparece na tela em {markers[:4]} (o `conteudo` tem de "
+                      "usar um encaixe que a ficha declara; {{item}} só dentro de um `repetir`)")
+    collisions = re.findall(r"^colide (.+)$", output, re.M)
+    if collisions:
+        errors.append(f"{where}: itens do `repetir` {collisions[:4]} cobrem uns aos outros (células menores que a "
+                      "forma): reduza o `d`/`w` do item, use menos colunas no 9:16 (`vertical`) ou dê mais espaço "
+                      "à caixa do repetir")
+    return errors
+
+
 def frame(ecproj, t, destination, background, scale=0.5):
     """Quadro da comp "Peça" no instante t sobre a cor de fundo da pele, em JPG (metade do tamanho)."""
     with tempfile.TemporaryDirectory(prefix="ecq_") as tmp:
@@ -420,10 +441,11 @@ def prove(id_, card):
                           P.AREA_SAFE)
                 ecproj = Path(tmp) / f"{name_skin}_{fmt.replace(':', 'x')}.ecproj"
                 try:
-                    overflows, _ = assemble(id_, d, ecproj, skin)
+                    overflows, output = assemble(id_, d, ecproj, skin)
                 except (RuntimeError, subprocess.TimeoutExpired) as e:
                     errors.append(f"{name_skin} {fmt}: {str(e)[:300]}")
                     continue
+                errors += relation_errors(output, f"{name_skin} {fmt}")
                 if overflows:
                     hint = (" (itens de `repetir`: reduza o `passo` ou suba o y; no 9:16 use `vertical` no repetir)"
                             if any(re.search(r" \d+$", x) for x in overflows) else

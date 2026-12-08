@@ -1,0 +1,103 @@
+{
+ "id": "grade_cancer_evitavel",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra quantos de cada 100 casos de uma doença poderiam ser evitados, numa grade de 100 pontos que acendem junto com o número.",
+ "intencoes": [
+  "numero",
+  "comparacao",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Cerca de quatro em cada dez casos de câncer poderiam ser evitados com mudanças de hábito.",
+  "De cada cem pessoas com hipertensão, quase metade não sabe que tem.",
+  "Uma em cada cinco mortes no mundo está ligada à alimentação ruim.",
+  "De cada cem fumantes, só três a cinco largam o cigarro sem ajuda.",
+  "Trinta por cento dos adultos dormem menos do que deveriam."
+ ],
+ "exemplos_nao": [
+  "O estudo acompanhou 4 mil voluntários por dez anos.",
+  "O remédio custa 45 reais na farmácia.",
+  "Em 1990 eram 12 por cento e hoje são 31 por cento."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "porcentagem de 1 a 100; define quantos pontos acendem",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 6,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "40%"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "o que a porcentagem mede",
+   "obrigatorio": true,
+   "max_car": 45,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "dos casos de câncer são evitáveis"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "apoio curto",
+   "obrigatorio": false,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Tabaco, álcool, peso e sedentarismo puxam a lista."
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada miúda",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Prevenção"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {
+  "numero": "tick"
+ },
+ "notas": ""
+}

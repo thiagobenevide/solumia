@@ -870,6 +870,12 @@ def apply(project, redo=False):
                 events.warning(a)
         else:
             spans, missing = decide(sentences, words)
+        from esteira import voice_commands
+        commands = voice_commands.find(words)  # "IA, monta ..." leaves the edit, kept as an action
+        if commands:
+            spans = voice_commands.cut_out(spans, words, commands)
+            print(f"  {len(commands)} spoken command(s) for the AI (./dark commands <ep>)")
+        voice_commands.save(project, commands)
         doubts = review_with_llm(spans, sentences)
         print(f"  {len(spans)} trechos; {len(doubts)} dúvidas revisadas pelo LLM local")
         _duplicates(spans, _tokens(words))

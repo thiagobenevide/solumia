@@ -1,0 +1,121 @@
+{
+ "id": "dois_numeros_juro_vs_cet",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Contrapõe a taxa de juros anunciada de um empréstimo ao custo efetivo total real, com o CET em destaque para mostrar o que o contrato esconde.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "O banco anuncia 1,9% ao mês, mas o custo efetivo total chega a 3,1% ao mês.",
+  "A taxa de juros do contrato é uma coisa, o CET com seguro e tarifas é outra bem maior.",
+  "Você vê 24% ao ano na propaganda e paga 41% ao ano no CET.",
+  "O juro anunciado de 2,2% vira 3,4% quando entram IOF, seguro e tarifa de cadastro.",
+  "Compare sempre o CET: 1,5% de juro virou 2,6% de custo real."
+ ],
+ "exemplos_nao": [
+  "O Banco Central fixa a Selic a cada 45 dias.",
+  "Em 2015 o CET passou a ser obrigatório nos contratos.",
+  "Quanto custa pegar um empréstimo de R$ 10 mil?"
+ ],
+ "temas": [
+  "financas",
+  "credito",
+  "emprestimo"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero_a",
+   "tipo": "numero",
+   "descricao": "juro anunciado",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 10,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "1,9%"
+  },
+  {
+   "nome": "numero_b",
+   "tipo": "numero",
+   "descricao": "CET, custo real",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 10,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "3,1%"
+  },
+  {
+   "nome": "rotulo_a",
+   "tipo": "texto",
+   "descricao": "o que o primeiro mede",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "juro anunciado ao mês"
+  },
+  {
+   "nome": "rotulo_b",
+   "tipo": "texto",
+   "descricao": "o que o segundo mede",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "CET: custo real ao mês"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "tipo de crédito",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Empréstimo pessoal"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero_a",
+  "numero_b"
+ ],
+ "sfx": {
+  "numero_b": "stamp"
+ },
+ "notas": ""
+}

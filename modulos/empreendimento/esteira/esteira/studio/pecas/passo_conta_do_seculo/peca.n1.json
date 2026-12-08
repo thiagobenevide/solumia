@@ -1,0 +1,122 @@
+{
+ "fundo_tela_cheia": "tela",
+ "elementos": [
+  {
+   "tipo": "caixa",
+   "nome": "Centro",
+   "regiao": "centro",
+   "disposicao": "fluxo",
+   "pesos": [
+    0.35,
+    1
+   ],
+   "espaco": 0.05,
+   "alinhar": "centro",
+   "filhos": [
+    {
+     "tipo": "caixa",
+     "nome": "Marcador",
+     "disposicao": "camadas",
+     "filhos": [
+      {
+       "tipo": "elipse",
+       "nome": "Circulo",
+       "d": 0.3,
+       "cor": "destaque",
+       "vertical": {
+        "d": 0.26
+       }
+      },
+      {
+       "tipo": "texto",
+       "nome": "Numero",
+       "conteudo": "{{numero}}",
+       "nivel": "numero",
+       "fonte": "fD",
+       "peso": 800,
+       "cor": "fundo",
+       "alinhar": "centro",
+       "tam": 0.3
+      }
+     ]
+    },
+    {
+     "tipo": "caixa",
+     "nome": "Texto",
+     "disposicao": "coluna",
+     "pesos": [
+      0.4,
+      1.0,
+      1.5
+     ],
+     "espaco": 0.015,
+     "alinhar": "centro",
+     "filhos": [
+      {
+       "tipo": "texto",
+       "nome": "Kicker",
+       "conteudo": "Passo",
+       "nivel": "rotulo",
+       "cor": "destaque",
+       "peso": 700,
+       "caps": true,
+       "tracking": 120
+      },
+      {
+       "tipo": "texto",
+       "nome": "Frase",
+       "conteudo": "{{frase}}",
+       "nivel": "corpo",
+       "fonte": "fD",
+       "peso": 400,
+       "tam": 0.05
+      },
+      {
+       "nome": "Frase_Destaque",
+       "tipo": "retangulo",
+       "h": 0.03,
+       "cor": "destaque",
+       "w": 0.3
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "animacoes": [
+  {
+   "anim": "entrar",
+   "alvo": "Circulo",
+   "de": "escala",
+   "t": 1.8,
+   "dur": 0.2
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Numero",
+   "de": "escala",
+   "t": 0.1,
+   "dur": 0.5
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Kicker",
+   "de": "aparecer",
+   "t": 0.3,
+   "dur": "0.4v"
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Frase",
+   "de": "aparecer",
+   "t": 0.9,
+   "dur": 0.8
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Frase_Destaque",
+   "de": "aparecer",
+   "t": 1.8
+  }
+ ]
+}

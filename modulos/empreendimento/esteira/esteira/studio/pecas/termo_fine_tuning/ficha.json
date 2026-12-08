@@ -1,0 +1,90 @@
+{
+ "id": "termo_fine_tuning",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Define um termo técnico de IA em verbete: o termo gigante, um traço e a definição em linguagem simples.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Fine-tuning é ensinar um modelo já treinado a fazer bem uma tarefa específica.",
+  "Token é o pedaço de texto que o modelo lê e cobra.",
+  "Embedding é transformar uma palavra em números que guardam o sentido.",
+  "Prompt é a instrução que você escreve para o modelo.",
+  "Latência é o tempo entre pedir e receber a resposta.",
+  "Agente é uma IA que executa passos sozinha para chegar a um objetivo."
+ ],
+ "exemplos_nao": [
+  "A IA ficou mais barata em 2024.",
+  "Você sabe o que é um modelo?",
+  "Passo 1: escolha o modelo."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 20,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fine-tuning"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 130,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Ensinar um modelo já treinado a fazer bem uma tarefa específica, com poucos exemplos."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Glossário de IA"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "termo",
+  "definicao"
+ ],
+ "sfx": {
+  "termo": "stamp"
+ },
+ "notas": "template termo"
+}

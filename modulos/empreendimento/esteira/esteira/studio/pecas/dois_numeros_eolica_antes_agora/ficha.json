@@ -1,0 +1,122 @@
+{
+ "id": "dois_numeros_eolica_antes_agora",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra quanto uma medida de energia ou clima mudou entre dois momentos, com o primeiro número discreto e o segundo grande, como revelação.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "narrativa_passado",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Em 2010 o Brasil tinha cerca de 1 gigawatt de energia eólica; hoje passa de 30.",
+  "Há 20 anos a energia solar quase não aparecia na matriz; hoje responde por cerca de 1 em cada 7 watts instalados.",
+  "A capacidade solar instalada saltou de quase zero para dezenas de gigawatts em poucos anos.",
+  "O preço do painel solar caiu mais de 80% em uma década.",
+  "As emissões por habitante eram uma coisa em 1990 e outra bem diferente hoje.",
+  "Em 2000 o carro elétrico era raridade; hoje são milhões vendidos por ano."
+ ],
+ "exemplos_nao": [
+  "Compare três tipos de energia.",
+  "Qual é a meta do Brasil para 2030?",
+  "Obrigado por assistir até aqui."
+ ],
+ "temas": [
+  "matriz energetica",
+  "renovaveis"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "A pergunta sobre a mudança.",
+   "obrigatorio": false,
+   "max_car": 70,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quanto cresceu a energia eólica no Brasil?"
+  },
+  {
+   "nome": "numero_a",
+   "tipo": "numero",
+   "descricao": "O valor do passado.",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 8,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "1"
+  },
+  {
+   "nome": "rotulo_a",
+   "tipo": "texto",
+   "descricao": "Época e unidade do primeiro valor.",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "GW em 2010"
+  },
+  {
+   "nome": "numero_b",
+   "tipo": "numero",
+   "descricao": "O valor atual, em destaque.",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 8,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "30"
+  },
+  {
+   "nome": "rotulo_b",
+   "tipo": "texto",
+   "descricao": "Época e unidade do segundo valor.",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "GW hoje"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero_b"
+ ],
+ "sfx": {
+  "numero_a": "tick",
+  "numero_b": "boom"
+ },
+ "notas": "Os dois números devem ter a mesma unidade."
+}

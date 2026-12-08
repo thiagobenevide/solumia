@@ -1,0 +1,101 @@
+{
+ "id": "linha_pib_pandemia_vai_volta",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Conta em marcos de ano e variação como o PIB brasileiro caiu na pandemia e se recuperou, com o marco de maior contraste em destaque.",
+ "intencoes": [
+  "narrativa_passado",
+  "dado_temporal",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "O PIB cresceu 1,2% em 2019, caiu 3,3% em 2020 e subiu 4,8% em 2021.",
+  "Em 2015 e 2016 o Brasil teve duas quedas seguidas do PIB.",
+  "De 2014 a 2022, o PIB foi de queda a queda e depois recuperação.",
+  "A economia travou em 2020 e voltou ao nível anterior só em 2021.",
+  "Cada ano mostra um passo da recessão até a retomada."
+ ],
+ "exemplos_nao": [
+  "O PIB do Brasil é de 10 trilhões de reais.",
+  "Compare o PIB de São Paulo e o de Minas Gerais.",
+  "O que é recessão técnica?"
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Valor é o ano ou a variação; rótulo o que aconteceu.",
+   "obrigatorio": true,
+   "max_car": 60,
+   "max_valor": 8,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "PIB cresce 1,2%",
+     "valor": "2019"
+    },
+    {
+     "rotulo": "PIB cai 3,3%",
+     "valor": "2020"
+    },
+    {
+     "rotulo": "PIB sobe 4,8%",
+     "valor": "2021"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "PIB na pandemia"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: IBGE"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": ""
+}

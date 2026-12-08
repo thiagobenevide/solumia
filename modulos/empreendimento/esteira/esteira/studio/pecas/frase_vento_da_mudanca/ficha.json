@@ -1,0 +1,94 @@
+{
+ "id": "frase_vento_da_mudanca",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Destaca uma frase histórica com tipografia elegante de livro, usando uma barra de destaque e um layout minimalista que prioriza o respiro e a leitura.",
+ "intencoes": [
+  "citacao",
+  "destaque",
+  "pergunta",
+  "chamada",
+  "alerta",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "O vento da mudança está soprando por este continente, disse Macmillan na África do Sul em 1960.",
+  "Liberdade, igualdade, fraternidade foi o lema da Revolução Francesa.",
+  "De Stettin, no Báltico, a Trieste, no Adriático, uma cortina de ferro desceu sobre o continente.",
+  "Não pergunte o que seu país pode fazer por você, disse Kennedy em 1961.",
+  "Sr. Gorbachev, derrube este muro, pediu Reagan em 1987."
+ ],
+ "exemplos_nao": [
+  "A guerra durou quatro anos e deixou milhões de mortos.",
+  "Os países se uniram em duas alianças militares.",
+  "Compare o PIB das duas superpotências."
+ ],
+ "temas": [
+  "discursos",
+  "independencias"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "a frase em si, sem aspas",
+   "obrigatorio": true,
+   "max_car": 110,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O vento da mudança está soprando por este continente"
+  },
+  {
+   "nome": "autor",
+   "tipo": "texto",
+   "descricao": "quem disse, com ano",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Harold Macmillan, 1960"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "lugar ou contexto, em caixa alta",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Cidade do Cabo"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {},
+ "notas": ""
+}

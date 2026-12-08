@@ -1,0 +1,108 @@
+{
+ "id": "ranking_velocidades_cosmicas",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Ordena velocidades do cotidiano ao espaço (avião, ISS, Parker) em barras deitadas, mostrando o quanto o espaço é mais rápido.",
+ "intencoes": [
+  "comparacao",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "Um avião voa a 900 km/h, a Estação Espacial a 28 mil e a sonda Parker a 690 mil por hora.",
+  "A bala de um rifle chega a 3.600 km/h, bem lenta perto da Estação Espacial.",
+  "A Terra anda a 107 mil km/h em volta do Sol, e você nem sente.",
+  "Comparando: Voyager 1, 61 mil km/h; Parker, 690 mil.",
+  "De longe, a velocidade mais alta de uma nave é a da Parker Solar Probe."
+ ],
+ "exemplos_nao": [
+  "A luz percorre 300 mil km por segundo.",
+  "Júpiter gira em dez horas.",
+  "Quanto tempo leva uma viagem a Marte?"
+ ],
+ "temas": [
+  "astronomia",
+  "velocidade",
+  "missões"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Objeto e velocidade em mil km/h, só o número",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 8,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Sonda Parker",
+     "valor": "690"
+    },
+    {
+     "rotulo": "Terra em órbita",
+     "valor": "107"
+    },
+    {
+     "rotulo": "Estação Espacial",
+     "valor": "28"
+    },
+    {
+     "rotulo": "Avião comercial",
+     "valor": "0,9"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título com unidade",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Velocidade em mil km/h"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Fonte",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: NASA"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "barra": "whoosh"
+ },
+ "notas": ""
+}

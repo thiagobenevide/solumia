@@ -1,0 +1,105 @@
+{
+ "id": "geo_grade_gasto_militar",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Uma grade de 100 pontos em que os primeiros acendem mostra quantos de cada 100 dólares ou unidades pertencem a um único país, ao lado do número.",
+ "intencoes": [
+  "numero",
+  "comparacao",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "De cada 100 dólares gastos com defesa no mundo, 37 saem dos Estados Unidos.",
+  "Dos 100 barris de petróleo que cruzam o mar, 21 passam por um único estreito.",
+  "Em cada 100 chips avançados, 90 vêm de uma só ilha.",
+  "De cada 100 pessoas no mundo, 18 vivem na Índia.",
+  "A cada 100 toneladas de terras raras, 60 são extraídas por um só país."
+ ],
+ "exemplos_nao": [
+  "A população era de 1 bilhão em 1980 e é de 1,4 bilhão agora.",
+  "Quatro etapas do plano de paz.",
+  "Qual país tem mais soldados?"
+ ],
+ "temas": [
+  "geopolitica",
+  "defesa",
+  "concentração"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 6,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "37"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "em cada 100 dólares de defesa no mundo"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Os nove países seguintes somam menos."
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "GASTO MILITAR"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {},
+ "notas": "Template percentual_grade. Difere de geo_cem_habitantes pelo tema de concentração, não de habitantes."
+}

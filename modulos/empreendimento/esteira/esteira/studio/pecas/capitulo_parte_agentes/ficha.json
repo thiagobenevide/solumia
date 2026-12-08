@@ -1,0 +1,90 @@
+{
+ "id": "capitulo_parte_agentes",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Abre uma nova parte do vídeo com um número gigante de capítulo, título e uma linha de apoio.",
+ "intencoes": [
+  "capitulo",
+  "transicao"
+ ],
+ "exemplos_sim": [
+  "Parte 2: quando a IA deixa de responder e passa a agir.",
+  "Capítulo 3: quanto custa pensar.",
+  "Agora, o lado que ninguém mostra: o custo.",
+  "Primeira parte: como tudo começou.",
+  "Última parte: o que fazer com isso na segunda-feira.",
+  "Vamos para o capítulo 4: os agentes."
+ ],
+ "exemplos_nao": [
+  "A IA custa caro.",
+  "O número de usuários passou de 100 milhões.",
+  "Se inscreva no canal."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 2.5,
+ "duracao_max": 5.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 3,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "02"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quando a IA passa a agir"
+  },
+  {
+   "nome": "subtitulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 70,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Do chat ao agente que executa tarefas"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "titulo"
+ ],
+ "sfx": {
+  "numero": "whoosh"
+ },
+ "notas": "template capitulo"
+}

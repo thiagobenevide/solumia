@@ -1,0 +1,80 @@
+{
+ "id": "pergunta_erp_fora_do_ar",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Pergunta ao espectador se o checkout continua vendendo quando o ERP cai, para abrir o tema de integração síncrona, timeout e degradação elegante.",
+ "intencoes": [
+  "pergunta",
+  "chamada",
+  "destaque"
+ ],
+ "exemplos_sim": [
+  "Se o ERP cair às nove da manhã, o seu checkout continua vendendo?",
+  "E se o sistema de estoque ficar fora do ar, o que acontece com o pedido do cliente?",
+  "Sua loja aguenta uma hora sem o ERP respondendo?",
+  "O que o cliente vê quando o seu serviço de pagamento demora trinta segundos?",
+  "Se um serviço cai, o resto do sistema cai junto ou segue funcionando?"
+ ],
+ "exemplos_nao": [
+  "O ERP é o sistema que controla estoque, financeiro e faturamento.",
+  "Existem duas formas de integrar com um ERP: síncrona e assíncrona.",
+  "Em 2021 a empresa trocou o ERP e demorou oito meses."
+ ],
+ "temas": [
+  "arquitetura de software",
+  "integração",
+  "ERP",
+  "resiliência"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "urgente"
+ ],
+ "energia": "media",
+ "peso": "texto",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pergunta",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 110,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Se o ERP cair às 9h, o seu checkout continua vendendo?"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Teste de falha"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pergunta"
+ ],
+ "sfx": {},
+ "notas": ""
+}

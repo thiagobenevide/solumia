@@ -1,0 +1,98 @@
+{
+ "id": "anel_payout_do_lucro",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Que parte do lucro de uma empresa vira dividendo, num anel que preenche e deixa a parte retida à vista, com o número contando por último.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "comparacao"
+ ],
+ "exemplos_sim": [
+  "Quanto do lucro a empresa realmente entrega ao acionista?",
+  "Uma empresa lucrou cem e pagou sessenta: o payout é de 60%.",
+  "Nem todo lucro vira dividendo: parte fica na empresa para investir.",
+  "Esse percentual do lucro que vai para o seu bolso se chama payout.",
+  "De cada cem reais de lucro, quanto chega até você como dividendo?"
+ ],
+ "exemplos_nao": [
+  "O dividendo sai da conta da empresa na data de pagamento.",
+  "A ação subiu 20% no ano.",
+  "O lucro líquido foi de 3 bilhões de reais."
+ ],
+ "temas": [
+  "dividendos",
+  "payout"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "percentual",
+   "tipo": "pares",
+   "descricao": "um par: rótulo do que mede e o percentual (0 a 100)",
+   "obrigatorio": true,
+   "max_car": 32,
+   "max_valor": 5,
+   "min_itens": 1,
+   "max_itens": 2,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "do lucro vira dividendo",
+     "valor": "60"
+    }
+   ]
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "observação ou exemplo",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Exemplo ilustrativo de empresa madura"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "a pergunta",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quanto do lucro vira dividendo?"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "percentual"
+ ],
+ "sfx": {
+  "percentual": "shimmer"
+ },
+ "notas": ""
+}

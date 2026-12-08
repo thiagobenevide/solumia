@@ -1,0 +1,114 @@
+{
+ "id": "linha_plantao_madrugada",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Uma linha do tempo rítmica que narra a madrugada, destacando o salto temporal com um trilho contínuo e o impacto do último marco.",
+ "intencoes": [
+  "narrativa_passado",
+  "dado_temporal",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Às duas e treze o celular apita, às duas e vinte você já está de notebook na cama.",
+  "O plantão começa com um alerta no meio da madrugada e só termina com o sol nascendo.",
+  "Quem faz on-call conhece essa sequência: alerta, café, rollback e reunião às nove.",
+  "Às três da manhã o sistema voltou, mas às nove você ainda precisa estar na daily.",
+  "Essa foi a madrugada em que o banco de dados travou e ninguém dormiu direito.",
+  "Veja como uma queda de produção se desenrola, hora a hora."
+ ],
+ "exemplos_nao": [
+  "Em 1969 o homem chegou à Lua depois de uma longa viagem.",
+  "DevOps é a cultura que une desenvolvimento e operações.",
+  "Os salários de plantão variam de empresa para empresa."
+ ],
+ "temas": [
+  "devops",
+  "plantao",
+  "rotina"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 14.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Horário em destaque (rótulo) e o que acontece (valor), em ordem",
+   "obrigatorio": true,
+   "max_car": 8,
+   "max_valor": 50,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "02:13",
+     "valor": "O alerta dispara no celular"
+    },
+    {
+     "rotulo": "02:20",
+     "valor": "Notebook aberto, ainda na cama"
+    },
+    {
+     "rotulo": "02:48",
+     "valor": "Acha a mudança que quebrou"
+    },
+    {
+     "rotulo": "03:05",
+     "valor": "Rollback feito, tudo volta"
+    },
+    {
+     "rotulo": "09:00",
+     "valor": "Daily como se nada tivesse acontecido"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título curto",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Uma madrugada de plantão"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Nota discreta",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Relato típico de on-call"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "pares": "tick"
+ },
+ "notas": "Template linha_do_tempo; o horário faz o papel da data."
+}

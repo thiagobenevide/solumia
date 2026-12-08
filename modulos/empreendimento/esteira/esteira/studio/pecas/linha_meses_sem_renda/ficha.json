@@ -1,0 +1,106 @@
+{
+ "id": "linha_meses_sem_renda",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Conta em marcos de tempo o que acontece com as contas e com a reserva a cada mês depois de perder a renda, até o dinheiro acabar.",
+ "intencoes": [
+  "narrativa_passado",
+  "dado_temporal",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Na primeira semana sem salário você corta o que dá; no terceiro mês, a reserva já está pela metade.",
+  "Perdeu o emprego: veja o que acontece do primeiro dia ao sexto mês.",
+  "No mês 1 você paga tudo, no mês 3 começa a escolher quem pagar.",
+  "Sem reserva, a primeira conta atrasa na semana 2.",
+  "Do dia da demissão até o dinheiro acabar, são só alguns meses."
+ ],
+ "exemplos_nao": [
+  "A reserva ideal cobre seis meses de gastos.",
+  "Em 2020 o desemprego chegou a 14%.",
+  "Guarde um pouco todo mês."
+ ],
+ "temas": [
+  "reserva de emergência",
+  "desemprego"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "quando e o que acontece",
+   "obrigatorio": true,
+   "max_car": 14,
+   "max_valor": 40,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Semana 1",
+     "valor": "Corta assinaturas e extras"
+    },
+    {
+     "rotulo": "Mês 1",
+     "valor": "Paga só o essencial"
+    },
+    {
+     "rotulo": "Mês 3",
+     "valor": "Reserva pela metade"
+    },
+    {
+     "rotulo": "Mês 6",
+     "valor": "Reserva acaba"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 44,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Sem salário, mês a mês"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Simulação com gastos fixos de 3 mil reais"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": ""
+}

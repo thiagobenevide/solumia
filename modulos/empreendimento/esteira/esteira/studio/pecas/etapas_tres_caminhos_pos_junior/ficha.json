@@ -1,0 +1,96 @@
+{
+ "id": "etapas_tres_caminhos_pos_junior",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Apresenta três caminhos que o profissional pode seguir depois do primeiro emprego em tecnologia, cada um com o que faz no dia a dia.",
+ "intencoes": [
+  "lista",
+  "conceito",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Depois de uns dois anos como júnior, você já pode escolher entre backend, dados e DevOps.",
+  "Quem gosta de regra de negócio e API costuma ir para o backend.",
+  "Quem prefere números e perguntas abertas olha para a área de dados.",
+  "Se o seu prazer é ver o sistema rodando estável, DevOps é o caminho.",
+  "Não existe trilha melhor. Existe a que combina com o tipo de problema que você gosta de resolver."
+ ],
+ "exemplos_nao": [
+  "O primeiro passo é montar um portfólio com três projetos.",
+  "Depois de júnior, vem pleno, sênior e tech lead.",
+  "Os cursos de DevOps custam, em média, R$ 800."
+ ],
+ "temas": [
+  "carreira",
+  "especialização",
+  "backend",
+  "dados",
+  "devops"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "Três caminhos; cada item começa com o nome, dois-pontos e uma frase curta.",
+   "obrigatorio": true,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 2,
+   "max_itens": 4,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Backend: constrói APIs e regras de negócio",
+    "Dados: transforma números em decisões",
+    "DevOps: mantém o sistema no ar e estável"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título curto no alto.",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Três caminhos depois do júnior"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Observação em letra pequena.",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Há outras trilhas, como mobile e segurança"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": ""
+}

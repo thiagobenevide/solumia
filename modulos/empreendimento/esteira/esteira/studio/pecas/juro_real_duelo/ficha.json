@@ -1,0 +1,120 @@
+{
+ "id": "juro_real_duelo",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Compara o rendimento no papel com o ganho real, destacando o valor final através de uma hierarquia visual dramática.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Rendeu 10%, mas a inflação levou 4%: sobraram 6%.",
+  "A poupança rendeu 6% e o Tesouro rendeu 11% no mesmo ano.",
+  "Em 2015 a taxa era 14%, hoje é 10%.",
+  "A renda fixa rendeu 9% contra 21% da bolsa.",
+  "Aos 25 anos ele tinha 5 mil reais; aos 35, tinha 90 mil.",
+  "O CDB paga 12% por ano, e o ganho real é de 6%."
+ ],
+ "exemplos_nao": [
+  "A taxa de juros sobe quando a inflação sobe.",
+  "Compare três fundos: A, B e C.",
+  "Apenas 3% dos brasileiros investem em bolsa."
+ ],
+ "temas": [
+  "investimentos",
+  "renda fixa",
+  "inflação"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero_a",
+   "tipo": "numero",
+   "descricao": "primeiro valor, o ponto de partida ou o ganho no papel",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 12,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "10%"
+  },
+  {
+   "nome": "numero_b",
+   "tipo": "numero",
+   "descricao": "segundo valor, o que sobra ou o ponto de chegada",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 12,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "6%"
+  },
+  {
+   "nome": "rotulo_a",
+   "tipo": "texto",
+   "descricao": "o que o primeiro mede, em caixa alta",
+   "obrigatorio": false,
+   "max_car": 26,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "RENDIMENTO NO PAPEL"
+  },
+  {
+   "nome": "rotulo_b",
+   "tipo": "texto",
+   "descricao": "o que o segundo mede, em caixa alta",
+   "obrigatorio": false,
+   "max_car": 26,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "GANHO REAL"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "etiqueta curta no topo",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "DEPOIS DA INFLAÇÃO"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero_a",
+  "numero_b"
+ ],
+ "sfx": {},
+ "notas": ""
+}

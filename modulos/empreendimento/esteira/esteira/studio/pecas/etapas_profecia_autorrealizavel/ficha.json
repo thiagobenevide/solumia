@@ -1,0 +1,96 @@
+{
+ "id": "etapas_profecia_autorrealizavel",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Explica em quatro etapas como uma crença falsa muda o comportamento até ser confirmada, a profecia autorrealizável.",
+ "intencoes": [
+  "processo",
+  "lista",
+  "conceito",
+  "narrativa_passado"
+ ],
+ "exemplos_sim": [
+  "Primeiro a crença, depois o comportamento, depois a reação, até a prova.",
+  "O professor acha que o aluno é fraco, cobra menos, o aluno rende menos e a nota confirma.",
+  "Você acha que vai ser rejeitado, chega tenso, a conversa trava e você se sente rejeitado.",
+  "O boato do banco quebrando faz todos sacarem e o banco quebra de verdade.",
+  "Assim a profecia se realiza: a crença cria o fato."
+ ],
+ "exemplos_nao": [
+  "Rosenthal pesquisou o efeito Pigmalião em 1968.",
+  "Quantos por cento dos alunos mudam de nota?",
+  "Evite pensamentos negativos em três passos."
+ ],
+ "temas": [
+  "psicologia",
+  "profecia autorrealizável",
+  "expectativas"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "Cada etapa do ciclo, em ordem.",
+   "obrigatorio": true,
+   "max_car": 56,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 4,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Crença: acho que vou ser rejeitado",
+    "Comportamento: chego tenso e fechado",
+    "Reação: o outro se afasta",
+    "Prova: viu, eu estava certo"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título.",
+   "obrigatorio": false,
+   "max_car": 46,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Como a profecia se realiza"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Fonte ou autor.",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Robert Merton, 1948"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": ""
+}

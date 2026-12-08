@@ -1,0 +1,95 @@
+{
+ "id": "frase_curto_vs_legivel",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Frase de contraste sobre código: o que importa não é o código ser curto, e sim ser rápido de ler por outra pessoa.",
+ "intencoes": [
+  "citacao",
+  "destaque",
+  "conceito",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "Código bom não é o que tem menos linhas, é o que se lê mais rápido.",
+  "Esperto demais é o oposto de manutenível: ninguém quer decifrar sua gambiarra.",
+  "Você escreve o código uma vez e outras pessoas o leem cem.",
+  "Não otimize para quem escreve, otimize para quem vai ler às duas da manhã durante um incidente.",
+  "O nome da variável é a documentação que nunca fica desatualizada."
+ ],
+ "exemplos_nao": [
+  "Refatorar é reorganizar o código sem mudar o comportamento.",
+  "Esse arquivo tem 340 linhas.",
+  "Python usa indentação para delimitar blocos."
+ ],
+ "temas": [
+  "programacao",
+  "boas_praticas",
+  "legibilidade"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "texto",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "frase com as palavras do contraste entre asteriscos",
+   "obrigatorio": true,
+   "max_car": 120,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Código bom não é o que tem *menos linhas*, é o que se lê *mais rápido*."
+  },
+  {
+   "nome": "autor",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Princípio de legibilidade"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "CURTO × LEGÍVEL"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {
+  "frase": "swoosh"
+ },
+ "notas": ""
+}

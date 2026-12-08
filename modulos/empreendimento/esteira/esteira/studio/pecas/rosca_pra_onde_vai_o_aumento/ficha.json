@@ -1,0 +1,109 @@
+{
+ "id": "rosca_pra_onde_vai_o_aumento",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "A rosca divide o valor entre o que a inflação e o imposto levam e o que realmente sobra.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "Do aumento de 500 reais, mais da metade foi comida pela inflação e só 150 sobraram.",
+  "Quando o salário sobe, o preço sobe junto, e a rosca mostra o que sobra de verdade.",
+  "De cada reajuste, uma parte vai para o imposto, outra para a inflação e a sobra é pequena.",
+  "O aumento de 8% virou 2% de ganho real depois da inflação e do desconto.",
+  "Seu aumento de 400 reais não chegou inteiro: o leão pegou um pedaço e os preços, outro.",
+  "Veja o destino do aumento: 55% inflação, 15% imposto e 30% sobra."
+ ],
+ "exemplos_nao": [
+  "O dólar fechou em alta.",
+  "Para ganhar mais, comece estudando uma habilidade nova.",
+  "O consumo das famílias é 60% do PIB.",
+  "Quanto você ganha por hora?"
+ ],
+ "temas": [
+  "salário",
+  "aumento",
+  "inflação",
+  "imposto"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "rótulo = destino; valor = fatia em % (a última é a que sobra)",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 6,
+   "min_itens": 2,
+   "max_itens": 4,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Inflação",
+     "valor": "55"
+    },
+    {
+     "rotulo": "Imposto",
+     "valor": "15"
+    },
+    {
+     "rotulo": "Sobra",
+     "valor": "30"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "valor do aumento, no furo",
+   "obrigatorio": false,
+   "max_car": 16,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "R$ 500"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "título",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Para onde vai o seu aumento"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "swoosh"
+ },
+ "notas": ""
+}

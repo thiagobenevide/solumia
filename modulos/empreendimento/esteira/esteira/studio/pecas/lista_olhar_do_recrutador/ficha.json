@@ -1,0 +1,97 @@
+{
+ "id": "lista_olhar_do_recrutador",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "O que o recrutador olha em um currículo nos primeiros segundos, em uma lista curta de itens na ordem em que são lidos.",
+ "intencoes": [
+  "lista",
+  "processo",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "O recrutador olha o cargo atual, a empresa, o tempo de casa e a formação.",
+  "Em seis segundos de currículo, só esses itens contam.",
+  "Veja o que o recrutador lê primeiro no seu currículo.",
+  "Três coisas que o currículo precisa mostrar logo no topo.",
+  "Antes de ler os detalhes, ele procura resultado, cargo e período."
+ ],
+ "exemplos_nao": [
+  "Currículo com foto é errado.",
+  "O recrutador ganha 5 mil reais.",
+  "Faça uma lista de tarefas diárias."
+ ],
+ "temas": [
+  "currículo",
+  "carreira",
+  "entrevista"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "Itens na ordem de leitura",
+   "obrigatorio": true,
+   "max_car": 42,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Cargo atual",
+    "Empresa e tempo de casa",
+    "Resultados em números",
+    "Formação"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O que o recrutador lê primeiro"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Ordem de leitura"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "itens": "pop"
+ },
+ "notas": ""
+}

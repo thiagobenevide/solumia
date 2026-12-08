@@ -12,8 +12,9 @@ Talks to the esteira JSON API (`modulos/empreendimento/esteira/esteira/web/api.p
   `monitor_tab` (+ `graph.dart`, `time_series.dart`), `processes_tab` (+ `ProcessScreen`), `library_tab`, `costs_tab`,
   `factory_tab` (live factory panel: Claude ideas → local LLM N1 → gate → review → library, thumbnails),
   `dataset_tab` (Craft Apps dataset, adapters and backup), `options_tab`.
-- `lib/src/screens/episode/episode_screen.dart`: episode tabs → `general_tab`, `script_tab`, `cuts_tab`,
-  `scenes_tab`, `graphics_tab`, `thumbs_tab`, `final_video`.
+- `lib/src/screens/episode/episode_screen.dart`: `funnel.dart` on top (whole path demand → final video, from
+  `/api/v1/research/funnel/{ep}` in `web/api_research.py`), then episode tabs → `general_tab`, `script_tab`,
+  `cuts_tab`, `scenes_tab`, `graphics_tab`, `thumbs_tab`, `final_video`.
 - `lib/src/screens/editor/`: graphics/thumbnail editor (`editor_screen.dart` is the largest file, ~950 lines: read
   it in parts; `fields.dart` are the form fields).
 - `lib/src/studio/`: Studio (motion graphics pieces, styles, factory, production): `studio_tab`, `style_screen` +

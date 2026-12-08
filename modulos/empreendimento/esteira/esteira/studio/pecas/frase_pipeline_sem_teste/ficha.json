@@ -1,0 +1,95 @@
+{
+ "id": "frase_pipeline_sem_teste",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Aviso curto e forte: um pipeline sem testes de dados é uma aposta agendada, que falha em silêncio quando ninguém está olhando.",
+ "intencoes": [
+  "citacao",
+  "destaque",
+  "alerta",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Pipeline sem teste não é pipeline, é aposta com agendamento.",
+  "Dado sem dono é dado sem confiança.",
+  "Se ninguém monitora, o erro não some: ele só vira relatório.",
+  "O erro mais caro de dados é o que passa em silêncio.",
+  "Um pipeline que nunca falha é suspeito: talvez ninguém esteja olhando."
+ ],
+ "exemplos_nao": [
+  "Seis passos para montar uma tabela fato no modelo estrela.",
+  "A consulta caiu de 38 segundos para 40 milissegundos.",
+  "Nesta etapa os dados brutos entram no data lake."
+ ],
+ "temas": [
+  "qualidade de dados",
+  "testes",
+  "observabilidade"
+ ],
+ "neutra": true,
+ "tom": [
+  "urgente",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "A frase, com a palavra-chave entre asteriscos",
+   "obrigatorio": true,
+   "max_car": 120,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "*Pipeline sem teste* não é pipeline. É aposta com agendamento."
+  },
+  {
+   "nome": "autor",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Regra de bolso da engenharia de dados"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Aviso"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {
+  "frase": "stamp"
+ },
+ "notas": "Chamada 'Aviso' em fonte técnica."
+}

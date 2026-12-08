@@ -1,0 +1,93 @@
+{
+ "id": "verbete_sigla_financeira",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Define uma sigla ou termo do mercado financeiro em um verbete: o termo gigante, um traço que o sublinha e a definição em linguagem simples.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "CET é o Custo Efetivo Total: tudo que você paga num empréstimo, somando juros, tarifas, seguros e impostos.",
+  "CDI é a taxa de referência dos investimentos de renda fixa, que acompanha de perto a Selic.",
+  "Selic é a taxa básica de juros da economia brasileira, definida pelo Banco Central.",
+  "Liquidez é a facilidade de transformar um investimento em dinheiro sem perder valor.",
+  "FGC é o fundo que garante até 250 mil reais por CPF e instituição se o banco quebrar."
+ ],
+ "exemplos_nao": [
+  "Em 2023 a Selic chegou a 13,75% ao ano.",
+  "Primeiro, veja o CET antes de assinar qualquer contrato.",
+  "Você sabe o que é CET?"
+ ],
+ "temas": [
+  "glossario",
+  "credito",
+  "investimento"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "termo ou sigla definido",
+   "obrigatorio": true,
+   "max_car": 18,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "CET"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "definição em linguagem simples, sem jargão",
+   "obrigatorio": true,
+   "max_car": 160,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Custo Efetivo Total: tudo que você paga num empréstimo, somando juros, tarifas, seguros e impostos."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "etiqueta curta no alto",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Termo do dia"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "termo"
+ ],
+ "sfx": {
+  "termo": "stamp",
+  "definicao": "swoosh"
+ },
+ "notas": "Template termo."
+}

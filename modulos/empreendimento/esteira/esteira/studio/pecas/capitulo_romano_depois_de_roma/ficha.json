@@ -1,0 +1,90 @@
+{
+ "id": "capitulo_romano_depois_de_roma",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Abre um capítulo com um bloco colorido para o numeral romano, o rótulo 'CAPÍTULO' e o título com um filete decorativo, seguindo um estilo de sumário de revista.",
+ "intencoes": [
+  "capitulo",
+  "transicao"
+ ],
+ "exemplos_sim": [
+  "Capítulo II: O mundo depois de Roma, de 476 a 800.",
+  "Parte III: A expansão árabe, do século VII ao X.",
+  "Capítulo IV: As Cruzadas, de 1095 a 1291.",
+  "Capítulo I: Os primeiros impérios, da Suméria à Pérsia.",
+  "Capítulo V: A Peste e o fim de uma era.",
+  "Agora vamos ao Renascimento, o último capítulo."
+ ],
+ "exemplos_nao": [
+  "Em 476 o último imperador foi deposto.",
+  "Esta parte é muito importante para a história.",
+  "Gostou do vídeo? Deixe seu comentário."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "calma",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 6.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "texto",
+   "descricao": "Numeral do capítulo, de preferência romano.",
+   "obrigatorio": true,
+   "max_car": 6,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "II"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título do capítulo.",
+   "obrigatorio": true,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O mundo depois de Roma"
+  },
+  {
+   "nome": "subtitulo",
+   "tipo": "texto",
+   "descricao": "Período ou apoio curto.",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "De 476 a 800"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "titulo"
+ ],
+ "sfx": {
+  "titulo": "swoosh"
+ },
+ "notas": "Template capitulo."
+}

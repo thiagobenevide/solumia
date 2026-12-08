@@ -1,0 +1,123 @@
+{
+ "id": "dois_numeros_pagou_e_vendeu",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Compara quanto uma empresa pagou por outra com o valor pelo qual acabou vendida, com o segundo número em destaque.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "narrativa_passado",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Foi comprada por 1,2 bilhão e vendida anos depois por 50 milhões.",
+  "A gigante pagou 8 bilhões e o negócio foi revendido por 1 bilhão.",
+  "A startup valia 10 bilhões na rodada e 900 milhões na venda.",
+  "Comprada por 2 bilhões em 2011, vendida por 100 milhões em 2016.",
+  "Pagaram 300 milhões pela marca e a revenderam por 3 milhões."
+ ],
+ "exemplos_nao": [
+  "A empresa cresceu 20% ao ano durante a década.",
+  "O fundador vendeu sua parte em 2015.",
+  "Aquisições nem sempre dão certo.",
+  "A receita foi de 3 milhões para 5 milhões."
+ ],
+ "temas": [
+  "aquisicao",
+  "valuation",
+  "fracasso"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "9:16",
+  "16:9"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero_a",
+   "tipo": "numero",
+   "descricao": "valor pago na compra",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 12,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "1,2 bi"
+  },
+  {
+   "nome": "numero_b",
+   "tipo": "numero",
+   "descricao": "valor da venda ou queda posterior",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 12,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "50 mi"
+  },
+  {
+   "nome": "rotulo_a",
+   "tipo": "texto",
+   "descricao": "o que o primeiro número mede",
+   "obrigatorio": true,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "preço de compra"
+  },
+  {
+   "nome": "rotulo_b",
+   "tipo": "texto",
+   "descricao": "o que o segundo número mede",
+   "obrigatorio": true,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "preço de venda"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada no alto",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O mau negócio"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero_a",
+  "numero_b"
+ ],
+ "sfx": {
+  "numero_b": "stamp"
+ },
+ "notas": ""
+}

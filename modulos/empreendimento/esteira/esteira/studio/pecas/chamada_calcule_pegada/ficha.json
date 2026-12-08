@@ -1,0 +1,77 @@
+{
+ "id": "chamada_calcule_pegada",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Convida o espectador a calcular a própria pegada de carbono ou o consumo de energia, com frase grande e um botão de ação que pulsa.",
+ "intencoes": [
+  "chamada"
+ ],
+ "exemplos_sim": [
+  "Calcule agora a sua pegada de carbono, é de graça.",
+  "Comente quantos kWh sua casa gastou no mês.",
+  "Veja no link a calculadora de emissões do seu carro.",
+  "Compartilhe com quem ainda deixa tudo em standby.",
+  "Inscreva-se para acompanhar a meta de 2030."
+ ],
+ "exemplos_nao": [
+  "O Brasil emite 2,3 bilhões de toneladas por ano.",
+  "E se o carvão sumisse amanhã?",
+  "Passo 1: leia o medidor."
+ ],
+ "temas": [
+  "chamada",
+  "pegada",
+  "engajamento"
+ ],
+ "neutra": true,
+ "tom": [
+  "leve",
+  "urgente"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "Frase de convite",
+   "obrigatorio": true,
+   "max_car": 70,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Descubra quanto carbono a sua rotina emite"
+  },
+  {
+   "nome": "acao",
+   "tipo": "texto",
+   "descricao": "Texto do botão",
+   "obrigatorio": true,
+   "max_car": 26,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Calcular minha pegada"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {},
+ "notas": ""
+}

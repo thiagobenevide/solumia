@@ -1,0 +1,102 @@
+{
+ "id": "percentual_grade_cache_hit",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra quantas de cada 100 leituras o cache responde sozinho, numa grade de 100 pontos, para explicar o cache como atalho que poupa o banco.",
+ "intencoes": [
+  "numero",
+  "comparacao",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "De cada 100 leituras, 92 são respondidas pelo cache e só 8 chegam ao banco.",
+  "A taxa de acerto do cache subiu para 92% depois do ajuste de expiração.",
+  "Só 8 em cada 100 consultas precisam incomodar o banco de dados.",
+  "Com o cache quente, 9 em 10 pedidos nem tocam no banco.",
+  "Nossa taxa de cache hit era 61%, e cada ponto a mais derruba a carga no banco.",
+  "Imagine 100 requisições: 92 voltam em milissegundos, direto da memória."
+ ],
+ "exemplos_nao": [
+  "O cache guarda uma cópia do dado perto de quem pede.",
+  "O Redis rodava em três nós.",
+  "O tempo de resposta caiu de 400 para 40 milissegundos."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "Percentual de acertos do cache, de 0 a 100.",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 6,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "92%"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "das leituras saem do cache"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 70,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Só 8 em cada 100 chegam ao banco"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Taxa de acerto do cache"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {},
+ "notas": ""
+}

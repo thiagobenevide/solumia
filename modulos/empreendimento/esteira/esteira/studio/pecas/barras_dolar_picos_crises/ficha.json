@@ -1,0 +1,115 @@
+{
+ "id": "barras_dolar_picos_crises",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra a escalada do dólar em cada crise com barras que sobem sequencialmente, destacando o maior pico alcançado.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "dado_temporal",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "No pico de 1999 o dólar chegou perto de R$ 2; em 2002, passou de R$ 3,90.",
+  "Em 2008, o dólar saltou de R$ 1,60 para mais de R$ 2,40 em poucos meses.",
+  "Em 2015 o dólar encostou em R$ 4, e em 2020 passou de R$ 5,90.",
+  "A cada crise, o dólar bate um novo teto em relação ao real.",
+  "Compare o pico do dólar em cada crise: 2002, 2008, 2015 e 2020."
+ ],
+ "exemplos_nao": [
+  "O dólar é a moeda de reserva do mundo.",
+  "Para trocar dólar na viagem, compare as taxas das casas de câmbio.",
+  "A inflação americana ficou abaixo de 3%.",
+  "A moeda do Japão é o iene."
+ ],
+ "temas": [
+  "dólar",
+  "câmbio",
+  "crises"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "ano da crise e cotação máxima em R$",
+   "obrigatorio": true,
+   "max_car": 14,
+   "max_valor": 8,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "1999",
+     "valor": "2,00"
+    },
+    {
+     "rotulo": "2002",
+     "valor": "3,95"
+    },
+    {
+     "rotulo": "2008",
+     "valor": "2,50"
+    },
+    {
+     "rotulo": "2015",
+     "valor": "4,25"
+    },
+    {
+     "rotulo": "2020",
+     "valor": "5,90"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "DÓLAR NO PICO DE CADA CRISE"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: Banco Central"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": ""
+}

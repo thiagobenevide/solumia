@@ -1,0 +1,111 @@
+{
+ "id": "linha_cronograma_carga_noturna",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra em marcos de horário o que acontece durante a carga noturna de um pipeline, da fonte ao painel atualizado.",
+ "intencoes": [
+  "processo",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "À meia-noite o sistema de vendas fecha o dia e libera os dados.",
+  "À 1h da manhã começa a extração dos pedidos.",
+  "Às 2h30 a limpeza remove os duplicados e corrige as datas.",
+  "Às 4h a carga grava tudo no warehouse.",
+  "E às 6h, antes de todo mundo chegar, o painel já está atualizado.",
+  "Esse é o cronograma de uma carga noturna típica, hora a hora."
+ ],
+ "exemplos_nao": [
+  "Em 1990 Bill Inmon definiu o conceito de data warehouse.",
+  "A consulta caiu de 12 segundos para 80 milissegundos depois do índice.",
+  "O pipeline tem três estações: extrair, limpar e carregar."
+ ],
+ "temas": [
+  "engenharia de dados",
+  "pipeline",
+  "agendamento"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Cada par: rotulo = o que acontece naquele horário; valor = o horário em destaque (ex.: 01:00), em ordem cronológica.",
+   "obrigatorio": true,
+   "max_car": 32,
+   "max_valor": 8,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Fecha o dia nas vendas",
+     "valor": "00:00"
+    },
+    {
+     "rotulo": "Extrai os pedidos",
+     "valor": "01:00"
+    },
+    {
+     "rotulo": "Limpa e deduplica",
+     "valor": "02:30"
+    },
+    {
+     "rotulo": "Carrega no warehouse",
+     "valor": "04:00"
+    },
+    {
+     "rotulo": "Painel atualizado",
+     "valor": "06:00"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título curto no alto.",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Uma noite de pipeline"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Linha discreta de contexto.",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Horário de Brasília"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": ""
+}

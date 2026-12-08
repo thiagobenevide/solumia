@@ -1,0 +1,113 @@
+{
+ "id": "geo_rosca_cadeira_veto",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra como o poder de voto num organismo internacional se divide entre países, com a fatia de quem tem o veto ou a maioria em destaque.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "No FMI, os Estados Unidos têm cerca de 16% dos votos, mais que o suficiente para barrar mudanças grandes.",
+  "Dos 193 países da ONU, apenas cinco têm veto, mas decidem sobre tudo que é segurança.",
+  "A Alemanha, a França e a Itália juntas respondem por 28% da economia do bloco.",
+  "No cartel, a Arábia Saudita sozinha produz um terço do total.",
+  "Os cinco maiores acionistas do banco controlam 45% das decisões.",
+  "Os dois maiores doadores pagam 40% do orçamento da organização."
+ ],
+ "exemplos_nao": [
+  "A população mundial cresceu de 2 para 8 bilhões em cem anos.",
+  "Nos anos 1990 o mapa da região mudou completamente.",
+  "Quanto custa o barril hoje?"
+ ],
+ "temas": [
+  "geopolitica",
+  "poder",
+  "organismos"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Fatias com rótulo e valor em %, a primeira é a que importa.",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 6,
+   "min_itens": 3,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Estados Unidos",
+     "valor": "16"
+    },
+    {
+     "rotulo": "Japão",
+     "valor": "6"
+    },
+    {
+     "rotulo": "China",
+     "valor": "6"
+    },
+    {
+     "rotulo": "Alemanha",
+     "valor": "5"
+    },
+    {
+     "rotulo": "Demais",
+     "valor": "67"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 12,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "100%"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quem tem voto no FMI"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": "Template rosca. Difere de geo_matriz_energetica por tratar de poder de decisão, com uma só fatia colorida."
+}

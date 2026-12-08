@@ -1,0 +1,79 @@
+{
+ "id": "pergunta_animal_mais_letal",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Abre um trecho com a pergunta que leva à resposta surpreendente: o animal que mais mata pessoas no mundo.",
+ "intencoes": [
+  "pergunta",
+  "chamada",
+  "destaque"
+ ],
+ "exemplos_sim": [
+  "Qual é o animal que mais mata gente no mundo?",
+  "Você sabe qual é o bicho mais perigoso do planeta?",
+  "Quem mata mais: o tubarão, o leão ou o...?",
+  "Qual criatura é responsável por mais mortes humanas por ano?",
+  "Adivinha qual animal é o mais letal para os seres humanos."
+ ],
+ "exemplos_nao": [
+  "Os tubarões matam em média dez pessoas por ano.",
+  "O mosquito Aedes aegypti transmite dengue.",
+  "O leão é o maior felino da África."
+ ],
+ "temas": [
+  "curiosidades",
+  "animais",
+  "gancho"
+ ],
+ "neutra": true,
+ "tom": [
+  "urgente",
+  "leve"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 7.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pergunta",
+   "tipo": "texto",
+   "descricao": "a pergunta, sem resposta",
+   "obrigatorio": true,
+   "max_car": 80,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Qual é o animal que mais mata gente no mundo?"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Chute antes"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pergunta"
+ ],
+ "sfx": {},
+ "notas": ""
+}

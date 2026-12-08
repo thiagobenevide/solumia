@@ -1,0 +1,107 @@
+{
+ "id": "grade_sol_massa_99",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Uma grade de 100 pontos quase totalmente acesa, destacando o único ponto apagado que representa o resto do sistema solar.",
+ "intencoes": [
+  "numero",
+  "comparacao",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "O Sol concentra 99,86% de toda a massa do Sistema Solar.",
+  "De cada 100 quilos do Sistema Solar, quase 100 estão no Sol.",
+  "Planetas, luas, asteroides e cometas somados não chegam a 0,2% da massa.",
+  "Júpiter é enorme, mas é só uma fração mínima perto do Sol.",
+  "Tudo o que orbita o Sol cabe no restinho de menos de 1% da massa."
+ ],
+ "exemplos_nao": [
+  "O Sol tem 4,6 bilhões de anos.",
+  "A Terra cabe um milhão de vezes dentro do Sol.",
+  "Marte recebe 43% da luz que a Terra recebe."
+ ],
+ "temas": [
+  "espaco",
+  "sistema_solar",
+  "sol"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "percentual dito; os N pontos inteiros acendem",
+   "obrigatorio": true,
+   "max_car": 10,
+   "max_valor": 10,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "99,86%"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "o que o percentual mede",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "da massa do Sistema Solar está no Sol"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "explica o ponto que sobra",
+   "obrigatorio": false,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O resto, planetas, luas e asteroides, é o ponto apagado."
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada curta",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quem manda na massa"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {
+  "numero": "tick"
+ },
+ "notas": ""
+}

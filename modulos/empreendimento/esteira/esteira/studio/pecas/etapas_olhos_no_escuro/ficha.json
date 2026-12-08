@@ -1,0 +1,96 @@
+{
+ "id": "etapas_olhos_no_escuro",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Explica em etapas como os olhos se adaptam ao escuro, para a pessoa entender por que precisa de minutos longe do celular para ver as estrelas.",
+ "intencoes": [
+  "processo",
+  "lista",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Ao sair para ver as estrelas, você precisa esperar: em um minuto a pupila abre, mas só aos 30 minutos os olhos chegam ao melhor.",
+  "Depois de uns dez minutos os olhos já enxergam muito mais estrelas no céu.",
+  "Olhar o celular por três segundos reinicia parte dessa adaptação, e você volta quase ao começo.",
+  "Por isso astrônomos usam lanterna vermelha: ela quase não estraga a visão noturna.",
+  "Primeiro a pupila dilata, depois os bastonetes ficam mais sensíveis e o céu ganha detalhes.",
+  "A adaptação completa ao escuro leva cerca de 30 minutos, por isso o céu parece mais cheio de estrelas com o tempo."
+ ],
+ "exemplos_nao": [
+  "A pupila é o furo no centro da íris.",
+  "As estrelas piscam por causa da atmosfera.",
+  "Cada olho tem cerca de 120 milhões de bastonetes."
+ ],
+ "temas": [
+  "astronomia",
+  "olho",
+  "observacao"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 6.0,
+ "duracao_max": 18.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "3 a 4 etapas curtas, cada uma com o tempo no começo",
+   "obrigatorio": true,
+   "max_car": 70,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 4,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "1 min: a pupila abre, mas o céu ainda parece vazio",
+    "10 min: surgem as estrelas mais fracas",
+    "30 min: olhos no auge, a Via Láctea aparece",
+    "3 s no celular: a adaptação volta quase ao zero"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Seus olhos no escuro"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Tempos aproximados"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": ""
+}

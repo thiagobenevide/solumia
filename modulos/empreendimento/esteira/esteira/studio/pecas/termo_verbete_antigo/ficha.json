@@ -1,0 +1,89 @@
+{
+ "id": "termo_verbete_antigo",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Define um conceito ou termo da história em um verbete elegante, com o termo em destaque editorial e uma definição clara que surge logo em seguida.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Pax Romana é o longo período de paz relativa dentro das fronteiras do Império Romano.",
+  "Feudalismo era o sistema em que terras eram trocadas por lealdade e serviço.",
+  "Vassalo era quem jurava fidelidade a um senhor em troca de proteção e terra.",
+  "Hegemonia é o domínio de uma cidade ou povo sobre os demais sem governá-los diretamente.",
+  "Satrapia era uma província do Império Persa governada por um sátrapa.",
+  "Cruzadas foram expedições militares cristãs para tomar Jerusalém."
+ ],
+ "exemplos_nao": [
+  "A paz durou mais de duzentos anos.",
+  "Os senhores feudais viviam em castelos fortificados.",
+  "Essa palavra vem do latim e muda de sentido ao longo do tempo."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "texto",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "Termo central, curto",
+   "obrigatorio": true,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Pax Romana"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "Definição em uma ou duas frases",
+   "obrigatorio": true,
+   "max_car": 140,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Período de paz relativa e prosperidade dentro das fronteiras do Império Romano, de 27 a.C. a 180 d.C."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Conceito"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "termo"
+ ],
+ "sfx": {
+  "termo": "stamp"
+ },
+ "notas": ""
+}

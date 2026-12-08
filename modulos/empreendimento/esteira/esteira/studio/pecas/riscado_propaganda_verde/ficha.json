@@ -1,0 +1,92 @@
+{
+ "id": "riscado_propaganda_verde",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Frases de propaganda verde (greenwashing) ou desculpas climáticas que entram na tela e são riscadas uma a uma para mostrar que não se sustentam.",
+ "intencoes": [
+  "lista",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "Não caia em rótulos como 'eco-friendly' sem selo nem dado.",
+  "Esqueça o discurso de 'neutro em carbono' sem plano de corte.",
+  "Pare de achar que plantar uma árvore compensa um voo inteiro.",
+  "Desconfie de 'energia 100% limpa' sem a origem da energia.",
+  "Cuidado com embalagem verde que não é reciclável de verdade.",
+  "Três desculpas que as empresas usam para adiar a meta."
+ ],
+ "exemplos_nao": [
+  "A matriz elétrica brasileira é 88% renovável.",
+  "Calcule sua pegada em quatro passos.",
+  "O carvão é a fonte que mais emite por kWh."
+ ],
+ "temas": [
+  "greenwashing",
+  "consumo",
+  "mitos"
+ ],
+ "neutra": true,
+ "tom": [
+  "urgente",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título curto do que não cair",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Propaganda verde que não cola"
+  },
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "Frases curtas de propaganda ou desculpa a riscar",
+   "obrigatorio": true,
+   "max_car": 38,
+   "max_valor": 16,
+   "min_itens": 2,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Eco-friendly sem selo",
+    "Neutro em carbono sem plano",
+    "Plantar uma árvore e voar à vontade",
+    "100% natural"
+   ]
+  }
+ ],
+ "botoes": [
+  {
+   "nome": "velocidade",
+   "valores": [
+    "normal",
+    "rapida"
+   ],
+   "padrao": "normal",
+   "descricao": "intervalo entre itens de 0,9 s ou 0,5 s"
+  }
+ ],
+ "batidas": [],
+ "sfx": {},
+ "notas": ""
+}

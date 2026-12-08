@@ -1,0 +1,78 @@
+{
+ "id": "passo_uma_variavel",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Ensina o passo do método científico de mudar só uma variável por vez, com o número do passo e a regra em uma frase.",
+ "intencoes": [
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Passo 3: mude só uma coisa por vez; o resto fica igual.",
+  "Passo 1: faça uma pergunta que dê para testar.",
+  "Passo 2: escreva sua hipótese antes de olhar os dados.",
+  "Passo 4: repita o teste, porque um resultado só não prova nada.",
+  "Passo 5: conte o que deu errado, e não só o que deu certo."
+ ],
+ "exemplos_nao": [
+  "A ciência mudou o mundo nos últimos séculos.",
+  "Galileu foi julgado em 1633.",
+  "Existem vários métodos científicos diferentes."
+ ],
+ "temas": [
+  "ciencia",
+  "metodo_cientifico"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "Número do passo, de 1 a 99.",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 3,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "3"
+  },
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "O que fazer neste passo, em tom de ordem.",
+   "obrigatorio": true,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Mude só uma coisa por vez; o resto fica igual"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {
+  "numero": "click"
+ },
+ "notas": "Um passo por peça; repetir a peça para cada passo."
+}

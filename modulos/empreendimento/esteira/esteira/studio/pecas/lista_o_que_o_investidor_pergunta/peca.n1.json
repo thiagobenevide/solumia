@@ -1,0 +1,115 @@
+{
+ "fundo_tela_cheia": "tela",
+ "elementos": [
+  {
+   "tipo": "caixa",
+   "nome": "Topo",
+   "regiao": "topo",
+   "alinhar": "inicio",
+   "filhos": [
+    {
+     "tipo": "texto",
+     "nome": "Titulo",
+     "conteudo": "{{titulo}}",
+     "nivel": "titulo",
+     "fonte": "fD",
+     "peso": 700,
+     "se": {
+      "encaixe": "titulo"
+     },
+     "tam": 0.08
+    }
+   ]
+  },
+  {
+   "tipo": "caixa",
+   "nome": "Lista",
+   "regiao": "centro",
+   "disposicao": "coluna",
+   "espaco": 0.012,
+   "alinhar": "inicio",
+   "filhos": [
+    {
+     "tipo": "repetir",
+     "nome": "Itens",
+     "encaixe": "itens",
+     "maximo": 5,
+     "intervalo": 0.18,
+     "disposicao_item": "linha",
+     "pesos_item": [
+      0.05,
+      1
+     ],
+     "elementos": [
+      {
+       "tipo": "retangulo",
+       "nome": "Marcador",
+       "w": 0.012,
+       "h": 0.045,
+       "cor": "destaque",
+       "raio": 0.004,
+       "opacidade": 100.0
+      },
+      {
+       "tipo": "texto",
+       "nome": "Item",
+       "conteudo": "{{item}}",
+       "nivel": "destaque",
+       "tam": 0.055
+      }
+     ],
+     "animacoes": [
+      {
+       "anim": "entrar",
+       "alvo": "Marcador",
+       "de": "escala",
+       "t": "T0+0.8",
+       "dur": 0.25
+      },
+      {
+       "anim": "entrar",
+       "alvo": "Item",
+       "de": "esq",
+       "t": "T0+0.8+0.3",
+       "dur": 0.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "caixa",
+   "nome": "Base",
+   "regiao": "base",
+   "alinhar": "inicio",
+   "filhos": [
+    {
+     "tipo": "texto",
+     "nome": "Fonte",
+     "conteudo": "{{fonte}}",
+     "nivel": "rotulo",
+     "cor": "apoio",
+     "se": {
+      "encaixe": "fonte"
+     }
+    }
+   ]
+  }
+ ],
+ "animacoes": [
+  {
+   "anim": "entrar",
+   "alvo": "Titulo",
+   "de": "aparecer",
+   "t": 0.0,
+   "dur": 0.3
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Fonte",
+   "de": "aparecer",
+   "t": 1.4,
+   "dur": "0.5v"
+  }
+ ]
+}

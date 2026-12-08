@@ -138,7 +138,7 @@ def test_real_ec_gate_on_reference_and_overflow(tmp_path, monkeypatch):
     d = json.loads((pieces / "numero_impacto_ec" / "ficha.json").read_text())
     # número de uma linha muito maior que a tela: encolher esconderia o erro (caber só até 55%) e o portão reprova
     num = next(e for e in d["encaixes"] if e["nome"] == "numero")
-    num.update(max_car=24, exemplo="1.234.567.890.123,45%")
+    num.update(max_car=30, exemplo="1.234.567.890.123.456.789,45%")
     (pieces / "numero_impacto_ec" / "ficha.json").write_text(json.dumps(d, ensure_ascii=False))
     assert any("área segura" in e for e in P.gate("numero_impacto_ec")["erros"])
 
@@ -233,3 +233,17 @@ def test_hybrid_batch_ideas_from_claude_expanded_by_local_llm(environment, monke
     r = F.run(p.id, visual=False)
     assert calls == [3] and r.estado == "concluido" and r.locais == 3 and r.gasto_usd == 0.4
     assert sorted(r.pecas) == ["ideia_0", "ideia_1", "ideia_2"]
+
+
+def test_idea_bank_feeds_requests_in_order(tmp_path, monkeypatch):
+    from esteira.studio import factory as F
+    monkeypatch.setattr(F, "IDEA_BANK", tmp_path / "banco")
+    assert F.banked_ideas() == 0 and F.take_banked_ideas() == []
+    calls = iter([([{"ficha": {"id": "a"}, "conceito": "x"}], 0.1), ([{"ficha": {"id": "b"}, "conceito": "y"}], 0.1)])
+    monkeypatch.setattr(F, "_query_ideas", lambda p, n: next(calls))
+    monkeypatch.setattr(F, "_register", lambda *a, **k: None)
+    assert F.bank_ideas("tema 1") == 1 and F.bank_ideas("tema 2") == 1
+    assert F.banked_ideas() == 2
+    assert F.take_banked_ideas()[0]["ficha"]["id"] == "a"
+    assert F.take_banked_ideas()[0]["ficha"]["id"] == "b"
+    assert F.banked_ideas() == 0

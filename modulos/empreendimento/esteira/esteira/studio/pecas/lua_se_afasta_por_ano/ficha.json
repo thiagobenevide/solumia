@@ -1,0 +1,105 @@
+{
+ "id": "lua_se_afasta_por_ano",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra quanto a Lua se afasta da Terra a cada ano, num número pequeno e exato que conta e uma régua curta que mede o tamanho real do passo.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "A Lua se afasta da Terra 3,8 centímetros por ano.",
+  "Todo ano a Lua fica uns 3,8 cm mais longe, quase a velocidade com que crescem as unhas.",
+  "Os astronautas da Apollo deixaram espelhos que mostram: a Lua foge 3,8 cm a cada ano.",
+  "Parece pouco, mas são 3,8 centímetros por ano, durante bilhões de anos.",
+  "Hoje a Lua está mais longe do que estava quando os dinossauros viviam."
+ ],
+ "exemplos_nao": [
+  "A Lua fica a 384 mil quilômetros da Terra.",
+  "A Lua leva 27 dias para dar uma volta na Terra.",
+  "Em 1969 o homem pisou na Lua pela primeira vez."
+ ],
+ "temas": [
+  "espaço",
+  "lua",
+  "astronomia"
+ ],
+ "neutra": true,
+ "tom": [
+  "calma",
+  "didatica"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "o valor do afastamento, só o número",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 8,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "3,8"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "a unidade e o período",
+   "obrigatorio": true,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "cm por ano"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "linha curta que diz o que o número mede",
+   "obrigatorio": false,
+   "max_car": 80,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "É quanto a Lua se afasta da Terra"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "A Lua está indo embora"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {},
+ "notas": ""
+}

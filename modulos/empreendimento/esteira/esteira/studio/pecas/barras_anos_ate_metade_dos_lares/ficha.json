@@ -1,0 +1,110 @@
+{
+ "id": "barras_anos_ate_metade_dos_lares",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "As barras formam uma escada descendente que destaca a aceleração tecnológica, culminando no pulso de destaque da última tecnologia.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "dado_temporal",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "A eletricidade levou mais de 40 anos para chegar à metade das casas.",
+  "O telefone demorou décadas; o celular, uma fração disso.",
+  "Cada tecnologia nova espalha mais rápido que a anterior.",
+  "O smartphone chegou à maioria em menos de 10 anos.",
+  "A IA generativa está acelerando esse ritmo ainda mais."
+ ],
+ "exemplos_nao": [
+  "A internet foi criada nos anos 60 por militares.",
+  "Hoje há 5 bilhões de pessoas conectadas.",
+  "Quanto custa o plano de dados médio no Brasil?"
+ ],
+ "temas": [
+  "adoção",
+  "tecnologia",
+  "história"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "tecnologia e anos até a metade dos lares, do mais lento ao mais rápido",
+   "obrigatorio": true,
+   "max_car": 16,
+   "max_valor": 8,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Eletricidade",
+     "valor": "46"
+    },
+    {
+     "rotulo": "Telefone",
+     "valor": "35"
+    },
+    {
+     "rotulo": "Internet",
+     "valor": "12"
+    },
+    {
+     "rotulo": "Smartphone",
+     "valor": "8"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "o que a barra mede",
+   "obrigatorio": false,
+   "max_car": 45,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "ANOS ATÉ CHEGAR À METADE DOS LARES"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "origem do dado",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: estimativas históricas de adoção"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "pares": "pop"
+ },
+ "notas": ""
+}

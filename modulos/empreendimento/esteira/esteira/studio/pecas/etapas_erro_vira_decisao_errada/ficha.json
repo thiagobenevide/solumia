@@ -1,0 +1,101 @@
+{
+ "id": "etapas_erro_vira_decisao_errada",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra em etapas como um erro pequeno na ingestão, como o fuso horário, viaja pelo pipeline até virar um dashboard errado e uma decisão ruim.",
+ "intencoes": [
+  "processo",
+  "lista",
+  "conceito",
+  "narrativa_passado"
+ ],
+ "exemplos_sim": [
+  "Veja como um erro de fuso na ingestão chega até a reunião da diretoria.",
+  "Passo um: o sistema grava o horário em UTC, sem avisar. Passo dois: as vendas da noite caem no dia seguinte.",
+  "Depois a agregação diária soma o dia errado, e ninguém questiona porque o job está verde.",
+  "No fim, o dashboard mostra queda de 8% na segunda, e a campanha é cortada.",
+  "Um erro barato na origem fica caro a cada estação por onde passa."
+ ],
+ "exemplos_nao": [
+  "Primeiro extraia, depois limpe e por fim carregue no warehouse.",
+  "O orquestrador reexecuta o job três vezes antes de alertar.",
+  "O índice B-tree acelera buscas por igualdade."
+ ],
+ "temas": [
+  "qualidade de dados",
+  "pipeline",
+  "fuso horário"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 6.0,
+ "duracao_max": 18.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "Cada etapa da cascata, da causa à consequência",
+   "obrigatorio": true,
+   "max_car": 64,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Ingestão grava horário em UTC, sem avisar o fuso",
+    "Vendas das 21h às 23h caem no dia seguinte",
+    "A agregação diária soma o dia errado",
+    "Dashboard mostra queda de 8% na segunda",
+    "A diretoria corta a verba da campanha"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 44,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Do fuso horário ao corte de verba"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Caso ilustrativo"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {
+  "itens": "click"
+ },
+ "notas": "Evitar texto menor que o mínimo do guia; cartões altos no 9:16."
+}

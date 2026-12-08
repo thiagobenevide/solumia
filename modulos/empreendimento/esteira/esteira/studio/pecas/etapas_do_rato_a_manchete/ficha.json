@@ -1,0 +1,98 @@
+{
+ "id": "etapas_do_rato_a_manchete",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra em etapas como um estudo pequeno, feito em células ou ratos, vira uma manchete que promete cura.",
+ "intencoes": [
+  "processo",
+  "lista",
+  "conceito",
+  "narrativa_passado"
+ ],
+ "exemplos_sim": [
+  "Um estudo em ratos vira release, o release vira notícia e a notícia vira manchete de cura.",
+  "Primeiro o teste em células, depois o exagero do comunicado e por fim a manchete de milagre.",
+  "É assim que 'pode ajudar em laboratório' vira 'cientistas descobrem cura'.",
+  "O caminho de uma notícia de saúde: o estudo, o release, o site e a manchete.",
+  "Cada etapa dessa cadeia tira um pouco de cuidado e acrescenta certeza que não existia."
+ ],
+ "exemplos_nao": [
+  "Para ser aprovado, um remédio passa por três fases de testes em humanos.",
+  "Dos pacientes do estudo, 40% tiveram melhora.",
+  "Lave as mãos antes de comer e depois de usar o banheiro."
+ ],
+ "temas": [
+  "saude",
+  "estudos",
+  "midia"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "etapas em ordem; a última é a manchete exagerada",
+   "obrigatorio": true,
+   "max_car": 34,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Estudo em células ou ratos",
+    "Release exagera o achado",
+    "Site resume em uma linha",
+    "Manchete: 'cura descoberta'"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada curta",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Do laboratório à manchete"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "observação pequena",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Padrão comum em notícias de saúde"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "itens": "pop"
+ },
+ "notas": ""
+}

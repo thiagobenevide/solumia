@@ -1,0 +1,104 @@
+{
+ "id": "linha_primeiros_dias_lancamento",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Conta os primeiros dias de um lançamento de produto de IA em marcos de dia e evento, para mostrar a velocidade da adoção.",
+ "intencoes": [
+  "narrativa_passado",
+  "dado_temporal",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "No dia 1 foram 100 mil cadastros, no dia 5 chegou a 1 milhão e no dia 30 passou de 10 milhões.",
+  "Na primeira hora o site caiu, no segundo dia abriram a lista de espera, na semana seguinte liberaram para todos.",
+  "Dia 0 anúncio, dia 3 a fila, dia 10 o recorde de acessos.",
+  "Em janeiro o protótipo, em março o teste fechado, em junho o lançamento.",
+  "Primeiro mês: 2 milhões; terceiro mês: 20 milhões; sexto mês: 100 milhões.",
+  "Na semana 1 eram 5 empresas, na semana 8 já eram 400."
+ ],
+ "exemplos_nao": [
+  "O produto cresceu muito rápido.",
+  "Quantos usuários o app tem?",
+  "A IA é usada por muita gente."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "rótulo = marco de tempo curto; valor = o que aconteceu",
+   "obrigatorio": true,
+   "max_car": 10,
+   "max_valor": 40,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "DIA 1",
+     "valor": "100 mil cadastros"
+    },
+    {
+     "rotulo": "DIA 5",
+     "valor": "1 milhão de usuários"
+    },
+    {
+     "rotulo": "DIA 30",
+     "valor": "10 milhões"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Os primeiros 30 dias"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: comunicado da empresa"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "tick"
+ },
+ "notas": "template linha_do_tempo"
+}

@@ -1,0 +1,99 @@
+{
+ "id": "etapas_ciclo_da_fatura",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra o ciclo da fatura em cartões sequenciais, destacando o dia e criando um fluxo visual que culmina no alerta do rotativo.",
+ "intencoes": [
+  "processo",
+  "lista",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Toda compra entra numa fatura aberta, que fecha num dia e vence uns dez dias depois.",
+  "Comprou no dia seguinte ao fechamento? Só vai pagar na fatura do mês que vem.",
+  "Quando a fatura fecha, o valor é travado e a próxima começa a encher.",
+  "No vencimento você escolhe: paga o total, parcela ou paga o mínimo.",
+  "Pagou só o mínimo, o resto vai para o rotativo e os juros começam a rodar.",
+  "Entender o ciclo é saber quanto tempo você tem entre a compra e a cobrança.",
+  "O melhor dia de compra é logo depois do fechamento da fatura."
+ ],
+ "exemplos_nao": [
+  "A inflação sobe e o cartão fica mais caro para todo mundo.",
+  "Comparar quanto cada cartão cobra de anuidade no ano.",
+  "Hoje vamos falar de dez dicas para economizar no mercado."
+ ],
+ "temas": [
+  "cartao",
+  "fatura",
+  "financas_pessoais"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 7.0,
+ "duracao_max": 14.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "3 a 5 etapas do ciclo, na ordem em que acontecem, cada uma curta e com o dia em destaque no começo",
+   "obrigatorio": true,
+   "max_car": 52,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Dia 3 · Você compra e a fatura aberta enche",
+    "Dia 5 · A fatura fecha e o valor trava",
+    "Dia 15 · Vencimento: dia de pagar",
+    "Pagou o mínimo? O resto vira rotativo"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada curta no alto",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O caminho de uma fatura"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "origem da regra",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Banco Central"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {},
+ "notas": ""
+}

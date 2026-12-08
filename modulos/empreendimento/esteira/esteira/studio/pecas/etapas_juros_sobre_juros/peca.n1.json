@@ -1,0 +1,151 @@
+{
+ "fundo_tela_cheia": "tela",
+ "elementos": [
+  {
+   "tipo": "caixa",
+   "nome": "Topo",
+   "regiao": "topo",
+   "filhos": [
+    {
+     "tipo": "texto",
+     "nome": "Titulo",
+     "conteudo": "{{titulo}}",
+     "nivel": "destaque",
+     "fonte": "fD",
+     "peso": 700,
+     "se": {
+      "encaixe": "titulo"
+     }
+    },
+    {
+     "nome": "Acento",
+     "tipo": "retangulo",
+     "h": 0.01,
+     "cor": "destaque",
+     "w": 0.3
+    }
+   ],
+   "pesos": [
+    1.0,
+    0.25
+   ]
+  },
+  {
+   "tipo": "caixa",
+   "nome": "Etapas",
+   "regiao": "centro",
+   "disposicao": "fluxo",
+   "espaco": 0.025,
+   "filhos": [
+    {
+     "tipo": "repetir",
+     "nome": "Cartoes",
+     "encaixe": "itens",
+     "maximo": 4,
+     "intervalo": 0.3,
+     "disposicao_item": "camadas",
+     "elementos": [
+      {
+       "tipo": "retangulo",
+       "nome": "Cartao",
+       "cor": "fundo2",
+       "raio": 0.02
+      },
+      {
+       "tipo": "retangulo",
+       "nome": "Faixa",
+       "h": 0.008,
+       "cor": "destaque"
+      },
+      {
+       "tipo": "texto",
+       "nome": "Etapa",
+       "conteudo": "{{item}}",
+       "nivel": "corpo",
+       "peso": 400
+      }
+     ],
+     "animacoes": [
+      {
+       "anim": "entrar",
+       "alvo": "Cartao",
+       "de": "aparecer",
+       "t": 0.8,
+       "dur": 0.4
+      },
+      {
+       "anim": "tracar",
+       "alvo": "Faixa",
+       "t": 0.5,
+       "dur": "0.4v"
+      },
+      {
+       "anim": "entrar",
+       "alvo": "Etapa",
+       "de": "aparecer",
+       "t": 1.0,
+       "dur": 0.4
+      }
+     ]
+    },
+    {
+     "nome": "Conexao",
+     "tipo": "retangulo",
+     "h": 0.005,
+     "cor": "destaque",
+     "escala_valor": 1.0,
+     "w": 0.3
+    }
+   ],
+   "pesos": [
+    1.0,
+    0.25
+   ]
+  },
+  {
+   "tipo": "caixa",
+   "nome": "Base",
+   "regiao": "base",
+   "filhos": [
+    {
+     "tipo": "texto",
+     "nome": "Fonte",
+     "conteudo": "{{fonte}}",
+     "nivel": "corpo",
+     "cor": "apoio",
+     "se": {
+      "encaixe": "fonte"
+     }
+    }
+   ]
+  }
+ ],
+ "animacoes": [
+  {
+   "anim": "entrar",
+   "alvo": "Titulo",
+   "de": "aparecer",
+   "t": 0,
+   "dur": "0.5v"
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Fonte",
+   "de": "aparecer",
+   "t": 1.8,
+   "dur": "0.5v"
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Acento",
+   "de": "aparecer",
+   "t": 0.2
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Conexao",
+   "de": "aparecer",
+   "t": 1.8
+  }
+ ]
+}

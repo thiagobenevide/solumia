@@ -1,0 +1,104 @@
+{
+ "id": "barras_juizes_pausa",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra como a proporção de decisões favoráveis dos juízes despenca ao longo da sessão e volta depois da pausa para comer.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Logo depois do lanche, os juízes aprovavam 65% dos pedidos; antes da pausa, quase nada.",
+  "Ao longo da manhã, a taxa de aprovação ia caindo até chegar perto de zero.",
+  "A cada hora sem pausa, os juízes diziam mais não.",
+  "Início da sessão: 65%; meio: 35%; antes da pausa: 5%.",
+  "A fadiga de decisão aparece nos números: a aprovação desce a cada caso."
+ ],
+ "exemplos_nao": [
+  "Daniel Kahneman citou esse estudo no livro Rápido e Devagar.",
+  "Você decide melhor de manhã ou à noite?",
+  "Setenta por cento das pessoas ficam cansadas à tarde."
+ ],
+ "temas": [
+  "decisao",
+  "fadiga"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 11.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "rotulo = momento da sessão; valor = % de aprovações",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 6,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Início",
+     "valor": "65%"
+    },
+    {
+     "rotulo": "Meio",
+     "valor": "35%"
+    },
+    {
+     "rotulo": "Antes da pausa",
+     "valor": "5%"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Pedidos aprovados por juízes"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Danziger et al., 2011"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": ""
+}

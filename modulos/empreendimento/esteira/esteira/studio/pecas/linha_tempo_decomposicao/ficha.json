@@ -1,0 +1,112 @@
+{
+ "id": "linha_tempo_decomposicao",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Compara quanto tempo cada tipo de lixo leva para se decompor, em marcos de tempo crescentes, do mais rápido ao que quase nunca some.",
+ "intencoes": [
+  "dado_temporal",
+  "narrativa_passado",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "A casca de banana some em 2 anos, a lata de alumínio em 200 e o plástico em 400.",
+  "Uma garrafa de vidro leva mais de mil anos para se decompor.",
+  "O papel leva 3 meses, a sacola plástica, 100 anos, a fralda, 450.",
+  "O chiclete fica 5 anos no chão antes de se desfazer.",
+  "O isopor pode durar para sempre: não há prazo conhecido."
+ ],
+ "exemplos_nao": [
+  "O Brasil gera 80 milhões de toneladas de lixo por ano.",
+  "Separe o lixo em casa.",
+  "O aterro sanitário recebe resíduos de toda a cidade."
+ ],
+ "temas": [
+  "lixo",
+  "reciclagem"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "rotulo = tempo (data em destaque, ex. 2 anos); valor = material que some nesse prazo",
+   "obrigatorio": true,
+   "max_car": 14,
+   "max_valor": 40,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "3 meses",
+     "valor": "Papel"
+    },
+    {
+     "rotulo": "2 anos",
+     "valor": "Casca de banana"
+    },
+    {
+     "rotulo": "100 anos",
+     "valor": "Sacola plástica"
+    },
+    {
+     "rotulo": "450 anos",
+     "valor": "Fralda descartável"
+    },
+    {
+     "rotulo": "1.000 anos",
+     "valor": "Garrafa de vidro"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quanto o lixo leva para sumir"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: estimativas do Ministério do Meio Ambiente"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": "último marco ~62%"
+}

@@ -1,0 +1,94 @@
+{
+ "id": "frase_primeiro_cem_mil",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Destaca a frase de que o primeiro cem mil é o mais difícil de juntar, porque o juro ainda trabalha pouco.",
+ "intencoes": [
+  "citacao",
+  "destaque",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "O primeiro cem mil é o mais difícil de juntar.",
+  "Charlie Munger dizia que o primeiro cem mil é o pior; depois a conta anda sozinha.",
+  "Os primeiros anos parecem lentos porque o juro ainda tem pouco em que render.",
+  "O começo é o trecho mais duro da curva: depois que passa, o dinheiro ajuda.",
+  "Juntar o primeiro cem mil é mais difícil que juntar o segundo."
+ ],
+ "exemplos_nao": [
+  "Meu primeiro salário foi de R$ 1.100. (relato pessoal)",
+  "Cem mil reais rendem R$ 800 por mês a 0,8%. (conta, não princípio)",
+  "Entre na corretora e abra sua conta. (chamada para ação)"
+ ],
+ "temas": [
+  "patrimonio",
+  "comeco",
+  "longo prazo"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "texto",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "frase central, com a palavra-chave entre asteriscos",
+   "obrigatorio": true,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O primeiro *cem mil* é o mais difícil."
+  },
+  {
+   "nome": "autor",
+   "tipo": "texto",
+   "descricao": "autoria ou origem",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Atribuída a Charlie Munger"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "chamada curta no alto",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "A parte mais dura da curva"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {
+  "frase": "swoosh"
+ },
+ "notas": "A atribuição a Munger é de uso comum; se o roteiro não citar, deixar autor vazio."
+}

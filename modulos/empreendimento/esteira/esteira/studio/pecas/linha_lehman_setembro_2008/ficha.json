@@ -1,0 +1,110 @@
+{
+ "id": "linha_lehman_setembro_2008",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Uma linha do tempo dramática que acelera o ritmo conforme os eventos de setembro de 2008 se agravam, culminando no colapso do Dow Jones.",
+ "intencoes": [
+  "narrativa_passado",
+  "dado_temporal",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Em 7 de setembro de 2008 os Estados Unidos assumiram a Fannie Mae e a Freddie Mac.",
+  "No dia 15, o Lehman Brothers pediu falência, a maior da história americana.",
+  "Um dia depois, o governo injetou 85 bilhões de dólares na seguradora AIG.",
+  "No dia 29, o Congresso rejeitou o pacote de socorro e o índice Dow Jones perdeu 777 pontos num só pregão.",
+  "Foram só quatro semanas entre a primeira estatização e o pior dia da bolsa."
+ ],
+ "exemplos_nao": [
+  "A crise de 2008 começou no mercado imobiliário americano.",
+  "O Lehman Brothers era um banco de investimento fundado em 1850.",
+  "Em 1929, a bolsa de Nova York quebrou.",
+  "O dólar subiu no Brasil naquele ano."
+ ],
+ "temas": [
+  "crise de 2008",
+  "Lehman Brothers",
+  "bancos"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "urgente"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "valor é a data; rótulo é o evento",
+   "obrigatorio": true,
+   "max_car": 50,
+   "max_valor": 10,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Governo assume Fannie e Freddie",
+     "valor": "7 set"
+    },
+    {
+     "rotulo": "Lehman Brothers pede falência",
+     "valor": "15 set"
+    },
+    {
+     "rotulo": "Socorro de US$ 85 bi à AIG",
+     "valor": "16 set"
+    },
+    {
+     "rotulo": "Dow Jones cai 777 pontos",
+     "valor": "29 set"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "SETEMBRO DE 2008"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: Federal Reserve"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": ""
+}

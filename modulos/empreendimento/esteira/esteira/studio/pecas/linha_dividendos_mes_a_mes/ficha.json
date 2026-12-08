@@ -1,0 +1,109 @@
+{
+ "id": "linha_dividendos_mes_a_mes",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra os meses em que os dividendos caem na conta, um marco por mês de pagamento, para a pessoa ver a renda chegando ao longo do ano.",
+ "intencoes": [
+  "dado_temporal",
+  "narrativa_passado",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Em fevereiro cai o primeiro dividendo, em maio o maior, e assim o ano vai se pagando.",
+  "Esse calendário rendeu R$ 1.259 em quatro pagamentos, distribuídos ao longo do ano.",
+  "Em agosto entra o dividendo do TAEE11, e em novembro o do BBSE3.",
+  "Quem monta a carteira certa recebe dividendo em meses diferentes, sem ficar um trimestre no zero.",
+  "Veja como foi o ano: fevereiro, maio, agosto e novembro com dinheiro caindo na conta."
+ ],
+ "exemplos_nao": [
+  "O dividend yield do setor elétrico é maior que o do varejo.",
+  "Quanto você precisa investir para receber dividendos?",
+  "A empresa distribui pelo menos 25% do lucro por lei."
+ ],
+ "temas": [
+  "financas",
+  "dividendos",
+  "renda passiva"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "mês do pagamento (rótulo) e valor com a empresa (valor)",
+   "obrigatorio": true,
+   "max_car": 10,
+   "max_valor": 22,
+   "min_itens": 3,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Fev",
+     "valor": "R$ 184 · ITSA4"
+    },
+    {
+     "rotulo": "Mai",
+     "valor": "R$ 420 · BBAS3"
+    },
+    {
+     "rotulo": "Ago",
+     "valor": "R$ 265 · TAEE11"
+    },
+    {
+     "rotulo": "Nov",
+     "valor": "R$ 390 · BBSE3"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada com o total",
+   "obrigatorio": false,
+   "max_car": 44,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quatro pagamentos, R$ 1.259 no ano"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "origem dos dados",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Carteira exemplo · valores líquidos"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "marco": "ding"
+ },
+ "notas": ""
+}

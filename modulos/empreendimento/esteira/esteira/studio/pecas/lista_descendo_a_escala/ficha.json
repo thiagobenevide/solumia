@@ -1,0 +1,100 @@
+{
+ "id": "lista_descendo_a_escala",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "A lista afunila visualmente para simular um zoom microscópico, culminando no pulso do átomo.",
+ "intencoes": [
+  "lista",
+  "conceito",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Uma célula tem uns 10 micrômetros, uma bactéria 1, um vírus 100 nanômetros.",
+  "Descendo na escala: célula, bactéria, vírus, DNA e átomo.",
+  "O DNA tem 2 nanômetros de largura, e o átomo, 0,1.",
+  "Cada passo para baixo é dezenas de vezes menor que o anterior.",
+  "Do tamanho de um fio de cabelo ao de um átomo, dá para contar em cinco degraus."
+ ],
+ "exemplos_nao": [
+  "O microscópio foi inventado no século XVII.",
+  "Hooke chamou de célula o que viu na cortiça.",
+  "Os vírus não são considerados seres vivos por muitos cientistas."
+ ],
+ "temas": [
+  "escalas",
+  "átomo",
+  "ciência"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "9:16",
+  "16:9"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Célula: 10 µm",
+    "Bactéria: 1 µm",
+    "Vírus: 100 nm",
+    "DNA: 2 nm",
+    "Átomo: 0,1 nm"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Descendo na escala"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": ""
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {
+  "itens": "tick"
+ },
+ "notas": "A tipografia também diminui a cada item no botão 'encolhe'."
+}

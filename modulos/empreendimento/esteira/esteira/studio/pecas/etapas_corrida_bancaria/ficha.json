@@ -1,0 +1,100 @@
+{
+ "id": "etapas_corrida_bancaria",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra em três a cinco etapas como um processo econômico se encadeia, em cartões que acendem um depois do outro, até o desfecho.",
+ "intencoes": [
+  "processo",
+  "lista",
+  "conceito",
+  "narrativa_passado"
+ ],
+ "exemplos_sim": [
+  "Uma corrida bancária tem quatro passos: boato, fila, caixa seco e intervenção do governo.",
+  "A crise de 2008 foi assim: crédito fácil, bolha, calote e pânico.",
+  "Um ataque especulativo: aposta contra a moeda, reservas caem, câmbio rompe.",
+  "O ciclo da hiperinflação: gasto, emissão, preço sobe, moeda perde valor.",
+  "O Silicon Valley Bank quebrou em quatro etapas em 2023.",
+  "O caminho de um calote: dívida cresce, juros sobem, rolagem falha, default."
+ ],
+ "exemplos_nao": [
+  "Compare as três maiores crises da história.",
+  "O banco fechou as portas na sexta-feira.",
+  "A inflação foi de 12% para 40% em dois anos."
+ ],
+ "temas": [
+  "bancos",
+  "crises"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Boato sobre a saúde do banco",
+    "Fila de clientes para sacar",
+    "Caixa seco: reservas acabam",
+    "Governo garante os depósitos"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Como nasce uma corrida bancária"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Caso: Silicon Valley Bank, 2023"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {
+  "itens": "tick"
+ },
+ "notas": ""
+}

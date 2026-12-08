@@ -1,0 +1,109 @@
+{
+ "id": "linha_tempo_contagio_asiatico",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Conta em marcos de data e evento como uma crise se espalhou de país em país, em cadeia, até o mundo todo sentir.",
+ "intencoes": [
+  "narrativa_passado",
+  "dado_temporal",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Em julho de 1997 a Tailândia deixou o baht flutuar e a crise começou.",
+  "Em outubro de 1997 o mercado de Hong Kong despencou.",
+  "Em 1998 a Rússia deu calote e o contágio chegou ao outro lado do mundo.",
+  "Em setembro de 1998 um grande fundo americano quase quebrou.",
+  "Em janeiro de 1999 o Brasil deixou o câmbio flutuar."
+ ],
+ "exemplos_nao": [
+  "A crise de 2008 foi pior que a de 1929.",
+  "O baht é a moeda da Tailândia.",
+  "Dez países perderam metade das reservas."
+ ],
+ "temas": [
+  "crises",
+  "câmbio",
+  "contágio"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "rótulo = data; valor = o que aconteceu",
+   "obrigatorio": true,
+   "max_car": 14,
+   "max_valor": 55,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Jul/1997",
+     "valor": "Tailândia solta o câmbio"
+    },
+    {
+     "rotulo": "Out/1997",
+     "valor": "Hong Kong despenca"
+    },
+    {
+     "rotulo": "Ago/1998",
+     "valor": "Rússia dá calote"
+    },
+    {
+     "rotulo": "Jan/1999",
+     "valor": "Brasil solta o câmbio"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Como a crise viajou"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: FMI"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": ""
+}

@@ -1,0 +1,110 @@
+{
+ "id": "numero_rotativo_ano",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra quanto o juro do rotativo do cartão chega a cobrar por ano, com o número gigante e um traço que mede o tamanho do absurdo.",
+ "intencoes": [
+  "numero",
+  "alerta",
+  "destaque"
+ ],
+ "exemplos_sim": [
+  "O juro do rotativo do cartão passa de 400% ao ano.",
+  "Quem entra no rotativo vê a dívida mais que quadruplicar em doze meses.",
+  "O cheque especial cobra mais de 130% ao ano, e muita gente nem sabe.",
+  "Uma dívida de mil reais no rotativo vira cinco mil em um ano.",
+  "O custo efetivo desse empréstimo chega a 320% ao ano.",
+  "Só de juros, o cartão levou 446% do valor original em um ano."
+ ],
+ "exemplos_nao": [
+  "Vamos falar um pouco sobre cartão de crédito.",
+  "O Banco Central divulga as taxas todo mês.",
+  "Você paga a fatura inteira e não paga juros nenhum.",
+  "Em 2015 a taxa era de 300% e em 2023 passou de 440%."
+ ],
+ "temas": [
+  "dívida",
+  "cartão de crédito",
+  "juros"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "urgente"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "o percentual dito, com unidade",
+   "obrigatorio": true,
+   "max_car": 10,
+   "max_valor": 10,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "446%"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "o que o número mede, em poucas palavras",
+   "obrigatorio": true,
+   "max_car": 48,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "de juros ao ano no rotativo do cartão"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "uma linha que traduz o número em reais",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "R$ 1.000 viram R$ 5.460 em 12 meses"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada curta acima do número",
+   "obrigatorio": false,
+   "max_car": 26,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Rotativo do cartão"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {
+  "numero": "tick",
+  "traco": "swoosh"
+ },
+ "notas": "Template numero."
+}

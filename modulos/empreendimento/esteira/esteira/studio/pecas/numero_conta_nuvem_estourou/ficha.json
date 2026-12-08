@@ -1,0 +1,106 @@
+{
+ "id": "numero_conta_nuvem_estourou",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Dá a dimensão de um custo que explodiu em software, com um número grande que conta e uma régua que mede o tamanho do estrago.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "alerta",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Um loop sem limite chamou a API de pagamento a noite toda e a conta de nuvem do mês chegou a 187 mil reais.",
+  "O armazenamento de logs cresceu sem controle e custou 62 mil reais em um trimestre.",
+  "Um teste de carga esquecido ligado gerou 14 mil reais em um fim de semana.",
+  "Essa consulta sem índice rodou 38 milhões de vezes em um único dia.",
+  "A fatura da nuvem foi de 4,9 mil para 187 mil reais em trinta dias."
+ ],
+ "exemplos_nao": [
+  "A nuvem cobra por uso, e é por isso que o custo varia.",
+  "Compare o preço do plano gratuito com o do plano pago.",
+  "Antes de subir para produção, configure um alerta de orçamento."
+ ],
+ "temas": [
+  "programacao",
+  "nuvem",
+  "custos"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "urgente"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "R$ 187 mil"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "na conta de nuvem em um único mês"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Um loop sem limite chamando a API, 38 vezes o gasto normal"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O deploy de sexta à noite"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {},
+ "notas": "O número é sempre o herói; nada de tabela de custos."
+}

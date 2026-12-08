@@ -1,0 +1,107 @@
+{
+ "id": "barras_catedrais_alturas",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Compara a altura das maiores construções de cada época com uma linha de referência que marca o recorde antigo, mostrando quando e quem o superou.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "dado_temporal",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "A Grande Pirâmide, com 147 metros, foi a mais alta do mundo por quase 3.800 anos, até a catedral de Lincoln.",
+  "Compare as catedrais góticas: Estrasburgo com 142 metros, Lincoln com 160 e Ulm com 161.",
+  "O Farol de Alexandria tinha cerca de 100 metros, mais alto que qualquer prédio romano de Roma.",
+  "Do Panteão às catedrais, cada geração de construtores ergueu mais alto que a anterior.",
+  "As torres das cidades italianas disputavam altura: Bolonha, Pisa, San Gimignano.",
+  "A Hagia Sophia tem 56 metros de altura da cúpula, e a torre de Ulm tem quase o triplo."
+ ],
+ "exemplos_nao": [
+  "A pirâmide foi construída por volta de 2560 a.C. em Gizé.",
+  "As catedrais góticas surgiram na França no século XII.",
+  "Foi uma obra impressionante para a época."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Construção e altura em metros, em ordem cronológica.",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 8,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Gizé",
+     "valor": "147"
+    },
+    {
+     "rotulo": "Estrasburgo",
+     "valor": "142"
+    },
+    {
+     "rotulo": "Lincoln",
+     "valor": "160"
+    },
+    {
+     "rotulo": "Ulm",
+     "valor": "161"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "O que as barras medem.",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Altura em metros"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Origem do dado, pequena.",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: Guinness, Emporis"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "pares": "tick"
+ },
+ "notas": "Template barras."
+}

@@ -1,0 +1,122 @@
+{
+ "id": "dois_numeros_unha_e_lua",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Compara o quanto a unha cresce por ano com o quanto a Lua se afasta da Terra: dois números quase iguais, o da Lua em destaque.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Sua unha cresce uns três centímetros e meio por ano, e a Lua se afasta quase quatro.",
+  "A Lua se afasta da Terra a 3,8 centímetros por ano, quase o ritmo das suas unhas.",
+  "Enquanto uma unha cresce 3,5 centímetros, a Lua ganha 3,8 de distância.",
+  "As unhas das mãos crescem mais rápido que as dos pés, e a Lua se afasta a esse ritmo.",
+  "Ao longo de uma vida, a Lua terá se afastado quase três metros."
+ ],
+ "exemplos_nao": [
+  "A distância média da Terra à Lua é de 384 mil quilômetros.",
+  "A Lua demora 27 dias para dar uma volta na Terra.",
+  "Antes, a Lua estava muito mais perto da Terra e cobria o céu."
+ ],
+ "temas": [
+  "espaco",
+  "corpo",
+  "curiosidades"
+ ],
+ "neutra": true,
+ "tom": [
+  "leve",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 6.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero_a",
+   "tipo": "numero",
+   "descricao": "Primeiro valor, o discreto",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 8,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "3,5 cm"
+  },
+  {
+   "nome": "numero_b",
+   "tipo": "numero",
+   "descricao": "Segundo valor, o de destaque",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 8,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "3,8 cm"
+  },
+  {
+   "nome": "rotulo_a",
+   "tipo": "texto",
+   "descricao": "O que o primeiro mede",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "unha por ano"
+  },
+  {
+   "nome": "rotulo_b",
+   "tipo": "texto",
+   "descricao": "O que o segundo mede",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Lua se afasta por ano"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Frase de abertura",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quase o mesmo ritmo"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero_a",
+  "numero_b"
+ ],
+ "sfx": {
+  "numero_a": "tick",
+  "numero_b": "ding"
+ },
+ "notas": ""
+}

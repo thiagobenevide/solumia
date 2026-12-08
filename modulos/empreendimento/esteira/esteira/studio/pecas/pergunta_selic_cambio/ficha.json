@@ -1,0 +1,75 @@
+{
+ "id": "pergunta_selic_cambio",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Uma pergunta sobre a relação entre juros e dólar (Selic, câmbio, inflação) que abre uma explicação, com o ? gigante pulsando atrás.",
+ "intencoes": [
+  "pergunta",
+  "chamada",
+  "destaque"
+ ],
+ "exemplos_sim": [
+  "Por que o dólar sobe quando a Selic cai?",
+  "Se o juro está tão alto, por que o crédito continua caro?",
+  "Quem ganha quando o câmbio dispara?",
+  "Será que a Selic realmente segura a inflação?",
+  "O que acontece com o seu financiamento se o Copom subir os juros?",
+  "Por que o preço do café sobe quando o dólar sobe?"
+ ],
+ "exemplos_nao": [
+  "A Selic fechou o ano em 15%.",
+  "O PIB cresceu 2,9% em 2024.",
+  "Inscreva-se no canal e ative o sininho.",
+  "Primeiro passo: abra a planilha."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pergunta",
+   "tipo": "texto",
+   "descricao": "A pergunta completa, terminando em ?",
+   "obrigatorio": true,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Por que o dólar sobe quando a Selic cai?"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "Chamada curta acima da pergunta",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "JUROS × CÂMBIO"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": ""
+}

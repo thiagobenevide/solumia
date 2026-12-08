@@ -1,0 +1,110 @@
+{
+ "id": "rosca_quem_paga_imposto",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra de onde vem a arrecadação de impostos no Brasil, dividida em consumo, folha de salários, renda e patrimônio.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "Quase metade do que o governo arrecada vem do consumo.",
+  "De cada 100 reais de imposto, 45 saem do que você compra.",
+  "Imposto sobre patrimônio pesa pouco no Brasil, cerca de 4 em 100.",
+  "A renda responde por um quinto da arrecadação.",
+  "O imposto embutido nos produtos pesa mais que o imposto sobre a renda.",
+  "A folha de pagamento carrega um quarto da conta tributária."
+ ],
+ "exemplos_nao": [
+  "Em 2025 a arrecadação bateu recorde.",
+  "Quanto tempo você trabalha só para pagar imposto?",
+  "O IPVA vence em janeiro."
+ ],
+ "temas": [
+  "impostos",
+  "carga tributária"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "9:16",
+  "16:9"
+ ],
+ "duracao_min": 4.5,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Fatia (rótulo) e participação (valor)",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 6,
+   "min_itens": 2,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Consumo",
+     "valor": "45"
+    },
+    {
+     "rotulo": "Folha de salários",
+     "valor": "25"
+    },
+    {
+     "rotulo": "Renda",
+     "valor": "21"
+    },
+    {
+     "rotulo": "Patrimônio",
+     "valor": "9"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "Texto no furo da rosca",
+   "obrigatorio": false,
+   "max_car": 10,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "R$ 100"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Pergunta ou título",
+   "obrigatorio": false,
+   "max_car": 32,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "De onde vem o imposto"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "fatia": "swoosh"
+ },
+ "notas": "Percentuais ilustrativos: conferir na fonte (Receita Federal/Tesouro) antes de usar."
+}

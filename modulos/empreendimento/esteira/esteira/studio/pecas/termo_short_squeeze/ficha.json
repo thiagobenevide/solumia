@@ -1,0 +1,89 @@
+{
+ "id": "termo_short_squeeze",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Define em verbete um termo de bolsa e finanças, com o termo gigante e a definição em linguagem simples.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Short squeeze é quando quem apostou na queda é forçado a comprar, e isso faz o preço disparar.",
+  "Margin call é o aviso do corretor para você cobrir a aposta ou ser liquidado.",
+  "Alavancagem é apostar com dinheiro emprestado: ganhos e perdas ficam maiores.",
+  "Circuit breaker é a pausa automática da bolsa quando a queda passa de um limite.",
+  "Liquidez é a facilidade de vender um ativo sem derrubar o preço."
+ ],
+ "exemplos_nao": [
+  "A GameStop subiu 1.600% em janeiro de 2021.",
+  "Os juros nos Estados Unidos estão em 5%.",
+  "Essa bolsa abre às dez da manhã."
+ ],
+ "temas": [
+  "bolsas",
+  "vocabulário",
+  "mercado financeiro"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Short squeeze"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 150,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quando quem apostou na queda é forçado a comprar, e a própria compra faz o preço disparar."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Termo de bolsa"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "termo"
+ ],
+ "sfx": {},
+ "notas": ""
+}

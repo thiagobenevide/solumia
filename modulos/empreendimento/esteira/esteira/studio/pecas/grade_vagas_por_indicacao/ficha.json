@@ -1,0 +1,107 @@
+{
+ "id": "grade_vagas_por_indicacao",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Uma grade de 100 pontos ilustra visualmente o percentual, destacando as vagas preenchidas por indicação enquanto o número conta em sincronia.",
+ "intencoes": [
+  "numero",
+  "comparacao",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Cerca de 70% das vagas nunca chegam a ser anunciadas: são preenchidas por indicação.",
+  "De cada 100 contratações, 30 vêm de alguém que conhecia alguém.",
+  "Quase metade dos contratados entrou por indicação, não por currículo.",
+  "Das cem vagas abertas, só 40 passam por um processo seletivo público.",
+  "A rede de contatos decide uma em cada três contratações."
+ ],
+ "exemplos_nao": [
+  "Atualize o seu perfil profissional toda semana.",
+  "Em 1973, Mark Granovetter publicou 'A força dos laços fracos'.",
+  "Quanto custa um processo seletivo para a empresa?"
+ ],
+ "temas": [
+  "carreira",
+  "empregabilidade",
+  "networking"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "percentual de 0 a 100; os N primeiros pontos acendem",
+   "obrigatorio": true,
+   "max_car": 5,
+   "max_valor": 5,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "70%"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "das vagas por indicação"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "nunca chegam a ser anunciadas"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "DE CADA 100 VAGAS"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {
+  "numero": "tick"
+ },
+ "notas": "Template percentual_grade."
+}

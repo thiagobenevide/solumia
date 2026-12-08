@@ -1,0 +1,97 @@
+{
+ "id": "frase_inflacao_imposto",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Uma frase forte sobre a inflação como imposto invisível, com destaque visual na palavra-chave e ritmo de entrada cadenciado.",
+ "intencoes": [
+  "citacao",
+  "destaque",
+  "alerta",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "A inflação é o imposto que ninguém vota e todo mundo paga.",
+  "Dinheiro parado perde valor todo dia, mesmo sem você gastar.",
+  "O que você guarda sem render é corroído em silêncio.",
+  "Quem não investe paga a inflação sem receber nada em troca.",
+  "Cem reais guardados hoje compram menos amanhã.",
+  "O pior preço é o que sobe sem você ver."
+ ],
+ "exemplos_nao": [
+  "A inflação de outubro foi de 0,4%.",
+  "Segundo o IBGE, o preço do pão subiu.",
+  "Você sabe quanto custa seu café?",
+  "Vou ensinar como proteger seu dinheiro."
+ ],
+ "temas": [
+  "inflação",
+  "poupança",
+  "conceito"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "a frase; a palavra-chave vai entre asteriscos para receber a barra",
+   "obrigatorio": true,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "A inflação é o *imposto* que ninguém vota"
+  },
+  {
+   "nome": "autor",
+   "tipo": "texto",
+   "descricao": "autoria ou contexto, opcional",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Provérbio dos economistas"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "chamada curta acima da frase",
+   "obrigatorio": false,
+   "max_car": 22,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Pense nisso"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {
+  "frase": "whoosh"
+ },
+ "notas": "Template frase. A palavra-chave vem marcada por asteriscos."
+}

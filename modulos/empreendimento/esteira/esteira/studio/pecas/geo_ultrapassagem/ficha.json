@@ -1,0 +1,123 @@
+{
+ "id": "geo_ultrapassagem",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Compara dois números de população ou de produção entre dois momentos ou dois países, com o segundo em destaque como a virada.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "narrativa_passado",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "A Índia tinha 1,2 bilhão em 2011 e hoje passa de 1,43 bilhão, à frente da China.",
+  "A produção de petróleo dos EUA foi de 5 para 13 milhões de barris por dia.",
+  "A China tinha 1,4 bilhão de pessoas em 2020 e perdeu 2 milhões desde então.",
+  "Em 1990 a Rússia tinha 148 milhões de habitantes; hoje tem 144.",
+  "A população da Nigéria era 45 milhões em 1960 e é 220 milhões agora.",
+  "O PIB da China era 1,2 trilhão em 2000 e é 17 trilhões hoje."
+ ],
+ "exemplos_nao": [
+  "A Índia é o país mais populoso do mundo.",
+  "Cresceu 30% em dez anos.",
+  "As duas potências disputam influência na Ásia."
+ ],
+ "temas": [
+  "geopolitica",
+  "populacao",
+  "energia"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero_a",
+   "tipo": "numero",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 10,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "1,41 bi"
+  },
+  {
+   "nome": "numero_b",
+   "tipo": "numero",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 10,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "1,43 bi"
+  },
+  {
+   "nome": "rotulo_a",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "China"
+  },
+  {
+   "nome": "rotulo_b",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Índia"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 32,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "A VIRADA DA POPULAÇÃO"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero_a",
+  "numero_b"
+ ],
+ "sfx": {
+  "numero_b": "boom"
+ },
+ "notas": ""
+}

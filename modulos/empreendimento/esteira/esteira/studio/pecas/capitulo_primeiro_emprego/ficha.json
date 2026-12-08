@@ -1,0 +1,90 @@
+{
+ "id": "capitulo_primeiro_emprego",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Abertura de capítulo com número em bloco revelado por movimento, título em destaque e traço decorativo que atravessa a tela.",
+ "intencoes": [
+  "capitulo",
+  "transicao"
+ ],
+ "exemplos_sim": [
+  "Capítulo 2: como negociar o primeiro salário.",
+  "Parte 3: o que muda depois dos cinco anos de carreira.",
+  "Agora, a pergunta que ninguém faz: quanto vale uma hora sua?",
+  "Bloco 1: o que a faculdade realmente entrega.",
+  "Capítulo final: como montar o seu plano."
+ ],
+ "exemplos_nao": [
+  "Inscreva-se no canal.",
+  "O salário médio é de R$ 3.200.",
+  "Será que vale a pena estudar?"
+ ],
+ "temas": [
+  "carreira",
+  "capítulo"
+ ],
+ "neutra": true,
+ "tom": [
+  "calma",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 7.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "texto",
+   "descricao": "Número ou letra do capítulo",
+   "obrigatorio": true,
+   "max_car": 3,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "02"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título do capítulo",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O primeiro salário"
+  },
+  {
+   "nome": "subtitulo",
+   "tipo": "texto",
+   "descricao": "Apoio de uma linha",
+   "obrigatorio": false,
+   "max_car": 70,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Como negociar sem medo de pedir mais"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "titulo"
+ ],
+ "sfx": {},
+ "notas": ""
+}

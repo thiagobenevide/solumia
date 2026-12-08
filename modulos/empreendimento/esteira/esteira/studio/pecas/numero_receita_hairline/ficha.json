@@ -1,0 +1,102 @@
+{
+ "id": "numero_receita_hairline",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Um valor financeiro grande com tipografia fina e elegante, onde o número gigante ancora a composição à esquerda com um traço de régua que surge ao final.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "alerta",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "A empresa acumulou um prejuízo de 4,2 bilhões de reais.",
+  "O faturamento do ano foi de 380 milhões.",
+  "A dívida chegou a 12 bilhões de reais.",
+  "Foram 9 mil lojas fechadas em cinco anos.",
+  "A empresa levantou 50 milhões de dólares na rodada."
+ ],
+ "exemplos_nao": [
+  "Quem cresceu mais, A ou B?",
+  "Primeiro, o pedido; depois, o plano.",
+  "A empresa foi fundada em 1990 e fechou em 2012."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 2.5,
+ "duracao_max": 6.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "Valor principal com unidade",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 12,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "R$ 4,2 bi"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "O que o valor mede",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "de prejuízo acumulado"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "Linha de contexto",
+   "obrigatorio": false,
+   "max_car": 70,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Em apenas três anos de operação."
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título pequeno",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O rombo"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {},
+ "notas": ""
+}

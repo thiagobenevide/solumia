@@ -1,0 +1,110 @@
+{
+ "id": "ranking_salario_por_trilha",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Ordena as trilhas da carreira em tecnologia pelo salário médio de um profissional pleno, do maior para o menor, em barras deitadas.",
+ "intencoes": [
+  "comparacao",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "Entre as trilhas, dados e inteligência artificial pagam mais, seguidas de DevOps e backend.",
+  "Veja o salário médio de um pleno em cada área: dados, DevOps, backend, front-end e QA.",
+  "Quem escolhe SRE tende a ganhar mais do que quem escolhe suporte, mesmo com a mesma experiência.",
+  "Engenharia de dados paga em média 11 mil reais para um pleno, e QA, 7 mil.",
+  "O caminho muda o salário: a diferença entre a primeira e a última trilha passa de 4 mil reais."
+ ],
+ "exemplos_nao": [
+  "O salário sobe conforme o nível de júnior até tech lead.",
+  "Existem cinco áreas dentro da tecnologia.",
+  "De cada 100 vagas, 32 são de backend."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.5,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "trilha e salário mensal médio de um pleno, do maior para o menor",
+   "obrigatorio": true,
+   "max_car": 18,
+   "max_valor": 12,
+   "min_itens": 3,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Dados e IA",
+     "valor": "R$ 11 mil"
+    },
+    {
+     "rotulo": "DevOps / SRE",
+     "valor": "R$ 10,2 mil"
+    },
+    {
+     "rotulo": "Backend",
+     "valor": "R$ 9 mil"
+    },
+    {
+     "rotulo": "Front-end",
+     "valor": "R$ 8 mil"
+    },
+    {
+     "rotulo": "QA",
+     "valor": "R$ 7 mil"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "o que o ranking mede",
+   "obrigatorio": false,
+   "max_car": 44,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Salário médio de um pleno, por trilha"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "origem do dado",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: levantamento salarial 2026"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "tick"
+ },
+ "notas": ""
+}

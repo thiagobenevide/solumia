@@ -1,0 +1,95 @@
+{
+ "id": "lista_ler_rotulo",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Lista curta do que olhar, em ordem, para ler um rótulo de alimento sem cair em propaganda de embalagem.",
+ "intencoes": [
+  "lista",
+  "processo",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Para ler um rótulo, primeiro olhe o tamanho da porção, depois o açúcar adicionado e por fim a ordem dos ingredientes.",
+  "Antes de comprar o iogurte, confira a lista de ingredientes: quanto mais curta, melhor.",
+  "Três coisas para checar no rótulo: porção, sódio e açúcar.",
+  "Para escolher um pão integral de verdade, veja se a farinha integral é o primeiro ingrediente.",
+  "Ao ler uma bula, procure a indicação, as contraindicações e as reações mais comuns."
+ ],
+ "exemplos_nao": [
+  "O açúcar é o grande vilão da saúde moderna.",
+  "Em 2022 a regra de rotulagem mudou no Brasil.",
+  "Você já leu o rótulo hoje?"
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "itens curtos, na ordem em que a pessoa deve olhar",
+   "obrigatorio": true,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Tamanho da porção",
+    "Açúcar adicionado",
+    "Ordem dos ingredientes",
+    "Sódio por porção"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada miúda",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Como ler um rótulo"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "origem",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Anvisa"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {
+  "itens": "click"
+ },
+ "notas": ""
+}

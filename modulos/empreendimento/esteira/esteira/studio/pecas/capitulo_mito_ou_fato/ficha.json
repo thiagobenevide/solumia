@@ -1,0 +1,93 @@
+{
+ "id": "capitulo_mito_ou_fato",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Abre um quadro do vídeo de mitos e fatos de saúde, com o número do quadro em um bloco colorido, o título e uma linha de apoio.",
+ "intencoes": [
+  "capitulo",
+  "transicao"
+ ],
+ "exemplos_sim": [
+  "Agora vem o quadro mito ou fato: cinco coisas que você ouviu sobre o corpo.",
+  "Hora de testar o que a gente acredita: mito ou fato?",
+  "Vamos ao segundo bloco: o que a ciência diz sobre os suplementos.",
+  "Parte três: os exames que você deveria fazer.",
+  "Chegou a hora de separar mito de fato."
+ ],
+ "exemplos_nao": [
+  "Esse mito já foi desmentido várias vezes.",
+  "São 3 mil passos por dia, em média.",
+  "Se inscreva no canal e ative o sininho."
+ ],
+ "temas": [
+  "saude",
+  "mitos",
+  "fatos"
+ ],
+ "neutra": true,
+ "tom": [
+  "leve",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "texto",
+   "descricao": "número ou marca do bloco",
+   "obrigatorio": true,
+   "max_car": 4,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "03"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "título do capítulo",
+   "obrigatorio": true,
+   "max_car": 34,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Mito ou fato?"
+  },
+  {
+   "nome": "subtitulo",
+   "tipo": "texto",
+   "descricao": "linha de apoio",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Cinco coisas que você ouviu sobre o corpo"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "titulo"
+ ],
+ "sfx": {
+  "titulo": "swoosh"
+ },
+ "notas": ""
+}

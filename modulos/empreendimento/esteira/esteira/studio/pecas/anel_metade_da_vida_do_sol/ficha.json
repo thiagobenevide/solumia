@@ -1,0 +1,99 @@
+{
+ "id": "anel_metade_da_vida_do_sol",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Um anel solar mostra o progresso da vida do Sol, com uma marca nos 50% e o percentual contando no centro do arco.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "comparacao"
+ ],
+ "exemplos_sim": [
+  "O Sol tem 4,6 bilhões de anos e deve viver uns 10 bilhões, então já passou de 46% da vida.",
+  "Estamos quase na metade da vida do Sol.",
+  "O Sol ainda tem mais da metade da vida pela frente.",
+  "Em termos de vida de estrela, o Sol está na meia-idade.",
+  "Faltam uns 5 bilhões de anos para o Sol esgotar o hidrogênio."
+ ],
+ "exemplos_nao": [
+  "O Sol tem 99,86% da massa do Sistema Solar.",
+  "A Terra se formou há 4,5 bilhões de anos.",
+  "O Sol vai virar uma gigante vermelha."
+ ],
+ "temas": [
+  "espaco",
+  "sol",
+  "estrelas"
+ ],
+ "neutra": true,
+ "tom": [
+  "calma",
+  "didatica"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "percentual",
+   "tipo": "pares",
+   "descricao": "rótulo do que o anel mede e o percentual sem o símbolo",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 6,
+   "min_itens": 1,
+   "max_itens": 1,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "da vida do Sol já passou",
+     "valor": "46"
+    }
+   ]
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "origem ou conta",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Estimativa: 4,6 de 10 bilhões de anos"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada curta",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O Sol na meia-idade"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "percentual"
+ ],
+ "sfx": {
+  "percentual": "shimmer"
+ },
+ "notas": ""
+}

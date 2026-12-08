@@ -1,0 +1,109 @@
+{
+ "id": "barras_membros_onu",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Gráfico de anuário com barras finas em cinza e destaque colorido e largo para o último item, sobre uma linha de base que se desenha.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "dado_temporal",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "A ONU tinha 51 membros em 1945, 99 em 1960, 159 em 1990 e 193 em 2011.",
+  "O número de Estados independentes na África: 4 em 1945, 32 em 1960, 53 em 1990.",
+  "A população da Índia: 350 milhões em 1947, 700 milhões em 1985 e 1,4 bilhão hoje.",
+  "Países com armas nucleares: 1 em 1945, 4 em 1960, 9 hoje.",
+  "O número de democracias eleitorais cresce depois de 1989."
+ ],
+ "exemplos_nao": [
+  "Primeiro a Alemanha invadiu, depois a França caiu.",
+  "Os dias de crise em outubro de 1962.",
+  "A Revolução Francesa começou com a queda da Bastilha."
+ ],
+ "temas": [
+  "descolonizacao",
+  "dados"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "época ou grupo (rótulo) e valor numérico (valor)",
+   "obrigatorio": true,
+   "max_car": 14,
+   "max_valor": 8,
+   "min_itens": 3,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "1945",
+     "valor": "51"
+    },
+    {
+     "rotulo": "1960",
+     "valor": "99"
+    },
+    {
+     "rotulo": "1990",
+     "valor": "159"
+    },
+    {
+     "rotulo": "2011",
+     "valor": "193"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "o que as barras medem",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Países na ONU"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "fonte do dado",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: ONU"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": ""
+}

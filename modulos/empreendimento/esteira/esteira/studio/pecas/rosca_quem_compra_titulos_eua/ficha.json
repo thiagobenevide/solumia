@@ -1,0 +1,113 @@
+{
+ "id": "rosca_quem_compra_titulos_eua",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra quem detém a dívida pública americana em um gráfico de rosca, revelando que a maior parte pertence a investidores dos próprios Estados Unidos.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "De cada 100 dólares da dívida americana, a maior parte está com investidores dos próprios Estados Unidos.",
+  "Os estrangeiros seguram cerca de um quarto dos títulos do Tesouro americano.",
+  "Japão e China são os maiores credores externos dos Estados Unidos, mas juntos têm uma fatia pequena.",
+  "A dívida americana passa de 35 trilhões de dólares e se divide entre fundos, bancos, governo e estrangeiros.",
+  "Quem financia o governo americano? Em grande parte, o próprio Federal Reserve e a previdência do país."
+ ],
+ "exemplos_nao": [
+  "O Brasil deve em torno de 75% do PIB.",
+  "Títulos do Tesouro Direto rendem a Selic.",
+  "A China é a segunda maior economia do mundo.",
+  "O dólar é aceito em quase todo o planeta."
+ ],
+ "temas": [
+  "dívida pública",
+  "Estados Unidos",
+  "títulos do tesouro"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "quem detém a dívida e o percentual",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 6,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Investidores e fundos dos EUA",
+     "valor": "45"
+    },
+    {
+     "rotulo": "Governo e Fed",
+     "valor": "30"
+    },
+    {
+     "rotulo": "Japão",
+     "valor": "5"
+    },
+    {
+     "rotulo": "China",
+     "valor": "4"
+    },
+    {
+     "rotulo": "Outros países",
+     "valor": "16"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 16,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "US$ 35 tri"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "QUEM É DONO DA DÍVIDA AMERICANA"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": ""
+}

@@ -116,4 +116,13 @@ void main() {
     expect(m.collecting, isFalse);
     expect(m.ollama, isEmpty);
   });
+
+  test('funnel step reads the esteira JSON with neutral defaults', () {
+    final step = FunnelStep.fromJson({'id': 'factcheck', 'nome': 'Checagem de fatos', 'status': 'warn', 'detalhe': '2 sem apoio'});
+    expect(step.status, 'warn');
+    expect(step.detail, '2 sem apoio');
+    final empty = FunnelStep.fromJson({'id': 'final'});
+    expect(empty.nome, 'final');
+    expect(empty.status, 'pending');
+  });
 }

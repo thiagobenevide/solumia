@@ -1,0 +1,115 @@
+{
+ "id": "rosca_de_onde_vem_emissao",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra de onde vêm as emissões de um país em fatias de rosca, desenhadas das menores para a maior, com o total no furo.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "No Brasil, quase metade das emissões vem da mudança de uso da terra, principalmente o desmatamento.",
+  "Agropecuária responde por pouco mais de um quarto das emissões brasileiras.",
+  "Energia, incluindo transporte e eletricidade, fica em torno de um quinto das emissões do país.",
+  "Resíduos e processos industriais somados são uma fatia pequena.",
+  "Cada setor tem um tamanho diferente no total de gases de efeito estufa.",
+  "A fatia da energia é grande nos países ricos e menor no Brasil."
+ ],
+ "exemplos_nao": [
+  "Em 2015 foi assinado o Acordo de Paris.",
+  "Compare o consumo de três aparelhos.",
+  "Quanto custa instalar placas solares em casa?"
+ ],
+ "temas": [
+  "emissoes",
+  "desmatamento"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "A pergunta sobre a origem.",
+   "obrigatorio": false,
+   "max_car": 70,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "De onde vêm as emissões do Brasil?"
+  },
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Setor e percentual do total; somam cerca de 100.",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 4,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Mudança de uso da terra",
+     "valor": "46"
+    },
+    {
+     "rotulo": "Agropecuária",
+     "valor": "27"
+    },
+    {
+     "rotulo": "Energia",
+     "valor": "18"
+    },
+    {
+     "rotulo": "Indústria",
+     "valor": "5"
+    },
+    {
+     "rotulo": "Resíduos",
+     "valor": "4"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "O que vai no furo.",
+   "obrigatorio": false,
+   "max_car": 14,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "100%"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "fatia": "swoosh",
+  "maior": "boom"
+ },
+ "notas": "Valores do exemplo aproximados, no estilo do SEEG."
+}

@@ -1,0 +1,76 @@
+{
+ "id": "passo_marcha_do_sal",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra um passo do método de desobediência civil de Gandhi: violar uma lei injusta de forma pacífica e pública.",
+ "intencoes": [
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Passo 1: escolha uma lei injusta e simples de entender.",
+  "Passo 2: anuncie o que vai fazer e convoque o povo.",
+  "Passo 3: desobedeça a lei em público, sem levantar a mão contra ninguém.",
+  "Passo 4: aceite a prisão sem reagir e mostre ao mundo.",
+  "Gandhi percorreu cerca de 387 km a pé até o mar para pegar sal."
+ ],
+ "exemplos_nao": [
+  "A Índia se tornou independente em 1947.",
+  "Gandhi nasceu em 1869.",
+  "Qual sua opinião sobre a não violência?"
+ ],
+ "temas": [
+  "independência da Índia",
+  "desobediência civil"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "texto",
+   "descricao": "Número do passo",
+   "obrigatorio": true,
+   "max_car": 4,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "3"
+  },
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "Ação do passo, em verbo no imperativo",
+   "obrigatorio": true,
+   "max_car": 100,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Desobedeça a lei em público, sem levantar a mão contra ninguém."
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {},
+ "notas": ""
+}

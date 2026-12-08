@@ -1,0 +1,111 @@
+{
+ "id": "geo_rosca_paineis_solares",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra quem fabrica os painéis solares do mundo em fatias de rosca, deixando para o fim a fatia gigante da China.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "De onde vêm os painéis solares do mundo? A fatia chinesa é enorme.",
+  "Quem fabrica os painéis que cobrem telhados no mundo inteiro? Quase tudo é chinês.",
+  "Dos painéis solares produzidos no mundo, algo como 80% saem de fábricas chinesas.",
+  "Vietnã, Malásia e Índia dividem pedaços pequenos; a China fica com a maior fatia.",
+  "Quando você instala um painel solar, de qual país ele provavelmente veio? China.",
+  "A transição energética tem um fornecedor dominante: a fabricação solar é chinesa."
+ ],
+ "exemplos_nao": [
+  "O Brasil gera 90% da eletricidade com fontes renováveis.",
+  "A energia solar ficou 90% mais barata em dez anos.",
+  "O deserto de Atacama tem a maior radiação solar do planeta.",
+  "A Alemanha foi pioneira em subsídios para o solar."
+ ],
+ "temas": [
+  "geopolítica",
+  "energia solar",
+  "cadeia produtiva"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 12.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "país e participação na fabricação, em %, a maior por último",
+   "obrigatorio": true,
+   "max_car": 16,
+   "max_valor": 8,
+   "min_itens": 2,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Outros",
+     "valor": "8"
+    },
+    {
+     "rotulo": "Índia",
+     "valor": "4"
+    },
+    {
+     "rotulo": "Vietnã",
+     "valor": "8"
+    },
+    {
+     "rotulo": "China",
+     "valor": "80"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "o que aparece no furo",
+   "obrigatorio": false,
+   "max_car": 12,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "100%"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "pergunta",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quem fabrica os painéis solares do mundo?"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "fatia": "swoosh",
+  "ultima": "boom"
+ },
+ "notas": "Template rosca. Soma dos valores deve fechar 100. Conferir números na fonte antes de publicar."
+}

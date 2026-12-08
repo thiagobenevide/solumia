@@ -1,0 +1,100 @@
+{
+ "id": "etapas_metodo_cientifico",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Apresenta um processo sequencial de três a cinco etapas em cartões, um depois do outro: hipótese, teste, conclusão ou o caminho de um investimento.",
+ "intencoes": [
+  "processo",
+  "lista",
+  "conceito",
+  "narrativa_passado"
+ ],
+ "exemplos_sim": [
+  "O método científico: observar, levantar uma hipótese, testar e concluir.",
+  "Para investir: defina a meta, monte a reserva, escolha o ativo e revise todo ano.",
+  "A descoberta da penicilina: o mofo, a observação, o teste, a produção em massa.",
+  "Como a bolsa funciona: a empresa abre capital, as ações são vendidas, o preço sobe ou desce conforme a procura.",
+  "O ciclo da água em quatro etapas: evaporação, condensação, chuva e infiltração.",
+  "Como uma lei vira realidade: o projeto, a comissão, a votação e a sanção."
+ ],
+ "exemplos_nao": [
+  "A ciência avança por tentativa e erro.",
+  "Em 1928 Fleming voltou das férias e notou algo estranho.",
+  "Os juros subiram de 10% para 13%.",
+  "Cuidado com golpes de investimento."
+ ],
+ "temas": [
+  "ciência",
+  "finanças",
+  "história"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 12.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "Etapas na ordem, cada uma uma frase curta começando por verbo ou substantivo",
+   "obrigatorio": true,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Observar o fenômeno",
+    "Levantar a hipótese",
+    "Testar com experimento",
+    "Concluir e publicar"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Nome do processo",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Método científico"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Fonte discreta",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Baseado em Karl Popper"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "itens": "click"
+ },
+ "notas": "Template etapas. Distinta de fluxo_etapas: cartões lado a lado, sem linha de ligação."
+}

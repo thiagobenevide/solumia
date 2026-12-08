@@ -1,0 +1,96 @@
+{
+ "id": "etapas_recessao_tecnica",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Explica em etapas como uma recessão técnica se forma, de dois trimestres seguidos de queda do PIB até o efeito no emprego e no consumo.",
+ "intencoes": [
+  "processo",
+  "conceito",
+  "narrativa_passado"
+ ],
+ "exemplos_sim": [
+  "Recessão técnica é quando o PIB cai por dois trimestres seguidos.",
+  "Primeiro o PIB recua, depois recua de novo, e aí se fala em recessão.",
+  "Com a economia encolhendo, as empresas seguram contratação e o consumo cai.",
+  "Foi assim em 2015 e 2016, dois anos de queda em sequência.",
+  "Veja o caminho: queda, nova queda, recessão e efeito no bolso."
+ ],
+ "exemplos_nao": [
+  "O PIB cresceu 3% no último trimestre.",
+  "A recessão de 1929 começou nos Estados Unidos.",
+  "O desemprego está no menor nível da história."
+ ],
+ "temas": [
+  "recessão",
+  "PIB"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 12.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "etapas em ordem; a última é a consequência",
+   "obrigatorio": true,
+   "max_car": 44,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 4,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "1º trimestre: o PIB cai",
+    "2º trimestre: cai de novo",
+    "Dois recuos seguidos: recessão técnica",
+    "Efeito: vagas somem e o consumo recua"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 44,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Como nasce uma recessão técnica"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Critério usado pelo Codace/FGV"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {},
+ "notas": "Template etapas."
+}

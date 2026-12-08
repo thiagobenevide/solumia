@@ -1,0 +1,84 @@
+{
+ "id": "riscado_mitos_bastilha",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Risca ideias erradas sobre a Revolução Francesa e revela por último que a Bastilha tinha só sete prisioneiros.",
+ "intencoes": [
+  "lista",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "Maria Antonieta nunca disse 'que comam brioches'.",
+  "A Bastilha não estava lotada de presos políticos: tinha só sete prisioneiros no dia da tomada.",
+  "A Revolução Francesa não começou com o povo faminto marchando sobre Versalhes em 1789; foi um processo de anos.",
+  "Luís XVI não foi o rei mais cruel da França, e sim um rei fraco.",
+  "O que de fato tomaram em 14 de julho de 1789? Pólvora, não presos."
+ ],
+ "exemplos_nao": [
+  "A Revolução Francesa começou em 1789.",
+  "Robespierre liderou o período do Terror.",
+  "Napoleão assumiu o poder em 1799."
+ ],
+ "temas": [
+  "revolução francesa",
+  "mitos",
+  "1789"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 6.0,
+ "duracao_max": 12.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "Crenças erradas; a última é a que a revelação desmente",
+   "obrigatorio": true,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Maria Antonieta mandou comer brioche",
+    "O povo morria de fome todo dia",
+    "A Bastilha estava lotada de presos"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "A revelação, entra por último",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Na Bastilha havia só 7 presos"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {
+  "itens": "stamp"
+ },
+ "notas": "O título aqui é a revelação, não a pergunta."
+}

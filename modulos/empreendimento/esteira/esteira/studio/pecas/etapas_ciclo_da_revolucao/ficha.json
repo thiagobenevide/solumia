@@ -1,0 +1,96 @@
+{
+ "id": "etapas_ciclo_da_revolucao",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Apresenta o ciclo revolucionário através de cartões minimalistas que se revelam sequencialmente, conectando as fases por um traço final.",
+ "intencoes": [
+  "processo",
+  "lista",
+  "conceito",
+  "narrativa_passado"
+ ],
+ "exemplos_sim": [
+  "Toda revolução costuma passar por fases: moderados, radicais, terror e reação.",
+  "A Revolução Francesa: Estados Gerais, Bastilha, República e Terror.",
+  "Como Hitler chegou ao poder: crise, eleições, chancelaria e poderes totais.",
+  "O caminho de 1917: Revolução de Fevereiro, governo provisório, Outubro e guerra civil.",
+  "Como a descolonização aconteceu na prática: movimento nacional, pressão, negociação e independência."
+ ],
+ "exemplos_nao": [
+  "A França tinha 25 milhões de habitantes em 1789.",
+  "Quem foi Robespierre de verdade?",
+  "Em 1989 o Muro caiu em uma noite."
+ ],
+ "temas": [
+  "revolucoes",
+  "processos historicos"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 14.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "nome curto de cada fase",
+   "obrigatorio": true,
+   "max_car": 32,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Moderados",
+    "Radicais",
+    "Terror",
+    "Reação"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "o processo explicado",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O ciclo de uma revolução"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "fonte discreta",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Modelo de Crane Brinton"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {},
+ "notas": ""
+}

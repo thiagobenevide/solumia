@@ -1,0 +1,108 @@
+{
+ "id": "barras_salario_por_nivel",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Compara o salário mensal mediano de quem trabalha com tecnologia em cada nível de senioridade, em barras em escada.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "dado_temporal",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "Pelas pesquisas salariais, um júnior ganha perto de R$ 4.800 por mês, e o tech lead passa de R$ 18 mil.",
+  "Do pleno para o sênior o salto é de cerca de R$ 5 mil, o maior degrau da carreira.",
+  "O salário sobe em escada, mas o maior pulo vem quando você assume responsabilidade pelo time.",
+  "Se compararmos o início e o topo da trilha, a diferença é de quase quatro vezes.",
+  "Os números variam por cidade e empresa, mas a forma da escada se repete em quase todo levantamento."
+ ],
+ "exemplos_nao": [
+  "Quais são as três áreas de tecnologia que mais contratam hoje?",
+  "O salário do desenvolvedor sênior é de R$ 14 mil, e ponto.",
+  "Na linha do tempo, o lead assume o time em oito anos."
+ ],
+ "temas": [
+  "salário",
+  "carreira",
+  "mercado"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Três a cinco níveis; rótulo é o nível, valor é o salário em R$ mil, só número.",
+   "obrigatorio": true,
+   "max_car": 14,
+   "max_valor": 8,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Júnior",
+     "valor": "4,8"
+    },
+    {
+     "rotulo": "Pleno",
+     "valor": "8,5"
+    },
+    {
+     "rotulo": "Sênior",
+     "valor": "14"
+    },
+    {
+     "rotulo": "Tech lead",
+     "valor": "18"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título com a unidade.",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Salário mensal mediano, em R$ mil"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Fonte e ano do dado.",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: pesquisa salarial do setor, ilustrativa"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": ""
+}

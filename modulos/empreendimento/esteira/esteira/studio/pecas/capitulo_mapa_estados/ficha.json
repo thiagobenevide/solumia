@@ -1,0 +1,86 @@
+{
+ "id": "capitulo_mapa_estados",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Abertura de capítulo com bloco colorido e número gigante, seguido por título e subtítulo com ritmo de entrada escalonado e um pulso final no bloco.",
+ "intencoes": [
+  "capitulo",
+  "transicao"
+ ],
+ "exemplos_sim": [
+  "Capítulo 2: quem puxa o PIB do Brasil.",
+  "Parte 3: para onde vai o seu imposto.",
+  "Agora vamos falar de juros.",
+  "Bloco final: o que fazer com tudo isso.",
+  "Capítulo 1: como a economia brasileira funciona."
+ ],
+ "exemplos_nao": [
+  "A Selic subiu 0,25 ponto.",
+  "Qual a diferença entre PIB e PIB per capita?",
+  "Assine o canal e ative o sino.",
+  "O dólar fechou em R$ 5,50."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "texto",
+   "descricao": "Número do capítulo, com zero à esquerda",
+   "obrigatorio": true,
+   "max_car": 4,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "02"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título do capítulo",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quem puxa o PIB"
+  },
+  {
+   "nome": "subtitulo",
+   "tipo": "texto",
+   "descricao": "Linha de apoio",
+   "obrigatorio": false,
+   "max_car": 70,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Os estados que mais produzem e os que mais crescem"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": ""
+}

@@ -1,0 +1,108 @@
+{
+ "id": "barras_prazo_encolhe_risco",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Barras em pé que diminuem conforme o prazo cresce, mostrando como a chance de perda no investimento cai com o tempo.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "dado_temporal",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "Em 1 ano, a chance de perder dinheiro na bolsa é de 30%; em 20 anos, quase zero.",
+  "Quanto mais longo o prazo, menor a fração de períodos com resultado negativo.",
+  "Em janelas de 5 anos, 12% terminaram no vermelho; em 10 anos, só 5%.",
+  "O tempo achata o risco: veja a chance de prejuízo por prazo.",
+  "Ficar 15 anos reduz a chance de perda a menos de 2%."
+ ],
+ "exemplos_nao": [
+  "A poupança rendeu 6,17% em 2023.",
+  "Compare o lucro de três empresas no último trimestre.",
+  "Em 1929 a bolsa de Nova York quebrou."
+ ],
+ "temas": [
+  "longo prazo",
+  "risco",
+  "tempo"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "rotulo = prazo, valor = percentual numérico da chance de perda",
+   "obrigatorio": true,
+   "max_car": 14,
+   "max_valor": 8,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "1 ANO",
+     "valor": "30"
+    },
+    {
+     "rotulo": "5 ANOS",
+     "valor": "12"
+    },
+    {
+     "rotulo": "10 ANOS",
+     "valor": "5"
+    },
+    {
+     "rotulo": "20 ANOS",
+     "valor": "1"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Chance de perder dinheiro, por prazo (%)"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: série histórica do Ibovespa"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": ""
+}

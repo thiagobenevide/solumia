@@ -1,0 +1,99 @@
+{
+ "id": "anel_cache_acertos",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra a taxa de acerto de cache ou de cumprimento de SLA de um serviço de dados num anel que preenche até a porcentagem, passando por uma marca de meta.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "comparacao"
+ ],
+ "exemplos_sim": [
+  "94% das leituras do dashboard são servidas pelo cache, sem tocar no banco.",
+  "O pipeline cumpriu o prazo em 99% das execuções do mês.",
+  "Só 62% das consultas ficam abaixo de um segundo, e a meta é 95%.",
+  "Com o cache quente, a taxa de acerto sobe de 40% para 94%.",
+  "Das 3.000 execuções do trimestre, 98,7% terminaram sem falha."
+ ],
+ "exemplos_nao": [
+  "Cache é uma memória rápida que guarda respostas recentes.",
+  "A tabela ocupa 24 GB em Parquet.",
+  "Cada marco da escala de volume exige uma ferramenta diferente."
+ ],
+ "temas": [
+  "cache",
+  "SLA",
+  "desempenho"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "percentual",
+   "tipo": "pares",
+   "descricao": "O que mede e o percentual (0 a 100). Até três anéis, um depois do outro.",
+   "obrigatorio": true,
+   "max_car": 30,
+   "max_valor": 8,
+   "min_itens": 1,
+   "max_itens": 3,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "leituras vindas do cache",
+     "valor": "94"
+    }
+   ]
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Período ou origem da medição.",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "média dos últimos 30 dias"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título em caixa alta.",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "TAXA DE ACERTO DO CACHE"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "percentual"
+ ],
+ "sfx": {
+  "percentual": "ding"
+ },
+ "notas": ""
+}

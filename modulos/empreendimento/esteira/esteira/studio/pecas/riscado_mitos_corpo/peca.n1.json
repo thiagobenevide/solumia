@@ -1,0 +1,94 @@
+{
+ "fundo_tela_cheia": "tela",
+ "elementos": [
+  {
+   "tipo": "caixa",
+   "nome": "Topo",
+   "regiao": "topo",
+   "filhos": [
+    {
+     "tipo": "texto",
+     "nome": "Titulo",
+     "conteudo": "{{titulo}}",
+     "nivel": "corpo",
+     "fonte": "fD",
+     "peso": 400,
+     "se": {
+      "encaixe": "titulo"
+     },
+     "caps": true
+    }
+   ],
+   "alinhar": "inicio"
+  },
+  {
+   "tipo": "caixa",
+   "nome": "Lista",
+   "regiao": "centro",
+   "disposicao": "coluna",
+   "espaco": 0.02,
+   "alinhar": "inicio",
+   "filhos": [
+    {
+     "tipo": "repetir",
+     "nome": "Itens",
+     "encaixe": "itens",
+     "maximo": 5,
+     "intervalo": 0.35,
+     "disposicao_item": "camadas",
+     "elementos": [
+      {
+       "tipo": "texto",
+       "nome": "Item",
+       "conteudo": "{{item}}",
+       "nivel": "titulo",
+       "fonte": "fD",
+       "peso": 800
+      },
+      {
+       "tipo": "retangulo",
+       "nome": "Risco",
+       "h": 0.01,
+       "cor": "destaque",
+       "opacidade": 100.0
+      }
+     ],
+     "animacoes": [
+      {
+       "anim": "entrar",
+       "alvo": "Item",
+       "de": "escala",
+       "t": 0.8,
+       "dur": 0.2
+      },
+      {
+       "anim": "tracar",
+       "alvo": "Risco",
+       "t": 0.6,
+       "dur": "0.4v"
+      },
+      {
+       "anim": "entrar",
+       "alvo": "Risco",
+       "de": "aparecer",
+       "t": 0.5,
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "pesos": [
+    1.0
+   ]
+  }
+ ],
+ "animacoes": [
+  {
+   "anim": "entrar",
+   "alvo": "Titulo",
+   "de": "aparecer",
+   "t": 0,
+   "dur": "0.5v"
+  }
+ ]
+}

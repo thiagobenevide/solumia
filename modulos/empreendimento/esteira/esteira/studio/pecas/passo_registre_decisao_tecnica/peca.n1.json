@@ -1,0 +1,122 @@
+{
+ "fundo_tela_cheia": "tela",
+ "elementos": [
+  {
+   "tipo": "caixa",
+   "nome": "Centro",
+   "regiao": "centro",
+   "disposicao": "fluxo",
+   "pesos": [
+    0.35,
+    1
+   ],
+   "espaco": 0.05,
+   "alinhar": "centro",
+   "filhos": [
+    {
+     "tipo": "caixa",
+     "nome": "Marcador",
+     "disposicao": "camadas",
+     "filhos": [
+      {
+       "tipo": "elipse",
+       "nome": "Circulo",
+       "d": 0.3,
+       "cor": "destaque",
+       "vertical": {
+        "d": 0.26
+       },
+       "contorno": 0.03
+      },
+      {
+       "tipo": "texto",
+       "nome": "Numero",
+       "conteudo": "{{numero}}",
+       "nivel": "numero",
+       "fonte": "fD",
+       "peso": 800,
+       "cor": "fundo",
+       "alinhar": "centro"
+      }
+     ]
+    },
+    {
+     "tipo": "caixa",
+     "nome": "Texto",
+     "disposicao": "coluna",
+     "pesos": [
+      0.45,
+      2,
+      0.25
+     ],
+     "espaco": 0.015,
+     "alinhar": "centro",
+     "filhos": [
+      {
+       "tipo": "texto",
+       "nome": "Kicker",
+       "conteudo": "Passo",
+       "nivel": "rotulo",
+       "cor": "destaque",
+       "peso": 700,
+       "caps": true,
+       "tracking": 120
+      },
+      {
+       "tipo": "texto",
+       "nome": "Frase",
+       "conteudo": "{{frase}}",
+       "nivel": "titulo",
+       "fonte": "fD",
+       "peso": 700,
+       "cor": "texto"
+      },
+      {
+       "nome": "Linha",
+       "tipo": "retangulo",
+       "h": 0.02,
+       "cor": "destaque",
+       "w": 0.3
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "animacoes": [
+  {
+   "anim": "entrar",
+   "alvo": "Circulo",
+   "de": "aparecer",
+   "t": 0.0,
+   "dur": 0.6
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Numero",
+   "de": "escala",
+   "t": 0.6,
+   "dur": 0.3
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Kicker",
+   "de": "aparecer",
+   "t": 0.3,
+   "dur": "0.4v"
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Frase",
+   "de": "aparecer",
+   "t": 0.9,
+   "dur": 0.8
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Linha",
+   "de": "aparecer",
+   "t": 1.5
+  }
+ ]
+}

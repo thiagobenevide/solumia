@@ -1,0 +1,105 @@
+{
+ "id": "rosca_quanto_o_fundador_tem",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra como o capital de uma empresa se divide entre fundadores, investidores e funcionários, com a fatia do fundador em foco.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "Depois de três rodadas, o fundador ficou com 18% da empresa.",
+  "A empresa se divide assim: fundadores 40%, investidores 45%, funcionários 15%.",
+  "Os investidores levaram 60% e o criador, só 25%.",
+  "Quem começou sozinho hoje é dono de 12% do negócio.",
+  "Metade da empresa pertence a quem colocou dinheiro."
+ ],
+ "exemplos_nao": [
+  "A empresa captou 30 milhões em três rodadas.",
+  "Cada rodada tem um nome diferente: semente, série A.",
+  "O fundador foi demitido pelo conselho.",
+  "A receita foi dividida em quatro regiões."
+ ],
+ "temas": [
+  "cap_table",
+  "diluicao",
+  "investidores"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "9:16",
+  "16:9"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "nome do dono e percentual; o fundador deve ser o último",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 4,
+   "min_itens": 2,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Investidores",
+     "valor": "60"
+    },
+    {
+     "rotulo": "Funcionários",
+     "valor": "15"
+    },
+    {
+     "rotulo": "Fundador",
+     "valor": "25"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "texto no furo",
+   "obrigatorio": false,
+   "max_car": 10,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "100%"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada no alto",
+   "obrigatorio": false,
+   "max_car": 45,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "De quem é a empresa"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "pares": "swoosh"
+ },
+ "notas": ""
+}

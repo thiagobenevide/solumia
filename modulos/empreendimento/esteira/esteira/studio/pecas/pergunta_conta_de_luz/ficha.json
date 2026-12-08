@@ -1,0 +1,83 @@
+{
+ "id": "pergunta_conta_de_luz",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Faz ao espectador a pergunta que abre um tema de energia ou clima, com a palavra-chave em destaque e um ponto de interrogação gigante pulsando atrás.",
+ "intencoes": [
+  "pergunta",
+  "chamada",
+  "destaque"
+ ],
+ "exemplos_sim": [
+  "Quanto a sua casa emite de CO2 só de ligar o chuveiro elétrico?",
+  "Será que o seu carro polui mais do que o seu ar-condicionado?",
+  "Por que a energia limpa ainda não chegou na conta de todo mundo?",
+  "De onde vem a eletricidade que acende a luz da sua sala?",
+  "Quanto o Brasil precisa cortar de emissões até 2030?",
+  "Você sabe quanto custa deixar o aparelho em standby o ano inteiro?"
+ ],
+ "exemplos_nao": [
+  "Se inscreva no canal para ver mais vídeos sobre clima.",
+  "A matriz elétrica brasileira é majoritariamente hídrica.",
+  "Em 2015 foi assinado o Acordo de Paris."
+ ],
+ "temas": [
+  "energia",
+  "emissoes",
+  "consumo"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 2.0,
+ "duracao_max": 6.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pergunta",
+   "tipo": "texto",
+   "descricao": "A pergunta completa, terminando em interrogação; a palavra-chave vai entre asteriscos.",
+   "obrigatorio": true,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quanto a sua casa emite só de ligar o *chuveiro elétrico*?"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "Chamada curta em cima da pergunta.",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Energia em casa"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pergunta"
+ ],
+ "sfx": {
+  "entrada": "swoosh",
+  "interrogacao": "pop"
+ },
+ "notas": "Peça de gancho: o dado só vem na peça seguinte."
+}

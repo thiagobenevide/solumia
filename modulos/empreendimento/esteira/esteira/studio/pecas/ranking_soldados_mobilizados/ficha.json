@@ -1,0 +1,111 @@
+{
+ "id": "ranking_soldados_mobilizados",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Ranking de barras deitadas com destaque para o líder e uma linha de referência vertical.",
+ "intencoes": [
+  "comparacao",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "Soldados mobilizados na Primeira Guerra: Rússia 12 milhões, Alemanha 11, Império Britânico 9, França 8,4 e Áustria-Hungria 7,8.",
+  "Gasto militar em 1914: quais potências investiam mais em armas.",
+  "Os maiores impérios coloniais em 1914, por área: britânico, russo e francês.",
+  "Países com mais ogivas na Guerra Fria: URSS, EUA, França, Reino Unido e China.",
+  "Os cinco países que mais perderam território em Versalhes."
+ ],
+ "exemplos_nao": [
+  "O mundo estava dividido em dois blocos.",
+  "O ultimato terminou em 48 horas.",
+  "Em 1960, 17 países africanos ficaram independentes."
+ ],
+ "temas": [
+  "primeira guerra",
+  "comparacoes"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 12.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "país ou lado (rótulo) e valor (valor), do maior para o menor",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 10,
+   "min_itens": 3,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Rússia",
+     "valor": "12 mi"
+    },
+    {
+     "rotulo": "Alemanha",
+     "valor": "11 mi"
+    },
+    {
+     "rotulo": "Império Britânico",
+     "valor": "9 mi"
+    },
+    {
+     "rotulo": "França",
+     "valor": "8,4 mi"
+    },
+    {
+     "rotulo": "Áustria-Hungria",
+     "valor": "7,8 mi"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "o que está sendo ordenado",
+   "obrigatorio": false,
+   "max_car": 44,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Soldados mobilizados, 1914–1918"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "fonte do dado",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Estimativas de historiadores"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": ""
+}

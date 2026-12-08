@@ -1,0 +1,107 @@
+{
+ "fundo_tela_cheia": "tela",
+ "elementos": [
+  {
+   "tipo": "caixa",
+   "nome": "Centro",
+   "regiao": "centro",
+   "disposicao": "fluxo",
+   "pesos": [
+    0.35,
+    1
+   ],
+   "espaco": 0.05,
+   "alinhar": "centro",
+   "filhos": [
+    {
+     "tipo": "caixa",
+     "nome": "Marcador",
+     "disposicao": "camadas",
+     "filhos": [
+      {
+       "tipo": "elipse",
+       "nome": "Circulo",
+       "d": 0.3,
+       "cor": "destaque",
+       "vertical": {
+        "d": 0.26
+       }
+      },
+      {
+       "tipo": "texto",
+       "nome": "Numero",
+       "conteudo": "{{numero}}",
+       "nivel": "numero",
+       "fonte": "fD",
+       "peso": 800,
+       "cor": "fundo",
+       "alinhar": "centro"
+      }
+     ]
+    },
+    {
+     "tipo": "caixa",
+     "nome": "Texto",
+     "disposicao": "coluna",
+     "pesos": [
+      0.45,
+      2
+     ],
+     "espaco": 0.015,
+     "alinhar": "centro",
+     "filhos": [
+      {
+       "tipo": "texto",
+       "nome": "Kicker",
+       "conteudo": "Passo",
+       "nivel": "rotulo",
+       "cor": "destaque",
+       "peso": 700,
+       "caps": true,
+       "tracking": 120
+      },
+      {
+       "tipo": "texto",
+       "nome": "Frase",
+       "conteudo": "{{frase}}",
+       "nivel": "titulo",
+       "fonte": "fD",
+       "peso": 700,
+       "tam": 0.065
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "animacoes": [
+  {
+   "anim": "entrar",
+   "alvo": "Circulo",
+   "de": "escala",
+   "t": 1.8,
+   "dur": 0.1
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Numero",
+   "de": "escala",
+   "t": 0.15,
+   "dur": "0.5v"
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Kicker",
+   "de": "aparecer",
+   "t": 0.3,
+   "dur": "0.4v"
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Frase",
+   "de": "escala",
+   "t": 0.7,
+   "dur": 0.8
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "id": "linha_tempo_parar_fumar",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Conta o que acontece no corpo depois de parar de fumar, em marcos de tempo, do primeiro minuto ao primeiro ano.",
+ "intencoes": [
+  "narrativa_passado",
+  "dado_temporal",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Em 20 minutos sem fumar, a frequência cardíaca já começa a normalizar.",
+  "Depois de 12 horas, o monóxido de carbono no sangue volta ao normal.",
+  "Em duas semanas a circulação melhora e o fôlego aumenta.",
+  "Em um ano, o risco de infarto cai pela metade.",
+  "Depois de dez anos o risco de câncer de pulmão cai a cerca da metade."
+ ],
+ "exemplos_nao": [
+  "Fumar causa dependência química.",
+  "O cigarro tem mais de quatro mil substâncias.",
+  "Em 2015 o país reduziu o número de fumantes."
+ ],
+ "temas": [
+  "saude",
+  "tabagismo"
+ ],
+ "neutra": true,
+ "tom": [
+  "calma",
+  "didatica"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 12.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "rótulo = tempo curto; valor = o que acontece",
+   "obrigatorio": true,
+   "max_car": 10,
+   "max_valor": 50,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "20 min",
+     "valor": "Batimentos voltam ao normal"
+    },
+    {
+     "rotulo": "12 h",
+     "valor": "Monóxido de carbono cai"
+    },
+    {
+     "rotulo": "2 sem",
+     "valor": "Circulação e fôlego melhoram"
+    },
+    {
+     "rotulo": "1 ano",
+     "valor": "Risco de infarto cai pela metade"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Depois do último cigarro"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: OMS"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "ding"
+ },
+ "notas": ""
+}

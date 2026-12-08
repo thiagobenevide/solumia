@@ -1,0 +1,78 @@
+{
+ "id": "passo_automatize_o_aporte",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Um passo do método: programar a transferência para a reserva no dia em que o salário cai, antes de gastar.",
+ "intencoes": [
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Passo 1: programe a transferência no dia em que o salário cair.",
+  "Passo 2: guarde antes de gastar, não o que sobrar.",
+  "Passo 3: aumente o aporte a cada reajuste.",
+  "Passo 4: não mexa na reserva, só em emergência de verdade.",
+  "Passo 5: revise o valor a cada seis meses."
+ ],
+ "exemplos_nao": [
+  "Em 2021 a Selic subiu.",
+  "Você paga 14% de juros ao mês no rotativo.",
+  "O que você faria com cem mil reais?"
+ ],
+ "temas": [
+  "reserva_de_emergencia",
+  "salario"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 7.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 3,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "2"
+  },
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Programe a transferência para o dia em que o salário cai."
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {
+  "numero": "pop"
+ },
+ "notas": ""
+}

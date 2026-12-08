@@ -1,0 +1,105 @@
+{
+ "id": "ranking_muralhas_comprimento",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Ordena construções defensivas ou obras antigas pelo comprimento, do maior para o menor, em barras deitadas em que a primeira domina e as outras viram filetes.",
+ "intencoes": [
+  "comparacao",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "A Grande Muralha tem mais de 21 mil quilômetros, e a Muralha de Adriano, só 118.",
+  "Compare as muralhas: Grande Muralha, Muralha de Antonino, Muralha de Adriano e as de Constantinopla.",
+  "As estradas romanas somavam 80 mil quilômetros, e a Estrada Real Persa tinha 2.700.",
+  "Entre os impérios antigos, a rede de estradas inca era a maior de todas.",
+  "Aqueduto, muralha e estrada: o que os romanos construíram mais longo.",
+  "Os canais da China antiga: o Grande Canal tem 1.776 quilômetros."
+ ],
+ "exemplos_nao": [
+  "A Muralha de Adriano começou a ser construída em 122.",
+  "Os romanos construíram muralhas para proteger a Britânia.",
+  "Foi a maior obra defensiva da Antiguidade."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Obra e comprimento em quilômetros, do maior para o menor.",
+   "obrigatorio": true,
+   "max_car": 28,
+   "max_valor": 10,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Grande Muralha",
+     "valor": "21.196 km"
+    },
+    {
+     "rotulo": "Muralha de Adriano",
+     "valor": "118 km"
+    },
+    {
+     "rotulo": "Muralha de Antonino",
+     "valor": "63 km"
+    },
+    {
+     "rotulo": "Muralhas de Constantinopla",
+     "valor": "22 km"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "O que está sendo medido.",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Comprimento das muralhas"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Origem do dado.",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: estimativas arqueológicas"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "pares": "swoosh"
+ },
+ "notas": "Template ranking."
+}

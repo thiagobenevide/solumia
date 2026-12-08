@@ -1,0 +1,107 @@
+{
+ "id": "rosca_preco_gasolina",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra de que partes é feito o preço de um litro de gasolina, em fatias proporcionais de rosca com o preço total no furo.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "De cada litro de gasolina, uma parte vai para a Petrobras, outra para o imposto e outra para a distribuição.",
+  "No preço de 6 reais da gasolina, cerca de um terço é imposto.",
+  "Veja para onde vai o dinheiro que você paga na bomba.",
+  "Do preço do litro, uma fatia é o etanol anidro misturado.",
+  "Quem fica com quanto: refinaria, estado, União, posto e distribuidora."
+ ],
+ "exemplos_nao": [
+  "O preço da gasolina subiu 3% em um mês.",
+  "Compare o preço da gasolina em cinco países.",
+  "O barril de petróleo fechou a 80 dólares."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 6,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Petrobras",
+     "valor": "34%"
+    },
+    {
+     "rotulo": "Imposto estadual",
+     "valor": "28%"
+    },
+    {
+     "rotulo": "Imposto federal",
+     "valor": "8%"
+    },
+    {
+     "rotulo": "Etanol misturado",
+     "valor": "13%"
+    },
+    {
+     "rotulo": "Distribuição e posto",
+     "valor": "17%"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 10,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "R$ 6,00"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quem fica com o litro"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "total"
+ ],
+ "sfx": {},
+ "notas": ""
+}

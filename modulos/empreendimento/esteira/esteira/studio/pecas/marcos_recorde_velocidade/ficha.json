@@ -1,0 +1,112 @@
+{
+ "id": "marcos_recorde_velocidade",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Percorre os marcos de um recorde batido ao longo do tempo, com a data em destaque, o trilho que se desenha e o feito escrito.",
+ "intencoes": [
+  "narrativa_passado",
+  "dado_temporal",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "1898, 63 km/h; 1927, 327 km/h; 1983, 1.019 km/h; 1997, 1.228 km/h: a evolução do recorde de velocidade em terra.",
+  "1903: primeiro voo dos irmãos Wright; 1947: som rompido; 1969: Lua.",
+  "1912: Titanic afunda; 1985: destroços encontrados a 3.800 m.",
+  "1954: Bannister corre a milha em 3:59; 2023: recorde cai para 3:43.",
+  "1930: primeira Copa do Mundo; 1958: primeira vitória do Brasil; 2002: pentacampeonato.",
+  "1957: Sputnik; 1961: Gagarin; 1969: Armstrong."
+ ],
+ "exemplos_nao": [
+  "Hoje o recorde é de 1.228 km/h.",
+  "O maior carro do mundo mede 12 metros.",
+  "Primeiro faça a massa, depois asse."
+ ],
+ "temas": [
+  "recordes",
+  "historia"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "9:16",
+  "16:9"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 12.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Rótulo é a data; valor é o feito em poucas palavras.",
+   "obrigatorio": true,
+   "max_car": 10,
+   "max_valor": 40,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "1898",
+     "valor": "63 km/h, carro elétrico"
+    },
+    {
+     "rotulo": "1927",
+     "valor": "327 km/h, primeiro a passar de 300"
+    },
+    {
+     "rotulo": "1983",
+     "valor": "1.019 km/h, quase o som"
+    },
+    {
+     "rotulo": "1997",
+     "valor": "1.228 km/h, rompe o som"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "RECORDE DE VELOCIDADE EM TERRA"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: Guinness World Records"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "tick",
+  "fim": "boom"
+ },
+ "notas": "No 9:16 os marcos viram coluna; o último ganha mais peso."
+}

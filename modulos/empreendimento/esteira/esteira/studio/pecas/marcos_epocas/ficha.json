@@ -1,0 +1,107 @@
+{
+ "id": "marcos_epocas",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Percorre os marcos de um processo histórico ou científico em ordem: cada data em destaque, o trilho que se desenha e o evento escrito embaixo.",
+ "intencoes": [
+  "narrativa_passado",
+  "dado_temporal",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Em 1789 a Revolução Francesa começa; em 1799 Napoleão toma o poder; em 1815 cai em Waterloo.",
+  "A crise de 1929 quebra a bolsa, em 1933 os bancos fecham e em 1939 a guerra muda tudo.",
+  "1543 Copérnico, 1609 Galileu, 1687 Newton: a revolução científica em três passos.",
+  "Em 1994 nasce o Plano Real, em 1999 vem o câmbio flutuante e em 2016 o teto de gastos.",
+  "Em 1859 Darwin publica a obra, em 1866 Mendel descobre as ervilhas, em 1953 vem o DNA.",
+  "A Revolução Industrial: 1760 a máquina a vapor, 1830 a ferrovia, 1870 a eletricidade."
+ ],
+ "exemplos_nao": [
+  "O Brasil teve vários presidentes ao longo do século XX.",
+  "Em 2022 o PIB cresceu 2,9%.",
+  "Há três fases do ciclo da água.",
+  "O império caiu por causa de muitos fatores ao mesmo tempo."
+ ],
+ "temas": [
+  "história",
+  "ciência",
+  "economia"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 14.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Marcos: rótulo é a data ou ano, valor é o evento em poucas palavras",
+   "obrigatorio": true,
+   "max_car": 10,
+   "max_valor": 32,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "1789",
+     "valor": "Queda da Bastilha"
+    },
+    {
+     "rotulo": "1799",
+     "valor": "Napoleão toma o poder"
+    },
+    {
+     "rotulo": "1815",
+     "valor": "Derrota em Waterloo"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Nome do processo ou período",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Da Revolução ao Império"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Fonte discreta no rodapé",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: Museu do Louvre"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "pares": "pop"
+ },
+ "notas": "Template linha_do_tempo. Texto de marco legível: data grande, evento no mínimo 2,4 U."
+}

@@ -1,0 +1,122 @@
+{
+ "id": "dn_indice_antes_depois",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra quanto uma mesma consulta SQL encurta depois que se cria um índice: tempo sem índice ao lado do tempo com índice, o segundo em destaque.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "narrativa_passado",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Sem índice, essa consulta levava 48 segundos; com índice na coluna cliente_id, caiu para 0,3.",
+  "Antes do índice, o relatório diário demorava 12 minutos. Depois, 4 segundos.",
+  "A mesma busca por CPF: 31 segundos varrendo a tabela inteira, 20 milissegundos usando o índice.",
+  "Antes de particionar por data, a consulta lia tudo e levava 90 segundos. Agora leva 3.",
+  "Na tabela de pedidos, o JOIN pulou de 2 minutos para 1,8 segundo com o índice certo."
+ ],
+ "exemplos_nao": [
+  "Um índice funciona como o sumário de um livro, que aponta a página.",
+  "Existem índices B-tree, hash e GIN, cada um para um tipo de busca.",
+  "A consulta lê 412 GB sem filtro e 14 GB com partição."
+ ],
+ "temas": [
+  "sql",
+  "banco de dados",
+  "desempenho"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero_a",
+   "tipo": "numero",
+   "descricao": "tempo da consulta sem índice, com a unidade",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "48 s"
+  },
+  {
+   "nome": "numero_b",
+   "tipo": "numero",
+   "descricao": "tempo da consulta com índice, com a unidade",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "0,3 s"
+  },
+  {
+   "nome": "rotulo_a",
+   "tipo": "texto",
+   "descricao": "nome do cenário antes",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "sem índice"
+  },
+  {
+   "nome": "rotulo_b",
+   "tipo": "texto",
+   "descricao": "nome do cenário depois",
+   "obrigatorio": false,
+   "max_car": 32,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "com índice em cliente_id"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "consulta ou tabela medida",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "SELECT * FROM pedidos WHERE cliente_id = 8841"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero_a",
+  "numero_b"
+ ],
+ "sfx": {
+  "numero_b": "ding"
+ },
+ "notas": "Números e nomes de coluna em fonte técnica (fM); acento ciano no B."
+}

@@ -1,0 +1,118 @@
+{
+ "id": "dois_numeros_sol_coroa",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "O primeiro número surge discretamente para preparar o terreno para o impacto visual e a contagem dramática do segundo valor, que domina a tela.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "O Sol é mais quente na superfície ou na coroa? A superfície tem 5.500 °C e a coroa passa de 1 milhão.",
+  "O núcleo da Terra chega a 5.500 °C, tão quente quanto a superfície do Sol.",
+  "Um raio esquenta o ar a 30 mil °C, cinco vezes mais que a superfície do Sol.",
+  "Em Vênus faz 465 °C, mais que num forno de pizza.",
+  "A luz leva 8 minutos do Sol à Terra, mas até 100 mil anos para sair do miolo."
+ ],
+ "exemplos_nao": [
+  "O Sol é uma estrela de tamanho médio.",
+  "Em 1868 o hélio foi detectado no Sol.",
+  "O verão chega em dezembro no Brasil."
+ ],
+ "temas": [
+  "ciencia",
+  "astronomia"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 12.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Pergunta de escolha entre os dois números.",
+   "obrigatorio": false,
+   "max_car": 65,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O Sol é mais quente na superfície ou na coroa?"
+  },
+  {
+   "nome": "numero_a",
+   "tipo": "numero",
+   "descricao": "Primeiro valor, o esperado.",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 12,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "5.500 °C"
+  },
+  {
+   "nome": "rotulo_a",
+   "tipo": "texto",
+   "descricao": "O que o primeiro mede.",
+   "obrigatorio": false,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "superfície"
+  },
+  {
+   "nome": "numero_b",
+   "tipo": "numero",
+   "descricao": "Segundo valor, o surpreendente.",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 14,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "1.000.000 °C"
+  },
+  {
+   "nome": "rotulo_b",
+   "tipo": "texto",
+   "descricao": "O que o segundo mede.",
+   "obrigatorio": false,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "coroa solar"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero_b"
+ ],
+ "sfx": {
+  "numero_b": "riser"
+ },
+ "notas": "Diferente de custo/tempo: aqui o segundo número contradiz a intuição."
+}

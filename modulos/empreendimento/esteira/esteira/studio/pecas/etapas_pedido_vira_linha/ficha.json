@@ -1,0 +1,99 @@
+{
+ "id": "etapas_pedido_vira_linha",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra o fluxo de dados do pedido através de cartões sequenciais que simulam uma esteira de processamento ETL.",
+ "intencoes": [
+  "processo",
+  "lista",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Quando você pede uma pizza, o pedido não aparece direto no painel do dono: ele passa por uma esteira.",
+  "Primeiro o dado é extraído do app, depois limpo, e só então carregado na tabela.",
+  "O ETL, na prática, é isso: pegar, arrumar e guardar no lugar certo.",
+  "O CEP vem sem hífen, o nome vem em maiúsculas, e a limpeza acerta tudo antes da carga.",
+  "No fim da madrugada, o painel já mostra o faturamento de ontem porque a carga rodou.",
+  "Cada pedido percorre quatro estações até virar uma linha que alguém consegue consultar."
+ ],
+ "exemplos_nao": [
+  "Vou te mostrar três tipos de banco de dados e quando usar cada um.",
+  "Em 2012 a empresa migrou todo o sistema para a nuvem.",
+  "Quanto mais linhas, mais lenta fica a consulta sem índice."
+ ],
+ "temas": [
+  "engenharia de dados",
+  "ETL",
+  "pipeline"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 8.0,
+ "duracao_max": 22.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "3 a 4 etapas; cada uma começa com o verbo da estação (Extrair, Limpar, Carregar, Consultar), dois pontos e o que acontece com o pedido",
+   "obrigatorio": true,
+   "max_car": 80,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 4,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Extrair: o pedido sai do app e vai para uma área de espera",
+    "Limpar: CEP sem hífen, nome em maiúsculas, pedido repetido removido",
+    "Carregar: a linha final entra na tabela pedidos do warehouse",
+    "Consultar: o painel do dono mostra o faturamento do dia"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Chamada curta no alto com a situação do dia a dia",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Do pedido de pizza ao painel"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Rodapé opcional",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Exemplo ilustrativo"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "cartao": "pop",
+  "ultimo": "ding"
+ },
+ "notas": "Template etapas. Cartões em coluna no 9:16."
+}

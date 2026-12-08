@@ -1,0 +1,122 @@
+{
+ "id": "dobra_regra_72",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Compara em quantos meses um dinheiro dobra em duas taxas diferentes, usando a regra dos 72 como ponte entre os dois números.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Com 1% ao mês, seu dinheiro leva 72 meses para dobrar; com 12% ao mês, na dívida do cartão, só 6.",
+  "A regra dos 72: a 6% ao ano você dobra em 12 anos, a 12% ao ano em apenas 6.",
+  "Uma dívida a 8% ao mês dobra em 9 meses, enquanto a poupança leva mais de 10 anos.",
+  "Na taxa do rotativo, a dívida dobra em 6 meses; no Tesouro, o investimento leva 7 anos.",
+  "Se a inflação é de 6% ao ano, o preço das coisas dobra em 12 anos."
+ ],
+ "exemplos_nao": [
+  "O juro composto é o juro sobre juro acumulado.",
+  "Em 2022 a inflação fechou em 5,79%.",
+  "Quanto você teria em 20 anos guardando 300 reais por mês?"
+ ],
+ "temas": [
+  "juros compostos",
+  "divida",
+  "investimento"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero_a",
+   "tipo": "numero",
+   "descricao": "tempo para dobrar na primeira taxa",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 8,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "72"
+  },
+  {
+   "nome": "numero_b",
+   "tipo": "numero",
+   "descricao": "tempo para dobrar na segunda taxa, a que vira destaque",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 8,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "6"
+  },
+  {
+   "nome": "rotulo_a",
+   "tipo": "texto",
+   "descricao": "o que o primeiro número mede",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "meses para dobrar a 1% ao mês"
+  },
+  {
+   "nome": "rotulo_b",
+   "tipo": "texto",
+   "descricao": "o que o segundo número mede",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "meses para dobrar a 12% ao mês"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "nome da regra ou do tema",
+   "obrigatorio": false,
+   "max_car": 32,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Regra dos 72"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero_a",
+  "numero_b"
+ ],
+ "sfx": {
+  "numero_a": "tick",
+  "numero_b": "ding"
+ },
+ "notas": "Template dois_numeros."
+}

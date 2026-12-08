@@ -1,0 +1,119 @@
+{
+ "id": "dois_numeros_voyager_nuvem_oort",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "A Voyager 1 está a 170 UA, mas a nuvem de Oort só começa a 2.000 UA, mostrando que ela ainda está no Sistema Solar.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "A Voyager 1 está a uns 170 UA do Sol, mas a nuvem de Oort só começa a 2.000 UA",
+  "Dizem que ela saiu do Sistema Solar; ela saiu só da heliosfera, a bolha do vento solar",
+  "Ela foi lançada em 1977 e ainda levaria cerca de 300 anos para chegar à borda interna da nuvem de Oort",
+  "O Sol manda sinal em 8 minutos; à Voyager 1, a luz leva quase um dia",
+  "Ela percorreu 170 UA, mas o Sistema Solar se estende por mais de 2.000"
+ ],
+ "exemplos_nao": [
+  "Plutão está a 39 UA do Sol",
+  "A Voyager 2 visitou Urano em 1986",
+  "A Terra está a 1 UA do Sol"
+ ],
+ "temas": [
+  "astronomia",
+  "Voyager",
+  "nuvem de Oort",
+  "mitos"
+ ],
+ "neutra": true,
+ "tom": [
+  "calma",
+  "didatica"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero_a",
+   "tipo": "numero",
+   "descricao": "Onde a sonda está hoje",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 12,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "170 UA"
+  },
+  {
+   "nome": "numero_b",
+   "tipo": "numero",
+   "descricao": "Distância do início da nuvem de Oort",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 12,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "2.000 UA"
+  },
+  {
+   "nome": "rotulo_a",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Voyager 1, hoje"
+  },
+  {
+   "nome": "rotulo_b",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Início da nuvem de Oort"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "A Voyager já saiu do Sistema Solar?"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "segundo_numero": "riser"
+ },
+ "notas": ""
+}

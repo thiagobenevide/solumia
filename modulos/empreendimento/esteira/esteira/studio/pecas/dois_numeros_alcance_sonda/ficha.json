@@ -1,0 +1,125 @@
+{
+ "id": "dois_numeros_alcance_sonda",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra o aumento do alcance de uma sonda comparando o valor antigo com o novo, destacado por um traço de progresso e crescimento visual.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "narrativa_passado",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Em 2012 a Voyager 1 estava a dezessete horas-luz do Sol. Hoje está a um dia-luz inteiro.",
+  "A Parker Solar Probe fazia 343 mil quilômetros por hora em 2018. Hoje passa de 690 mil.",
+  "Quando a Voyager 1 cruzou a heliopausa, o sinal levava 17 horas para chegar. Agora leva 24.",
+  "A Pioneer 10 foi perdida a 12 bilhões de quilômetros. A Voyager 1 já passa de 25 bilhões.",
+  "O Hubble alcançava galáxias de 3 bilhões de anos de idade. O Webb vê as de 300 milhões.",
+  "Em 1977 a Voyager saiu da Terra. Quarenta e nove anos depois, o sinal dela leva um dia para voltar."
+ ],
+ "exemplos_nao": [
+  "A Voyager 1 carrega um disco de ouro com sons e imagens da Terra.",
+  "Voyager 1, Voyager 2 e Pioneer 10 estão saindo do Sistema Solar.",
+  "Um sinal de rádio demora cerca de vinte e três horas para chegar da Voyager 1.",
+  "A Voyager 1 passou de 170 unidades astronômicas do Sol."
+ ],
+ "temas": [
+  "astronomia",
+  "sondas",
+  "distancia"
+ ],
+ "neutra": true,
+ "tom": [
+  "calma",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero_a",
+   "tipo": "numero",
+   "descricao": "Valor de antes, com a unidade colada.",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "17 horas-luz"
+  },
+  {
+   "nome": "numero_b",
+   "tipo": "numero",
+   "descricao": "Valor de hoje, na mesma unidade, maior que o de antes.",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "24 horas-luz"
+  },
+  {
+   "nome": "rotulo_a",
+   "tipo": "texto",
+   "descricao": "O que o primeiro número mede e quando.",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Voyager 1 cruza a heliopausa, 2012"
+  },
+  {
+   "nome": "rotulo_b",
+   "tipo": "texto",
+   "descricao": "O que o segundo número mede e quando.",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Voyager 1 hoje, 2026"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título curto no topo.",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Até onde a Voyager 1 chegou"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero_a",
+  "numero_b"
+ ],
+ "sfx": {
+  "segundo": "swoosh",
+  "fim": "shimmer"
+ },
+ "notas": ""
+}

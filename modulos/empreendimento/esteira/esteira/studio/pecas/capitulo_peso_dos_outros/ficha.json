@@ -1,0 +1,90 @@
+{
+ "id": "capitulo_peso_dos_outros",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Abre um capítulo do vídeo sobre como o grupo, a autoridade e o contexto social influenciam o comportamento individual.",
+ "intencoes": [
+  "capitulo",
+  "transicao"
+ ],
+ "exemplos_sim": [
+  "Agora, a segunda parte: o que os outros fazem com a nossa decisão.",
+  "Vamos ao capítulo dois: o peso do grupo.",
+  "Parte dois: quando a multidão decide por nós.",
+  "Passando para o próximo bloco: como o contexto nos molda.",
+  "Capítulo três: o que acontece quando ninguém está olhando."
+ ],
+ "exemplos_nao": [
+  "Esse número é três vezes maior que o anterior.",
+  "Se inscreva no canal para ver o próximo vídeo.",
+  "Em 1971, o estudo foi encerrado."
+ ],
+ "temas": [
+  "psicologia",
+  "abertura"
+ ],
+ "neutra": true,
+ "tom": [
+  "calma",
+  "didatica"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 2.5,
+ "duracao_max": 5.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 4,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "02"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O peso dos outros"
+  },
+  {
+   "nome": "subtitulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 70,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Como o grupo muda o que achamos certo"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "titulo"
+ ],
+ "sfx": {},
+ "notas": ""
+}

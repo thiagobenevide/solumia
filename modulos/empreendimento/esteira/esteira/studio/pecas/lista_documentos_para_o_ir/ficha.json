@@ -1,0 +1,101 @@
+{
+ "id": "lista_documentos_para_o_ir",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Checklist dos documentos que a pessoa precisa separar antes de preencher a declaração do Imposto de Renda.",
+ "intencoes": [
+  "lista",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Antes de abrir o programa do Imposto de Renda, separe estes documentos.",
+  "Comece pelos informes de rendimentos do banco e da empresa.",
+  "Junte os recibos de médico, dentista e plano de saúde.",
+  "Guarde os comprovantes de escola e faculdade, que também abatem.",
+  "Peça o extrato da corretora com a posição de 31 de dezembro.",
+  "Por fim, tenha em mãos os dados de imóvel, carro e financiamentos."
+ ],
+ "exemplos_nao": [
+  "O Imposto de Renda foi criado no Brasil em 1922.",
+  "A malha fina pega quem declara valores diferentes dos informados.",
+  "Quem ganha acima do limite de isenção precisa declarar."
+ ],
+ "temas": [
+  "imposto_de_renda",
+  "documentos",
+  "checklist"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 6.0,
+ "duracao_max": 18.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "Documentos a separar, um por item, substantivo no começo.",
+   "obrigatorio": true,
+   "max_car": 52,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Informes de rendimentos do banco e da empresa",
+    "Recibos de médico, dentista e plano de saúde",
+    "Comprovantes de escola e faculdade",
+    "Extrato da corretora em 31 de dezembro",
+    "Dados de imóvel, carro e financiamentos"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Chamada curta.",
+   "obrigatorio": false,
+   "max_car": 32,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Separe antes de declarar"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Fonte da regra.",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Receita Federal"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {
+  "item": "click",
+  "final": "ding"
+ },
+ "notas": "Template lista. Marcador 'quadro' imita caixa de seleção sem usar ícone."
+}

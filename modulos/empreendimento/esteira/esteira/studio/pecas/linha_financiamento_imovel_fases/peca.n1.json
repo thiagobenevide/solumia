@@ -1,0 +1,133 @@
+{
+ "fundo_tela_cheia": "tela",
+ "elementos": [
+  {
+   "tipo": "caixa",
+   "nome": "Topo",
+   "regiao": "topo",
+   "filhos": [
+    {
+     "tipo": "texto",
+     "nome": "Titulo",
+     "conteudo": "{{titulo}}",
+     "nivel": "titulo",
+     "fonte": "fD",
+     "peso": 700,
+     "se": {
+      "encaixe": "titulo"
+     },
+     "tam": 0.065
+    }
+   ]
+  },
+  {
+   "tipo": "caixa",
+   "nome": "Linha",
+   "regiao": "centro",
+   "disposicao": "fluxo",
+   "espaco": 0.01,
+   "filhos": [
+    {
+     "tipo": "repetir",
+     "nome": "Marcos",
+     "encaixe": "pares",
+     "maximo": 5,
+     "intervalo": 0.25,
+     "disposicao_item": "coluna",
+     "pesos_item": [
+      1,
+      0.35,
+      1.6
+     ],
+     "elementos": [
+      {
+       "tipo": "texto",
+       "nome": "Data",
+       "conteudo": "{{item.valor}}",
+       "nivel": "destaque",
+       "fonte": "fD",
+       "peso": 800,
+       "cor": "destaque"
+      },
+      {
+       "tipo": "retangulo",
+       "nome": "Trilho",
+       "h": 0.006,
+       "cor": "destaque"
+      },
+      {
+       "tipo": "texto",
+       "nome": "Evento",
+       "conteudo": "{{item.rotulo}}",
+       "nivel": "corpo",
+       "tam": 0.045,
+       "cor": "texto"
+      }
+     ],
+     "animacoes": [
+      {
+       "anim": "tracar",
+       "alvo": "Trilho",
+       "t": 0.2,
+       "dur": "0.4v"
+      },
+      {
+       "anim": "entrar",
+       "alvo": "Data",
+       "de": "baixo",
+       "t": 1.2,
+       "dur": 0.5
+      },
+      {
+       "anim": "entrar",
+       "alvo": "Evento",
+       "de": "aparecer",
+       "t": 1.4,
+       "dur": 0.5
+      },
+      {
+       "anim": "entrar",
+       "alvo": "Trilho",
+       "de": "aparecer",
+       "t": 0.5,
+       "dur": 0.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "caixa",
+   "nome": "Base",
+   "regiao": "base",
+   "filhos": [
+    {
+     "tipo": "texto",
+     "nome": "Fonte",
+     "conteudo": "{{fonte}}",
+     "nivel": "rotulo",
+     "cor": "apoio",
+     "se": {
+      "encaixe": "fonte"
+     }
+    }
+   ]
+  }
+ ],
+ "animacoes": [
+  {
+   "anim": "entrar",
+   "alvo": "Titulo",
+   "de": "aparecer",
+   "t": 0,
+   "dur": "0.5v"
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Fonte",
+   "de": "aparecer",
+   "t": 1.5,
+   "dur": "0.5v"
+  }
+ ]
+}

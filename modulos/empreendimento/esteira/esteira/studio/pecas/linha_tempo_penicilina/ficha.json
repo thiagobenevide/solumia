@@ -1,0 +1,107 @@
+{
+ "id": "linha_tempo_penicilina",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Conta em marcos de data e evento como uma descoberta médica chegou do laboratório ao paciente, com o desfecho em destaque.",
+ "intencoes": [
+  "narrativa_passado",
+  "dado_temporal",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Em 1928 Fleming notou que um mofo matava as bactérias da placa; só em 1941 o primeiro paciente foi tratado.",
+  "A vacina da varíola foi criada em 1796 e a doença só foi declarada erradicada em 1980.",
+  "A insulina foi isolada em 1921 e, no ano seguinte, já salvava o primeiro paciente.",
+  "Em 1953 se descobriu a dupla hélice do DNA, e em 2003 o genoma humano foi lido por inteiro.",
+  "O primeiro transplante de coração foi feito em 1967, na África do Sul."
+ ],
+ "exemplos_nao": [
+  "Quanto tempo você dorme por noite?",
+  "Metade dos pacientes não segue o tratamento.",
+  "O antibiótico deve ser tomado de oito em oito horas."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "rótulo é a data; valor é o evento",
+   "obrigatorio": true,
+   "max_car": 12,
+   "max_valor": 50,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "1928",
+     "valor": "Fleming nota o mofo que mata bactérias"
+    },
+    {
+     "rotulo": "1940",
+     "valor": "Florey e Chain purificam a substância"
+    },
+    {
+     "rotulo": "1941",
+     "valor": "Primeiro paciente tratado"
+    },
+    {
+     "rotulo": "1945",
+     "valor": "Nobel para os três cientistas"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada miúda",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Do mofo ao remédio"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "origem",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Nobel Prize"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "tick"
+ },
+ "notas": ""
+}

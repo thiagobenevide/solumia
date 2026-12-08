@@ -1,0 +1,89 @@
+{
+ "id": "capitulo_ano_da_africa_1960",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Abre o capítulo das independências africanas de 1960, com um traço de dezessete marcas, uma para cada país que se libertou.",
+ "intencoes": [
+  "capitulo",
+  "transicao"
+ ],
+ "exemplos_sim": [
+  "1960: o Ano da África.",
+  "Capítulo 4: dezessete países, um único ano.",
+  "Parte final: a onda das independências.",
+  "1960: a África sai do mapa colonial.",
+  "Agora, o ano em que o império virou memória."
+ ],
+ "exemplos_nao": [
+  "Gana foi o primeiro país da África subsaariana a se tornar independente, em 1957.",
+  "Quantos países africanos existem hoje?",
+  "Comente qual país você quer ver no próximo vídeo."
+ ],
+ "temas": [
+  "independências",
+  "África",
+  "descolonização"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "texto",
+   "descricao": "Ano ou número do capítulo",
+   "obrigatorio": true,
+   "max_car": 8,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "1960"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título do capítulo",
+   "obrigatorio": true,
+   "max_car": 45,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O Ano da África"
+  },
+  {
+   "nome": "subtitulo",
+   "tipo": "texto",
+   "descricao": "Linha de apoio",
+   "obrigatorio": false,
+   "max_car": 70,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Dezessete países conquistam a independência"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": ""
+}

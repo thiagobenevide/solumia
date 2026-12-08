@@ -1,0 +1,107 @@
+{
+ "id": "carteira_do_seguro_ao_risco",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "A carteira é visualizada como uma rosca onde as fatias de risco se desenham progressivamente, destacando a alocação principal.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "Na carteira, 50% está em renda fixa, 30% em ações e 20% em fundos imobiliários.",
+  "Ele divide o dinheiro assim: 60% Tesouro, 25% bolsa, 15% reserva.",
+  "Quem está começando costuma ter 70% em renda fixa e 30% em renda variável.",
+  "Dos 100 mil reais, 40 mil ficam na reserva e o resto rende mais risco.",
+  "A carteira conservadora tem 80% em títulos públicos e 20% em ações.",
+  "Um terço no Tesouro, um terço em ações, um terço em imóveis."
+ ],
+ "exemplos_nao": [
+  "A bolsa subiu 12% em março.",
+  "Primeiro monte a reserva, depois invista em ações.",
+  "Quanto você tem investido hoje?"
+ ],
+ "temas": [
+  "investimentos",
+  "risco e retorno",
+  "alocação"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "fatias da carteira, do mais seguro ao mais arriscado; valor é a porcentagem sem o símbolo",
+   "obrigatorio": true,
+   "max_car": 20,
+   "max_valor": 6,
+   "min_itens": 2,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Reserva",
+     "valor": "20"
+    },
+    {
+     "rotulo": "Renda fixa",
+     "valor": "40"
+    },
+    {
+     "rotulo": "Ações",
+     "valor": "30"
+    },
+    {
+     "rotulo": "Cripto",
+     "valor": "10"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "o que vai no furo: o total ou o nome da carteira",
+   "obrigatorio": false,
+   "max_car": 14,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "CARTEIRA"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "etiqueta curta no topo",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "DO SEGURO AO ARRISCADO"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": ""
+}

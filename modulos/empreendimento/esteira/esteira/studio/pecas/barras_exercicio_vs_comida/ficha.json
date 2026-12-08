@@ -1,0 +1,109 @@
+{
+ "id": "barras_exercicio_vs_comida",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Compara em barras quantas calorias um exercício queima com as calorias de comidas comuns, para mostrar como comer rende mais que treinar.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "Meia hora de caminhada queima uns 130 kcal, e uma coxinha tem uns 350.",
+  "Uma lata de refrigerante tem 140 calorias, quase o que você gasta em 30 minutos de caminhada.",
+  "Corrida de meia hora gasta cerca de 300 kcal, e um pedaço de pizza já tem 280.",
+  "Para gastar um chocolate de 250 kcal, é preciso uns 25 minutos de corrida.",
+  "Olha o que cada coisa vale em calorias: pão francês, banana, coxinha e uma caminhada."
+ ],
+ "exemplos_nao": [
+  "Em 2010 eram 60% e em 2020 passaram para 75%.",
+  "Faça três séries de dez repetições com um minuto de descanso.",
+  "O açúcar vicia o cérebro de forma parecida com algumas drogas."
+ ],
+ "temas": [
+  "saude",
+  "alimentacao",
+  "exercicio"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "item e calorias; o primeiro grupo é gasto de exercício, depois comidas",
+   "obrigatorio": true,
+   "max_car": 20,
+   "max_valor": 6,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Caminhar 30 min",
+     "valor": "130"
+    },
+    {
+     "rotulo": "Correr 30 min",
+     "valor": "300"
+    },
+    {
+     "rotulo": "Coxinha",
+     "valor": "350"
+    },
+    {
+     "rotulo": "Pão francês",
+     "valor": "150"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "o que as barras medem",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Calorias (kcal)"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "origem dos dados",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Valores médios aproximados"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "pares": "pop"
+ },
+ "notas": ""
+}

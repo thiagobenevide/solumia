@@ -1,0 +1,110 @@
+{
+ "id": "rosca_composicao",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra de que partes algo é feito em fatias de rosca que se desenham, com a maior destacada e o total no furo.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "O ar que respiramos é 78% nitrogênio, 21% oxigênio e 1% outros gases.",
+  "O universo é 68% energia escura, 27% matéria escura e só 5% matéria comum.",
+  "Uma carteira equilibrada tem 50% em renda fixa, 30% em ações e 20% em fundos imobiliários.",
+  "O corpo humano é cerca de 60% água, 20% gordura e o resto é proteína e minerais.",
+  "No Brasil colonial, a população era 40% indígena, 30% africana e 30% europeia, de forma aproximada.",
+  "Do orçamento federal, 45% vão para a previdência, 25% para o pessoal e o resto para o restante.",
+  "A crosta terrestre tem 46% de oxigênio, 28% de silício e 8% de alumínio."
+ ],
+ "exemplos_nao": [
+  "A população foi de 70 milhões em 1970 para 210 milhões em 2020. (evolução, use barras)",
+  "O Brasil é o sétimo maior emissor de carbono do mundo. (ordem, use ranking)",
+  "Os juros subiram de 2% para 13,75% ao ano. (dois valores, use dois números)",
+  "Onze por cento da população é analfabeta. (uma só proporção, use anel ou grade)"
+ ],
+ "temas": [
+  "ciencia",
+  "historia",
+  "financas"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma",
+  "dramatica"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "cada fatia: rótulo curto e valor (o código normaliza para somar 100)",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 8,
+   "min_itens": 2,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Nitrogênio",
+     "valor": "78%"
+    },
+    {
+     "rotulo": "Oxigênio",
+     "valor": "21%"
+    },
+    {
+     "rotulo": "Outros gases",
+     "valor": "1%"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "palavra ou número no furo: o todo que está sendo dividido",
+   "obrigatorio": false,
+   "max_car": 16,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Ar"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "pergunta ou chamada sobre o que compõe o todo",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Do que o ar é feito"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "tick"
+ },
+ "notas": "template rosca; foco em composição de um todo, não em divisão de renda"
+}

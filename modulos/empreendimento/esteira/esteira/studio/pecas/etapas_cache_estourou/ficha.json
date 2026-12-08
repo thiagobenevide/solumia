@@ -1,0 +1,97 @@
+{
+ "id": "etapas_cache_estourou",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Explica em quatro etapas como a expiração simultânea de uma chave de cache faz mil requisições baterem no banco ao mesmo tempo e derrubarem o sistema (cache stampede).",
+ "intencoes": [
+  "processo",
+  "lista",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Quando a chave mais popular do cache expira, todo mundo corre para o banco ao mesmo tempo.",
+  "Mil requisições chegam, nenhuma acha o dado no cache e todas fazem a mesma consulta pesada.",
+  "É o chamado cache stampede: o cache some e o banco leva a pancada.",
+  "O banco satura, as respostas passam de trinta segundos e o site cai.",
+  "Veja o que acontece passo a passo quando o cache expira na hora errada."
+ ],
+ "exemplos_nao": [
+  "Cache é uma memória rápida que guarda respostas já calculadas.",
+  "Depois de ligar o cache, o tempo de resposta caiu de 800 para 40 milissegundos.",
+  "Existem três estratégias de invalidação: TTL, escrita direta e evento."
+ ],
+ "temas": [
+  "arquitetura de software",
+  "cache",
+  "banco de dados"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 8.0,
+ "duracao_max": 25.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "Etapas em ordem causal, a última é o colapso.",
+   "obrigatorio": true,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "A chave mais popular expira para todos ao mesmo tempo",
+    "Mil requisições chegam e nenhuma acha o dado no cache",
+    "Todas fazem a mesma consulta pesada no banco",
+    "O banco satura, a resposta passa de 30 s e o site cai"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quando o cache expira de uma vez"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Padrão conhecido como cache stampede"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {},
+ "notas": ""
+}

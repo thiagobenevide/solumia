@@ -1,0 +1,99 @@
+{
+ "id": "anel_dna_que_codifica",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "O anel destaca a pequena fatia de DNA codificante, enquanto o resto do genoma aparece como um trilho pontilhado, sugerindo o desconhecido.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "comparacao"
+ ],
+ "exemplos_sim": [
+  "Só 1,5% do seu DNA codifica proteínas.",
+  "Quase todo o genoma é resto: o que ele faz ainda está sendo estudado.",
+  "O Projeto Genoma descobriu que menos de 2% do DNA vira proteína.",
+  "Dos 3 bilhões de letras do DNA, só uma pequena fatia vira receita de proteína.",
+  "Por muito tempo se chamou o resto do DNA de 'lixo', mas hoje se sabe que parte regula os genes."
+ ],
+ "exemplos_nao": [
+  "O DNA humano tem 3 bilhões de pares de bases.",
+  "Em 1953 Watson e Crick propuseram a dupla hélice.",
+  "Humanos e chimpanzés compartilham 98% do DNA."
+ ],
+ "temas": [
+  "genética",
+  "ciência",
+  "descobertas"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "9:16",
+  "16:9"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "percentual",
+   "tipo": "pares",
+   "descricao": "rótulo do que mede; valor o percentual",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 8,
+   "min_itens": 1,
+   "max_itens": 1,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "do DNA codifica proteínas",
+     "valor": "1,5%"
+    }
+   ]
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: Projeto Genoma Humano"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O resto do genoma"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "percentual"
+ ],
+ "sfx": {
+  "percentual": "ding"
+ },
+ "notas": "A fatia preenchida é pequena de propósito."
+}

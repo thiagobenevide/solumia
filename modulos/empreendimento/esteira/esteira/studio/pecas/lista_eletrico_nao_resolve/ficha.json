@@ -1,0 +1,97 @@
+{
+ "id": "lista_eletrico_nao_resolve",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Lista com honestidade o que o carro elétrico não resolve sozinho, para desfazer a ideia de que trocar de motor basta.",
+ "intencoes": [
+  "lista",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "O carro elétrico não resolve tudo: o trânsito continua, a bateria tem custo ambiental e a energia precisa ser limpa.",
+  "Elétrico ajuda, mas não zera a conta: fabricar a bateria emite carbono.",
+  "Trocar o motor não tira o carro da rua e o congestionamento fica igual.",
+  "O elétrico só é limpo de verdade se a eletricidade que o carrega também for.",
+  "Três coisas que o carro elétrico não faz: reduzir o trânsito, zerar a fabricação e limpar a rede."
+ ],
+ "exemplos_nao": [
+  "O carro elétrico tem autonomia média de 400 km.",
+  "Quanto custa carregar um carro elétrico em casa?",
+  "Os 10 carros elétricos mais vendidos do Brasil."
+ ],
+ "temas": [
+  "mobilidade",
+  "carros elétricos"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "9:16",
+  "16:9"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 11.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "o que o elétrico não resolve, frase curta cada",
+   "obrigatorio": true,
+   "max_car": 48,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Não tira o carro do trânsito",
+    "Fabricar a bateria emite carbono",
+    "Só é limpo se a rede for limpa",
+    "Pneu e freio ainda soltam poeira"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada no alto",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O que o elétrico não resolve"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "fonte opcional",
+   "obrigatorio": false,
+   "max_car": 32,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: Agência Internacional de Energia"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {
+  "item": "click"
+ },
+ "notas": ""
+}

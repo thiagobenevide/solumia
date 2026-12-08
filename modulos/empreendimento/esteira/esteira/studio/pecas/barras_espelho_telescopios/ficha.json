@@ -1,0 +1,111 @@
+{
+ "id": "barras_espelho_telescopios",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Compara o diâmetro do espelho de telescópios famosos em barras em pé, com o gigante do fim fazendo os outros parecerem pequenos.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "O espelho do Hubble tem 2,4 metros e o do Webb tem 6,5.",
+  "O Telescópio Extremamente Grande vai ter um espelho de 39 metros.",
+  "Quanto maior o espelho, mais luz o telescópio junta e mais longe ele vê.",
+  "Do Hubble ao ELT, o espelho cresce mais de dezesseis vezes.",
+  "O Keck tem espelho de 10 metros, mas o ELT vai ser quatro vezes maior."
+ ],
+ "exemplos_nao": [
+  "O Webb fica a 1,5 milhão de km da Terra.",
+  "Galileu apontou sua luneta para Júpiter em 1610.",
+  "O Hubble foi lançado em 1990."
+ ],
+ "temas": [
+  "espaco",
+  "telescopios",
+  "astronomia"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "telescópio e diâmetro do espelho, em ordem crescente",
+   "obrigatorio": true,
+   "max_car": 18,
+   "max_valor": 8,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Hubble",
+     "valor": "2,4 m"
+    },
+    {
+     "rotulo": "Webb",
+     "valor": "6,5 m"
+    },
+    {
+     "rotulo": "Keck",
+     "valor": "10 m"
+    },
+    {
+     "rotulo": "ELT",
+     "valor": "39 m"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "o que as barras medem",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Diâmetro do espelho principal"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "origem do dado",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: NASA, ESO"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "tick"
+ },
+ "notas": ""
+}

@@ -1,0 +1,111 @@
+{
+ "id": "numero_satelites_ativos",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra o crescimento explosivo de satélites com um número gigante que conta e um traço de marcas que sincroniza com o salto de 2010 até hoje.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "alerta",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Hoje há mais de catorze mil satélites ativos em órbita da Terra.",
+  "Em 2010 eram cerca de mil. Em quinze anos, a conta foi multiplicada por catorze.",
+  "A Starlink sozinha já passa de nove mil satélites no céu.",
+  "Cerca de quarenta mil objetos são rastreados em órbita, entre satélites e lixo espacial.",
+  "O número de satélites ativos mais que dobrou só nos últimos três anos.",
+  "Cada nova constelação joga milhares de pontos de luz no céu noturno."
+ ],
+ "exemplos_nao": [
+  "O Sputnik foi o primeiro satélite, lançado em 1957.",
+  "Em 2010 eram mil satélites e hoje são catorze mil.",
+  "Quantos satélites você acha que existem lá em cima?",
+  "A ISS dá dezesseis voltas na Terra por dia."
+ ],
+ "temas": [
+  "astronomia",
+  "satelites",
+  "orbita"
+ ],
+ "neutra": true,
+ "tom": [
+  "calma",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "O número principal, com sufixo curto se precisar.",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 14,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "14 mil"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "O que o número mede.",
+   "obrigatorio": false,
+   "max_car": 56,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "satélites ativos girando ao redor da Terra"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "Uma linha que dá a referência de antes.",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Em 2010 eram cerca de mil."
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Chamada curta no topo.",
+   "obrigatorio": false,
+   "max_car": 32,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Órbita da Terra, hoje"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {
+  "contagem": "tick",
+  "fim": "boom"
+ },
+ "notas": ""
+}

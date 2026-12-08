@@ -1,0 +1,103 @@
+{
+ "id": "grade_vagas_de_entrada",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Uma grade de 100 pontos revela visualmente a escassez de vagas para iniciantes, contrastando o número que conta com o vazio deixado pelos pontos apagados.",
+ "intencoes": [
+  "numero",
+  "comparacao",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "De cada 100 vagas de tecnologia anunciadas, só 12 aceitam quem nunca trabalhou na área.",
+  "Apenas 8 em cada 100 vagas pedem zero anos de experiência.",
+  "Em cada 100 anúncios de desenvolvedor, 70 exigem pleno ou sênior.",
+  "Só uma em cada dez vagas de programação é realmente aberta para júnior.",
+  "De cada 100 vagas que dizem júnior, 40 pedem dois anos de experiência."
+ ],
+ "exemplos_nao": [
+  "O salário médio de um júnior é de 4 mil reais.",
+  "Foram 250 pessoas para uma única vaga.",
+  "Quem entra como estagiário costuma virar pleno em três anos."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.5,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "percentual de vagas de entrada",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 6,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "12%"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "o que os pontos acesos representam",
+   "obrigatorio": true,
+   "max_car": 42,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "das vagas são para júnior de verdade"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "apoio com recorte ou fonte",
+   "obrigatorio": false,
+   "max_car": 70,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "vagas de desenvolvimento anunciadas no Brasil"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada curta no alto",
+   "obrigatorio": false,
+   "max_car": 32,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "A porta de entrada"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {
+  "numero": "tick"
+ },
+ "notas": ""
+}

@@ -1,0 +1,77 @@
+{
+ "id": "passo_reproduza_o_bug",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Apresenta um passo do método de depuração: reproduzir o bug de forma confiável antes de mexer no código, com o número do passo e a frase.",
+ "intencoes": [
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Passo um: reproduza o bug antes de mudar qualquer linha.",
+  "Se você não consegue fazer o erro acontecer de novo, ainda não está pronto para corrigi-lo.",
+  "Primeiro escreva o teste que falha; só depois conserte o código.",
+  "Anote os passos exatos que levam ao erro, com os dados de entrada.",
+  "Antes de procurar a causa, descubra como fazer o bug aparecer toda vez."
+ ],
+ "exemplos_nao": [
+  "Nunca debug em produção com o cliente usando.",
+  "O erro está na linha 88 do arquivo auth.js.",
+  "Quanto antes você corrige, menos usuários são afetados."
+ ],
+ "temas": [
+  "programacao",
+  "depuracao",
+  "metodo"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "número do passo, no círculo",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 4,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "1"
+  },
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "a ação do passo, em frase curta no imperativo",
+   "obrigatorio": true,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Reproduza o bug antes de mexer em qualquer linha"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {},
+ "notas": "Cursor de bloco ao fim da frase pisca duas vezes por segundo."
+}

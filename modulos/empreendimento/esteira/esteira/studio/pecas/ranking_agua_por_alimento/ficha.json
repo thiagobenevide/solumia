@@ -1,0 +1,114 @@
+{
+ "id": "ranking_agua_por_alimento",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Ordena alimentos pela água necessária para produzir um quilo, da carne bovina à batata, para mostrar o peso escondido do que comemos.",
+ "intencoes": [
+  "comparacao",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "Para produzir um quilo de carne bovina, gastam-se cerca de 15 mil litros de água.",
+  "Um quilo de queijo pede uns 5 mil litros de água; um de batata, menos de 300.",
+  "A carne de boi gasta mais água que o frango, o arroz e a batata, nessa ordem.",
+  "A água escondida na comida: carne, queijo, frango, arroz e batata.",
+  "O prato que mais bebe água é o de carne bovina."
+ ],
+ "exemplos_nao": [
+  "Uma pessoa precisa de dois litros de água por dia.",
+  "O Brasil tem 12% da água doce do mundo.",
+  "A pecuária ocupa 30% das terras do planeta."
+ ],
+ "temas": [
+  "água",
+  "alimentação",
+  "pegada hídrica"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "9:16",
+  "16:9"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "alimento e litros por quilo, do maior para o menor",
+   "obrigatorio": true,
+   "max_car": 20,
+   "max_valor": 8,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Carne bovina",
+     "valor": "15.000"
+    },
+    {
+     "rotulo": "Queijo",
+     "valor": "5.000"
+    },
+    {
+     "rotulo": "Frango",
+     "valor": "4.300"
+    },
+    {
+     "rotulo": "Arroz",
+     "valor": "2.500"
+    },
+    {
+     "rotulo": "Batata",
+     "valor": "290"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "unidade e tema",
+   "obrigatorio": false,
+   "max_car": 44,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Litros de água por quilo produzido"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "origem do dado",
+   "obrigatorio": false,
+   "max_car": 32,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: Water Footprint Network"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "barra": "whoosh"
+ },
+ "notas": ""
+}

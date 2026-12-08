@@ -1,0 +1,110 @@
+{
+ "id": "numero_demitidos_de_uma_vez",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra quantas pessoas uma empresa demitiu de uma só vez, num número gigante que conta e um traço que corta a tela.",
+ "intencoes": [
+  "numero",
+  "alerta",
+  "destaque"
+ ],
+ "exemplos_sim": [
+  "A empresa mandou embora 12 mil pessoas num único e-mail.",
+  "Em uma manhã, 18% do time foi desligado.",
+  "Foram 1.500 demissões em menos de 24 horas.",
+  "Metade dos funcionários perdeu o emprego numa terça-feira.",
+  "Só no primeiro trimestre, 27 mil vagas foram cortadas.",
+  "O corte atingiu 3.400 pessoas de uma vez."
+ ],
+ "exemplos_nao": [
+  "Em 2019 a empresa tinha 40 mil funcionários e em 2023 tinha 28 mil.",
+  "O faturamento caiu de 5 bilhões para 3 bilhões.",
+  "Quem demite perde a confiança do time, dizem os especialistas.",
+  "Foram três rodadas de corte ao longo de dois anos."
+ ],
+ "temas": [
+  "demissoes",
+  "crise",
+  "empresas"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "urgente"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "9:16",
+  "16:9"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "quantidade de pessoas demitidas",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 12,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "12.000"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "o que o número mede",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "pessoas demitidas"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "quando ou como aconteceu",
+   "obrigatorio": false,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "num único e-mail, numa terça-feira de manhã"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada curta no alto",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O corte"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {
+  "numero": "boom",
+  "contexto": "tick"
+ },
+ "notas": ""
+}

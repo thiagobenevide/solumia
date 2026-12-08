@@ -1,0 +1,120 @@
+{
+ "id": "dois_numeros_teste_vs_producao",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Contrapõe o volume de dados do ambiente de teste ao de produção, para explicar por que o código funcionava na máquina do dev e travou no ar.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "No teste a tabela tinha 50 linhas; em produção, 2,4 milhões. Foi aí que a consulta travou.",
+  "Funcionava na minha máquina com 100 usuários, mas o sistema real tem 80 mil acessando ao mesmo tempo.",
+  "O banco de desenvolvimento tinha 200 registros; o de produção, 12 milhões, e ninguém testou isso.",
+  "Em teste, o endpoint respondia 3 itens. Na vida real, o cliente tinha 4.000 itens no carrinho.",
+  "A fila local nunca passou de 10 mensagens. Na Black Friday chegou a 500 mil."
+ ],
+ "exemplos_nao": [
+  "Em 2019 o sistema tinha 300 clientes e hoje tem 30 mil.",
+  "Rodar os testes leva 12 segundos no meu computador.",
+  "A resposta ficou 8 milissegundos mais rápida depois do índice."
+ ],
+ "temas": [
+  "programacao",
+  "banco_de_dados",
+  "escala"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero_a",
+   "tipo": "numero",
+   "descricao": "Volume no ambiente de teste.",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 12,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "50"
+  },
+  {
+   "nome": "numero_b",
+   "tipo": "numero",
+   "descricao": "Volume em produção, bem maior.",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 14,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "2,4 milhões"
+  },
+  {
+   "nome": "rotulo_a",
+   "tipo": "texto",
+   "descricao": "O que o primeiro número mede.",
+   "obrigatorio": false,
+   "max_car": 34,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "linhas na tabela de teste"
+  },
+  {
+   "nome": "rotulo_b",
+   "tipo": "texto",
+   "descricao": "O que o segundo número mede.",
+   "obrigatorio": false,
+   "max_car": 34,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "linhas em produção"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Chamada acima dos números.",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Na minha máquina funcionava"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero_a",
+  "numero_b"
+ ],
+ "sfx": {
+  "numero_b": "boom"
+ },
+ "notas": "Serve para mito 'funciona na minha máquina'. Os dois números devem ser da mesma coisa em escalas diferentes."
+}

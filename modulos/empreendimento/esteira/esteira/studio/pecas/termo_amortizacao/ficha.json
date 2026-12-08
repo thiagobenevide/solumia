@@ -1,0 +1,89 @@
+{
+ "id": "termo_amortizacao",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Define amortização como a parte da parcela que realmente diminui a dívida, diferente dos juros, em verbete com termo grande, traço e definição.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Amortização é a parte da parcela que realmente diminui a sua dívida.",
+  "Você paga a parcela, mas só uma parte é amortização; o resto são juros.",
+  "Amortizar é pagar o principal, não o juro.",
+  "Quando você amortiza, a dívida encolhe e os juros seguintes caem.",
+  "No começo do financiamento, a amortização é pequena."
+ ],
+ "exemplos_nao": [
+  "Meu financiamento tem 360 parcelas.",
+  "Os juros compostos fazem a dívida crescer.",
+  "A taxa do financiamento é de 11% ao ano."
+ ],
+ "temas": [
+  "dívida",
+  "financiamento"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Amortização"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 140,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "A parte da parcela que realmente diminui a dívida, sem contar os juros."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Financiamento"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "termo"
+ ],
+ "sfx": {},
+ "notas": ""
+}

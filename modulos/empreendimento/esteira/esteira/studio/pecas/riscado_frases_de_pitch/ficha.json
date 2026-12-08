@@ -1,0 +1,80 @@
+{
+ "id": "riscado_frases_de_pitch",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Frases de pitch que devem ser evitadas, cada uma sendo riscada com um traço ou um X para enfatizar o erro.",
+ "intencoes": [
+  "lista",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "Não diga que não tem concorrente.",
+  "Não diga que só precisa de 1% do mercado.",
+  "Não diga que o produto vende sozinho.",
+  "Não prometa lucro sem explicar a conta.",
+  "Não esconda o que deu errado."
+ ],
+ "exemplos_nao": [
+  "Fundada em 2015, a empresa captou 2 milhões.",
+  "O mercado cresce 12% ao ano.",
+  "Veja as três etapas de uma rodada."
+ ],
+ "temas": [
+  "negocios",
+  "startups"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "urgente"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 12.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "o que a lista é",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Frases que derrubam um pitch"
+  },
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "frases curtas a riscar",
+   "obrigatorio": true,
+   "max_car": 44,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Não temos concorrentes",
+    "Só 1% do mercado já basta",
+    "Vende sozinho",
+    "Lucro garantido no ano 1"
+   ]
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": ""
+}

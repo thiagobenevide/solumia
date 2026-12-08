@@ -1,0 +1,74 @@
+{
+ "id": "pergunta_dias_imposto",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Uma pergunta provocadora sobre carga tributária com um ponto de interrogação gigante e pulsante ao fundo para criar tensão dramática.",
+ "intencoes": [
+  "pergunta",
+  "chamada",
+  "destaque"
+ ],
+ "exemplos_sim": [
+  "Quantos meses por ano você trabalha só para pagar imposto?",
+  "Você sabe quanto do seu salário vai para o governo?",
+  "Quanto imposto você paga em um pão de R$ 1?",
+  "Por que o brasileiro paga tanto imposto e recebe tão pouco?",
+  "Será que reforma tributária vai baixar o seu preço no mercado?"
+ ],
+ "exemplos_nao": [
+  "A carga tributária foi de 32% do PIB.",
+  "Imposto de Renda: o prazo termina em maio.",
+  "Vamos ao próximo tópico.",
+  "Segundo o IBGE, o desemprego caiu."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pergunta",
+   "tipo": "texto",
+   "descricao": "A pergunta, terminando em ?",
+   "obrigatorio": true,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quantos meses por ano você trabalha só para pagar imposto?"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "Etiqueta curta no alto",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "VOCÊ SABIA?"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": ""
+}

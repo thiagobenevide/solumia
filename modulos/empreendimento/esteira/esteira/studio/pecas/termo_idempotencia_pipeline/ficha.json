@@ -1,0 +1,92 @@
+{
+ "id": "termo_idempotencia_pipeline",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Explicação calma e técnica sobre idempotência em pipelines, com destaque visual para o termo e sua segurança operacional.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Um pipeline bom é idempotente: rodou duas vezes, o resultado é o mesmo.",
+  "Idempotência é o que deixa você reprocessar o dia de ontem sem duplicar nenhum pedido.",
+  "Se o job falhou na metade, reexecutar não pode inflar o faturamento: isso é idempotência.",
+  "O que garante que reprocessar é seguro? Idempotência.",
+  "Chamamos de idempotente a operação que pode repetir à vontade sem mudar o resultado final.",
+  "Por isso usamos MERGE em vez de INSERT puro: para a carga ser idempotente."
+ ],
+ "exemplos_nao": [
+  "O pipeline carrega os dados todo dia às 3h da manhã.",
+  "Como evitar duplicados? Use uma chave primária.",
+  "Já viu um job rodar duas vezes e dobrar o faturamento?"
+ ],
+ "temas": [
+  "engenharia de dados",
+  "pipeline",
+  "confiabilidade"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Idempotência"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 180,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Rodar o mesmo pipeline duas vezes dá o mesmo resultado, sem duplicar linhas. Reprocessar deixa de ser risco."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Conceito de pipeline"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "termo",
+  "definicao"
+ ],
+ "sfx": {},
+ "notas": ""
+}

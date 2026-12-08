@@ -1,0 +1,113 @@
+{
+ "id": "ranking_onde_a_requisicao_perde_temp",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Ordena as etapas de uma requisição lenta pelo tempo gasto em milissegundos, para mostrar que o gargalo costuma ser uma chamada externa ou uma consulta, não o gateway.",
+ "intencoes": [
+  "comparacao",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "Numa requisição de checkout de quase três segundos, quase dois são só a chamada ao ERP.",
+  "Olhando o trace, o gargalo não é o gateway, é a consulta sem índice.",
+  "Vamos ver para onde vai o tempo de uma requisição lenta, etapa por etapa.",
+  "A serialização leva 90 milissegundos e o ERP leva 1800: otimizar a primeira não adianta.",
+  "Antes de otimizar qualquer coisa, meça: o tempo quase nunca está onde você acha."
+ ],
+ "exemplos_nao": [
+  "O tempo médio de resposta da API caiu de 900 para 300 milissegundos.",
+  "Os serviços mais usados da empresa são pagamento, catálogo e busca.",
+  "Em três anos o número de requisições por segundo dobrou."
+ ],
+ "temas": [
+  "arquitetura de software",
+  "desempenho",
+  "gargalo",
+  "ERP"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "urgente"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 7.0,
+ "duracao_max": 18.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Etapa e tempo em ms, todos na mesma unidade, do maior para o menor.",
+   "obrigatorio": true,
+   "max_car": 28,
+   "max_valor": 12,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Chamada síncrona ao ERP",
+     "valor": "1800 ms"
+    },
+    {
+     "rotulo": "Consulta sem índice",
+     "valor": "640 ms"
+    },
+    {
+     "rotulo": "Espera no pool de conexões",
+     "valor": "220 ms"
+    },
+    {
+     "rotulo": "Serialização JSON",
+     "valor": "90 ms"
+    },
+    {
+     "rotulo": "Gateway",
+     "valor": "12 ms"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Para onde vai o tempo do checkout"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Exemplo: trace de uma requisição lenta"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": ""
+}

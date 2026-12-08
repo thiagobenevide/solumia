@@ -1,0 +1,106 @@
+{
+ "id": "numero_sete_dias_arrependimento",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra que compras feitas fora da loja física podem ser desfeitas em 7 dias, um direito que muita gente acha que não existe.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "alerta",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Comprou pela internet e se arrependeu? Você tem 7 dias para desistir.",
+  "O direito de arrependimento vale para compra feita por site, app ou telefone.",
+  "Muita gente acha que não dá para cancelar. Dá, em até sete dias corridos.",
+  "Contrato de academia fechado por telefone também entra nessa regra de sete dias.",
+  "São 7 dias a partir do recebimento do produto, e o dinheiro volta integral.",
+  "Esse prazo está no Código de Defesa do Consumidor e a loja não pode recusar."
+ ],
+ "exemplos_nao": [
+  "A garantia legal de produtos duráveis é de 90 dias.",
+  "Na loja física a troca só vale se houver defeito.",
+  "O prazo para a loja devolver o dinheiro não passa de 30 dias."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "urgente"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "Prazo em dias, número inteiro pequeno (até 3 dígitos).",
+   "obrigatorio": true,
+   "max_car": 6,
+   "max_valor": 3,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "7"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "O que o número mede.",
+   "obrigatorio": true,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "dias para desistir da compra"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "Uma linha de apoio.",
+   "obrigatorio": false,
+   "max_car": 110,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Vale para internet e telefone, com devolução de todo o valor."
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Chamada no alto.",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Direito de arrependimento"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {
+  "contagem": "tick",
+  "final": "ding"
+ },
+ "notas": "Template numero. Usar quando o número é pequeno e contável (até 14). Para números grandes, usar outras peças."
+}

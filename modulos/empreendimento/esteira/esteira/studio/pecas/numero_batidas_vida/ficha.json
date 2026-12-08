@@ -1,0 +1,106 @@
+{
+ "id": "numero_batidas_vida",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Responde quantas vezes o coração bate numa vida inteira, com o número gigante contando só no final.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Quantas vezes o seu coração bate numa vida? Uns 2,5 bilhões.",
+  "Um adulto pisca cerca de 15 mil vezes por dia.",
+  "Seu corpo troca 330 bilhões de células por dia.",
+  "Quantos litros de sangue o coração bombeia numa vida? Mais de 200 milhões.",
+  "O cérebro gasta uns 20% da energia do corpo."
+ ],
+ "exemplos_nao": [
+  "O coração fica no centro do peito, levemente à esquerda.",
+  "Em 1628, Harvey descreveu a circulação.",
+  "Cuide da sua saúde com exames regulares."
+ ],
+ "temas": [
+  "ciencia",
+  "corpo_humano"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "A pergunta que o número responde.",
+   "obrigatorio": false,
+   "max_car": 55,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quantas vezes seu coração bate numa vida?"
+  },
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "O número-chave, com unidade curta se precisar.",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "2,5 bilhões"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "O que o número mede.",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "de batidas"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "Base do cálculo.",
+   "obrigatorio": false,
+   "max_car": 70,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "em 80 anos, a cerca de 60 a 70 por minuto"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {
+  "numero": "boom"
+ },
+ "notas": "Dado-chave só começa a contar depois da pergunta inteira."
+}

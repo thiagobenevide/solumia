@@ -1,0 +1,109 @@
+{
+ "id": "rosca_onde_some_o_tempo",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Divide o tempo total de uma requisição entre rede, API, banco e serialização para mostrar onde a lentidão realmente está.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "Dos 480 milissegundos da requisição, 250 são só do banco de dados.",
+  "A rede leva 120 ms, a API 60, o banco 250 e a serialização 50.",
+  "Quando abri o trace, mais da metade do tempo estava numa única query.",
+  "Pra onde vai o tempo de uma chamada? Quase tudo é espera pelo banco.",
+  "A gente culpava o front-end, mas a fatia da renderização era de 8 por cento."
+ ],
+ "exemplos_nao": [
+  "Uma requisição HTTP tem método, cabeçalhos e corpo.",
+  "A API respondeu com status 200.",
+  "Fizemos a migração do banco em março."
+ ],
+ "temas": [
+  "programacao",
+  "desempenho",
+  "http"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "etapa e tempo em ms, número sem unidade",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 8,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Rede",
+     "valor": "120"
+    },
+    {
+     "rotulo": "API",
+     "valor": "60"
+    },
+    {
+     "rotulo": "Serialização",
+     "valor": "50"
+    },
+    {
+     "rotulo": "Banco de dados",
+     "valor": "250"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 12,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "480 ms"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Onde some o tempo da requisição"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "pop"
+ },
+ "notas": ""
+}

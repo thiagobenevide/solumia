@@ -1,0 +1,123 @@
+{
+ "id": "dois_numeros_cache_atalho",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra o ganho de colocar um cache na frente do banco: a mesma consulta cai de centenas de milissegundos para poucos, com o tempo com cache em destaque.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "narrativa_passado",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Sem cache, essa consulta levava 480 milissegundos. Com cache, caiu para 12.",
+  "Antes do Redis, a tela de produtos demorava 2,3 segundos para abrir. Hoje abre em 140 milissegundos.",
+  "O banco aguentava 800 leituras por segundo; com o cache na frente, a mesma API passou a servir 40 mil.",
+  "Cada consulta ao ERP custava 1.800 ms. Guardando o resultado por cinco minutos, ela custa 3 ms.",
+  "A página de catálogo fazia 37 chamadas ao banco. Com cache, faz uma só.",
+  "Antes do cache a fatura demorava 900 ms para carregar; agora demora 45."
+ ],
+ "exemplos_nao": [
+  "O cache guarda o dado que muda pouco e é lido muito. (definição, sem dois números)",
+  "Existem três tipos de cache: local, distribuído e de borda. (lista, não comparação de valores)",
+  "Nossa API tem 99,9% de disponibilidade. (um número só, em percentual)",
+  "Em 2015 migramos para a nuvem e em 2019 para Kubernetes. (datas, não medidas)"
+ ],
+ "temas": [
+  "arquitetura de software",
+  "cache",
+  "desempenho"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 7.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero_a",
+   "tipo": "numero",
+   "descricao": "tempo ou carga sem o cache, mostrado discreto",
+   "obrigatorio": true,
+   "max_car": 12,
+   "max_valor": 14,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "480 ms"
+  },
+  {
+   "nome": "numero_b",
+   "tipo": "numero",
+   "descricao": "tempo ou carga com o cache, em destaque",
+   "obrigatorio": true,
+   "max_car": 12,
+   "max_valor": 14,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "12 ms"
+  },
+  {
+   "nome": "rotulo_a",
+   "tipo": "texto",
+   "descricao": "o que o primeiro número mede",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Direto no banco"
+  },
+  {
+   "nome": "rotulo_b",
+   "tipo": "texto",
+   "descricao": "o que o segundo número mede",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Com cache"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "o que está sendo medido",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Consulta de produtos"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero_b"
+ ],
+ "sfx": {
+  "numero_b": "pop"
+ },
+ "notas": ""
+}

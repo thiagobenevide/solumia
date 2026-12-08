@@ -1,0 +1,97 @@
+{
+ "id": "etapas_formacao_cavaleiro",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Explica as fases da formação de um cavaleiro medieval, de pajem a escudeiro e a cavaleiro, com a idade em cada uma e a última como resposta à pergunta.",
+ "intencoes": [
+  "processo",
+  "lista",
+  "conceito",
+  "narrativa_passado"
+ ],
+ "exemplos_sim": [
+  "Com que idade alguém virava cavaleiro? Só por volta dos 21 anos.",
+  "Aos sete anos o menino ia morar na casa de um senhor e começava como pajem.",
+  "Aos catorze virava escudeiro: cuidava do cavalo e das armas do cavaleiro.",
+  "O caminho para a espada levava mais de uma década de serviço e treino.",
+  "Só depois de uma cerimônia, aos vinte e um anos, o escudeiro era sagrado cavaleiro."
+ ],
+ "exemplos_nao": [
+  "A armadura de placas pesava cerca de 25 quilos.",
+  "As Cruzadas começaram em 1096.",
+  "Um torneio podia reunir centenas de cavaleiros."
+ ],
+ "temas": [
+  "feudalismo",
+  "cavalaria",
+  "idade media"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 7.0,
+ "duracao_max": 16.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "Cada etapa com o nome e a idade no início do texto",
+   "obrigatorio": true,
+   "max_car": 80,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 4,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Pajem, 7 anos: serve na casa do senhor e aprende boas maneiras",
+    "Escudeiro, 14 anos: cuida das armas e do cavalo",
+    "Cavaleiro, 21 anos: é sagrado numa cerimônia com espada"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Com que idade alguém virava cavaleiro?"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Modelo ideal da cavalaria medieval"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {},
+ "notas": "Template etapas. Idades são do modelo ideal; na prática variavam."
+}

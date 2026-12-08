@@ -1,4 +1,4 @@
-from typing import Annotated, Any
+from typing import Annotated, Any, Literal
 from urllib.parse import quote
 
 from fastapi import (
@@ -41,6 +41,14 @@ class FileEdit(BaseModel):
     titulo: str | None = Field(None, min_length=1, max_length=200)
     pasta: str | None = Field(None, max_length=200)
     tags: list[str] | None = None
+    # shelf classification (literature.py); the person can correct what Claude decided
+    material: Literal["artigo", "livro", "outro"] | None = None
+    subtipo: str | None = Field(None, max_length=80)
+    autores: str | None = Field(None, max_length=400)
+    ano: int | None = None
+    area: str | None = Field(None, max_length=80)
+    resumo: str | None = Field(None, max_length=2000)
+    notas: str | None = Field(None, max_length=20000)  # "Notas rápidas" of the shelf
 
 
 class AnnotationsInput(BaseModel):

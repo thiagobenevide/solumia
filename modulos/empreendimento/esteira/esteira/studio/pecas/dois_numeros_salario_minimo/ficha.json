@@ -1,0 +1,117 @@
+{
+ "id": "dois_numeros_salario_minimo",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Contrapõe o salário mínimo pago ao valor que cobriria uma cesta digna de despesas, com o segundo número em grande destaque.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "O salário mínimo é de 1.518 reais, mas o Dieese calcula que o necessário seria mais de 7 mil.",
+  "Enquanto o mínimo pago é de 1.412 reais, a conta de uma família pede quase 7 mil.",
+  "O mínimo no papel é 1.518 reais; o mínimo para viver bem seria 4,6 vezes isso.",
+  "De um lado, 1.518 reais. Do outro, 7.067 reais.",
+  "O trabalhador recebe 1.518 reais, mas a cesta básica sozinha já pesa 700."
+ ],
+ "exemplos_nao": [
+  "O salário mínimo sobe todo ano com a inflação.",
+  "Em 1995 o mínimo valia 70 reais.",
+  "A cesta básica de São Paulo é a mais cara do país."
+ ],
+ "temas": [
+  "salário",
+  "renda"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero_a",
+   "tipo": "numero",
+   "descricao": "valor menor, o oficial",
+   "obrigatorio": true,
+   "max_car": 12,
+   "max_valor": 12,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "R$ 1.518"
+  },
+  {
+   "nome": "numero_b",
+   "tipo": "numero",
+   "descricao": "valor maior, o necessário",
+   "obrigatorio": true,
+   "max_car": 12,
+   "max_valor": 12,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "R$ 7.067"
+  },
+  {
+   "nome": "rotulo_a",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "salário mínimo"
+  },
+  {
+   "nome": "rotulo_b",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "mínimo necessário (Dieese)"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O mínimo e a conta real"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero_a",
+  "numero_b"
+ ],
+ "sfx": {},
+ "notas": "Template dois_numeros."
+}

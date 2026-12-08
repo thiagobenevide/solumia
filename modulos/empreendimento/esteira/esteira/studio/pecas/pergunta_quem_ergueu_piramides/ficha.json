@@ -1,0 +1,78 @@
+{
+ "id": "pergunta_quem_ergueu_piramides",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Faz ao espectador uma pergunta de gancho sobre um mito de história antiga, em destaque no centro e com um grande ponto de interrogação pulsando atrás.",
+ "intencoes": [
+  "pergunta",
+  "chamada",
+  "destaque"
+ ],
+ "exemplos_sim": [
+  "Quem realmente construiu as pirâmides: escravos ou trabalhadores pagos?",
+  "Os vikings usavam mesmo capacetes com chifres?",
+  "Cleópatra viveu mais perto de nós ou das pirâmides?",
+  "As Cruzadas eram só uma guerra religiosa?",
+  "Será que a Idade Média foi mesmo uma era das trevas?",
+  "Quem fez os mapas do mundo antigo, e por que erravam tanto?"
+ ],
+ "exemplos_nao": [
+  "As pirâmides foram construídas por volta de 2560 a.C.",
+  "Segundo os historiadores, foram milhares de operários.",
+  "Se inscreva no canal para ver mais."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "leve",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 7.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pergunta",
+   "tipo": "texto",
+   "descricao": "A pergunta, terminando em ?; use *asteriscos* na palavra-chave.",
+   "obrigatorio": true,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quem realmente ergueu as *pirâmides*: escravos ou operários pagos?"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "Contexto curto em cima.",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Gizé, por volta de 2560 a.C."
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pergunta"
+ ],
+ "sfx": {
+  "pergunta": "pop"
+ },
+ "notas": "Template pergunta."
+}

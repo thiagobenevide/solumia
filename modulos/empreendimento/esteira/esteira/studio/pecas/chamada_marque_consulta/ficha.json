@@ -1,0 +1,75 @@
+{
+ "id": "chamada_marque_consulta",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Chamada final para o espectador agendar uma consulta ou exame, com frase grande e botão que pulsa.",
+ "intencoes": [
+  "chamada"
+ ],
+ "exemplos_sim": [
+  "Sintoma que não passa não é frescura: marque sua consulta.",
+  "Faz mais de um ano que você não faz um check-up? Agende o seu.",
+  "Se você tem histórico familiar, converse com seu médico.",
+  "Não espere doer para procurar ajuda.",
+  "Procure a unidade de saúde mais próxima e peça seus exames."
+ ],
+ "exemplos_nao": [
+  "Se inscreva no canal para não perder nenhum vídeo.",
+  "Deixe seu comentário contando sua experiência.",
+  "Esse remédio é vendido sem receita."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "urgente",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 80,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Sintoma que não passa não é frescura"
+  },
+  {
+   "nome": "acao",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Marque sua consulta"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {
+  "botao": "pop"
+ },
+ "notas": "template chamada"
+}

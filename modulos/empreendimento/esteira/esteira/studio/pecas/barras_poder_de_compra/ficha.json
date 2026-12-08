@@ -1,0 +1,113 @@
+{
+ "id": "barras_poder_de_compra",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra o poder de compra dos mesmos 100 reais caindo ao longo dos anos por causa da inflação, em barras que encolhem uma a uma.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "dado_temporal",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "Com inflação de 5% ao ano, os seus 100 reais compram só 78 em cinco anos.",
+  "Daqui a 10 anos, o dinheiro parado vale uns 61 reais.",
+  "Em 20 anos, os mesmos 100 reais comprarão só o equivalente a 37.",
+  "Deixar o dinheiro na gaveta é perder valor todo ano.",
+  "Hoje 100 reais enchem um carrinho de mercado, e em 2040 enchem metade dele."
+ ],
+ "exemplos_nao": [
+  "A inflação é medida pelo IPCA.",
+  "O salário mínimo em 2015 era de 788 reais.",
+  "Os preços dos alimentos sobem mais que os dos eletrônicos."
+ ],
+ "temas": [
+  "inflacao",
+  "poder_de_compra",
+  "financas_pessoais"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "De 3 a 5 momentos: rotulo é o prazo e valor é quanto os mesmos 100 reais compram, em ordem decrescente.",
+   "obrigatorio": true,
+   "max_car": 16,
+   "max_valor": 8,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Hoje",
+     "valor": "R$ 100"
+    },
+    {
+     "rotulo": "Em 5 anos",
+     "valor": "R$ 78"
+    },
+    {
+     "rotulo": "Em 10 anos",
+     "valor": "R$ 61"
+    },
+    {
+     "rotulo": "Em 20 anos",
+     "valor": "R$ 37"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título curto no alto.",
+   "obrigatorio": false,
+   "max_car": 34,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O que 100 reais compram"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Premissa do cálculo, discreta.",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Com inflação de 5% ao ano"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "barra": "tick",
+  "ultima": "boom"
+ },
+ "notas": "Primeira barra completa; as outras mostram a perda em relação a ela."
+}

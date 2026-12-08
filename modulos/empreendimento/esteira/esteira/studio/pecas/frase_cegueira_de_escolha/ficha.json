@@ -1,0 +1,91 @@
+{
+ "id": "frase_cegueira_de_escolha",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Destaca a conclusão do estudo de cegueira de escolha: as pessoas justificam com convicção uma escolha que foi trocada sem que notassem.",
+ "intencoes": [
+  "citacao",
+  "destaque",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "No estudo, as pessoas explicaram com convicção a foto que nunca escolheram.",
+  "Ninguém percebeu a troca, mas todos justificaram a escolha.",
+  "Defendemos com convicção a escolha que nunca fizemos.",
+  "Nós inventamos razões depois, e acreditamos nelas.",
+  "A mente é uma ótima advogada de decisões que nem tomamos."
+ ],
+ "exemplos_nao": [
+  "Os participantes viam duas fotos de rostos.",
+  "Quantas decisões você justifica sem saber por quê?",
+  "Em 2005, Petter Johansson publicou o estudo na revista Science."
+ ],
+ "temas": [
+  "psicologia",
+  "decisao"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "texto",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Defendemos com convicção a escolha que nunca fizemos."
+  },
+  {
+   "nome": "autor",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 44,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Johansson e Hall, 2005"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Cegueira de escolha"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {},
+ "notas": ""
+}

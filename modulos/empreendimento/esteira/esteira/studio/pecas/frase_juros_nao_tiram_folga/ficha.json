@@ -1,0 +1,96 @@
+{
+ "id": "frase_juros_nao_tiram_folga",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Uma frase forte de que o juro de uma dívida corre sem parar, de dia, de noite e em feriado, com a palavra-chave sublinhada por uma barra.",
+ "intencoes": [
+  "destaque",
+  "alerta",
+  "conceito",
+  "citacao"
+ ],
+ "exemplos_sim": [
+  "O juro não tira folga: corre domingo, feriado e madrugada.",
+  "Enquanto você dorme, a dívida continua trabalhando.",
+  "Dívida cara não espera você estar pronto para pagar.",
+  "O juro da dívida trabalha dia e noite, mas contra você.",
+  "Cada dia sem pagar custa mais do que o anterior.",
+  "Quem deve paga até quando está de férias."
+ ],
+ "exemplos_nao": [
+  "Segundo o IBGE, a inflação de 2023 foi de 4,62%.",
+  "Veja os cinco passos para sair do vermelho.",
+  "Quanto você paga por mês de juros?",
+  "O rotativo é a modalidade mais cara do cartão."
+ ],
+ "temas": [
+  "dívida",
+  "juros"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "urgente"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "frase; a palavra entre asteriscos recebe o destaque",
+   "obrigatorio": true,
+   "max_car": 110,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O juro não tira folga: corre domingo, feriado e madrugada."
+  },
+  {
+   "nome": "autor",
+   "tipo": "texto",
+   "descricao": "autoria ou origem",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Regra da dívida cara"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "chamada curta no alto",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Dívida cara"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {
+  "frase": "swoosh"
+ },
+ "notas": ""
+}

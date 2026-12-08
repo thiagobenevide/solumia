@@ -1,0 +1,106 @@
+{
+ "id": "sono_numero_heroi",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra quantas horas de sono por noite a ciência recomenda, com o número gigante e o rótulo minúsculo em caixa alta.",
+ "intencoes": [
+  "numero",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Adultos precisam de sete a nove horas de sono por noite.",
+  "Quem dorme menos de 6 horas já sente a atenção cair no dia seguinte.",
+  "Um bebê recém-nascido dorme até 17 horas por dia.",
+  "Depois de 17 horas acordado, o reflexo fica parecido com o de quem bebeu.",
+  "Em média, passamos cerca de um terço da vida dormindo.",
+  "A recomendação para adolescentes é de oito a dez horas."
+ ],
+ "exemplos_nao": [
+  "Dormir bem melhora o humor e a memória.",
+  "Existem quatro fases do sono, do leve ao REM.",
+  "Seu relógio biológico se chama ritmo circadiano."
+ ],
+ "temas": [
+  "saude",
+  "sono"
+ ],
+ "neutra": true,
+ "tom": [
+  "calma",
+  "didatica"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 2.5,
+ "duracao_max": 7.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "o número herói, com unidade curta (h, min)",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 8,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "7 h"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "o que o número mede, vira caixa alta espaçada",
+   "obrigatorio": true,
+   "max_car": 32,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "de sono por noite"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "uma linha de apoio",
+   "obrigatorio": false,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "É o mínimo para um adulto saudável"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Sono"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {
+  "numero": "tick"
+ },
+ "notas": ""
+}

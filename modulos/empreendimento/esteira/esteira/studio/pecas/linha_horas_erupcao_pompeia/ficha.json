@@ -1,0 +1,111 @@
+{
+ "id": "linha_horas_erupcao_pompeia",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Uma linha do tempo dramática que escala o tempo e a tensão até o desaparecimento de Pompeia.",
+ "intencoes": [
+  "narrativa_passado",
+  "dado_temporal",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Quanto tempo Pompeia teve para fugir? Cerca de um dia, e a parte mais perigosa veio na madrugada.",
+  "Por volta da uma da tarde o Vesúvio explodiu e a coluna de cinzas subiu dezenas de quilômetros.",
+  "Em poucas horas a chuva de pedra-pomes já cobria as ruas e os telhados começavam a ceder.",
+  "De madrugada, a primeira corrente de gás quente varreu Herculano.",
+  "Perto das sete da manhã, a última nuvem enterrou Pompeia por quase 1.700 anos."
+ ],
+ "exemplos_nao": [
+  "Pompeia tinha cerca de 12 mil habitantes e um anfiteatro.",
+  "As escavações começaram no século XVIII.",
+  "Plínio, o Jovem, descreveu a erupção numa carta a Tácito."
+ ],
+ "temas": [
+  "roma",
+  "desastre",
+  "historia antiga"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 8.0,
+ "duracao_max": 18.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Rótulo é a hora ou o intervalo (em destaque); valor é o evento",
+   "obrigatorio": true,
+   "max_car": 16,
+   "max_valor": 40,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "13h",
+     "valor": "O Vesúvio explode"
+    },
+    {
+     "rotulo": "14h",
+     "valor": "Chuva de pedra-pomes"
+    },
+    {
+     "rotulo": "1h",
+     "valor": "Gás quente atinge Herculano"
+    },
+    {
+     "rotulo": "18h depois",
+     "valor": "Pompeia some sob as cinzas"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quanto tempo Pompeia teve para fugir?"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 70,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Horários aproximados, segundo relatos e estudos"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "tick"
+ },
+ "notas": "Template linha_do_tempo. Datas e horas da erupção de 79 d.C. são debatidas; sempre declarar horários como aproximados na fonte."
+}

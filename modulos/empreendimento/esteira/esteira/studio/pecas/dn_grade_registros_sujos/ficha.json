@@ -1,0 +1,107 @@
+{
+ "id": "dn_grade_registros_sujos",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Uma grade 10x10 mostra visualmente a proporção de registros problemáticos, com os pontos acendendo em ciano conforme o número conta.",
+ "intencoes": [
+  "numero",
+  "comparacao",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "De cada 100 registros que chegam do sistema legado, 23 têm algum problema.",
+  "Em cada cem linhas da carga, 23 tinham nulo, duplicata ou data fora do padrão.",
+  "Antes da limpeza, quase um quarto dos pedidos estava com campo quebrado.",
+  "Na carga de segunda, 7 em cada 100 CPFs vieram duplicados.",
+  "Se você pega cem linhas ao acaso, 23 já chegam sujas."
+ ],
+ "exemplos_nao": [
+  "A etapa de limpeza remove duplicatas e padroniza as datas.",
+  "O pipeline roda toda madrugada às 3 horas.",
+  "A tabela tem 50 milhões de linhas."
+ ],
+ "temas": [
+  "qualidade de dados",
+  "limpeza",
+  "etl"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "urgente"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "quantos em cada 100 estão com problema",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 6,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "23"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "o que o número mede",
+   "obrigatorio": true,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "registros com problema em cada 100"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "tipos de problema ou origem",
+   "obrigatorio": false,
+   "max_car": 70,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "nulos, duplicados e datas fora do padrão"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "cabeçalho curto",
+   "obrigatorio": false,
+   "max_car": 45,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Carga de pedidos, sistema legado"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {
+  "numero": "tick"
+ },
+ "notas": "Número em fM, ciano."
+}

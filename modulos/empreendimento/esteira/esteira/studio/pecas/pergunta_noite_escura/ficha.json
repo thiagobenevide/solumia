@@ -1,0 +1,82 @@
+{
+ "id": "pergunta_noite_escura",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Pergunta de gancho sobre o paradoxo da noite escura: se há estrelas por toda parte, por que o céu à noite não é todo brilhante?",
+ "intencoes": [
+  "pergunta",
+  "chamada",
+  "destaque"
+ ],
+ "exemplos_sim": [
+  "Se o universo está cheio de estrelas, por que o céu da noite é escuro?",
+  "Por que a noite não é tão clara quanto o dia, se existem bilhões de estrelas?",
+  "Será que o escuro do céu esconde uma pista sobre a idade do universo?",
+  "Por que olhamos para cima e vemos mais preto do que luz?",
+  "Como a escuridão da noite pode provar que o universo teve um começo?",
+  "Por que um céu cheio de estrelas continua escuro?"
+ ],
+ "exemplos_nao": [
+  "Quanto custa um telescópio bom para começar a observar o céu?",
+  "Em 1823, Heinrich Olbers publicou o seu famoso artigo sobre o tema.",
+  "Inscreva-se no canal para ver mais vídeos de astronomia."
+ ],
+ "temas": [
+  "astronomia",
+  "cosmologia",
+  "ciência"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "texto",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 2.5,
+ "duracao_max": 7.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pergunta",
+   "tipo": "texto",
+   "descricao": "A pergunta completa, terminando em interrogação.",
+   "obrigatorio": true,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Se há estrelas em todo lugar, por que o céu da noite é escuro?"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "Chamada curta no alto, em caixa alta.",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Paradoxo de Olbers"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pergunta"
+ ],
+ "sfx": {
+  "pergunta": "swoosh"
+ },
+ "notas": "Gancho de abertura. Fundo escuro funciona melhor."
+}

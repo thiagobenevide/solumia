@@ -1,0 +1,109 @@
+{
+ "id": "numero_troca_de_tarefa_23min",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra quanto tempo o cérebro leva para recuperar o foco depois de uma interrupção, num número gigante medido por um traço de minutos.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "alerta",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Depois de uma interrupção, leva em média 23 minutos para voltar ao foco original.",
+  "Cada vez que você olha o celular, o cérebro paga uns 20 minutos de volta ao trabalho.",
+  "Um estudo da Universidade da Califórnia mediu 23 minutos e 15 segundos para retomar a tarefa.",
+  "Quem é interrompido a cada dez minutos nunca chega a entrar em foco profundo.",
+  "Uma notificação de dois segundos pode custar quase meia hora de concentração.",
+  "Trocar de tarefa não é de graça: o preço são 23 minutos."
+ ],
+ "exemplos_nao": [
+  "Foque em uma tarefa por vez para render mais.",
+  "Em 2005, Gloria Mark começou a estudar interrupções no trabalho.",
+  "Qual é o custo de ficar trocando de tarefa o dia todo?"
+ ],
+ "temas": [
+  "produtividade",
+  "foco",
+  "trabalho"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "valor que conta, com a unidade colada (min, h, dias)",
+   "obrigatorio": true,
+   "max_car": 6,
+   "max_valor": 6,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "23 min"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "o que o número mede, vira caixa alta espaçada",
+   "obrigatorio": false,
+   "max_car": 32,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "para voltar ao foco"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "depois de cada interrupção no trabalho"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O CUSTO DA INTERRUPÇÃO"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {
+  "numero": "tick"
+ },
+ "notas": "Template numero."
+}

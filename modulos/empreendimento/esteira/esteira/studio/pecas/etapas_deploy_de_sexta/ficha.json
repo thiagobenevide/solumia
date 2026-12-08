@@ -1,0 +1,98 @@
+{
+ "id": "etapas_deploy_de_sexta",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra em quatro etapas como um 'ajuste rápido' subido na sexta à tarde vira incidente e estraga o fim de semana de todo o time.",
+ "intencoes": [
+  "processo",
+  "lista",
+  "narrativa_passado"
+ ],
+ "exemplos_sim": [
+  "Sexta, quase cinco da tarde: é só um ajuste pequeno, vai direto para produção.",
+  "Ninguém testou porque era só uma linha, mas essa linha derrubou o checkout.",
+  "Subir código na sexta é aquela decisão que parece boa até o suporte ligar.",
+  "Veja como uma mudança de cinco minutos acaba em reunião de pós-mortem na segunda.",
+  "A sequência é sempre a mesma: confiança, deploy, silêncio e depois o alerta.",
+  "Por isso muita equipe tem a regra de não fazer deploy depois da quinta."
+ ],
+ "exemplos_nao": [
+  "O pipeline de CI/CD roda testes automáticos a cada commit.",
+  "Um deploy bem-sucedido deve sempre ter rollback automático.",
+  "O melhor dia para publicar uma atualização é a terça-feira."
+ ],
+ "temas": [
+  "deploy",
+  "equipe",
+  "rotina"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "leve"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 14.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "Etapas na ordem; cada uma com horário e o que acontece",
+   "obrigatorio": true,
+   "max_car": 52,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 4,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "16h50: 'é só um ajuste pequeno'",
+    "17h05: sobe direto, sem teste",
+    "17h40: o suporte avisa que o checkout caiu",
+    "19h30: o fim de semana vai embora no rollback"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título curto",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Deploy de sexta, passo a passo"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Nota discreta",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Cena que se repete em muita equipe"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "itens": "click"
+ },
+ "notas": "Template etapas."
+}

@@ -1,0 +1,108 @@
+{
+ "id": "ranking_mortos_segunda_guerra",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Ordena os países pelo número de mortos na Segunda Guerra, com o maior valor ocupando a barra inteira contra as demais.",
+ "intencoes": [
+  "comparacao",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "A União Soviética perdeu cerca de 27 milhões de pessoas na Segunda Guerra, mais do que qualquer outro país.",
+  "A China teve algo em torno de 15 milhões de mortos, e a Alemanha, 7 milhões.",
+  "A Polônia perdeu 6 milhões de pessoas, quase 17% da sua população.",
+  "Entre os países, a URSS, a China, a Alemanha e a Polônia somaram as maiores perdas humanas.",
+  "Os Estados Unidos perderam cerca de 400 mil soldados, um número bem menor que o da URSS."
+ ],
+ "exemplos_nao": [
+  "A guerra na Europa terminou em 8 de maio de 1945.",
+  "A Conferência de Yalta reuniu Roosevelt, Churchill e Stalin.",
+  "Quanto custou a reconstrução da Europa depois da guerra?"
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "País como rótulo e valor numérico, do maior para o menor.",
+   "obrigatorio": true,
+   "max_car": 18,
+   "max_valor": 8,
+   "min_itens": 3,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "União Soviética",
+     "valor": "27 mi"
+    },
+    {
+     "rotulo": "China",
+     "valor": "15 mi"
+    },
+    {
+     "rotulo": "Alemanha",
+     "valor": "7 mi"
+    },
+    {
+     "rotulo": "Polônia",
+     "valor": "6 mi"
+    },
+    {
+     "rotulo": "Japão",
+     "valor": "3 mi"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 48,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Mortos na Segunda Guerra"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 48,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Estimativas de historiadores"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "pares": "swoosh"
+ },
+ "notas": "Base: ranking. Evita repetir o ranking_dividas_caras: aqui o suspense está na ordem de entrada."
+}

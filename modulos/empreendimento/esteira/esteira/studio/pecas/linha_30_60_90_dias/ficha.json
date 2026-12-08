@@ -1,0 +1,105 @@
+{
+ "id": "linha_30_60_90_dias",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra em três ou quatro marcos o que se espera de quem começa num emprego novo, nos primeiros 30, 60 e 90 dias.",
+ "intencoes": [
+  "narrativa_passado",
+  "dado_temporal",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Nos primeiros 30 dias, observe e aprenda; aos 60, comece a entregar; aos 90, proponha melhorias.",
+  "No primeiro mês você escuta, no segundo você contribui, no terceiro você lidera uma entrega.",
+  "O plano de 90 dias divide a chegada num emprego novo em três fases.",
+  "Dia 30: conhecer as pessoas. Dia 60: primeira entrega. Dia 90: resultado visível.",
+  "Quem chega numa empresa nova precisa de metas claras para os três primeiros meses."
+ ],
+ "exemplos_nao": [
+  "O primeiro dia de trabalho costuma ser o mais ansioso.",
+  "Em 2013, a empresa completou 30 anos de existência.",
+  "Como é o ciclo de vida de uma carreira inteira?"
+ ],
+ "temas": [
+  "carreira",
+  "primeiro_emprego",
+  "onboarding"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "valor = marco (data em destaque); rótulo = o que acontece",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 10,
+   "min_itens": 3,
+   "max_itens": 4,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Entender como o time trabalha",
+     "valor": "Dia 30"
+    },
+    {
+     "rotulo": "Entregar a primeira tarefa sozinho",
+     "valor": "Dia 60"
+    },
+    {
+     "rotulo": "Propor uma melhoria",
+     "valor": "Dia 90"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "OS 90 DIAS DO EMPREGO NOVO"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": ""
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "pares": "click"
+ },
+ "notas": "Template linha_do_tempo."
+}

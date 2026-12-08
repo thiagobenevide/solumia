@@ -1,0 +1,113 @@
+{
+ "id": "linha_ciclo_de_promocao",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "O ciclo de uma promoção em tecnologia é visualizado como um trilho que se completa à medida que os marcos mensais são atingidos.",
+ "intencoes": [
+  "processo",
+  "dado_temporal",
+  "narrativa_passado"
+ ],
+ "exemplos_sim": [
+  "No mês zero, você conversa com sua gestora e combina qual é a meta para a promoção.",
+  "Por volta do terceiro mês, pegue um projeto maior do que o seu nível atual.",
+  "Até o nono mês, junte seus resultados com números: tempo ganho, erro evitado, custo reduzido.",
+  "No mês doze, peça formalmente a avaliação, sem esperar que alguém lembre.",
+  "Promoção quase nunca é surpresa: é um ciclo de uns 12 a 18 meses."
+ ],
+ "exemplos_nao": [
+  "Passo 1 do método: registre toda semana o que você entregou.",
+  "Quanto aumenta o salário em uma promoção de pleno para sênior?",
+  "Nunca peça aumento na sexta-feira, só depois do almoço."
+ ],
+ "temas": [
+  "carreira",
+  "promoção",
+  "tecnologia"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 9.0,
+ "duracao_max": 18.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "rotulo = momento em destaque (ex.: Mês 3); valor = o que fazer nele",
+   "obrigatorio": true,
+   "max_car": 14,
+   "max_valor": 44,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Mês 0",
+     "valor": "Alinhar a meta com a gestão"
+    },
+    {
+     "rotulo": "Mês 3",
+     "valor": "Assumir um projeto maior"
+    },
+    {
+     "rotulo": "Mês 9",
+     "valor": "Juntar resultados com números"
+    },
+    {
+     "rotulo": "Mês 12",
+     "valor": "Pedir a avaliação formal"
+    },
+    {
+     "rotulo": "Mês 15",
+     "valor": "Promoção ou plano claro"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "título do ciclo",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O ciclo de uma promoção"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "aviso sobre prazos variarem",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Prazos variam conforme a empresa"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": "Template linha_do_tempo. Diferente de linha_junior_ate_tech_lead: aqui a data é relativa (mês) e cada marco é uma ação."
+}

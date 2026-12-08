@@ -63,7 +63,9 @@ def _media(project, destination):
     if items:
         items[0]["ini"] = 0.0
         items[-1]["fim"] = plan.get("duracao") or items[-1]["fim"]
-    return items
+    from esteira import voice_commands  # "IA, mostra ..." spoken while recording
+    forced = voice_commands.media_items(project, new, _link, destination)
+    return voice_commands.overlay(items, forced) if forced else items
 
 
 def _sfx(scenes, style):

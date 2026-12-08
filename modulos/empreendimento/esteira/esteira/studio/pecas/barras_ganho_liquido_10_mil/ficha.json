@@ -1,0 +1,111 @@
+{
+ "id": "barras_ganho_liquido_10_mil",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Compara o ganho líquido de 10 mil reais em 12 meses com barras verticais, destacando a LCA ao final.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Com 10 mil reais em um ano, a poupança rende uns 700, o Tesouro Selic 1.180, o CDB 1.196 e a LCA passa de 1.300.",
+  "Já descontado o imposto, a LCA de 90% do CDI ganha do CDB de 100% porque não paga Imposto de Renda.",
+  "A mesma quantia, o mesmo prazo e resultados bem diferentes: poupança, Tesouro Selic, CDB e LCA.",
+  "O que importa é o que sobra no bolso: veja o ganho líquido de 10 mil reais em cada aplicação.",
+  "Com o CDI a 14,5% ao ano, a poupança fica para trás: 700 reais contra mais de mil nas outras."
+ ],
+ "exemplos_nao": [
+  "A poupança rende 0,5% ao mês mais a TR. (regra isolada, sem comparação de ganhos)",
+  "Em 2002 a Selic chegou a 26% ao ano. (série histórica)",
+  "Qual a melhor aplicação para o seu perfil? (pergunta)"
+ ],
+ "temas": [
+  "renda fixa",
+  "rendimento",
+  "imposto de renda"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 7.0,
+ "duracao_max": 14.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Aplicação (rótulo) e ganho líquido em reais em 12 meses (valor).",
+   "obrigatorio": true,
+   "max_car": 20,
+   "max_valor": 10,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Poupança",
+     "valor": "R$ 700"
+    },
+    {
+     "rotulo": "Tesouro Selic",
+     "valor": "R$ 1.180"
+    },
+    {
+     "rotulo": "CDB 100% CDI",
+     "valor": "R$ 1.196"
+    },
+    {
+     "rotulo": "LCA 90% CDI",
+     "valor": "R$ 1.305"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quanto R$ 10 mil rendem em 12 meses, líquido"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 56,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Simulação com CDI a 14,5% ao ano; IR de 17,5%"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "pop"
+ },
+ "notas": ""
+}

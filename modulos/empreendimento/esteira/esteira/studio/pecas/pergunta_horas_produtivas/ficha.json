@@ -1,0 +1,77 @@
+{
+ "id": "pergunta_horas_produtivas",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Pergunta sobre produtividade com um ponto de interrogação gigante pulsante e um mostrador de horas que sugere o tempo que resta.",
+ "intencoes": [
+  "pergunta",
+  "destaque"
+ ],
+ "exemplos_sim": [
+  "Das oito horas no trabalho, quantas rendem de verdade?",
+  "E se trabalhar menos te fizesse render mais?",
+  "Você está ocupado ou está sendo produtivo?",
+  "Quantas reuniões poderiam ser um e-mail?",
+  "Por que o dia passa e a tarefa importante fica parada?"
+ ],
+ "exemplos_nao": [
+  "A produtividade brasileira cresceu 1,2% ao ano.",
+  "Primeiro, liste suas tarefas do dia.",
+  "Fique até o final do vídeo."
+ ],
+ "temas": [
+  "produtividade",
+  "trabalho"
+ ],
+ "neutra": true,
+ "tom": [
+  "leve",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 2.5,
+ "duracao_max": 6.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pergunta",
+   "tipo": "texto",
+   "descricao": "Pergunta retórica curta",
+   "obrigatorio": true,
+   "max_car": 85,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Das oito horas no trabalho, quantas rendem de verdade?"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "Tema da pergunta",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Produtividade"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pergunta"
+ ],
+ "sfx": {},
+ "notas": ""
+}

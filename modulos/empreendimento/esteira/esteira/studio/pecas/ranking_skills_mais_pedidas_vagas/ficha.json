@@ -1,0 +1,122 @@
+{
+ "id": "ranking_skills_mais_pedidas_vagas",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Ordena as habilidades técnicas mais pedidas nas vagas de desenvolvimento, para mostrar o que o mercado realmente exige.",
+ "intencoes": [
+  "comparacao",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "SQL aparece em 68% das vagas e Git em 61%: o básico vale mais que o modismo.",
+  "Inglês é pedido em 57% das vagas de dev, quase tanto quanto Git.",
+  "Cloud aparece em metade das vagas, e testes automatizados em menos de um terço.",
+  "Antes de aprender framework novo, veja o que as vagas realmente pedem.",
+  "Nas vagas de dados, Python e SQL dominam o ranking.",
+  "Docker é pedido em 44% das vagas, mais que muita linguagem famosa.",
+  "A habilidade mais pedida não é a mais comentada nas redes."
+ ],
+ "exemplos_nao": [
+  "Aprender a programar leva meses de estudo constante.",
+  "Cada empresa escolhe a própria stack de tecnologias.",
+  "O inglês abre portas além do código."
+ ],
+ "temas": [
+  "carreira",
+  "tecnologia",
+  "habilidades",
+  "vagas"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Habilidade e porcentagem de vagas que a citam",
+   "obrigatorio": true,
+   "max_car": 20,
+   "max_valor": 8,
+   "min_itens": 3,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "SQL",
+     "valor": "68%"
+    },
+    {
+     "rotulo": "Git",
+     "valor": "61%"
+    },
+    {
+     "rotulo": "Inglês",
+     "valor": "57%"
+    },
+    {
+     "rotulo": "Cloud",
+     "valor": "49%"
+    },
+    {
+     "rotulo": "Docker",
+     "valor": "44%"
+    },
+    {
+     "rotulo": "Testes",
+     "valor": "31%"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "O que o ranking mede",
+   "obrigatorio": false,
+   "max_car": 44,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Habilidades mais citadas em vagas de dev"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Origem do dado",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: análise de vagas, 2026"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "linha": "tick",
+  "lider": "ding"
+ },
+ "notas": "Dados de exemplo; trocar pela pesquisa citada no roteiro."
+}

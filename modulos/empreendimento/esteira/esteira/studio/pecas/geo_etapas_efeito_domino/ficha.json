@@ -1,0 +1,97 @@
+{
+ "id": "geo_etapas_efeito_domino",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra em etapas encadeadas como um choque em um ponto do mundo chega ao bolso, com a última etapa, o impacto, em destaque.",
+ "intencoes": [
+  "processo",
+  "lista",
+  "narrativa_passado"
+ ],
+ "exemplos_sim": [
+  "Primeiro o estreito fecha, depois o seguro dos navios sobe, o frete encarece e por fim o combustível pesa no bolso.",
+  "A seca reduz a safra, o país proíbe a exportação, o preço do trigo dispara e o pão sobe.",
+  "O gasoduto é cortado, a indústria reduz a produção, as demissões aparecem e a recessão chega.",
+  "A sanção bloqueia o banco, o comércio trava, a moeda cai e a inflação sobe.",
+  "A guerra interrompe o porto, o fertilizante falta, a colheita diminui e a comida fica mais cara."
+ ],
+ "exemplos_nao": [
+  "O país tem 1,4 bilhão de habitantes.",
+  "Compare a produção de 2010 com a de 2020.",
+  "Os cinco maiores produtores de petróleo."
+ ],
+ "temas": [
+  "geopolitica",
+  "energia",
+  "economia"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "Cada elo da cadeia, do choque ao impacto final.",
+   "obrigatorio": true,
+   "max_car": 34,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Estreito fecha",
+    "Seguro dispara",
+    "Frete encarece",
+    "Combustível sobe"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Do estreito ao seu bolso"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": ""
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {},
+ "notas": "Template etapas. Difere de geo_escalada_sancoes por falar de consequência econômica, não de uma escalada diplomática."
+}

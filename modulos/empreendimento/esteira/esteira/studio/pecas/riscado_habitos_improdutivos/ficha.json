@@ -1,0 +1,80 @@
+{
+ "id": "riscado_habitos_improdutivos",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Hábitos que roubam produtividade no trabalho ou nos estudos, cada um entrando e sendo riscado, com um risco que ganha cor de alerta.",
+ "intencoes": [
+  "lista",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "Pare de abrir o celular a cada dez minutos.",
+  "Deixe de fazer várias tarefas ao mesmo tempo.",
+  "Evite estudar com a televisão ligada.",
+  "Não comece o dia pelo e-mail.",
+  "Esqueça a ideia de virar a noite antes da prova."
+ ],
+ "exemplos_nao": [
+  "Em média, o brasileiro estuda 8,1 anos.",
+  "Como organizar seu horário em três etapas.",
+  "Veja o ranking das profissões."
+ ],
+ "temas": [
+  "produtividade",
+  "estudo"
+ ],
+ "neutra": true,
+ "tom": [
+  "urgente",
+  "didatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 14.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "Hábito a abandonar, verbo no infinitivo ou substantivo curto",
+   "obrigatorio": true,
+   "max_car": 38,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Celular na mesa",
+    "Multitarefa",
+    "E-mail logo cedo",
+    "Virar a noite"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título curto",
+   "obrigatorio": false,
+   "max_car": 34,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O que sabota seu foco"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": ""
+}

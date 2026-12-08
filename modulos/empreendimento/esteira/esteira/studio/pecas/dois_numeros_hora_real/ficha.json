@@ -1,0 +1,122 @@
+{
+ "id": "dois_numeros_hora_real",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Compara o valor da hora no contracheque com a hora real, destacando a queda de valor com animação e foco no segundo número.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "No papel sua hora vale 31 reais, mas contando o trânsito ela cai para 24.",
+  "O salário diz uma coisa, a hora real diz outra: de 45 para 32 reais.",
+  "Ganhar 5 mil por mês parece bom, até você dividir pelas horas que gasta indo e voltando.",
+  "Dois números: a hora que a empresa paga e a hora que você de fato dedica.",
+  "Duas horas de deslocamento por dia derrubam o valor da sua hora em um quarto.",
+  "O home office aumenta a hora real: de 28 para 36 reais."
+ ],
+ "exemplos_nao": [
+  "Em 1990 o salário mínimo era 100 reais e hoje é mais.",
+  "As cinco profissões com maior salário.",
+  "Seu tempo vale mais do que dinheiro, pense nisso."
+ ],
+ "temas": [
+  "salário",
+  "produtividade",
+  "tempo"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "9:16",
+  "16:9"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero_a",
+   "tipo": "numero",
+   "descricao": "Valor da hora no contracheque",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 10,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "R$ 31"
+  },
+  {
+   "nome": "numero_b",
+   "tipo": "numero",
+   "descricao": "Valor da hora real, em destaque",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 10,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "R$ 24"
+  },
+  {
+   "nome": "rotulo_a",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "hora no contracheque"
+  },
+  {
+   "nome": "rotulo_b",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "hora real, com o trânsito"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 34,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quanto vale a sua hora"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero_a",
+  "numero_b"
+ ],
+ "sfx": {
+  "virada": "whoosh"
+ },
+ "notas": "Molde: dois_numeros. Empilhados no 9:16: A em cima, B embaixo, B muito maior."
+}

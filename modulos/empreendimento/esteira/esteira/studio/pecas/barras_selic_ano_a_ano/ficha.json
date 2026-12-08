@@ -1,0 +1,114 @@
+{
+ "id": "barras_selic_ano_a_ano",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra a Selic no fim de cada ano em barras em pé que sobem em escada, destacando o ano do pico.",
+ "intencoes": [
+  "dado_temporal",
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "A Selic fechou 2020 em 2%, 2021 em 9,25%, 2022 em 13,75%.",
+  "Veja a Selic ao fim de cada ano: 2, 9, 13, 11 e 12 por cento.",
+  "O juro básico subiu três anos seguidos e só então recuou.",
+  "O inflação de cada ano, de 2019 a 2023, mostra o susto de 2021.",
+  "O desemprego caiu de 14% em 2021 para menos de 7% em 2024.",
+  "A taxa de desemprego, ano a ano, desde 2020."
+ ],
+ "exemplos_nao": [
+  "A Selic subiu 0,25 ponto na última reunião.",
+  "Quanto vale um dólar hoje?",
+  "O Copom se reúne a cada seis semanas."
+ ],
+ "temas": [
+  "selic",
+  "série histórica"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "9:16",
+  "16:9"
+ ],
+ "duracao_min": 4.5,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Ano (rótulo) e valor numérico em %",
+   "obrigatorio": true,
+   "max_car": 8,
+   "max_valor": 7,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "2020",
+     "valor": "2,00"
+    },
+    {
+     "rotulo": "2021",
+     "valor": "9,25"
+    },
+    {
+     "rotulo": "2022",
+     "valor": "13,75"
+    },
+    {
+     "rotulo": "2023",
+     "valor": "11,75"
+    },
+    {
+     "rotulo": "2024",
+     "valor": "12,25"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "O que as barras medem",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Selic no fim de cada ano (%)"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Fonte do dado",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: Banco Central"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "barra": "pop"
+ },
+ "notas": "Trocar por qualquer série anual (Selic, desemprego, inflação). Máximo de 5 barras para caber no 9:16."
+}

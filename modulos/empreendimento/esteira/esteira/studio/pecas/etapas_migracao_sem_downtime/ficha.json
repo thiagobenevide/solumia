@@ -1,0 +1,97 @@
+{
+ "id": "etapas_migracao_sem_downtime",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Explica em etapas como mudar o esquema do banco aos poucos, sem derrubar o sistema: expandir, escrever nos dois, copiar e contrair.",
+ "intencoes": [
+  "processo",
+  "lista",
+  "conceito",
+  "narrativa_passado"
+ ],
+ "exemplos_sim": [
+  "Para trocar a coluna sem parar o sistema, primeiro a gente cria a nova ao lado da antiga.",
+  "Depois o código passa a gravar nos dois lugares ao mesmo tempo.",
+  "O histórico é copiado em lotes pequenos, para não travar o banco.",
+  "Quando os dados batem, a leitura passa para a coluna nova.",
+  "Só no fim, semanas depois, a coluna antiga é removida.",
+  "Esse padrão se chama expandir e contrair, e é como migramos 300 milhões de linhas sem ninguém notar."
+ ],
+ "exemplos_nao": [
+  "O banco ficou fora do ar por duas horas na migração.",
+  "Compare o tempo de consulta do Postgres e do MySQL.",
+  "Faça backup do banco antes de qualquer alteração."
+ ],
+ "temas": [
+  "programacao",
+  "banco_de_dados",
+  "migracao"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 8.0,
+ "duracao_max": 16.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "Fases da migração, em ordem; cada item uma frase curta.",
+   "obrigatorio": true,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 4,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Expandir: criar a coluna nova ao lado da antiga",
+    "Gravar nos dois: o código escreve nas duas colunas",
+    "Copiar o histórico em lotes de 10 mil linhas",
+    "Contrair: ler da nova e remover a antiga"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 45,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Migração de banco sem downtime"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Padrão expandir e contrair"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": "Quatro itens no máximo para o texto manter tamanho legível no 16:9."
+}

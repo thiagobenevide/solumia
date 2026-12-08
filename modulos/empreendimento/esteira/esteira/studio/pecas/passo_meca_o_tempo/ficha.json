@@ -1,0 +1,76 @@
+{
+ "id": "passo_meca_o_tempo",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Um passo do método de adoção de IA, com o número do passo em círculo e a frase de ação ao lado.",
+ "intencoes": [
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Passo 1: escolha uma tarefa que você repete toda semana.",
+  "Passo 2: peça à IA o rascunho e anote quanto tempo levou.",
+  "Passo 3: compare o tempo com e sem a ferramenta.",
+  "Passo 4: só então amplie para o resto da equipe.",
+  "Passo 5: revise o resultado antes de enviar.",
+  "Primeiro, cronometre a tarefa sem IA."
+ ],
+ "exemplos_nao": [
+  "A IA economiza tempo.",
+  "Em 2023 muita gente testou ferramentas.",
+  "Quais ferramentas você usa?"
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 6.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 2,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "3"
+  },
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Compare o tempo com e sem a ferramenta."
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {
+  "numero": "pop"
+ },
+ "notas": "template passo"
+}

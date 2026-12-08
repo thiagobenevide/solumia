@@ -1,0 +1,121 @@
+{
+ "id": "dois_numeros_carga_silenciosa",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Contrapõe as linhas que existiam na origem às que chegaram ao destino: o job terminou com sucesso, mas perdeu dados no caminho.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "narrativa_passado"
+ ],
+ "exemplos_sim": [
+  "A origem tinha 2,4 milhões de linhas; o destino recebeu 1,9 milhão. O job mostrou sucesso.",
+  "Sem reconciliação, ninguém viu que meio milhão de pedidos ficou pelo caminho.",
+  "O painel dizia 184 mil clientes ativos, mas a base real tinha 201 mil.",
+  "A carga noturna leu 48 mil arquivos e gravou só 41 mil.",
+  "Verde no orquestrador não é prova: compare a contagem de entrada com a de saída."
+ ],
+ "exemplos_nao": [
+  "A tabela cresceu de 2 milhões para 9 milhões de linhas em um ano.",
+  "O custo da consulta caiu de 2,1 TB para 12 GB lidos.",
+  "Em 2015, o data warehouse custava o dobro."
+ ],
+ "temas": [
+  "qualidade de dados",
+  "carga",
+  "reconciliação"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "urgente"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero_a",
+   "tipo": "numero",
+   "descricao": "O valor esperado, na origem",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 14,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "2,4 milhões"
+  },
+  {
+   "nome": "numero_b",
+   "tipo": "numero",
+   "descricao": "O valor que realmente chegou",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 14,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "1,9 milhão"
+  },
+  {
+   "nome": "rotulo_a",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "linhas na origem"
+  },
+  {
+   "nome": "rotulo_b",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "linhas no destino"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Status do job: sucesso"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero_a",
+  "numero_b"
+ ],
+ "sfx": {
+  "numero_b": "glitch"
+ },
+ "notas": "Números em monoespaçada."
+}

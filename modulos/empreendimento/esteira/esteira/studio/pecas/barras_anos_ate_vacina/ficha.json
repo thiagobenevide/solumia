@@ -1,0 +1,110 @@
+{
+ "id": "barras_anos_ate_vacina",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Compara o tempo de desenvolvimento de vacinas, destacando a velocidade recorde da Covid-19 com um pulso visual e cor de destaque.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Antes, uma vacina levava em média 10 anos para ficar pronta.",
+  "A vacina da caxumba levou 4 anos, a mais rápida da era pré-2020.",
+  "Contra o ebola foram 5 anos, e contra a covid-19, menos de 1.",
+  "A ciência encurtou de décadas para meses o caminho até a vacina.",
+  "Entre desenvolver a pólio e a covid, o prazo caiu de décadas para meses."
+ ],
+ "exemplos_nao": [
+  "A vacina funciona treinando o sistema imune.",
+  "Em 1796 Jenner testou a vacina contra a varíola.",
+  "A cobertura vacinal caiu nos últimos anos."
+ ],
+ "temas": [
+  "descobertas",
+  "método científico"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "9:16",
+  "16:9"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "vacina (rótulo) e anos até ficar pronta (valor)",
+   "obrigatorio": true,
+   "max_car": 16,
+   "max_valor": 8,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Média",
+     "valor": "10"
+    },
+    {
+     "rotulo": "Caxumba",
+     "valor": "4"
+    },
+    {
+     "rotulo": "Ebola",
+     "valor": "5"
+    },
+    {
+     "rotulo": "Covid-19",
+     "valor": "1"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Anos até a vacina"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: OMS"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "pop"
+ },
+ "notas": "O destaque vai para a barra mais curta, ao contrário do hábito."
+}

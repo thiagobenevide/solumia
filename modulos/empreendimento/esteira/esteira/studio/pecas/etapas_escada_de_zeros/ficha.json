@@ -1,0 +1,96 @@
+{
+ "id": "etapas_escada_de_zeros",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Traduz números enormes em tempo, em três cartões que crescem: um milhão, um bilhão e um trilhão de segundos viram dias, anos e milênios.",
+ "intencoes": [
+  "processo",
+  "lista",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Um milhão de segundos são 12 dias, um bilhão são 32 anos e um trilhão são mais de 31 mil anos.",
+  "Mil, um milhão e um bilhão parecem próximos, mas cada um é mil vezes o anterior.",
+  "Contar até um bilhão, um número por segundo, leva 32 anos.",
+  "Um milhão de minutos é quase dois anos; um bilhão é mais de 1.900 anos.",
+  "Mil segundos passam em 16 minutos; um milhão, em 12 dias."
+ ],
+ "exemplos_nao": [
+  "O primeiro passo é abrir a conta no banco.",
+  "A Lua está a 384 mil quilômetros da Terra.",
+  "Você sabe quanto é um bilhão de segundos?"
+ ],
+ "temas": [
+  "escala",
+  "numeros grandes",
+  "tempo"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 6.0,
+ "duracao_max": 14.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "número grande em segundos e o que isso equivale em tempo, do menor para o maior",
+   "obrigatorio": true,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 4,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "1 milhão de segundos: cerca de 12 dias",
+    "1 bilhão de segundos: cerca de 32 anos",
+    "1 trilhão de segundos: mais de 31 mil anos"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quanto é tanto assim?"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Cálculo simples: 1 número por segundo"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {},
+ "notas": ""
+}

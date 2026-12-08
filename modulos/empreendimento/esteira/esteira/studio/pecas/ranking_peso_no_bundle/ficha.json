@@ -1,0 +1,108 @@
+{
+ "id": "ranking_peso_no_bundle",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Ordena bibliotecas JavaScript pelo peso que cada uma soma ao bundle, em barras deitadas do maior para o menor, mostrando onde o site engorda.",
+ "intencoes": [
+  "comparacao",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "O Moment.js pesa 290 KB no bundle, o Lodash inteiro 72 e o Axios só 14.",
+  "Importar a biblioteca inteira de ícones custa 480 KB; importar um ícone, 2.",
+  "Essas são as dependências mais pesadas do nosso front: charts, moment e lodash.",
+  "O Day.js faz o mesmo que o Moment em 3 KB, contra 290 KB.",
+  "A página ficou lenta por causa de três pacotes que somam 1 MB."
+ ],
+ "exemplos_nao": [
+  "O build roda em 40 segundos no CI.",
+  "Atualizamos o React para a versão 19.",
+  "A biblioteca tem licença MIT e 40 mil estrelas."
+ ],
+ "temas": [
+  "programacao",
+  "frontend",
+  "desempenho"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "nome do pacote e tamanho, sempre na mesma unidade",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 10,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "moment.js",
+     "valor": "290 KB"
+    },
+    {
+     "rotulo": "lodash",
+     "valor": "72 KB"
+    },
+    {
+     "rotulo": "axios",
+     "valor": "14 KB"
+    },
+    {
+     "rotulo": "dayjs",
+     "valor": "3 KB"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O que cada import pesa"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "minificado, sem gzip"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "barra": "tick"
+ },
+ "notas": ""
+}

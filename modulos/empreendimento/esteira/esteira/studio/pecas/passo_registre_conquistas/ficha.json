@@ -1,0 +1,80 @@
+{
+ "id": "passo_registre_conquistas",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Apresenta um passo do método de carreira: registrar toda semana o que se entregou, para ter provas na hora de pedir promoção ou aumento.",
+ "intencoes": [
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Passo 1: toda sexta, anote três coisas que você entregou na semana.",
+  "Passo 2: transforme cada entrega em número, como horas poupadas ou reais gerados.",
+  "Passo 3: guarde tudo num único arquivo, com data.",
+  "Passo 4: antes da avaliação, releia o arquivo e escolha as cinco melhores conquistas.",
+  "Passo 1: comece um diário de conquistas hoje.",
+  "Passo 5: leve o arquivo para a conversa de promoção."
+ ],
+ "exemplos_nao": [
+  "Em 1995 o Plano Real mudou a economia.",
+  "Mito: quem trabalha mais ganha mais.",
+  "Quantas horas por semana você realmente produz?"
+ ],
+ "temas": [
+  "carreira",
+  "método",
+  "produtividade"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "9:16",
+  "16:9"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 7.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 4,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "1"
+  },
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 100,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Toda sexta, anote três coisas que você entregou na semana."
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {
+  "circulo": "pop"
+ },
+ "notas": "Molde: passo. Diferente de passo_estude_por_projeto: foco em registrar resultados."
+}

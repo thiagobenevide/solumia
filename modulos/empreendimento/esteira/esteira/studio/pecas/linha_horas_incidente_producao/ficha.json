@@ -1,0 +1,112 @@
+{
+ "id": "linha_horas_incidente_producao",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Conta em marcos de horário como um incidente em produção se desenrola, do deploy ao alerta, à correção e ao fim do problema.",
+ "intencoes": [
+  "narrativa_passado",
+  "dado_temporal",
+  "processo",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "Às 14h02 foi o deploy; às 14h09 o alerta tocou; às 14h31 o rollback resolveu.",
+  "O incidente durou 47 minutos, do primeiro erro 500 até a volta ao normal.",
+  "Ontem à tarde o banco travou: deploy às 16h, fila cheia às 16h12, rollback às 16h40.",
+  "No post-mortem, a linha do tempo mostra que o alerta demorou 7 minutos para disparar.",
+  "A migração rodou às 3h da manhã e só foi notada quando o suporte abriu o primeiro chamado."
+ ],
+ "exemplos_nao": [
+  "Em 2010 o Git já dominava o controle de versão.",
+  "Os passos para fazer um deploy seguro são quatro.",
+  "O erro na linha 42 é um NullPointerException."
+ ],
+ "temas": [
+  "programacao",
+  "devops",
+  "incidente"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "urgente"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 7.0,
+ "duracao_max": 15.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "3 a 5 marcos: rotulo é o horário, valor é o evento",
+   "obrigatorio": true,
+   "max_car": 10,
+   "max_valor": 40,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "14h02",
+     "valor": "Deploy da versão 2.8"
+    },
+    {
+     "rotulo": "14h09",
+     "valor": "Alerta de erros 500"
+    },
+    {
+     "rotulo": "14h18",
+     "valor": "Time abre a sala de crise"
+    },
+    {
+     "rotulo": "14h31",
+     "valor": "Rollback concluído"
+    },
+    {
+     "rotulo": "14h49",
+     "valor": "Sistema estável"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Post-mortem: 47 minutos fora do ar"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Relatório interno de incidente"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": "Marcos iniciais em alerta e o último volta à cor normal ou de destaque."
+}

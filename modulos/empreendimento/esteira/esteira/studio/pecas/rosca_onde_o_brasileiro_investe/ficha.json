@@ -1,0 +1,110 @@
+{
+ "id": "rosca_onde_o_brasileiro_investe",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Onde está o dinheiro de quem investe no Brasil, em fatias de rosca que se desenham das menores para a maior, deixando a poupança para o fim.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "Onde o brasileiro guarda o dinheiro? Olhe a rosca.",
+  "A bolsa aparece muito nos vídeos, mas ocupa uma fatia pequena do bolo.",
+  "A maior parte do dinheiro dos brasileiros está na renda fixa e na poupança.",
+  "De cada cem reais investidos, quantos estão em ações, fundos e poupança?",
+  "Entre fundos, previdência, ações e poupança, qual é a maior fatia?"
+ ],
+ "exemplos_nao": [
+  "A poupança rende 0,5% ao mês mais a TR.",
+  "Divida a carteira em três partes iguais.",
+  "O FGC cobre até 250 mil reais."
+ ],
+ "temas": [
+  "alocação",
+  "renda fixa",
+  "poupança"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "onde está o dinheiro e a fatia em %; a soma fecha 100",
+   "obrigatorio": true,
+   "max_car": 26,
+   "max_valor": 6,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Ações",
+     "valor": "8"
+    },
+    {
+     "rotulo": "Previdência",
+     "valor": "15"
+    },
+    {
+     "rotulo": "Fundos",
+     "valor": "27"
+    },
+    {
+     "rotulo": "Poupança e renda fixa",
+     "valor": "50"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "o total no furo",
+   "obrigatorio": false,
+   "max_car": 12,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "100%"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "a pergunta",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Onde o brasileiro investe?"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "swoosh"
+ },
+ "notas": "Valores do exemplo são ilustrativos."
+}

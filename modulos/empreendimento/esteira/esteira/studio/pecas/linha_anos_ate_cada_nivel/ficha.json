@@ -1,0 +1,107 @@
+{
+ "id": "linha_anos_ate_cada_nivel",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra em marcos quantos anos de experiência costumam separar cada nível da carreira, de júnior a tech lead, com o tempo em destaque e a função embaixo.",
+ "intencoes": [
+  "narrativa_passado",
+  "dado_temporal",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Em geral, são uns dois anos como júnior, mais três como pleno, e só então o sênior.",
+  "Do primeiro dia à liderança técnica, o caminho costuma levar de oito a dez anos.",
+  "Ano zero: júnior; ano dois: pleno; ano cinco: sênior; ano oito: tech lead.",
+  "Quem acelera as promoções chega a sênior em quatro anos, mas isso é exceção.",
+  "Entre pleno e sênior fica o intervalo mais longo da carreira: três a quatro anos."
+ ],
+ "exemplos_nao": [
+  "O sênior ganha 13 mil reais.",
+  "Existem cinco trilhas dentro da tecnologia.",
+  "De cada 100 vagas, 12 são para júnior."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 11.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "tempo de carreira (em destaque) e o nível com o que se espera dele",
+   "obrigatorio": true,
+   "max_car": 12,
+   "max_valor": 40,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Ano 0",
+     "valor": "Júnior: aprende com revisão"
+    },
+    {
+     "rotulo": "Ano 2",
+     "valor": "Pleno: entrega com autonomia"
+    },
+    {
+     "rotulo": "Ano 5",
+     "valor": "Sênior: decide a arquitetura"
+    },
+    {
+     "rotulo": "Ano 8",
+     "valor": "Tech lead: guia a equipe"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada curta",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O caminho em anos"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "origem ou ressalva",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Médias de mercado; varia por empresa"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "tick"
+ },
+ "notas": ""
+}

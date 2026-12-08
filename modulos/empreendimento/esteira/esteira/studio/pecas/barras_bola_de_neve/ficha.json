@@ -1,0 +1,114 @@
+{
+ "id": "barras_bola_de_neve",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "As barras crescem em ritmo acelerado, culminando no impacto visual da última barra, que ganha destaque e pulsa para simbolizar o efeito bola de neve.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Mil reais a 1% ao mês viram 1.127 em um ano, 1.268 em dois e 1.431 em três.",
+  "No ano 1 você tem 10 mil, no ano 10 tem 18 mil e no ano 30 tem 43 mil.",
+  "Quem começa aos 25 anos chega aos 65 com muito mais que quem começa aos 45.",
+  "A dívida do cartão de 1.000 reais virou 1.800 em seis meses e 4.200 em um ano.",
+  "O primeiro ano rende pouco, mas o décimo rende bem mais.",
+  "Cada ano, os juros incidem sobre o valor já com juros, e a curva dispara."
+ ],
+ "exemplos_nao": [
+  "A poupança rende 0,5% ao mês e o CDB rende 1% ao mês.",
+  "Quanto você ganha por mês e quanto gasta com aluguel?",
+  "Juros compostos são juros sobre juros, ou seja, o rendimento se soma ao capital."
+ ],
+ "temas": [
+  "juros_compostos",
+  "investimento",
+  "longo_prazo"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Período e valor acumulado, em ordem crescente de tempo.",
+   "obrigatorio": true,
+   "max_car": 14,
+   "max_valor": 12,
+   "min_itens": 3,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Ano 1",
+     "valor": "1.100"
+    },
+    {
+     "rotulo": "Ano 5",
+     "valor": "1.610"
+    },
+    {
+     "rotulo": "Ano 10",
+     "valor": "2.594"
+    },
+    {
+     "rotulo": "Ano 20",
+     "valor": "6.727"
+    },
+    {
+     "rotulo": "Ano 30",
+     "valor": "17.449"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "R$ 1.000 a 10% ao ano"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Simulação do canal"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "pares": "tick"
+ },
+ "notas": "Base: template barras."
+}

@@ -100,6 +100,10 @@ LISTS_ANNOTATION = ("tracos", "destaques", "textos")
 TIME_CONVERSION = 180
 
 
+# shelf classification (backend/files/literature.py)
+LITERATURE_FIELDS = ("material", "subtipo", "autores", "ano", "area", "resumo", "notas")
+
+
 class FileNotFound(KeyError):
     pass
 
@@ -280,7 +284,7 @@ class Collection:
     def edit(self, id_: str, fields: dict[str, Any]) -> dict[str, Any]:
         with self._lock:
             meta = self.obter(id_)
-            for name in ("titulo", "pasta", "tags"):
+            for name in ("titulo", "pasta", "tags", *LITERATURE_FIELDS):
                 if fields.get(name) is not None:
                     meta[name] = fields[name]
             meta["atualizado"] = _now()

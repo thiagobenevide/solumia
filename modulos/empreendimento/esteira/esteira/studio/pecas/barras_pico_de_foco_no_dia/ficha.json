@@ -1,0 +1,114 @@
+{
+ "id": "barras_pico_de_foco_no_dia",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra como o nível de foco oscila ao longo do dia de trabalho, em barras em pé por horário, com o pico em destaque.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "dado_temporal",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "O foco sobe até as 10h, despenca depois do almoço e volta a subir no fim da tarde.",
+  "As horas mais produtivas da maioria das pessoas ficam entre 9h e 11h.",
+  "Às 14h o rendimento cai para metade do que era de manhã.",
+  "Quem deixa as tarefas difíceis para o fim do dia trabalha no pior horário.",
+  "Ao longo do expediente, a atenção tem um pico, um vale e uma pequena recuperação."
+ ],
+ "exemplos_nao": [
+  "Planeje o seu dia na noite anterior.",
+  "Trabalhar oito horas seguidas é um modelo do século XIX.",
+  "Quanto você rende por hora de trabalho?"
+ ],
+ "temas": [
+  "produtividade",
+  "rotina",
+  "foco"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "rótulo = horário; valor = foco relativo",
+   "obrigatorio": true,
+   "max_car": 8,
+   "max_valor": 6,
+   "min_itens": 4,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "8h",
+     "valor": "62%"
+    },
+    {
+     "rotulo": "10h",
+     "valor": "91%"
+    },
+    {
+     "rotulo": "12h",
+     "valor": "70%"
+    },
+    {
+     "rotulo": "14h",
+     "valor": "48%"
+    },
+    {
+     "rotulo": "16h",
+     "valor": "66%"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "FOCO AO LONGO DO DIA"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: estimativa de estudos de cronobiologia"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "pares": "pop"
+ },
+ "notas": "Template barras."
+}

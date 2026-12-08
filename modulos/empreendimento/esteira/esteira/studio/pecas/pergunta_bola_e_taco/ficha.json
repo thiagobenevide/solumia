@@ -1,0 +1,79 @@
+{
+ "id": "pergunta_bola_e_taco",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Lança ao espectador a pegadinha do taco e da bola, que quase todo mundo erra de primeira, para abrir o tema do pensamento rápido.",
+ "intencoes": [
+  "pergunta",
+  "chamada",
+  "destaque"
+ ],
+ "exemplos_sim": [
+  "Um taco e uma bola custam R$ 1,10 juntos. O taco custa R$ 1 a mais que a bola. Quanto custa a bola?",
+  "Se 5 máquinas fazem 5 peças em 5 minutos, quanto tempo 100 máquinas levam para fazer 100 peças?",
+  "Num lago, as vitórias-régias dobram de tamanho todo dia e cobrem tudo em 48 dias. Em que dia cobriam metade?",
+  "Qual foi a sua resposta? E por que ela veio tão rápido?",
+  "Se a resposta parece óbvia demais, será que ela está certa?"
+ ],
+ "exemplos_nao": [
+  "O taco e a bola custam R$ 1,10 no total.",
+  "Em 2005, Shane Frederick criou o teste de reflexão cognitiva.",
+  "Se inscreva no canal para ver o próximo vídeo."
+ ],
+ "temas": [
+  "psicologia",
+  "vieses",
+  "raciocínio"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pergunta",
+   "tipo": "texto",
+   "descricao": "A pegadinha dita ao espectador, com os números do problema.",
+   "obrigatorio": true,
+   "max_car": 120,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Taco e bola custam R$ 1,10. O taco custa R$ 1 a mais. Quanto custa a bola?"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "Chamada curta no alto.",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Responda sem pensar"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pergunta"
+ ],
+ "sfx": {},
+ "notas": ""
+}

@@ -1,0 +1,112 @@
+{
+ "id": "marcos_juros_compostos",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra o dinheiro crescendo em marcos de tempo cada vez maiores, com o último marco ocupando a maior parte da tela, para ver que o juro composto acelera no fim.",
+ "intencoes": [
+  "narrativa_passado",
+  "dado_temporal",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Em 5 anos você tem 70 mil, em 10 anos 100 mil e em 30 anos mais de 600 mil.",
+  "No ano 1 os juros são pequenos, mas no ano 30 eles são maiores que o seu aporte.",
+  "Guardando 500 por mês, em 10 anos são 80 mil, em 20 anos 230 mil, em 30 anos 560 mil.",
+  "Primeiro vêm os primeiros 10 mil, depois 50 mil, e o último salto é o maior.",
+  "Com 5 anos você ainda quase não vê o efeito, aos 25 ele explode."
+ ],
+ "exemplos_nao": [
+  "Juros compostos são juros sobre juros.",
+  "Em 1994 foi criado o Plano Real para estabilizar a moeda.",
+  "Quanto você teria se tivesse começado aos 20 anos?"
+ ],
+ "temas": [
+  "juros_compostos",
+  "investimentos",
+  "longo_prazo"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "De 3 a 5 marcos em ordem crescente de tempo: rotulo é o prazo e valor é o saldo ou evento naquele prazo.",
+   "obrigatorio": true,
+   "max_car": 20,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "5 anos",
+     "valor": "R$ 35 mil"
+    },
+    {
+     "rotulo": "10 anos",
+     "valor": "R$ 80 mil"
+    },
+    {
+     "rotulo": "20 anos",
+     "valor": "R$ 230 mil"
+    },
+    {
+     "rotulo": "30 anos",
+     "valor": "R$ 560 mil"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título curto no alto.",
+   "obrigatorio": false,
+   "max_car": 34,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "R$ 500 por mês, com juros"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Premissa do cálculo, discreta.",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Rendimento de 0,8% ao mês"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "marco": "tick",
+  "ultimo": "riser"
+ },
+ "notas": "Escala áurea: cada marco é cerca de 1,6 vezes o anterior; o último ocupa cerca de 38% da largura."
+}

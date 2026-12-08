@@ -1,0 +1,111 @@
+{
+ "id": "barras_cores_visao",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Compara quantos tipos de receptor de cor cada animal tem nos olhos, e revela por último o camarão-louva-a-deus com 12.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "Quantos tipos de receptor de cor tem o olho humano? Três. O do camarão-louva-a-deus tem 12.",
+  "O cão tem 2 tipos de cone; o pombo, 4.",
+  "Um bem-te-vi enxerga ultravioleta, que a gente nem imagina.",
+  "Quantas patas cada inseto tem? Seis. Aranhas têm oito.",
+  "Quantos corações tem um polvo? Três."
+ ],
+ "exemplos_nao": [
+  "A visão é um dos cinco sentidos.",
+  "Em 1801, Young propôs a visão tricromática.",
+  "Os olhos são órgãos fotossensíveis."
+ ],
+ "temas": [
+  "ciencia",
+  "biologia",
+  "visao"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 14.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Animal e quantidade de receptores de cor (número inteiro). O último é o maior e o dado-chave.",
+   "obrigatorio": true,
+   "max_car": 18,
+   "max_valor": 4,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Cachorro",
+     "valor": "2"
+    },
+    {
+     "rotulo": "Humano",
+     "valor": "3"
+    },
+    {
+     "rotulo": "Pombo",
+     "valor": "4"
+    },
+    {
+     "rotulo": "Camarão-louva-a-deus",
+     "valor": "12"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Pergunta que a peça responde.",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quantos tipos de receptor de cor cada olho tem?"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Fonte do dado.",
+   "obrigatorio": false,
+   "max_car": 45,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: estudos de fotorreceptores"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "pop"
+ },
+ "notas": "Ordem crescente: o maior valor sempre no fim."
+}

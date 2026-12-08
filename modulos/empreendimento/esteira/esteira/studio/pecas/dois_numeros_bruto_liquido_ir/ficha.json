@@ -1,0 +1,121 @@
+{
+ "id": "dois_numeros_bruto_liquido_ir",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra o rendimento anunciado de uma renda fixa ao lado do que sobra depois de imposto e taxas, com o líquido em destaque.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "narrativa_passado"
+ ],
+ "exemplos_sim": [
+  "O CDB promete 12% ao ano, mas depois do imposto você fica com 10,2%.",
+  "Rendeu 1.000 reais, e o governo leva 150 de imposto sobre o ganho.",
+  "O anúncio diz 13%, só que o rendimento líquido é 11%.",
+  "A taxa bruta era 9% e, descontando o imposto, ficou em 7,6%.",
+  "Parece que o fundo pagou 8%; na conta, sobraram 6,5%.",
+  "O que importa não é o rendimento do papel, é o que cai na conta."
+ ],
+ "exemplos_nao": [
+  "A bolsa caiu 30% em 2008 e voltou depois.",
+  "Uma ação pode pagar dividendos todo trimestre.",
+  "O Tesouro Direto tem três tipos de título.",
+  "Quanto você aceitaria perder em um mês?"
+ ],
+ "temas": [
+  "renda fixa",
+  "imposto",
+  "rendimento líquido"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero_a",
+   "tipo": "numero",
+   "descricao": "rendimento bruto anunciado",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 10,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "12%"
+  },
+  {
+   "nome": "numero_b",
+   "tipo": "numero",
+   "descricao": "rendimento líquido depois de imposto e taxas",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 10,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "10,2%"
+  },
+  {
+   "nome": "rotulo_a",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O que o banco anuncia"
+  },
+  {
+   "nome": "rotulo_b",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O que chega a você"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "CDB, ao ano"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero_a",
+  "numero_b"
+ ],
+ "sfx": {},
+ "notas": ""
+}

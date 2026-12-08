@@ -1,0 +1,101 @@
+{
+ "id": "anel_cerebro_energia",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra uma desproporção surpreendente: uma parte pequena do corpo que consome uma fatia gigante da energia, num anel pequeno e outro grande que se preenchem.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "comparacao"
+ ],
+ "exemplos_sim": [
+  "O cérebro pesa 2% do corpo, mas gasta 20% da energia.",
+  "O coração é 0,5% do corpo e usa 10% do oxigênio.",
+  "A pele é 16% do peso do corpo.",
+  "O cérebro é só 2% do peso, mas consome um quinto da energia que você come.",
+  "Os rins são 0,5% do peso e recebem 20% do sangue."
+ ],
+ "exemplos_nao": [
+  "O cérebro tem 86 bilhões de neurônios.",
+  "Em 2010 eram 12% e hoje são 20%.",
+  "Você sabia que pensar gasta energia?"
+ ],
+ "temas": [
+  "corpo humano",
+  "proporcoes",
+  "curiosidades"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "percentual",
+   "tipo": "pares",
+   "descricao": "dois percentuais: o pequeno primeiro e o grande depois, que será o herói",
+   "obrigatorio": true,
+   "max_car": 30,
+   "max_valor": 5,
+   "min_itens": 2,
+   "max_itens": 2,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "do peso do corpo",
+     "valor": "2"
+    },
+    {
+     "rotulo": "da energia que o corpo gasta",
+     "valor": "20"
+    }
+   ]
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: fisiologia humana"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O cérebro e a energia"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "percentual"
+ ],
+ "sfx": {},
+ "notas": ""
+}

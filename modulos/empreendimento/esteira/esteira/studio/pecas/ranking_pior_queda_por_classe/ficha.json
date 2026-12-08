@@ -1,0 +1,109 @@
+{
+ "id": "ranking_pior_queda_por_classe",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Ordena as classes de investimento pela pior queda já vista, da mais profunda à mais rasa, para mostrar o preço do risco.",
+ "intencoes": [
+  "comparacao",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "Na pior crise, ações caíram mais de 60%, fundos imobiliários uns 40% e a renda fixa quase nada.",
+  "Veja a maior queda histórica de cada classe: ações, FIIs, ouro, títulos públicos e poupança.",
+  "Quanto mais alto o retorno esperado, mais fundo foi o tombo: ações lideram, tesouro Selic fica quase parado.",
+  "Comparando o pior momento de cada ativo, a diferença entre eles fica evidente.",
+  "O ouro caiu menos que as ações, mas também já passou anos no vermelho."
+ ],
+ "exemplos_nao": [
+  "Em 2008 a bolsa brasileira caiu forte e demorou anos para se recuperar.",
+  "As ações pagaram em média 8% ao ano acima da inflação.",
+  "Primeiro monte a reserva, depois escolha entre renda fixa e variável."
+ ],
+ "temas": [
+  "investimentos",
+  "risco"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Classe e queda máxima em %, do maior para o menor",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 8,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Ações",
+     "valor": "62%"
+    },
+    {
+     "rotulo": "Fundos imobiliários",
+     "valor": "41%"
+    },
+    {
+     "rotulo": "Ouro",
+     "valor": "28%"
+    },
+    {
+     "rotulo": "Tesouro IPCA+",
+     "valor": "12%"
+    },
+    {
+     "rotulo": "Tesouro Selic",
+     "valor": "1%"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Pior queda histórica por classe"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: B3, Anbima"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": ""
+}

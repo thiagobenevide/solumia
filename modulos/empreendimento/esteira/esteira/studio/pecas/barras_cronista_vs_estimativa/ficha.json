@@ -1,0 +1,101 @@
+{
+ "id": "barras_cronista_vs_estimativa",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Compara o tamanho que os cronistas antigos deram a um exército ou população com a estimativa moderna, em barras em pé, com a real em destaque.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "Os cronistas gregos falam em 2 milhões de persas, mas os estudos atuais calculam 200 mil.",
+  "Roma tinha 1 milhão de habitantes segundo a tradição, e os cálculos mais sóbrios dizem 450 mil.",
+  "As fontes medievais contam 60 mil cruzados em Jerusalém, e a estimativa moderna é de 12 mil.",
+  "Tito Lívio diz 50 mil cartagineses em Canas, enquanto os historiadores hoje falam em 40 mil.",
+  "O cronista fala em 100 mil mortos no cerco, e os arqueólogos só acham sinais de 8 mil."
+ ],
+ "exemplos_nao": [
+  "Em 1990 a inflação era de 1.800% e em 2020 foi de 4,5%.",
+  "Os três reinos mais ricos da Europa em 1300 eram França, Inglaterra e Castela.",
+  "Quantas pessoas você acha que cabiam no Coliseu?"
+ ],
+ "temas": [
+  "historia antiga",
+  "cronistas",
+  "exercitos"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "de 2 a 4 barras; a última é a estimativa moderna que ganha o destaque",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 10,
+   "min_itens": 2,
+   "max_itens": 4,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Heródoto",
+     "valor": "2100"
+    },
+    {
+     "rotulo": "Estimativa atual",
+     "valor": "200"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "o que as barras medem, com a unidade",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Soldados persas, em milhares"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "origem da estimativa moderna",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Estimativa de historiadores atuais"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": ""
+}

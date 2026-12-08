@@ -9,6 +9,10 @@ Biblioteca + leitor PDF com anotação à tinta. Fala com `/api/arquivos` (ver `
   do `agent_core`) e `FilaOffline` de editar/excluir/enviar feitos sem conexão; `sincronizar` sobe tudo.
 - `lib/src/modelos.dart`: `Arquivo`, `Traco`/`Destaque`/`TextoAnotado` (pontos PDF da página exibida, página 0-based)
   e `Anotacoes` (imutável; `mesclar` resolve conflito entre aparelhos). Teste em `test/anotacoes_test.dart`.
+- `lib/src/screens/shelf_tab.dart`: aba Estante (primeira): estante preta com PDFs/documentos + cartões de Leituras sem
+  arquivo (`/api/arquivos/literatura`, backend `files/literature.py`), filtros por artigo/livro/outro e área, "Organizar com o
+  Claude" (classificação em lotes no worker; segurar/botão direito corrige). `shelf_opening.dart`: livro sai da estante e
+  abre; artigo sobe e vira a página; depois abre o leitor de sempre (`openFile`).
 - `lib/src/telas/biblioteca_tela.dart`: abas Arquivos (grade, upload, pastas, menu) e `destaques_aba.dart`.
   `acoes_destaque.dart`: copiar referência, criar nota, comentar, traduzir, projetos.
   `projetos_leitura.dart`: projetos de leitura de Estudos (`projetosAtivos` carimba o que o `Anotador` cria;

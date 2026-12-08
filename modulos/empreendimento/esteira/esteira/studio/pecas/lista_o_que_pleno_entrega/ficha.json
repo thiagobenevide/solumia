@@ -1,0 +1,95 @@
+{
+ "id": "lista_o_que_pleno_entrega",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Lista as habilidades que se espera de um desenvolvedor pleno e que o separam do júnior, uma a uma.",
+ "intencoes": [
+  "lista",
+  "conceito",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "O que separa o pleno do júnior é a autonomia: você pega a tarefa e leva até o fim.",
+  "Um pleno estima prazo sem chute e avisa cedo quando vai atrasar.",
+  "Ele também escreve testes e deixa o código fácil para o próximo ler.",
+  "Outra marca do pleno é ajudar o júnior sem largar a própria entrega.",
+  "Se você fez essas quatro coisas por seis meses, já está agindo como pleno."
+ ],
+ "exemplos_nao": [
+  "Seu salário depende do nível, da cidade e do tamanho da empresa.",
+  "O sênior decide a arquitetura e orienta o time inteiro.",
+  "Não coloque 'proativo' no currículo."
+ ],
+ "temas": [
+  "habilidades",
+  "pleno",
+  "carreira"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "Três a cinco habilidades; a primeira palavra é a habilidade, depois a explicação.",
+   "obrigatorio": true,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Autonomia: pega a tarefa e leva até o fim",
+    "Estimativa: dá prazo realista e avisa cedo",
+    "Qualidade: escreve testes e código legível",
+    "Apoio: ajuda o júnior sem largar a própria entrega"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título da lista.",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O que um pleno entrega"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Observação em letra pequena.",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Critérios comuns em planos de carreira"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": ""
+}

@@ -1,0 +1,93 @@
+{
+ "id": "geo_frase_papel_vs_pratica",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Frase forte de contraste entre o que está no papel e o que acontece na prática, com a segunda metade destacada por uma barra.",
+ "intencoes": [
+  "citacao",
+  "destaque",
+  "alerta",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "No papel, é uma aliança; na prática, cada um defende o seu quintal.",
+  "Sanções existem para forçar mudanças, mas quase sempre só mudam quem sofre.",
+  "O tratado prometia paz, mas o que ele assinou foi uma pausa.",
+  "Em geopolítica, o que se diz em público raramente é o que se decide em segredo.",
+  "Toda potência diz defender regras, até que as regras a incomodem."
+ ],
+ "exemplos_nao": [
+  "A população do país é de 50 milhões.",
+  "Os cinco passos do acordo.",
+  "Inscreva-se para mais vídeos."
+ ],
+ "temas": [
+  "geopolitica",
+  "diplomacia",
+  "frases"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "texto",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 140,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "No papel, é uma aliança. Na prática, cada um defende o seu quintal."
+  },
+  {
+   "nome": "autor",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Provérbio diplomático"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "ESPERADO × REAL"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {},
+ "notas": "Template frase. Difere de geo_frase_doutrina porque a estrutura é de contraste."
+}

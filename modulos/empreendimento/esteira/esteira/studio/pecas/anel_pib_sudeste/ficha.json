@@ -1,0 +1,97 @@
+{
+ "id": "anel_pib_sudeste",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra que mais da metade do PIB do Brasil sai do Sudeste, num anel que preenche passando pela marca de 50% e conta até a porcentagem.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "comparacao"
+ ],
+ "exemplos_sim": [
+  "Mais da metade do PIB brasileiro, 53%, vem do Sudeste.",
+  "De cada 100 reais produzidos no país, 53 saem do Sudeste.",
+  "A economia brasileira é concentrada: o Sudeste responde por mais de 50% do PIB.",
+  "Só São Paulo já responde por cerca de um terço de tudo o que o país produz.",
+  "Nordeste e Sul juntos ainda ficam abaixo do Sudeste sozinho."
+ ],
+ "exemplos_nao": [
+  "O PIB do Brasil é de 11 trilhões de reais.",
+  "O Sudeste tem a maior população do país.",
+  "Todos os estados cresceram em 2024."
+ ],
+ "temas": [
+  "PIB",
+  "regiões",
+  "estados"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "percentual",
+   "tipo": "pares",
+   "descricao": "um par: o que mede e o percentual",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 6,
+   "min_itens": 1,
+   "max_itens": 1,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "do PIB vem do Sudeste",
+     "valor": "53%"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Concentração do PIB"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: IBGE, Contas Regionais"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "percentual"
+ ],
+ "sfx": {},
+ "notas": "Template anel."
+}

@@ -1,0 +1,95 @@
+{
+ "id": "etapas_cicatrizacao",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Explica as quatro fases pelas quais o corpo fecha um ferimento, uma depois da outra, do estancar do sangue à cicatriz.",
+ "intencoes": [
+  "processo",
+  "lista",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Quando você se corta, o corpo segue quatro fases até a pele fechar.",
+  "Primeiro o sangue coagula, depois vem a inflamação, a reconstrução e a cicatriz.",
+  "A cicatrização não é instantânea: ela começa em segundos e termina em meses.",
+  "Entenda o caminho de um machucado até virar cicatriz.",
+  "O corpo repara a pele em etapas, e cada uma tem uma função."
+ ],
+ "exemplos_nao": [
+  "Lave o corte com água e sabão e cubra com curativo.",
+  "A pele é o maior órgão do corpo humano.",
+  "Quanto custa um tratamento dermatológico no Brasil?"
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 45,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 4,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Coagulação: o sangue estanca",
+    "Inflamação: o corpo limpa a área",
+    "Proliferação: nasce tecido novo",
+    "Remodelação: a cicatriz se firma"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 45,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Como a pele se conserta"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: fisiologia da pele"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {
+  "etapa": "click"
+ },
+ "notas": "template etapas"
+}

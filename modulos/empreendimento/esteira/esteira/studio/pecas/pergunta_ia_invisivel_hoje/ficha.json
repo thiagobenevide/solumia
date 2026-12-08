@@ -1,0 +1,80 @@
+{
+ "id": "pergunta_ia_invisivel_hoje",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Pergunta ao espectador sobre o uso invisível de IA, com um ponto de interrogação gigante pulsando ao fundo para criar mistério.",
+ "intencoes": [
+  "pergunta",
+  "chamada",
+  "destaque"
+ ],
+ "exemplos_sim": [
+  "Quantas vezes hoje você já usou IA sem perceber?",
+  "Você sabe quantas decisões de IA passaram pelo seu celular hoje de manhã?",
+  "Será que você já falou com uma IA hoje sem saber?",
+  "Quantos algoritmos escolheram o que você viu antes do café?",
+  "Se a IA sumisse agora, quanto do seu dia pararia?"
+ ],
+ "exemplos_nao": [
+  "Em 2024, 100 milhões de pessoas usaram ChatGPT.",
+  "A IA está presente em todo celular moderno.",
+  "Cadastre-se no canal para ver mais."
+ ],
+ "temas": [
+  "adoção silenciosa",
+  "ia no dia a dia"
+ ],
+ "neutra": true,
+ "tom": [
+  "leve",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 6.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pergunta",
+   "tipo": "texto",
+   "descricao": "pergunta ao espectador, uma frase",
+   "obrigatorio": true,
+   "max_car": 80,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quantas vezes hoje você usou IA sem perceber?"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "chamada curta no alto",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "PENSE UM POUCO"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pergunta"
+ ],
+ "sfx": {
+  "pergunta": "pop"
+ },
+ "notas": ""
+}

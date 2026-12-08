@@ -1,0 +1,77 @@
+{
+ "id": "pergunta_viu_o_gorila",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Faz ao espectador a pergunta do experimento do gorila invisível, para abrir o tema da atenção seletiva.",
+ "intencoes": [
+  "pergunta",
+  "chamada"
+ ],
+ "exemplos_sim": [
+  "Você contou os passes e viu o gorila?",
+  "Será que você percebe tudo o que acontece diante de você?",
+  "E se metade de nós não vê o óbvio?",
+  "Quantas coisas passam na sua frente sem você notar?",
+  "Você teria visto o gorila?"
+ ],
+ "exemplos_nao": [
+  "Em 1999, Simons e Chabris publicaram o estudo.",
+  "Cerca de metade dos participantes não viu o gorila.",
+  "Inscreva-se para ver mais experimentos."
+ ],
+ "temas": [
+  "atencao",
+  "experimentos"
+ ],
+ "neutra": true,
+ "tom": [
+  "leve",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 7.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pergunta",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 80,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Você contou os passes… e viu o gorila?"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 32,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Experimento do gorila"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pergunta"
+ ],
+ "sfx": {},
+ "notas": ""
+}

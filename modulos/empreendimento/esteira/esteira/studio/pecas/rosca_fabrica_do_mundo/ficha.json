@@ -1,0 +1,112 @@
+{
+ "id": "rosca_fabrica_do_mundo",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra a divisão da produção industrial mundial através de um gráfico de rosca, destacando a fatia do país com maior participação.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "A China responde por cerca de 30% de toda a produção industrial do mundo.",
+  "Estados Unidos, Japão e Alemanha somam menos que a China sozinha na indústria.",
+  "De tudo o que o mundo fabrica, o Brasil faz só 1,3%.",
+  "A produção de chips avançados se divide entre Taiwan, Coreia e Estados Unidos.",
+  "As exportações de minério de ferro vêm quase todas de dois países."
+ ],
+ "exemplos_nao": [
+  "A indústria brasileira perdeu espaço desde os anos 1980.",
+  "A China abriu a economia em 1978.",
+  "As fábricas ficam longe das cidades."
+ ],
+ "temas": [
+  "comércio",
+  "indústria",
+  "China"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "rótulo = país; valor = percentual",
+   "obrigatorio": true,
+   "max_car": 20,
+   "max_valor": 8,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "China",
+     "valor": "30%"
+    },
+    {
+     "rotulo": "Estados Unidos",
+     "valor": "17%"
+    },
+    {
+     "rotulo": "Japão",
+     "valor": "6%"
+    },
+    {
+     "rotulo": "Alemanha",
+     "valor": "5%"
+    },
+    {
+     "rotulo": "Resto",
+     "valor": "42%"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 16,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "100% da indústria"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quem fabrica o mundo"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": ""
+}

@@ -1,0 +1,80 @@
+{
+ "id": "passo_teste_do_pior_mes",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Um passo do método de decisão: simular o pior mês, com a renda reduzida, antes de assumir uma parcela nova.",
+ "intencoes": [
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Antes de assumir a parcela, simule o pior mês.",
+  "Passo três: veja se a parcela cabe se a renda cair 30%.",
+  "Imagine o mês mais fraco do ano e confira se a conta fecha.",
+  "Se a parcela só cabe no melhor cenário, ela é grande demais.",
+  "O teste do pior mês evita que um aperto vire dívida."
+ ],
+ "exemplos_nao": [
+  "Em 2020 a renda de muitas famílias caiu durante a pandemia.",
+  "A parcela do financiamento é composta por juros e amortização.",
+  "Quem tem renda variável precisa de uma reserva maior."
+ ],
+ "temas": [
+  "parcela",
+  "planejamento",
+  "decisao"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "Número do passo no círculo.",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 4,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "3"
+  },
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "Ação do passo, imperativa, com o critério claro.",
+   "obrigatorio": true,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Simule o pior mês: se a renda cair 30%, a parcela ainda cabe?"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {
+  "circulo": "pop",
+  "frase": "whoosh"
+ },
+ "notas": "Template passo."
+}

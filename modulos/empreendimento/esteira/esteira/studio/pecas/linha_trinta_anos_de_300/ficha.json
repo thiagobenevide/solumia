@@ -1,0 +1,112 @@
+{
+ "id": "linha_trinta_anos_de_300",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "O crescimento exponencial dos juros compostos é revelado pelo salto de escala e cor do último marco de 30 anos.",
+ "intencoes": [
+  "dado_temporal",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Guardando 300 reais por mês: em 5 anos são 23 mil, em 10 anos, 60 mil, em 20 anos, 215 mil e em 30 anos, 619 mil.",
+  "Veja o que acontece com o mesmo aporte conforme o tempo passa.",
+  "Nos primeiros anos quase nada se vê, depois o dinheiro decola.",
+  "No ano 5 você tem pouco mais do que depositou, no ano 30 o juro fez quase tudo.",
+  "Marque no calendário: aos 10 anos, 60 mil; aos 20, 215 mil; aos 30, 619 mil.",
+  "O mesmo hábito de 300 reais, medido a cada década."
+ ],
+ "exemplos_nao": [
+  "Comece a investir hoje.",
+  "A taxa Selic é a taxa básica de juros.",
+  "Juros compostos são juros sobre juros.",
+  "Compare três fundos de investimento."
+ ],
+ "temas": [
+  "juros compostos",
+  "investimento",
+  "longo prazo"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 12.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "rótulo = tempo decorrido; valor = quanto acumulou",
+   "obrigatorio": true,
+   "max_car": 14,
+   "max_valor": 28,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "5 anos",
+     "valor": "R$ 23 mil"
+    },
+    {
+     "rotulo": "10 anos",
+     "valor": "R$ 60 mil"
+    },
+    {
+     "rotulo": "20 anos",
+     "valor": "R$ 215 mil"
+    },
+    {
+     "rotulo": "30 anos",
+     "valor": "R$ 619 mil"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "título",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "R$ 300 por mês, a cada década"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "premissa do cálculo",
+   "obrigatorio": false,
+   "max_car": 70,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Simulação a 10% ao ano, sem imposto"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "tick"
+ },
+ "notas": ""
+}

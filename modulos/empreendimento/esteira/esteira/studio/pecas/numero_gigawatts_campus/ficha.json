@@ -1,0 +1,104 @@
+{
+ "id": "numero_gigawatts_campus",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "O número herói agora quebra linha no 9:16 e a régua surge como um elemento de destaque para enfatizar a escala do consumo.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "Um único campus de IA pode pedir 2 gigawatts de energia.",
+  "Treinar esse modelo consumiu 50 gigawatts-hora.",
+  "O novo data center vai gastar tanta energia quanto uma cidade de 1 milhão de pessoas.",
+  "Cada resposta longa gasta cerca de 3 watts-hora.",
+  "A conta de luz da empresa passou de 4 milhões por mês.",
+  "Só o resfriamento já consome 40% da energia do prédio."
+ ],
+ "exemplos_nao": [
+  "A IA está mudando o mundo do trabalho.",
+  "Em 2017 surgiu o Transformer.",
+  "Qual será o futuro da energia?"
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 7.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "valor de energia com unidade (GW, MW, kWh)",
+   "obrigatorio": true,
+   "max_car": 10,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "2 GW"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "o que o número mede, curto, vira caixa alta",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "energia de um único campus de IA"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "comparação com algo conhecido",
+   "obrigatorio": false,
+   "max_car": 80,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "o consumo de uma cidade média"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "A conta de luz da IA"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {
+  "numero": "riser"
+ },
+ "notas": "template numero"
+}

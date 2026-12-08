@@ -1,0 +1,84 @@
+{
+ "id": "geo_mitos_poder",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Lista o que não é verdade ou o que deve ser abandonado em análise geopolítica, com cada item riscado em sequência.",
+ "intencoes": [
+  "lista",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "Mitos sobre poder: mais população é mais força, território grande basta, aliado é para sempre.",
+  "Pare de achar que sanção derruba governo sozinha.",
+  "Três erros: confundir tamanho com poder, ignorar a energia e acreditar em amizade eterna.",
+  "O que não explica uma guerra: religião sozinha, ódio antigo ou um líder maluco.",
+  "Não é só petróleo, não é só dinheiro e não é só exército.",
+  "Esqueça a ideia de que o Ocidente decide tudo."
+ ],
+ "exemplos_nao": [
+  "Em 1945 nasceu a ONU.",
+  "A Índia já tem mais gente que a China.",
+  "Siga estes cinco passos."
+ ],
+ "temas": [
+  "geopolitica",
+  "mitos"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "urgente"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "Ideias ou erros a riscar",
+   "obrigatorio": true,
+   "max_car": 34,
+   "max_valor": 16,
+   "min_itens": 2,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Mais gente é mais poder",
+    "Aliado é para sempre",
+    "Sanção resolve tudo"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "3 MITOS DO PODER"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {
+  "itens": "stamp"
+ },
+ "notas": ""
+}

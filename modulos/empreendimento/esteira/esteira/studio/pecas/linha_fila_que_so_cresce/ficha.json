@@ -1,0 +1,110 @@
+{
+ "id": "linha_fila_que_so_cresce",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "A linha do tempo mostra o acúmulo de mensagens, escalando de ciano para vermelho conforme a fila cresce e o broker atinge o limite crítico.",
+ "intencoes": [
+  "narrativa_passado",
+  "dado_temporal",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Às dez da manhã a promoção entrou no ar e chegaram duzentos pedidos por segundo.",
+  "O consumidor só dava conta de cento e cinquenta por segundo, e a fila começou a crescer.",
+  "Vinte minutos depois eram sessenta mil mensagens esperando e confirmar um pedido levava seis minutos.",
+  "Quarenta minutos depois, o disco do broker estava quase cheio.",
+  "Veja minuto a minuto o que acontece quando a fila recebe mais do que o consumidor processa."
+ ],
+ "exemplos_nao": [
+  "Uma fila guarda mensagens até que algum consumidor possa processá-las.",
+  "Kafka e RabbitMQ são duas ferramentas de mensageria populares.",
+  "A empresa adotou filas em 2019 e o tempo de resposta caiu pela metade."
+ ],
+ "temas": [
+  "arquitetura de software",
+  "filas",
+  "mensageria",
+  "incidente"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 8.0,
+ "duracao_max": 20.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Horário (rótulo) e o que acontece naquele instante (valor), em ordem cronológica.",
+   "obrigatorio": true,
+   "max_car": 10,
+   "max_valor": 50,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "10:00",
+     "valor": "Promoção no ar: chegam 200 pedidos/s"
+    },
+    {
+     "rotulo": "10:05",
+     "valor": "Consumo de 150/s: já são 15 mil na fila"
+    },
+    {
+     "rotulo": "10:20",
+     "valor": "60 mil na fila: confirmar leva mais de 6 min"
+    },
+    {
+     "rotulo": "10:40",
+     "valor": "120 mil na fila: disco do broker quase cheio"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fila que só cresce"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Exemplo: entram 200 msg/s, saem 150 msg/s"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": ""
+}

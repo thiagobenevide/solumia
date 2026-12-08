@@ -1,0 +1,92 @@
+{
+ "id": "frase_meio_grau",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Frase de impacto sobre um limite ou princípio climático, com a palavra-chave destacada por uma barra que se desenha e a autoria embaixo.",
+ "intencoes": [
+  "citacao",
+  "destaque",
+  "alerta",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Meio grau a mais já muda o destino de milhões de pessoas.",
+  "A energia mais barata é aquela que a gente não gasta.",
+  "Não herdamos o planeta dos nossos pais, tomamos emprestado dos nossos filhos.",
+  "Cada tonelada de carbono que deixamos de emitir conta.",
+  "A transição energética não é opção, é prazo."
+ ],
+ "exemplos_nao": [
+  "O Brasil emitiu 2,3 bilhões de toneladas.",
+  "Passo 1: leia o medidor.",
+  "Inscreva-se agora."
+ ],
+ "temas": [
+  "clima",
+  "citação"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "Frase curta com uma palavra-chave entre *asteriscos*",
+   "obrigatorio": true,
+   "max_car": 110,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Meio grau a mais já muda o destino de *milhões* de pessoas."
+  },
+  {
+   "nome": "autor",
+   "tipo": "texto",
+   "descricao": "Autoria ou origem",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Relatório do IPCC"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "Chamada em cima",
+   "obrigatorio": false,
+   "max_car": 22,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "CLIMA"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {},
+ "notas": ""
+}

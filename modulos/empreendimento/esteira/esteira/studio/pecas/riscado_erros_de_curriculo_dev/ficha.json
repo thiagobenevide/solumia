@@ -1,0 +1,81 @@
+{
+ "id": "riscado_erros_de_curriculo_dev",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Lista frases e itens que não ajudam num currículo de tecnologia e que devem ser tirados, cada um riscado na tela.",
+ "intencoes": [
+  "lista",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "Tire do seu currículo as frases genéricas: 'proativo', 'dinâmico' e 'trabalho bem em equipe' não provam nada.",
+  "Não liste conhecimento em pacote Office como habilidade de desenvolvedor.",
+  "Pare de colocar a foto, o estado civil e o CPF no topo do currículo.",
+  "Evite a lista de vinte tecnologias que você só abriu uma vez.",
+  "Currículo de três páginas com objetivo profissional vago também deve sair."
+ ],
+ "exemplos_nao": [
+  "O recrutador olha seu currículo por sete segundos.",
+  "Coloque três projetos com link e resultado no topo da página.",
+  "O salário de um júnior gira em torno de R$ 4.800."
+ ],
+ "temas": [
+  "currículo",
+  "erros",
+  "carreira"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "urgente"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "Três a cinco itens a tirar, em frase curta.",
+   "obrigatorio": true,
+   "max_car": 44,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Proativo e dinâmico",
+    "Conhecimento em pacote Office",
+    "Lista de vinte tecnologias",
+    "Objetivo profissional vago"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título curto.",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Tire do currículo"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": ""
+}

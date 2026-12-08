@@ -1,0 +1,121 @@
+{
+ "fundo_tela_cheia": "tela",
+ "elementos": [
+  {
+   "tipo": "caixa",
+   "nome": "Topo",
+   "regiao": "topo",
+   "alinhar": "inicio",
+   "filhos": [
+    {
+     "tipo": "texto",
+     "nome": "Kicker",
+     "conteudo": "{{kicker}}",
+     "nivel": "rotulo",
+     "cor": "apoio",
+     "peso": 700,
+     "caps": true,
+     "tracking": 120,
+     "se": {
+      "encaixe": "kicker"
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "caixa",
+   "nome": "Centro",
+   "regiao": "centro",
+   "disposicao": "linha",
+   "pesos": [
+    0.01,
+    1.0
+   ],
+   "espaco": 0.03,
+   "alinhar": "inicio",
+   "filhos": [
+    {
+     "tipo": "retangulo",
+     "nome": "Barra",
+     "w": 0.012,
+     "cor": "destaque",
+     "raio": 0.004
+    },
+    {
+     "tipo": "texto",
+     "nome": "Frase",
+     "conteudo": "{{definicao}}",
+     "nivel": "corpo",
+     "fonte": "fT",
+     "peso": 700,
+     "tam": 0.045
+    }
+   ]
+  },
+  {
+   "tipo": "caixa",
+   "nome": "Base",
+   "regiao": "base",
+   "alinhar": "inicio",
+   "filhos": [
+    {
+     "tipo": "texto",
+     "nome": "Autor",
+     "conteudo": "{{termo}}",
+     "nivel": "titulo",
+     "cor": "texto",
+     "tam": 0.25
+    },
+    {
+     "nome": "Traco",
+     "tipo": "retangulo",
+     "h": 0.015,
+     "cor": "destaque",
+     "ancora_esq": true,
+     "w": 0.3
+    }
+   ],
+   "pesos": [
+    1.0,
+    0.25
+   ]
+  }
+ ],
+ "animacoes": [
+  {
+   "anim": "entrar",
+   "alvo": "Kicker",
+   "de": "aparecer",
+   "t": 0.3,
+   "dur": "0.4v"
+  },
+  {
+   "anim": "tracar",
+   "alvo": "Barra",
+   "t": 0.1,
+   "dur": "0.6v",
+   "vertical": true
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Frase",
+   "de": "baixo",
+   "t": 0.9,
+   "dur": "0.5v"
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Autor",
+   "de": "escala",
+   "t": 0.5,
+   "dur": "0.4v"
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Traco",
+   "t": 1.7,
+   "de": "escala",
+   "dur": "0.15v"
+  }
+ ]
+}

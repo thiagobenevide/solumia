@@ -1,0 +1,99 @@
+{
+ "id": "anel_fila_capacidade",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra a ocupação de capacidade através de um anel que preenche e muda para alerta ao cruzar o limite de 85%.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "comparacao"
+ ],
+ "exemplos_sim": [
+  "A fila de pedidos já está com 94% da capacidade ocupada.",
+  "O pool de conexões do banco chegou a 98% de uso no pico.",
+  "O consumidor trabalha com 100% da CPU e a fila só cresce.",
+  "Antes do ajuste, o serviço usava 45% da capacidade; depois do pico, passou de 90%.",
+  "O disco do broker está em 87% e ainda sobra pouca margem para a Black Friday."
+ ],
+ "exemplos_nao": [
+  "A capacidade se mede em mensagens por segundo.",
+  "Escalar horizontalmente é adicionar mais instâncias.",
+  "O pool de conexões reaproveita conexões abertas."
+ ],
+ "temas": [
+  "arquitetura de software",
+  "capacidade",
+  "filas"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "urgente"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "percentual",
+   "tipo": "pares",
+   "descricao": "o que se mede e a porcentagem; com dois itens, antes e depois",
+   "obrigatorio": true,
+   "max_car": 28,
+   "max_valor": 6,
+   "min_itens": 1,
+   "max_itens": 2,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Capacidade da fila de pedidos",
+     "valor": "94"
+    }
+   ]
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Painel de monitoramento, pico das 19h"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "QUASE NO LIMITE"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "percentual"
+ ],
+ "sfx": {
+  "percentual": "riser"
+ },
+ "notas": "Com dois itens, desenha dois anéis um depois do outro."
+}

@@ -1,0 +1,99 @@
+{
+ "id": "frase_lei_principio",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Destaca um princípio ou lei com hierarquia visual clara, autoria e uma barra de destaque que acompanha a revelação da frase.",
+ "intencoes": [
+  "citacao",
+  "destaque",
+  "conceito",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "Quando uma medida vira meta, ela deixa de ser uma boa medida. Lei de Goodhart.",
+  "A energia não se cria nem se destrói, apenas se transforma. Lavoisier.",
+  "Seja ganancioso quando os outros têm medo, e tenha medo quando os outros são gananciosos. Warren Buffett.",
+  "Quem não conhece a história está condenado a repeti-la, disse Santayana.",
+  "A ausência de evidência não é evidência de ausência. Carl Sagan.",
+  "O mercado pode permanecer irracional por mais tempo do que você consegue permanecer solvente. Keynes."
+ ],
+ "exemplos_nao": [
+  "Hoje vamos falar sobre inflação.",
+  "Em 1687 Newton publicou seu livro mais famoso.",
+  "O que você faria com R$ 10 mil?",
+  "Inscreva-se no canal e ative o sininho."
+ ],
+ "temas": [
+  "ciência",
+  "finanças",
+  "história",
+  "filosofia"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "calma",
+  "didatica"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "A frase ou princípio, de preferência com no máximo duas orações",
+   "obrigatorio": true,
+   "max_car": 140,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quando uma medida vira meta, deixa de ser uma boa medida."
+  },
+  {
+   "nome": "autor",
+   "tipo": "texto",
+   "descricao": "Autoria ou nome da lei, com época se couber",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Lei de Goodhart, 1975"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "Chamada curta em caixa alta acima da frase",
+   "obrigatorio": false,
+   "max_car": 22,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "PRINCÍPIO"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {
+  "frase": "swoosh"
+ },
+ "notas": "Template frase. Difere de citacao_estudo: para frases curtas e leis, sem ano e revista."
+}

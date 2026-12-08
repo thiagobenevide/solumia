@@ -1,0 +1,116 @@
+{
+ "id": "rosca_destino_cada_real",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra para onde vai cada 100 reais faturados por uma empresa, em fatias que se desenham até a fatia mínima do lucro, a última.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "Para onde vai cada cem reais que o supermercado fatura? Só três ficam de lucro.",
+  "De cada R$ 100 que a loja vende, 70 pagam as mercadorias.",
+  "Quanto sobra de um restaurante? Insumos, salários, aluguel e impostos levam quase tudo.",
+  "Por que a padaria cheia ainda sofre? Do que entra no caixa, o lucro é uma fatia fininha.",
+  "Onde some o dinheiro da academia? Aluguel, equipe e equipamentos antes do lucro."
+ ],
+ "exemplos_nao": [
+  "Quem tem 60% do mercado de cerveja no Brasil?",
+  "A empresa cresceu em três etapas.",
+  "Compare o lucro de 2020 com o de 2023.",
+  "Cinco setores com maior margem."
+ ],
+ "temas": [
+  "negocios",
+  "custos",
+  "lucro"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 6.0,
+ "duracao_max": 12.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Pergunta sobre o destino do dinheiro.",
+   "obrigatorio": true,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Para onde vai cada R$ 100 que o mercado fatura?"
+  },
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Destinos e parcelas; a última fatia deve ser o lucro.",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 6,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Mercadorias",
+     "valor": "70"
+    },
+    {
+     "rotulo": "Salários",
+     "valor": "13"
+    },
+    {
+     "rotulo": "Aluguel e contas",
+     "valor": "8"
+    },
+    {
+     "rotulo": "Impostos",
+     "valor": "6"
+    },
+    {
+     "rotulo": "Lucro",
+     "valor": "3"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "Total no furo.",
+   "obrigatorio": false,
+   "max_car": 12,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "R$ 100"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "fatia": "swoosh",
+  "lucro": "ding"
+ },
+ "notas": "Template rosca."
+}

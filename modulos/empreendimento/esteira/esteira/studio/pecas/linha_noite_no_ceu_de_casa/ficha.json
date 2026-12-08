@@ -1,0 +1,108 @@
+{
+ "id": "linha_noite_no_ceu_de_casa",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra em horários o que aparece no céu de uma mesma noite vista do quintal ou da janela, do pôr do sol até a Via Láctea.",
+ "intencoes": [
+  "narrativa_passado",
+  "dado_temporal",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Às 18h o Sol se põe e Vênus é a primeira luz do céu, logo depois a Lua aparece.",
+  "Às 20h12 a Estação Espacial cruza o céu em quatro minutos, como uma estrela que anda.",
+  "Depois das 22h, longe das luzes, a Via Láctea aparece como uma nuvem clara.",
+  "Se você ficar na varanda a noite toda, vê o céu girar: as constelações mudam de lugar de hora em hora.",
+  "Perto da meia-noite os meteoros da chuva ficam mais frequentes.",
+  "De madrugada o céu mostra constelações que nem estavam lá no começo da noite."
+ ],
+ "exemplos_nao": [
+  "Em 1969 o homem pisou na Lua pela primeira vez.",
+  "O Sol vai virar uma gigante vermelha em 5 bilhões de anos.",
+  "Em 1609 Galileu apontou a luneta para Júpiter."
+ ],
+ "temas": [
+  "astronomia",
+  "observacao",
+  "cotidiano"
+ ],
+ "neutra": true,
+ "tom": [
+  "calma",
+  "didatica"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 6.0,
+ "duracao_max": 20.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "rótulo = horário; valor = o que aparece no céu",
+   "obrigatorio": true,
+   "max_car": 10,
+   "max_valor": 50,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "18h",
+     "valor": "Pôr do sol e Vênus no oeste"
+    },
+    {
+     "rotulo": "20h12",
+     "valor": "A ISS cruza o céu em 4 minutos"
+    },
+    {
+     "rotulo": "22h",
+     "valor": "A Via Láctea aparece, longe das luzes"
+    },
+    {
+     "rotulo": "2h",
+     "valor": "Constelações de inverno no leste"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Uma noite de céu aberto"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Horários de exemplo, céu de maio"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": ""
+}

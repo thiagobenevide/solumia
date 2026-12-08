@@ -1,0 +1,106 @@
+{
+ "id": "rosca_quem_fabrica_chip_avancado",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra como a produção dos chips mais avançados de IA se divide entre poucos fabricantes ou países, em rosca com uma fatia dominante.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "Mais de 90% dos chips mais avançados do mundo saem de uma única ilha.",
+  "Três empresas dividem quase todo o mercado de chips para treinar IA.",
+  "Quem fabrica os processadores de ponta? 92% Taiwan, 6% Coreia do Sul e 2% o resto.",
+  "A Nvidia vende 8 de cada 10 chips usados em datacenters de IA.",
+  "Do mercado de memória para IA, 90% está em apenas duas empresas.",
+  "Se esse ponto parar, 9 de cada 10 chips avançados param junto."
+ ],
+ "exemplos_nao": [
+  "O chip tem 80 bilhões de transistores.",
+  "Compare o preço de uma GPU hoje e há cinco anos.",
+  "Os chips ficaram mais rápidos a cada dois anos.",
+  "Explique a diferença entre CPU e GPU."
+ ],
+ "temas": [
+  "tecnologia",
+  "ia",
+  "computacao"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 11.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Quem fabrica e a fatia, somando 100",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 8,
+   "min_itens": 2,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Taiwan",
+     "valor": "92%"
+    },
+    {
+     "rotulo": "Coreia do Sul",
+     "valor": "6%"
+    },
+    {
+     "rotulo": "Outros",
+     "valor": "2%"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 10,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "100%"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Chips de IA de ponta"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": ""
+}

@@ -1,0 +1,106 @@
+{
+ "id": "numero_estrelas_via_lactea",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Dá a escala da nossa galáxia com um número gigante de estrelas que conta até o valor, medido por um traço que se desenha.",
+ "intencoes": [
+  "numero",
+  "destaque"
+ ],
+ "exemplos_sim": [
+  "Só na Via Láctea existem algo em torno de 200 bilhões de estrelas.",
+  "Os astrônomos estimam 200 bilhões de estrelas na nossa galáxia.",
+  "A nossa galáxia guarda centenas de bilhões de estrelas, e o Sol é só uma delas.",
+  "São 200 bilhões de sóis espalhados num único disco de estrelas.",
+  "Se você contasse uma estrela por segundo, levaria milhares de anos só na nossa galáxia."
+ ],
+ "exemplos_nao": [
+  "Metade das estrelas da galáxia são anãs vermelhas.",
+  "Em 2015 a New Horizons chegou a Plutão.",
+  "A Via Láctea é uma galáxia espiral barrada."
+ ],
+ "temas": [
+  "espaco",
+  "astronomia",
+  "galaxias"
+ ],
+ "neutra": true,
+ "tom": [
+  "calma",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "número dito, com a unidade colada (bilhões)",
+   "obrigatorio": true,
+   "max_car": 16,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "200 bilhões"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "o que o número mede",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "de estrelas só na Via Láctea"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "uma linha de ressalva ou comparação",
+   "obrigatorio": false,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Estimativa: os cálculos vão de 100 a 400 bilhões."
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada curta no alto",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Nossa galáxia"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {
+  "numero": "tick"
+ },
+ "notas": ""
+}

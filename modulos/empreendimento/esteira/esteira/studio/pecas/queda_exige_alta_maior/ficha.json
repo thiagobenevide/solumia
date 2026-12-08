@@ -1,0 +1,118 @@
+{
+ "id": "queda_exige_alta_maior",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra que uma queda de X% exige uma alta maior que X% para voltar ao valor de antes: o segundo número, bem maior, é a alta necessária.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "Se a sua carteira cai 30%, ela precisa subir 43% só para empatar.",
+  "Perder 50% exige ganhar 100% para voltar ao ponto de partida.",
+  "Uma queda de 20% pede uma alta de 25% para recuperar.",
+  "Por isso proteger o capital importa tanto quanto buscar retorno.",
+  "Caiu 10%? Para voltar, a alta precisa ser de 11,1%."
+ ],
+ "exemplos_nao": [
+  "O Ibovespa fechou em 128 mil pontos no ano passado.",
+  "Antes eu tinha 5 mil e hoje tenho 8 mil na carteira.",
+  "Existem dois tipos de renda: fixa e variável."
+ ],
+ "temas": [
+  "risco",
+  "retorno",
+  "bolsa"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero_a",
+   "tipo": "numero",
+   "descricao": "percentual da queda",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 8,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "30%"
+  },
+  {
+   "nome": "numero_b",
+   "tipo": "numero",
+   "descricao": "percentual de alta necessário",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 8,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "43%"
+  },
+  {
+   "nome": "rotulo_a",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 18,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "A QUEDA"
+  },
+  {
+   "nome": "rotulo_b",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 22,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "PRECISA SUBIR"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "A matemática da recuperação"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero_a",
+  "numero_b"
+ ],
+ "sfx": {},
+ "notas": ""
+}

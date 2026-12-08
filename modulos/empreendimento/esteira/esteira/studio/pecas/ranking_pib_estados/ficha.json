@@ -1,0 +1,107 @@
+{
+ "id": "ranking_pib_estados",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Ranking com barras deitadas e hierarquia visual clara, destacando o líder para mostrar a concentração econômica.",
+ "intencoes": [
+  "comparacao",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "São Paulo responde por cerca de 31% do PIB; Rio de Janeiro vem em segundo, com 10%.",
+  "Os cinco estados que mais arrecadam ICMS.",
+  "Os estados com maior PIB per capita do país.",
+  "Quais estados mais geram emprego com carteira assinada.",
+  "As cinco maiores economias do Brasil, do maior para o menor."
+ ],
+ "exemplos_nao": [
+  "O PIB cresceu 2,9% em 2024.",
+  "Em 2008 houve uma crise global.",
+  "Passo 1: abra a planilha.",
+  "A Selic está em 15%."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Rótulo do estado e o valor numérico com unidade",
+   "obrigatorio": true,
+   "max_car": 20,
+   "max_valor": 8,
+   "min_itens": 3,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "São Paulo",
+     "valor": "31%"
+    },
+    {
+     "rotulo": "Rio de Janeiro",
+     "valor": "10%"
+    },
+    {
+     "rotulo": "Minas Gerais",
+     "valor": "9%"
+    },
+    {
+     "rotulo": "Paraná",
+     "valor": "6%"
+    },
+    {
+     "rotulo": "Rio Grande do Sul",
+     "valor": "6%"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título do ranking",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "PARTICIPAÇÃO NO PIB"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Fonte do dado",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: IBGE"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {},
+ "notas": ""
+}

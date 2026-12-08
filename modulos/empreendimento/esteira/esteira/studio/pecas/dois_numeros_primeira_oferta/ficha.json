@@ -1,0 +1,123 @@
+{
+ "id": "dois_numeros_primeira_oferta",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Contrapõe a primeira oferta salarial aceita sem conversa com o valor conseguido ao negociar, para mostrar o que se perde ao calar.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "narrativa_passado"
+ ],
+ "exemplos_sim": [
+  "A empresa ofereceu seis mil reais; depois de uma conversa de dez minutos, fechou em seis mil e novecentos.",
+  "Quem aceita a primeira proposta costuma deixar de 10% a 15% na mesa.",
+  "Júnior que não negocia começa em 4.500; quem pediu com argumentos saiu com 5.200.",
+  "A oferta inicial era de 9 mil para pleno, e o valor final, depois da contraproposta, foi de 10.400.",
+  "Mesma vaga, mesma empresa: um aceitou de primeira, o outro negociou e ganha quase mil reais a mais por mês."
+ ],
+ "exemplos_nao": [
+  "O salário médio de um desenvolvedor pleno no Brasil gira em torno de oito mil reais.",
+  "Nunca diga o seu valor antes de ouvir a proposta da empresa.",
+  "Pedir aumento exige uma lista de entregas dos últimos seis meses."
+ ],
+ "temas": [
+  "carreira",
+  "tecnologia",
+  "salario",
+  "negociacao"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 6.0,
+ "duracao_max": 12.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero_a",
+   "tipo": "numero",
+   "descricao": "valor da primeira oferta",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 12,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "R$ 6.000"
+  },
+  {
+   "nome": "numero_b",
+   "tipo": "numero",
+   "descricao": "valor depois de negociar",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 12,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "R$ 6.900"
+  },
+  {
+   "nome": "rotulo_a",
+   "tipo": "texto",
+   "descricao": "o que é o primeiro valor",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "primeira oferta"
+  },
+  {
+   "nome": "rotulo_b",
+   "tipo": "texto",
+   "descricao": "o que é o segundo valor",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "depois de negociar"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada no alto",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O preço de aceitar de primeira"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero_a",
+  "numero_b"
+ ],
+ "sfx": {
+  "entrada_b": "swoosh",
+  "fim": "ding"
+ },
+ "notas": "Valores de exemplo; o roteiro traz os reais. Os dois números precisam estar na mesma unidade."
+}

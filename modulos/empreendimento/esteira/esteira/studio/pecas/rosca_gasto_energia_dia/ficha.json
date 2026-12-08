@@ -1,0 +1,102 @@
+{
+ "id": "rosca_gasto_energia_dia",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra para onde vai a energia que o corpo gasta num dia, em fatias de rosca com o total no furo.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "Cerca de 60 por cento da energia que você gasta num dia vai só para manter o corpo funcionando parado.",
+  "A digestão consome por volta de 10 por cento das calorias do dia.",
+  "O cérebro é só 2 por cento do peso do corpo, mas gasta 20 por cento da energia.",
+  "Da energia do dia, uns 30 por cento vão para o movimento e o exercício.",
+  "A água do corpo se divide entre dentro e fora das células, na proporção de dois terços para um terço."
+ ],
+ "exemplos_nao": [
+  "Meu colega perdeu oito quilos em três meses.",
+  "O gasto sobe quando a temperatura cai.",
+  "Em 2000 eram 40 por cento e hoje são 55 por cento."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "fatia e percentual; a soma deve fechar perto de 100",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 8,
+   "min_itens": 2,
+   "max_itens": 4,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Metabolismo basal",
+     "valor": "60%"
+    },
+    {
+     "rotulo": "Movimento",
+     "valor": "30%"
+    },
+    {
+     "rotulo": "Digestão",
+     "valor": "10%"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "valor no furo",
+   "obrigatorio": false,
+   "max_car": 12,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "2.000 kcal"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada miúda",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Para onde vai a energia"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "swoosh"
+ },
+ "notas": ""
+}

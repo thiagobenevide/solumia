@@ -1,0 +1,96 @@
+{
+ "id": "lista_antes_de_parcelar",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Lista curta de perguntas que a pessoa deve responder antes de aceitar parcelar uma compra.",
+ "intencoes": [
+  "lista",
+  "processo",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Antes de parcelar, pergunte: cabe no mês sem mexer na reserva?",
+  "Três checagens antes de parcelar: o total, o juro e o que você deixa de fazer.",
+  "Pergunte quanto custa à vista, quanto custa parcelado e se você precisa mesmo.",
+  "Primeiro veja o total pago; depois a taxa; por fim, se a parcela some com o seu aporte.",
+  "O parcelamento só vale se você puder pagar de uma vez e escolheu parcelar."
+ ],
+ "exemplos_nao": [
+  "Nunca compre nada no cartão.",
+  "A taxa do rotativo chega a 400% ao ano.",
+  "Em 2015 o crédito encolheu no país."
+ ],
+ "temas": [
+  "credito",
+  "consumo"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 12.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "perguntas curtas",
+   "obrigatorio": true,
+   "max_car": 56,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "A parcela cabe no mês sem usar a reserva?",
+    "Qual é o total pago no fim, com juros?",
+    "Existe desconto se eu pagar à vista?",
+    "Eu compraria isso se tivesse de pagar hoje?"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "ANTES DE PARCELAR"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "observação",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Vale para cartão e carnê"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {},
+ "notas": "Itens em estilo de sumário de revista, sempre alinhados à esquerda."
+}

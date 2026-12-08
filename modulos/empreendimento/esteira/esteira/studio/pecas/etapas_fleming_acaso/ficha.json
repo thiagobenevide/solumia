@@ -1,0 +1,99 @@
+{
+ "id": "etapas_fleming_acaso",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Conta em etapas como uma descoberta por acaso, como a penicilina, só virou ciência porque alguém prestou atenção e testou.",
+ "intencoes": [
+  "processo",
+  "narrativa_passado",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "Fleming voltou das férias e achou um mofo numa placa esquecida.",
+  "Em volta do mofo, as bactérias tinham sumido.",
+  "Em vez de jogar fora, ele anotou, repetiu e testou a hipótese.",
+  "A penicilina nasceu de um acaso, mas virou remédio por causa de método.",
+  "O Raio X, o micro-ondas e o marca-passo também começaram como acidente."
+ ],
+ "exemplos_nao": [
+  "Existem três tipos de antibiótico no mercado.",
+  "Em 1928 a Inglaterra tinha uma população de 40 milhões.",
+  "A ciência sempre segue um passo a passo rígido."
+ ],
+ "temas": [
+  "descobertas",
+  "método científico",
+  "história"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "9:16",
+  "16:9"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 4,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Placa esquecida cria mofo",
+    "Halo sem bactérias em volta",
+    "Fleming anota e repete",
+    "Anos depois, vira remédio"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O acaso e o método"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": ""
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {
+  "itens": "pop"
+ },
+ "notas": "Os itens são o relato; o último é a virada."
+}

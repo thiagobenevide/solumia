@@ -1,0 +1,137 @@
+{
+ "fundo_tela_cheia": "tela",
+ "elementos": [
+  {
+   "tipo": "caixa",
+   "nome": "Topo",
+   "regiao": "topo",
+   "filhos": [
+    {
+     "tipo": "texto",
+     "nome": "Titulo",
+     "conteudo": "{{titulo}}",
+     "nivel": "rotulo",
+     "fonte": "fD",
+     "peso": 700,
+     "se": {
+      "encaixe": "titulo"
+     },
+     "tam": 0.04
+    }
+   ]
+  },
+  {
+   "tipo": "caixa",
+   "nome": "Grade",
+   "regiao": "esquerda",
+   "disposicao": "grade",
+   "colunas": 10,
+   "espaco": 0.006,
+   "filhos": [
+    {
+     "tipo": "repetir",
+     "nome": "Pontos",
+     "quantidade": 100,
+     "ativos": "numero",
+     "cor_ativa": "destaque",
+     "intervalo": 0.008,
+     "elementos": [
+      {
+       "tipo": "elipse",
+       "nome": "Ponto",
+       "cor": "fundo2"
+      }
+     ],
+     "animacoes": [
+      {
+       "anim": "entrar",
+       "alvo": "Ponto",
+       "de": "escala",
+       "t": 0.3,
+       "dur": "0.1v"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "caixa",
+   "nome": "Leitura",
+   "regiao": "direita",
+   "disposicao": "coluna",
+   "pesos": [
+    3.0,
+    1.0,
+    1.0
+   ],
+   "alinhar": "inicio",
+   "filhos": [
+    {
+     "tipo": "texto",
+     "nome": "Numero",
+     "conteudo": "{{numero}}",
+     "nivel": "numero",
+     "fonte": "fM",
+     "peso": 800,
+     "cor": "destaque",
+     "numero": true
+    },
+    {
+     "tipo": "texto",
+     "nome": "Rotulo",
+     "conteudo": "{{rotulo}}",
+     "nivel": "corpo",
+     "peso": 600,
+     "se": {
+      "encaixe": "rotulo"
+     }
+    },
+    {
+     "tipo": "texto",
+     "nome": "Contexto",
+     "conteudo": "{{contexto}}",
+     "nivel": "rotulo",
+     "se": {
+      "encaixe": "contexto"
+     }
+    }
+   ]
+  }
+ ],
+ "animacoes": [
+  {
+   "anim": "entrar",
+   "alvo": "Titulo",
+   "de": "aparecer",
+   "t": 0,
+   "dur": "0.5v"
+  },
+  {
+   "anim": "contar",
+   "alvo": "Numero",
+   "t": 0.6,
+   "dur": "1.0v"
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Numero",
+   "de": "aparecer",
+   "t": 0.6,
+   "dur": "1.8v"
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Rotulo",
+   "de": "baixo",
+   "t": 1.8,
+   "dur": "0.5v"
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Contexto",
+   "de": "aparecer",
+   "t": 1.8,
+   "dur": "0.5v"
+  }
+ ]
+}

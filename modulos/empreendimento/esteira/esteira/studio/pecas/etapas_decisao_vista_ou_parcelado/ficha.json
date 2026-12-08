@@ -1,0 +1,101 @@
+{
+ "id": "etapas_decisao_vista_ou_parcelado",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Guia de decisão em cartões para escolher entre pagar à vista ou parcelar uma compra, conforme desconto, juros e reserva.",
+ "intencoes": [
+  "processo",
+  "lista",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Na hora de decidir entre vista e parcelado, siga esta ordem.",
+  "Primeiro: o desconto à vista é maior do que o dinheiro renderia? Então pague à vista.",
+  "Se a parcela for sem juros, parcele e deixe o dinheiro rendendo.",
+  "Parcela com juros só vale se a compra for realmente essencial.",
+  "E nunca use a reserva de emergência para pagar uma compra.",
+  "Esse é o mapa que eu sigo antes de passar o cartão."
+ ],
+ "exemplos_nao": [
+  "O parcelado sem juros esconde o custo dentro do preço da loja.",
+  "O Brasil é um dos países que mais parcelam compras no cartão.",
+  "Pesquisas mostram que parcelar aumenta o gasto médio por compra."
+ ],
+ "temas": [
+  "compras",
+  "parcelamento",
+  "decisao"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 8.0,
+ "duracao_max": 20.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "Passos da decisão, cada um com a pergunta e a conclusão curta.",
+   "obrigatorio": true,
+   "max_car": 58,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 4,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Desconto à vista maior que o rendimento? Pague à vista",
+    "Parcela sem juros? Parcele e deixe o dinheiro rendendo",
+    "Parcela com juros? Só se a compra for essencial",
+    "Nunca use a reserva de emergência para isso"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Pergunta da decisão.",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Vista ou parcelado?"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Fonte discreta.",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Regra de bolso do canal"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {
+  "cartao": "pop",
+  "alerta": "stamp"
+ },
+ "notas": "Template etapas. Diferente de barras_vista_vs_parcelado, que compara o custo; esta é o roteiro de escolha."
+}

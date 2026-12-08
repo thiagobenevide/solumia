@@ -1,0 +1,97 @@
+{
+ "id": "lista_superlativos_do_corpo",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Uma lista de recordes do corpo humano com marcadores dinâmicos e destaques visuais para as medidas e superlativos.",
+ "intencoes": [
+  "lista",
+  "conceito",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "O maior órgão do corpo é a pele, com cerca de dois metros quadrados.",
+  "O menor osso é o estribo, no ouvido, com uns 3 milímetros.",
+  "O maior osso é o fêmur, com mais ou menos 45 centímetros.",
+  "O músculo mais rápido é o que pisca o olho: um piscar dura 0,1 segundo.",
+  "O coração bate umas 100 mil vezes por dia."
+ ],
+ "exemplos_nao": [
+  "O corpo humano é feito de 37 trilhões de células.",
+  "Quanto você acha que a pele pesa?",
+  "Em 1950 a altura média era de 1,65 m e hoje é de 1,72 m."
+ ],
+ "temas": [
+  "corpo humano",
+  "recordes",
+  "curiosidades"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 14.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "cada item com o recorde e a medida",
+   "obrigatorio": true,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 4,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Maior órgão: a pele, com cerca de 2 m²",
+    "Menor osso: o estribo, com uns 3 mm",
+    "Maior osso: o fêmur, com cerca de 45 cm",
+    "Mais rápido: o piscar, em 0,1 s"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Recordes do seu corpo"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: anatomia humana"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {},
+ "notas": ""
+}

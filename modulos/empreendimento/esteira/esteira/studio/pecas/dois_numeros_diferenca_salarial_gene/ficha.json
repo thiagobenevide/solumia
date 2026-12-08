@@ -1,0 +1,121 @@
+{
+ "id": "dois_numeros_diferenca_salarial_gene",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Contrapõe quanto ganha um homem e quanto ganha uma mulher na mesma ocupação, com o segundo número em destaque, para mostrar a diferença salarial.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Para cada 100 reais que um homem recebe, uma mulher na mesma função recebe 78.",
+  "Em média, elas ganham R$ 2.800 e eles ganham R$ 3.600 pelo mesmo cargo.",
+  "A diferença chega a 22%: eles ficam com 100, elas com 78.",
+  "Entre as profissões de nível superior, o salário delas é cerca de 70% do deles.",
+  "Em 1990 a mulher recebia 60% do que o homem recebia; hoje, uns 78%."
+ ],
+ "exemplos_nao": [
+  "A igualdade salarial é um direito garantido por lei.",
+  "As mulheres são maioria nas universidades brasileiras.",
+  "Como negociar o seu salário numa entrevista de emprego?"
+ ],
+ "temas": [
+  "salario",
+  "desigualdade",
+  "carreira"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero_a",
+   "tipo": "numero",
+   "descricao": "primeiro valor, discreto",
+   "obrigatorio": true,
+   "max_car": 10,
+   "max_valor": 10,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "R$ 100"
+  },
+  {
+   "nome": "numero_b",
+   "tipo": "numero",
+   "descricao": "segundo valor, em destaque",
+   "obrigatorio": true,
+   "max_car": 10,
+   "max_valor": 10,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "R$ 78"
+  },
+  {
+   "nome": "rotulo_a",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "ELES RECEBEM"
+  },
+  {
+   "nome": "rotulo_b",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "ELAS RECEBEM"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "NA MESMA FUNÇÃO"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero_a",
+  "numero_b"
+ ],
+ "sfx": {
+  "numero_b": "stamp"
+ },
+ "notas": "Template dois_numeros. Manter tom factual."
+}

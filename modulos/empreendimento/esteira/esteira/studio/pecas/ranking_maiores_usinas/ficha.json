@@ -1,0 +1,107 @@
+{
+ "id": "ranking_maiores_usinas",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Ordena as maiores usinas de energia por potência, do maior para o menor, para mostrar a escala de cada fonte, do hidrelétrico ao solar.",
+ "intencoes": [
+  "comparacao",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "Três Gargantas gera 22 GW, Itaipu 14 GW e Belo Monte 11 GW.",
+  "A maior usina solar do mundo tem 2 GW, menos de um décimo de Três Gargantas.",
+  "Angra 3 geraria 1,4 GW, Itaipu entrega dez vezes isso.",
+  "O maior parque eólico do Brasil chega a 1,7 GW.",
+  "Itaipu supre cerca de 10% do consumo do Brasil e 85% do Paraguai."
+ ],
+ "exemplos_nao": [
+  "O Brasil tem mais de 8 mil usinas de energia elétrica.",
+  "As hidrelétricas representam 55% da matriz.",
+  "A conta de luz subiu 12% neste ano."
+ ],
+ "temas": [
+  "usinas",
+  "potência"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "rotulo = usina; valor = potência com unidade (ex. 22 GW)",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 10,
+   "min_itens": 3,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Três Gargantas",
+     "valor": "22 GW"
+    },
+    {
+     "rotulo": "Itaipu",
+     "valor": "14 GW"
+    },
+    {
+     "rotulo": "Belo Monte",
+     "valor": "11 GW"
+    },
+    {
+     "rotulo": "Usina solar de Bhadla",
+     "valor": "2,2 GW"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "As maiores usinas do mundo"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: AIE"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": "primeira barra ~62% da largura útil"
+}

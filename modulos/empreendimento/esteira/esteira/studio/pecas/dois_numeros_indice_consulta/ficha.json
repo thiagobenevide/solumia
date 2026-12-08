@@ -1,0 +1,121 @@
+{
+ "id": "dois_numeros_indice_consulta",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Contrapõe o tempo de uma consulta SQL sem índice ao tempo da mesma consulta com índice, com o segundo número como revelação.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "narrativa_passado",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Sem índice a consulta levava 38 segundos; com índice, 0,04.",
+  "A mesma query na tabela de 50 milhões de pedidos: de 38 segundos para 40 milissegundos.",
+  "Criamos um índice em cliente_id e o tempo despencou de 12 segundos para 0,2.",
+  "Antes do índice, o banco lia a tabela inteira; depois, foi direto na linha.",
+  "O dashboard demorava quase um minuto para abrir e agora abre em um segundo.",
+  "Um único CREATE INDEX transformou 9 segundos em 15 milissegundos."
+ ],
+ "exemplos_nao": [
+  "Um índice funciona como o sumário de um livro.",
+  "O Postgres usa B-tree como índice padrão.",
+  "Quais colunas merecem índice na sua tabela?"
+ ],
+ "temas": [
+  "SQL",
+  "índice",
+  "desempenho"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero_a",
+   "tipo": "numero",
+   "descricao": "tempo sem índice, com unidade",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 14,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "38 s"
+  },
+  {
+   "nome": "numero_b",
+   "tipo": "numero",
+   "descricao": "tempo com índice, com unidade",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 14,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "0,04 s"
+  },
+  {
+   "nome": "rotulo_a",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 32,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "sem índice · Seq Scan"
+  },
+  {
+   "nome": "rotulo_b",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 32,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "com índice · Index Scan"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "SELECT em 50 milhões de pedidos"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero_a",
+  "numero_b"
+ ],
+ "sfx": {},
+ "notas": ""
+}

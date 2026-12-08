@@ -1,0 +1,78 @@
+{
+ "id": "pergunta_quem_levou_a_fatia",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Pergunta que abre um caso de disputa de mercado: quem ficou com a fatia que a líder perdeu.",
+ "intencoes": [
+  "pergunta",
+  "chamada",
+  "destaque"
+ ],
+ "exemplos_sim": [
+  "Quem ficou com os clientes que a Blockbuster perdeu?",
+  "Para onde foi a fatia de mercado da Nokia?",
+  "Quem lucrou quando a locadora fechou?",
+  "Quem comeu o mercado da fabricante de câmeras?",
+  "Como uma empresa pequena tomou a liderança da gigante?"
+ ],
+ "exemplos_nao": [
+  "A Nokia chegou a ter 49% do mercado de celulares.",
+  "Comente qual empresa você quer ver no próximo vídeo.",
+  "Os clientes migraram para o streaming em cinco anos."
+ ],
+ "temas": [
+  "negocios",
+  "mercado"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 2.5,
+ "duracao_max": 6.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pergunta",
+   "tipo": "texto",
+   "descricao": "pergunta sobre quem ganhou ou perdeu mercado",
+   "obrigatorio": true,
+   "max_car": 80,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quem ficou com a *fatia* da Nokia?"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "tema em caixa alta",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fatia de mercado"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pergunta"
+ ],
+ "sfx": {},
+ "notas": ""
+}

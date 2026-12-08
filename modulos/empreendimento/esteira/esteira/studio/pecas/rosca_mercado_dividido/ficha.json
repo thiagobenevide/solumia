@@ -1,0 +1,104 @@
+{
+ "id": "rosca_mercado_dividido",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra como um mercado se divide entre as empresas, em fatias de rosca, com o total no furo.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "O mercado de cerveja é 60% de uma empresa, 20% de outra e 20% de todas as demais.",
+  "Três bancos concentram 70% dos clientes do país.",
+  "As quatro maiores companhias aéreas dividem 100% dos voos domésticos.",
+  "A fabricante lidera com 45%, seguida por duas rivais com 25% e 15%.",
+  "O faturamento de 10 bilhões vem de três unidades: 50, 30 e 20 por cento."
+ ],
+ "exemplos_nao": [
+  "A empresa cresceu 12% em um ano.",
+  "Primeiro registre o CNPJ, depois abra a conta.",
+  "A ação despencou de 40 para 8 reais."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Empresa e participação em porcentagem; a primeira é a líder",
+   "obrigatorio": true,
+   "max_car": 18,
+   "max_valor": 6,
+   "min_itens": 2,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Líder",
+     "valor": "45"
+    },
+    {
+     "rotulo": "Segunda",
+     "valor": "25"
+    },
+    {
+     "rotulo": "Terceira",
+     "valor": "15"
+    },
+    {
+     "rotulo": "Outras",
+     "valor": "15"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "Total ou assunto no furo",
+   "obrigatorio": false,
+   "max_car": 12,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "100%"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título pequeno",
+   "obrigatorio": false,
+   "max_car": 32,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quem divide o mercado"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": ""
+}

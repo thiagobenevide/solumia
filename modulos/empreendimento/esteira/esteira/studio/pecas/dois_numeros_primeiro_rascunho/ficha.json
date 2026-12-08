@@ -1,0 +1,121 @@
+{
+ "id": "dois_numeros_primeiro_rascunho",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Compara o tempo de uma tarefa antes e depois da IA, com o segundo número crescendo como revelação.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "narrativa_passado",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "O primeiro rascunho do relatório levava 3 dias; agora leva 4 minutos.",
+  "Antes, resumir uma reunião tomava uma hora; hoje são 2 minutos.",
+  "Traduzir um manual inteiro levava 2 semanas e agora leva uma tarde.",
+  "O atendimento respondia em 6 horas e hoje responde em 30 segundos.",
+  "Revisar um contrato levava 5 horas; com IA, 20 minutos."
+ ],
+ "exemplos_nao": [
+  "A IA já faz parte do nosso dia a dia.",
+  "Quanto tempo você acha que economizou?",
+  "O mercado de IA cresceu 40% em um ano."
+ ],
+ "temas": [
+  "produtividade",
+  "antes e depois",
+  "ia"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 7.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero_a",
+   "tipo": "numero",
+   "descricao": "tempo antes",
+   "obrigatorio": true,
+   "max_car": 12,
+   "max_valor": 12,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "3 dias"
+  },
+  {
+   "nome": "numero_b",
+   "tipo": "numero",
+   "descricao": "tempo depois",
+   "obrigatorio": true,
+   "max_car": 12,
+   "max_valor": 12,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "4 min"
+  },
+  {
+   "nome": "rotulo_a",
+   "tipo": "texto",
+   "descricao": "o que era antes",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "antes: rascunho feito à mão"
+  },
+  {
+   "nome": "rotulo_b",
+   "tipo": "texto",
+   "descricao": "o que é agora",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "agora: rascunho com IA"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "tarefa medida",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "PRIMEIRO RASCUNHO"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero_b"
+ ],
+ "sfx": {
+  "numero_b": "pop"
+ },
+ "notas": ""
+}

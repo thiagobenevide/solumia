@@ -34,6 +34,8 @@ CREATE TABLE IF NOT EXISTS uso (
   midia TEXT, canal TEXT, ep TEXT, cena INT, quando TEXT, PRIMARY KEY (midia, ep, cena));
 CREATE TABLE IF NOT EXISTS avaliacao (
   midia TEXT, termo TEXT, nota INT, problema TEXT, quando TEXT, PRIMARY KEY (midia, termo));
+CREATE TABLE IF NOT EXISTS momento (
+  midia TEXT, inicio REAL, fim REAL, descricao TEXT, PRIMARY KEY (midia, inicio));
 CREATE VIRTUAL TABLE IF NOT EXISTS busca USING fts5(id UNINDEXED, termos, tags, titulo, descricao,
   tokenize = 'porter unicode61 remove_diacritics 2');
 """
@@ -288,8 +290,37 @@ def describe(limit=200):
         r = local.ask(local.prompt("library_describe"), Description, model=local.VISION, images=[mini],
                             max_tokens=160)
         if r:
-            save_description(it["id"], r.descricao, r.tags)
+            save_description(it["id"], r.description, r.tags)
             done += 1
         print(f"\r  {n}/{len(lines)} descritos", end="", flush=True)
     print()
     return done
+
+
+def moments(mid):
+    """Timed descriptions of a video: [{inicio, fim, descricao}] (empty when not described yet)."""
+    query = "SELECT inicio, fim, descricao FROM momento WHERE midia=? ORDER BY inicio"
+    rows = _db().execute(query, (mid,))
+    found = []
+    for row in rows:
+        found.append(dict(row))
+    return found
+
+
+def save_moments(mid, rows):
+    with _lock:
+        con = _db()
+        con.execute("DELETE FROM momento WHERE midia=?", (mid,))
+        for row in rows:
+            con.execute("INSERT INTO momento VALUES (?, ?, ?, ?)",
+                        (mid, row["inicio"], row["fim"], row["descricao"]))
+        con.commit()
+
+
+def videos_without_moments(limit):
+    query = ("SELECT * FROM midia WHERE tipo='video' "
+             "AND id NOT IN (SELECT DISTINCT midia FROM momento) LIMIT ?")
+    found = []
+    for row in _db().execute(query, (limit,)):
+        found.append(dict(row))
+    return found

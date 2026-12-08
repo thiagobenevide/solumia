@@ -1,0 +1,82 @@
+{
+ "id": "passo_metade_do_aumento",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Um passo do método para guardar dinheiro: do próximo aumento de salário, separar metade antes de o padrão de vida subir.",
+ "intencoes": [
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Passo um: do próximo aumento, guarde metade antes de se acostumar.",
+  "Regra simples: metade do aumento vai para a reserva, no mesmo mês.",
+  "Quando o salário subir, separe 50% da diferença antes de gastar.",
+  "Ganhou mais? Guarde metade do que veio a mais e viva com a outra metade.",
+  "O primeiro passo para o dinheiro render é não gastar todo o aumento.",
+  "Antes de mudar o padrão de vida, transfira metade do reajuste."
+ ],
+ "exemplos_nao": [
+  "O aumento de 8% perdeu para a inflação de 10%.",
+  "Quanto você gasta com delivery?",
+  "Reserva de emergência são seis meses de gastos.",
+  "A cada dez reais ganhos, um vai embora em juros."
+ ],
+ "temas": [
+  "salário",
+  "aumento",
+  "reserva de emergência",
+  "hábito"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "texto",
+   "descricao": "o que vai no círculo: número do passo ou valor-chave da regra",
+   "obrigatorio": true,
+   "max_car": 8,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "50%"
+  },
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "o que fazer neste passo",
+   "obrigatorio": true,
+   "max_car": 110,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Do próximo aumento, guarde metade antes de se acostumar."
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {
+  "numero": "pop"
+ },
+ "notas": ""
+}

@@ -1,0 +1,109 @@
+{
+ "id": "corrida_lunar_doze_anos",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Percorre os marcos da corrida espacial até a chegada à Lua, deixando o último marco, 1969, com o intervalo de 12 anos desde o Sputnik para o fim.",
+ "intencoes": [
+  "narrativa_passado",
+  "dado_temporal",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Quanto tempo foi do primeiro satélite até pisar na Lua? Doze anos.",
+  "Em 1957, o Sputnik; em 1961, Gagarin; em 1969, Neil Armstrong na Lua.",
+  "Em apenas 12 anos, a humanidade foi do primeiro satélite a caminhar na Lua.",
+  "Primeiro satélite, primeiro humano no espaço e depois a Lua, tudo em menos de uma década e meia.",
+  "A Apollo 11 pousou 12 anos depois do lançamento do Sputnik."
+ ],
+ "exemplos_nao": [
+  "A Lua tem gravidade seis vezes menor que a da Terra.",
+  "Armstrong disse uma frase famosa ao pisar na Lua.",
+  "Hoje a NASA planeja o programa Artemis."
+ ],
+ "temas": [
+  "corrida_espacial",
+  "apollo",
+  "historia"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "data e evento, em ordem cronológica; o último é o dado-chave",
+   "obrigatorio": true,
+   "max_car": 10,
+   "max_valor": 55,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "1957",
+     "valor": "Sputnik 1: primeiro satélite"
+    },
+    {
+     "rotulo": "1961",
+     "valor": "Gagarin: primeiro humano no espaço"
+    },
+    {
+     "rotulo": "1965",
+     "valor": "Leonov: primeira caminhada espacial"
+    },
+    {
+     "rotulo": "1969",
+     "valor": "Apollo 11 pisa na Lua, 12 anos depois"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "a pergunta do espectador",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quanto tempo do primeiro satélite até a Lua?"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "origem do dado",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: NASA"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "pares": "tick"
+ },
+ "notas": "template linha_do_tempo"
+}

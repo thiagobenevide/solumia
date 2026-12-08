@@ -1,0 +1,98 @@
+{
+ "id": "geo_anel_meta_cumprida",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Um anel que preenche mostra quanto de uma meta ou compromisso internacional foi cumprido, deixando visível o pedaço que falta.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "comparacao"
+ ],
+ "exemplos_sim": [
+  "Só 38% da meta de vacinação prometida pelo bloco foi cumprida.",
+  "O país já cortou 55% do que prometeu de emissões até 2030.",
+  "A aliança alcançou 74% do estoque de gás planejado para o inverno.",
+  "Falta metade: apenas 50% dos compromissos de ajuda saíram do papel.",
+  "O plano de reconstrução entregou 21% do que foi anunciado.",
+  "Dos compromissos do tratado, 92% já foram cumpridos."
+ ],
+ "exemplos_nao": [
+  "A economia do país cresceu em quatro etapas distintas.",
+  "Três nações lideram a produção.",
+  "Cada pessoa gasta em média 20 dólares por dia."
+ ],
+ "temas": [
+  "geopolitica",
+  "metas",
+  "compromissos"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "percentual",
+   "tipo": "pares",
+   "descricao": "Rótulo do que é medido e o percentual. Com dois itens, o segundo (o real) é destacado.",
+   "obrigatorio": true,
+   "max_car": 38,
+   "max_valor": 6,
+   "min_itens": 1,
+   "max_itens": 2,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "da meta de vacinação cumprida",
+     "valor": "38"
+    }
+   ]
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: relatório do bloco, 2025"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Compromisso x realidade"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "percentual"
+ ],
+ "sfx": {},
+ "notas": "Template anel. O que falta é parte da mensagem."
+}

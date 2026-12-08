@@ -1,0 +1,108 @@
+{
+ "id": "anel_taxas_comparadas",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra uma ou mais taxas ou proporções num anel que preenche e conta, uma após a outra.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "comparacao"
+ ],
+ "exemplos_sim": [
+  "A poupança rendeu 6,2% no ano; o CDB, 11%; o Tesouro Selic, 10,8%.",
+  "Hoje 93% das casas têm energia elétrica; em 1960 eram 40%.",
+  "A vacina tem 95% de eficácia contra casos graves.",
+  "A taxa de alfabetização no Brasil chegou a 94%.",
+  "A chance de o experimento dar certo é de 1 em 4, ou seja, 25%.",
+  "Os bancos aprovam 7 em cada 10 pedidos de crédito, ou seja, 70%."
+ ],
+ "exemplos_nao": [
+  "O dólar fechou a R$ 5,40.",
+  "Foram vendidas 2 milhões de unidades.",
+  "Em 1822 o Brasil se tornou independente.",
+  "A taxa subiu de 10% para 13%, num salto de três pontos."
+ ],
+ "temas": [
+  "finanças",
+  "ciência",
+  "saúde",
+  "sociedade"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.5,
+ "duracao_max": 12.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "percentual",
+   "tipo": "pares",
+   "descricao": "Uma a três taxas: rótulo diz o que mede, valor é o percentual de 0 a 100",
+   "obrigatorio": true,
+   "max_car": 26,
+   "max_valor": 8,
+   "min_itens": 1,
+   "max_itens": 3,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Poupança",
+     "valor": "6,2%"
+    },
+    {
+     "rotulo": "CDB",
+     "valor": "11%"
+    },
+    {
+     "rotulo": "Tesouro Selic",
+     "valor": "10,8%"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "O que está sendo medido",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Rendimento em 12 meses"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Fonte discreta",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: Banco Central"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "percentual": "tick"
+ },
+ "notas": "Template anel. Se houver mais de uma taxa, o anel é compartilhado e o rótulo muda a cada uma."
+}

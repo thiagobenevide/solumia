@@ -1,0 +1,94 @@
+{
+ "id": "frase_estrelas_e_areia",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Destaca a comparação de que há mais estrelas no universo do que grãos de areia em todas as praias da Terra.",
+ "intencoes": [
+  "citacao",
+  "destaque",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Existem mais estrelas no universo do que grãos de areia em todas as praias do mundo.",
+  "Há mais combinações possíveis num baralho do que átomos na Terra.",
+  "O que a gente vê do céu é uma gota num oceano de galáxias.",
+  "Cada colher de água do mar tem mais moléculas do que mares existem no planeta.",
+  "Só na Via Láctea, existem centenas de bilhões de estrelas."
+ ],
+ "exemplos_nao": [
+  "Em 1990, o telescópio Hubble foi lançado ao espaço.",
+  "A Via Láctea tem 100 mil anos-luz de diâmetro.",
+  "O Sol é uma estrela de tamanho médio."
+ ],
+ "temas": [
+  "espaco",
+  "escala",
+  "curiosidades"
+ ],
+ "neutra": true,
+ "tom": [
+  "calma",
+  "dramatica"
+ ],
+ "energia": "baixa",
+ "peso": "texto",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 7.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "A frase com a palavra-chave entre asteriscos",
+   "obrigatorio": true,
+   "max_car": 120,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Há mais *estrelas* no universo do que grãos de areia em todas as praias da Terra"
+  },
+  {
+   "nome": "autor",
+   "tipo": "texto",
+   "descricao": "Autoria ou origem",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Estimativa de astrônomos"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "Chamada no alto",
+   "obrigatorio": false,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Escala"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {
+  "frase": "shimmer"
+ },
+ "notas": ""
+}

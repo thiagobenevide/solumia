@@ -1,0 +1,109 @@
+{
+ "id": "ranking_plano_de_consulta",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Ordena as estratégias de acesso de uma consulta SQL pelo tempo gasto, da mais lenta (varredura completa) à mais rápida (índice cobrindo a consulta).",
+ "intencoes": [
+  "comparacao",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "Veja quanto cada estratégia custa: varredura completa, índice simples, índice composto e índice cobrindo.",
+  "A mesma consulta, quatro planos de execução, e a diferença chega a milhares de vezes.",
+  "O Seq Scan lê tudo e leva 3,8 segundos; o índice cobrindo responde em 2 milissegundos.",
+  "Ordenando por tempo, o plano sem índice fica lá em cima e o index only scan embaixo.",
+  "Comparamos quatro jeitos de o banco achar a mesma linha, do mais lento ao mais rápido.",
+  "No teste com 20 milhões de linhas, o hash join perdeu feio para o nested loop com índice."
+ ],
+ "exemplos_nao": [
+  "O índice acelera a leitura, mas deixa a escrita mais lenta.",
+  "Em 2023 a empresa trocou o banco por um warehouse.",
+  "O tempo da consulta caiu de 38 para 0,04 segundo."
+ ],
+ "temas": [
+  "SQL",
+  "índice",
+  "plano de execução"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "rótulo do plano e tempo em ms, do maior para o menor",
+   "obrigatorio": true,
+   "max_car": 28,
+   "max_valor": 12,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Seq Scan",
+     "valor": "3.800 ms"
+    },
+    {
+     "rotulo": "Bitmap Scan",
+     "valor": "640 ms"
+    },
+    {
+     "rotulo": "Index Scan",
+     "valor": "45 ms"
+    },
+    {
+     "rotulo": "Index Only Scan",
+     "valor": "2 ms"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Mesma consulta, quatro planos"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Teste: tabela com 20 milhões de linhas"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": ""
+}

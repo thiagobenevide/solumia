@@ -1,0 +1,125 @@
+{
+ "id": "geo_dois_numeros_nigeria",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra o salto populacional da Nigéria, com o número atual em destaque e crescendo para enfatizar a magnitude da mudança.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "narrativa_passado",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Quantos nigerianos havia em 1960? Uns 45 milhões. E hoje? Mais de 230 milhões.",
+  "A Nigéria nasceu como país com 45 milhões de habitantes; hoje são 230 milhões.",
+  "Em 64 anos a população nigeriana foi de 45 milhões para mais de 230 milhões.",
+  "O país mais populoso da África multiplicou a população por cinco desde a independência.",
+  "De 45 milhões para 230 milhões: esse é o tamanho do salto demográfico da Nigéria.",
+  "Compare: 1960, 45 milhões de pessoas; agora, 230 milhões."
+ ],
+ "exemplos_nao": [
+  "A Nigéria é o maior produtor de petróleo da África.",
+  "Lagos é a maior cidade do continente.",
+  "A Nigéria se tornou independente em 1º de outubro de 1960.",
+  "A idade mediana nigeriana é de 18 anos."
+ ],
+ "temas": [
+  "geopolítica",
+  "população",
+  "África"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero_a",
+   "tipo": "numero",
+   "descricao": "valor do passado",
+   "obrigatorio": true,
+   "max_car": 8,
+   "max_valor": 8,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "45"
+  },
+  {
+   "nome": "numero_b",
+   "tipo": "numero",
+   "descricao": "valor de hoje, em destaque",
+   "obrigatorio": true,
+   "max_car": 8,
+   "max_valor": 8,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "230"
+  },
+  {
+   "nome": "rotulo_a",
+   "tipo": "texto",
+   "descricao": "o que é o primeiro número",
+   "obrigatorio": true,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "milhões em 1960"
+  },
+  {
+   "nome": "rotulo_b",
+   "tipo": "texto",
+   "descricao": "o que é o segundo número",
+   "obrigatorio": true,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "milhões hoje"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "pergunta que abre",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quantos nigerianos havia na independência?"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero_a",
+  "numero_b"
+ ],
+ "sfx": {
+  "numero_b": "whoosh",
+  "fim": "boom"
+ },
+ "notas": "Template dois_numeros. Serve para qualquer país com salto demográfico; trocar os valores e rótulos."
+}

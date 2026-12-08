@@ -1,0 +1,115 @@
+{
+ "id": "barras_backlog_da_fila_por_hora",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra o acúmulo de mensagens na fila hora a hora, destacando o pico de demanda com alerta visual e permitindo ver a linha de referência da operação normal.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "dado_temporal",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "Às 12h a fila chegou a 48 mil mensagens esperando, e os consumidores não acompanhavam.",
+  "Olha o backlog hora a hora: das 9h ao meio-dia a fila só cresce.",
+  "Na promoção, as mensagens entram mais rápido do que os consumidores conseguem processar.",
+  "A fila ficava em mil mensagens e, de repente, saltou para 48 mil.",
+  "Depois de dobrar os consumidores, às 15h a fila já estava em 3 mil.",
+  "O acúmulo é o sinal: se a barra não volta a zero, algo está lento."
+ ],
+ "exemplos_nao": [
+  "Uma fila desacopla quem envia de quem processa a mensagem.",
+  "Usamos RabbitMQ com três consumidores.",
+  "Cada mensagem leva em média 80 milissegundos para ser processada."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Horário e mensagens na fila naquele instante.",
+   "obrigatorio": true,
+   "max_car": 8,
+   "max_valor": 8,
+   "min_itens": 4,
+   "max_itens": 8,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "9h",
+     "valor": "1 mil"
+    },
+    {
+     "rotulo": "10h",
+     "valor": "6 mil"
+    },
+    {
+     "rotulo": "11h",
+     "valor": "22 mil"
+    },
+    {
+     "rotulo": "12h",
+     "valor": "48 mil"
+    },
+    {
+     "rotulo": "13h",
+     "valor": "31 mil"
+    },
+    {
+     "rotulo": "14h",
+     "valor": "9 mil"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Mensagens acumuladas na fila"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fila de pedidos, dia de promoção"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": ""
+}

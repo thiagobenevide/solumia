@@ -1,0 +1,108 @@
+{
+ "id": "ranking_montanhas_sistema_solar",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Ordena as maiores montanhas e vulcões do Sistema Solar por altura, mostrando que o Everest é pequeno perto do Monte Olimpo.",
+ "intencoes": [
+  "comparacao",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "O Monte Olimpo, em Marte, tem 22 km de altura, quase três Everests empilhados.",
+  "Rheasilvia, em Vesta, tem 22 km, mas o Everest tem apenas 8,8.",
+  "Veja só: o Everest, com 8,8 km, está no fim da fila.",
+  "As maiores montanhas do Sistema Solar não estão na Terra.",
+  "Em Io, a lua de Júpiter, vulcões chegam a 17 km de altura."
+ ],
+ "exemplos_nao": [
+  "Júpiter tem 71 mil km de diâmetro.",
+  "A Terra gira a 1.670 km/h no equador.",
+  "Primeiro escolha a missão, depois o foguete."
+ ],
+ "temas": [
+  "astronomia",
+  "sistema solar",
+  "tamanhos"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Montanha (com o corpo celeste) e a altura em km, só o número",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 8,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Monte Olimpo (Marte)",
+     "valor": "22"
+    },
+    {
+     "rotulo": "Rheasilvia (Vesta)",
+     "valor": "22"
+    },
+    {
+     "rotulo": "Boösaule (Io)",
+     "valor": "17"
+    },
+    {
+     "rotulo": "Everest (Terra)",
+     "valor": "8,8"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título com unidade",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Maiores montanhas do Sistema Solar (km)"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Fonte do dado",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: NASA"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "barra": "tick"
+ },
+ "notas": ""
+}

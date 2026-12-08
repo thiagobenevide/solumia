@@ -1,0 +1,106 @@
+{
+ "id": "percentual_lua_reflete_12",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra que a Lua reflete só cerca de 12% da luz do Sol que recebe, ou seja, é cinza-escura e só parece branca contra o céu preto.",
+ "intencoes": [
+  "numero",
+  "comparacao",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "A Lua reflete só 12% da luz que recebe, é cinza-escura como asfalto",
+  "Em cada 100 fótons que chegam à Lua, só 12 voltam para os nossos olhos",
+  "A Lua parece branca porque o céu em volta é preto",
+  "Os astronautas descreveram o solo lunar como cinza-escuro, não branco",
+  "A Terra reflete cerca de 30% da luz, mais que o dobro da Lua"
+ ],
+ "exemplos_nao": [
+  "A Lua se afasta 3,8 cm por ano",
+  "A Lua está a 384 mil km da Terra",
+  "A Lua tem um quarto do diâmetro da Terra"
+ ],
+ "temas": [
+  "Lua",
+  "mitos",
+  "luz",
+  "albedo"
+ ],
+ "neutra": true,
+ "tom": [
+  "calma",
+  "didatica"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "Percentual de 0 a 100; os N primeiros pontos acendem",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 8,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "12%"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 45,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "da luz do Sol que ela reflete"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 110,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Cinza-escura, cor de asfalto gasto: só parece branca contra o céu preto"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "A Lua não é branca"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "pontos": "tick"
+ },
+ "notas": ""
+}

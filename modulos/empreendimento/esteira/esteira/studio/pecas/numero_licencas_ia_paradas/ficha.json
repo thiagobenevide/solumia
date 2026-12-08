@@ -1,0 +1,107 @@
+{
+ "id": "numero_licencas_ia_paradas",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra o desperdício de licenças de IA com um número grande que conta e uma barra que preenche conforme o valor aumenta.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "alerta",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "40% das licenças de IA que as empresas compraram nunca foram abertas.",
+  "Quatro em cada dez assentos pagos do assistente ficam parados.",
+  "A empresa pagou por 5 mil licenças e 3 mil nunca fizeram login.",
+  "Depois de seis meses, só 23% dos funcionários ainda usavam a ferramenta.",
+  "São 60% do orçamento de IA pagando por algo que ninguém abre."
+ ],
+ "exemplos_nao": [
+  "A empresa gastou 2 milhões de dólares com GPUs.",
+  "O assistente responde em dois segundos.",
+  "Compare três ferramentas de IA para escrever texto.",
+  "Em 2020 eram 5 mil usuários e hoje são 50 mil."
+ ],
+ "temas": [
+  "tecnologia",
+  "ia",
+  "adocao"
+ ],
+ "neutra": true,
+ "tom": [
+  "urgente",
+  "dramatica"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "Percentual ou quantidade parada",
+   "obrigatorio": true,
+   "max_car": 8,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "40%"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "das licenças nunca foram abertas"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Pagas todo mês, usadas por ninguém"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Licenças de IA"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {},
+ "notas": ""
+}

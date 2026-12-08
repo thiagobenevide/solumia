@@ -1,0 +1,112 @@
+{
+ "id": "linha_celular_em_24_parcelas",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "A linha do tempo mostra a evolução do uso do celular e o pagamento das parcelas, destacando o último mês com maior ênfase visual.",
+ "intencoes": [
+  "narrativa_passado",
+  "dado_temporal",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Você comprou o celular em 24 vezes de 175 reais.",
+  "No mês 8 a bateria já aguenta metade do dia, e ainda faltam 16 parcelas.",
+  "No mês 12 sai o modelo novo e o seu perde valor de revenda.",
+  "Quando você paga a última parcela, o aparelho tem dois anos de uso.",
+  "Do primeiro ao último mês, o celular perde valor e a parcela continua igual.",
+  "Quando você termina de pagar, já está vendo o próximo parcelado."
+ ],
+ "exemplos_nao": [
+  "Troque de celular apenas quando for necessário.",
+  "O iPhone foi lançado em 2007.",
+  "Em 2024 o brasileiro trocou de aparelho a cada 3 anos.",
+  "Compare a parcela com o preço à vista."
+ ],
+ "temas": [
+  "parcelamento",
+  "eletrônicos",
+  "consumo",
+  "depreciação"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "cada marco: valor é o mês, rótulo é o que acontece",
+   "obrigatorio": true,
+   "max_car": 50,
+   "max_valor": 14,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Compra em 24x de R$ 175",
+     "valor": "Mês 1"
+    },
+    {
+     "rotulo": "Bateria já dura meio dia",
+     "valor": "Mês 8"
+    },
+    {
+     "rotulo": "Sai o modelo novo e o seu desvaloriza",
+     "valor": "Mês 12"
+    },
+    {
+     "rotulo": "Última parcela de um aparelho velho",
+     "valor": "Mês 24"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O celular em 24 parcelas"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "observação",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Exemplo com aparelho de R$ 4.200"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": "Template linha_do_tempo. Não repete a linha de financiamento de imóvel nem de atraso do cartão."
+}

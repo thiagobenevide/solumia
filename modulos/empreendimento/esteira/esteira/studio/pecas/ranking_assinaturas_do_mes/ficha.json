@@ -1,0 +1,115 @@
+{
+ "id": "ranking_assinaturas_do_mes",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Ordena as assinaturas mensais que a pessoa paga, da mais cara à mais barata, em barras deitadas, para somar o que cai todo mês sem perceber.",
+ "intencoes": [
+  "comparacao",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "A academia é a assinatura mais cara: 119 reais, seguida do streaming de vídeo com 55.",
+  "Olha o que cai no cartão todo mês: academia, vídeo, música, nuvem e o clube do app.",
+  "Somando as assinaturas, são 223 reais por mês.",
+  "O streaming de música custa menos de um terço da academia.",
+  "Das cinco assinaturas, só duas você usa toda semana.",
+  "Veja o ranking do que cai na fatura sem você precisar fazer nada."
+ ],
+ "exemplos_nao": [
+  "Cancele tudo o que não usa.",
+  "Uma assinatura de 55 reais por mês custa 660 reais por ano.",
+  "A internet banda larga tem velocidade de 500 mega.",
+  "O streaming de vídeo foi criado no início dos anos 2000."
+ ],
+ "temas": [
+  "assinaturas",
+  "gastos recorrentes",
+  "fatura do cartão",
+  "orçamento"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "cada assinatura e o valor mensal, do maior para o menor",
+   "obrigatorio": true,
+   "max_car": 26,
+   "max_valor": 14,
+   "min_itens": 3,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Academia",
+     "valor": "R$ 119"
+    },
+    {
+     "rotulo": "Streaming de vídeo",
+     "valor": "R$ 55"
+    },
+    {
+     "rotulo": "Música",
+     "valor": "R$ 24"
+    },
+    {
+     "rotulo": "Clube do app de comida",
+     "valor": "R$ 20"
+    },
+    {
+     "rotulo": "Nuvem de fotos",
+     "valor": "R$ 10"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O que cai na fatura todo mês"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "observação ou total",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Soma: R$ 228 por mês"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": "Template ranking."
+}

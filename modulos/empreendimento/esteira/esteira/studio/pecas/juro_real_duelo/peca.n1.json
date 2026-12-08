@@ -1,0 +1,166 @@
+{
+ "fundo_tela_cheia": "tela",
+ "elementos": [
+  {
+   "tipo": "caixa",
+   "nome": "Topo",
+   "regiao": "topo",
+   "filhos": [
+    {
+     "tipo": "texto",
+     "nome": "Titulo",
+     "conteudo": "{{titulo}}",
+     "nivel": "destaque",
+     "fonte": "fD",
+     "peso": 700,
+     "se": {
+      "encaixe": "titulo"
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "caixa",
+   "nome": "LadoA",
+   "regiao": "esquerda",
+   "disposicao": "coluna",
+   "pesos": [
+    3.0,
+    1.0,
+    1.0
+   ],
+   "filhos": [
+    {
+     "tipo": "texto",
+     "nome": "NumeroA",
+     "conteudo": "{{numero_a}}",
+     "nivel": "numero",
+     "fonte": "fD",
+     "peso": 400,
+     "cor": "texto",
+     "numero": true,
+     "alinhar": "centro"
+    },
+    {
+     "tipo": "texto",
+     "nome": "RotuloA",
+     "conteudo": "{{rotulo_a}}",
+     "nivel": "corpo",
+     "se": {
+      "encaixe": "rotulo_a"
+     },
+     "caps": true
+    },
+    {
+     "nome": "Seta",
+     "tipo": "elipse",
+     "d": 0.08,
+     "contorno": 0.02
+    }
+   ]
+  },
+  {
+   "tipo": "caixa",
+   "nome": "LadoB",
+   "regiao": "direita",
+   "disposicao": "coluna",
+   "pesos": [
+    4.0,
+    1.0,
+    0.25
+   ],
+   "filhos": [
+    {
+     "tipo": "texto",
+     "nome": "NumeroB",
+     "conteudo": "{{numero_b}}",
+     "nivel": "numero",
+     "fonte": "fD",
+     "peso": 800,
+     "cor": "destaque",
+     "numero": true,
+     "tam": 0.25,
+     "alinhar": "centro"
+    },
+    {
+     "tipo": "texto",
+     "nome": "RotuloB",
+     "conteudo": "{{rotulo_b}}",
+     "nivel": "corpo",
+     "peso": 600,
+     "se": {
+      "encaixe": "rotulo_b"
+     },
+     "caps": true
+    },
+    {
+     "nome": "Pulso",
+     "tipo": "elipse",
+     "d": 0.1,
+     "contorno": 0.02
+    }
+   ]
+  }
+ ],
+ "animacoes": [
+  {
+   "anim": "entrar",
+   "alvo": "Titulo",
+   "de": "aparecer",
+   "t": 0,
+   "dur": "0.5v"
+  },
+  {
+   "anim": "entrar",
+   "alvo": "NumeroA",
+   "de": "escala",
+   "t": 1.2,
+   "dur": "0.2v"
+  },
+  {
+   "anim": "contar",
+   "alvo": "NumeroA",
+   "t": 1.2,
+   "dur": "0.8v"
+  },
+  {
+   "anim": "entrar",
+   "alvo": "RotuloA",
+   "de": "aparecer",
+   "t": 0.4,
+   "dur": "0.5v"
+  },
+  {
+   "anim": "entrar",
+   "alvo": "NumeroB",
+   "de": "escala",
+   "t": 1.8,
+   "dur": "0.2v"
+  },
+  {
+   "anim": "contar",
+   "alvo": "NumeroB",
+   "t": 1.8,
+   "dur": "0.9v"
+  },
+  {
+   "anim": "entrar",
+   "alvo": "RotuloB",
+   "de": "aparecer",
+   "t": 1.2,
+   "dur": "0.5v"
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Seta",
+   "de": "aparecer",
+   "t": 1.2
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Pulso",
+   "de": "aparecer",
+   "t": 1.8
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "id": "termo_flexibilizacao_quantitativa",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Define flexibilização quantitativa (QE) como a compra de títulos pelo banco central para injetar dinheiro e baixar juros quando a taxa básica já está perto de zero.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Flexibilização quantitativa é quando o banco central compra títulos para injetar dinheiro na economia.",
+  "Em 2008, o Fed criou dinheiro novo para comprar títulos e baixar os juros de longo prazo.",
+  "Com os juros em zero, o banco central usou o QE, que é imprimir dinheiro digital para comprar dívida.",
+  "O QE inflou o balanço do Fed de menos de 1 trilhão para quase 9 trilhões de dólares.",
+  "O QE é o que os bancos centrais fazem quando cortar juros já não adianta."
+ ],
+ "exemplos_nao": [
+  "A Selic é a taxa básica de juros do Brasil.",
+  "O Fed é o banco central dos Estados Unidos.",
+  "Em 2008 o Lehman Brothers faliu.",
+  "A inflação subiu em 2022."
+ ],
+ "temas": [
+  "bancos centrais",
+  "política monetária",
+  "Fed"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 32,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Flexibilização quantitativa"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 150,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quando o banco central compra títulos com dinheiro novo para baixar os juros e estimular a economia."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "TAMBÉM CHAMADO DE QE"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "termo",
+  "definicao"
+ ],
+ "sfx": {},
+ "notas": ""
+}

@@ -1,0 +1,110 @@
+{
+ "id": "barras_anos_para_recuperar",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Compara o tempo de recuperação das bolsas após crises, destacando a mais demorada com barras verticais e contagem de anos.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "dado_temporal",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "Depois de 1929, a bolsa americana levou 25 anos para voltar ao pico.",
+  "Depois da bolha da internet, o Nasdaq precisou de 15 anos para se recuperar.",
+  "Depois de 2008, o S&P 500 levou cerca de 5 anos para voltar ao nível anterior.",
+  "O Japão ainda levou 34 anos para recuperar o pico de 1989.",
+  "Cada crise cobrou um tempo diferente para o dinheiro voltar."
+ ],
+ "exemplos_nao": [
+  "A bolsa caiu 89% entre 1929 e 1932.",
+  "Os juros foram a 14% em 2022.",
+  "Em 2020 a queda foi muito rápida."
+ ],
+ "temas": [
+  "crises",
+  "bolsas",
+  "história econômica"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "rótulo = crise (ano); valor = anos até recuperar",
+   "obrigatorio": true,
+   "max_car": 16,
+   "max_valor": 10,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "1929",
+     "valor": "25"
+    },
+    {
+     "rotulo": "1973",
+     "valor": "7"
+    },
+    {
+     "rotulo": "2000",
+     "valor": "15"
+    },
+    {
+     "rotulo": "2008",
+     "valor": "5"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 44,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Anos até voltar ao pico"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: S&P Dow Jones"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": "Mede tempo, não queda: não repete barras_quedas_bolsa."
+}

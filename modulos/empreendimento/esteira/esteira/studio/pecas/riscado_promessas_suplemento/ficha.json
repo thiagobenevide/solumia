@@ -1,0 +1,83 @@
+{
+ "id": "riscado_promessas_suplemento",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Lista promessas comuns de suplementos e dietas da moda, cada uma entrando e sendo riscada, para desmentir o que não tem prova.",
+ "intencoes": [
+  "lista",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "Detox em sete dias, queimar gordura da barriga e imunidade em cápsula: nada disso tem prova.",
+  "Não existe suplemento que limpe o fígado nem chá que derreta a gordura localizada.",
+  "Esqueça as promessas de emagrecer dormindo e secar a barriga com chá.",
+  "Três promessas que a propaganda faz e a ciência nunca confirmou.",
+  "Cápsula que cura tudo, dieta que desintoxica e queima-gordura natural: risque da lista."
+ ],
+ "exemplos_nao": [
+  "Em 2020, o consumo de suplementos subiu 30%.",
+  "Beba água, durma bem e coma legumes.",
+  "Consulte um nutricionista antes de qualquer dieta."
+ ],
+ "temas": [
+  "saude",
+  "suplementos",
+  "mitos"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "urgente"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "promessas sem prova, em frases curtas",
+   "obrigatorio": true,
+   "max_car": 34,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Detox em 7 dias",
+    "Queimar gordura da barriga",
+    "Imunidade em cápsula",
+    "Chá que derrete gordura"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada curta",
+   "obrigatorio": false,
+   "max_car": 32,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Promessas sem prova"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "itens": "stamp"
+ },
+ "notas": ""
+}

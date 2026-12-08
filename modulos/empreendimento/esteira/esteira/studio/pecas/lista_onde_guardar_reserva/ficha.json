@@ -1,0 +1,96 @@
+{
+ "id": "lista_onde_guardar_reserva",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "As características que a reserva de emergência precisa ter: liquidez, segurança e baixo risco, em lista de itens curtos.",
+ "intencoes": [
+  "lista",
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "A reserva precisa de três coisas: liquidez diária, baixo risco e ser só sua.",
+  "Onde guardar: Tesouro Selic, CDB com liquidez diária e conta remunerada.",
+  "Uma boa reserva resgata no mesmo dia, não perde valor e fica separada.",
+  "Regras da reserva: separada, segura e disponível.",
+  "A reserva de emergência tem quatro regras simples."
+ ],
+ "exemplos_nao": [
+  "Em 2022 a inflação passou de 10%.",
+  "Quanto você precisa guardar por mês?",
+  "Cuidado: nunca invista a reserva em ações."
+ ],
+ "temas": [
+  "reserva_de_emergencia"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 12.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 38,
+   "max_valor": 16,
+   "min_itens": 2,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Liquidez diária",
+    "Baixo risco",
+    "Conta separada",
+    "Rende pelo menos a inflação"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "A reserva precisa ter"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": ""
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {
+  "itens": "click"
+ },
+ "notas": ""
+}

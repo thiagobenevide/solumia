@@ -1,0 +1,142 @@
+{
+ "fundo_tela_cheia": "tela",
+ "elementos": [
+  {
+   "tipo": "caixa",
+   "nome": "Topo",
+   "regiao": "topo",
+   "filhos": [
+    {
+     "tipo": "texto",
+     "nome": "Titulo",
+     "conteudo": "{{titulo}}",
+     "nivel": "destaque",
+     "fonte": "fD",
+     "peso": 700,
+     "se": {
+      "encaixe": "titulo"
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "caixa",
+   "nome": "Linha",
+   "regiao": "centro",
+   "disposicao": "fluxo",
+   "espaco": 0.01,
+   "filhos": [
+    {
+     "tipo": "repetir",
+     "nome": "Marcos",
+     "encaixe": "pares",
+     "maximo": 5,
+     "intervalo": 0.25,
+     "disposicao_item": "coluna",
+     "pesos_item": [
+      1.5,
+      0.05,
+      1.0
+     ],
+     "elementos": [
+      {
+       "tipo": "texto",
+       "nome": "Data",
+       "conteudo": "{{item.valor}}",
+       "nivel": "destaque",
+       "fonte": "fM",
+       "peso": 800,
+       "cor": "texto"
+      },
+      {
+       "tipo": "retangulo",
+       "nome": "Trilho",
+       "h": 0.006,
+       "cor": "destaque"
+      },
+      {
+       "tipo": "texto",
+       "nome": "Evento",
+       "conteudo": "{{item.rotulo}}",
+       "nivel": "corpo",
+       "cor": "apoio",
+       "peso": 100
+      }
+     ],
+     "animacoes": [
+      {
+       "anim": "tracar",
+       "alvo": "Trilho",
+       "t": 0.2,
+       "dur": "0.4v"
+      },
+      {
+       "anim": "entrar",
+       "alvo": "Data",
+       "de": "escala",
+       "t": 1.0,
+       "dur": 0.15
+      },
+      {
+       "anim": "entrar",
+       "alvo": "Evento",
+       "de": "aparecer",
+       "t": 0.45,
+       "dur": "0.5v"
+      }
+     ]
+    },
+    {
+     "nome": "Total",
+     "tipo": "retangulo",
+     "h": 0.01,
+     "cor": "destaque",
+     "w": 0.3
+    }
+   ],
+   "pesos": [
+    1.0,
+    0.8
+   ]
+  },
+  {
+   "tipo": "caixa",
+   "nome": "Base",
+   "regiao": "base",
+   "filhos": [
+    {
+     "tipo": "texto",
+     "nome": "Fonte",
+     "conteudo": "{{fonte}}",
+     "nivel": "rotulo",
+     "cor": "apoio",
+     "se": {
+      "encaixe": "fonte"
+     }
+    }
+   ]
+  }
+ ],
+ "animacoes": [
+  {
+   "anim": "entrar",
+   "alvo": "Titulo",
+   "de": "aparecer",
+   "t": 0,
+   "dur": "0.5v"
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Fonte",
+   "de": "aparecer",
+   "t": 1.5,
+   "dur": "0.5v"
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Total",
+   "de": "escala",
+   "t": 1.5
+  }
+ ]
+}

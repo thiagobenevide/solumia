@@ -1,0 +1,90 @@
+{
+ "id": "termo_zeptossegundo",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Define zeptossegundo, o menor intervalo de tempo já medido, em verbete com o termo gigante e uma definição simples.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "O menor intervalo de tempo já medido é o zeptossegundo.",
+  "Os cientistas cronometraram a luz atravessando uma molécula em zeptossegundos.",
+  "Um zeptossegundo é um bilionésimo de um bilionésimo de um milésimo de segundo.",
+  "Para medir o tempo que a luz leva para cruzar um átomo, o segundo é grande demais.",
+  "O recorde de medida de tempo está na casa dos zeptossegundos."
+ ],
+ "exemplos_nao": [
+  "O milissegundo é a milésima parte de um segundo.",
+  "O relógio atômico perde um segundo a cada bilhões de anos.",
+  "A velocidade do som é de cerca de 340 metros por segundo."
+ ],
+ "temas": [
+  "curiosidades",
+  "fisica",
+  "escala"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "o termo técnico",
+   "obrigatorio": true,
+   "max_car": 20,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Zeptossegundo"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "definição em linguagem simples",
+   "obrigatorio": true,
+   "max_car": 180,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Um bilionésimo de um bilionésimo de um milésimo de segundo: o menor intervalo de tempo já medido."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 32,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "O menor tempo já medido"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "termo"
+ ],
+ "sfx": {},
+ "notas": ""
+}

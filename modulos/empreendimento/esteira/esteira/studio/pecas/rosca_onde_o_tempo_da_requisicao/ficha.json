@@ -1,0 +1,113 @@
+{
+ "id": "rosca_onde_o_tempo_da_requisicao",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Divide o tempo total de uma requisição entre gateway, serviços, banco e sistema externo, para achar onde o tempo é gasto e qual é o gargalo.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "Dos 800 milissegundos da requisição, 520 são só esperando o ERP responder.",
+  "Onde o tempo vai: 60% na chamada ao ERP, 20% no banco, 12% no serviço e 8% no gateway.",
+  "Medimos a chamada de ponta a ponta: a maior parte nem passa pelo nosso código.",
+  "Na tela de pedidos, o tempo de 1,2 s se divide entre rede, autenticação, consulta e renderização.",
+  "Quase metade do tempo do checkout fica na consulta ao banco, sem índice.",
+  "Só 5% do tempo é do nosso serviço; o resto é espera por outros sistemas."
+ ],
+ "exemplos_nao": [
+  "Nosso sistema tem três camadas: apresentação, domínio e dados. (lista, não proporção)",
+  "A requisição caiu de 800 para 120 ms. (dois números)",
+  "O gateway recebe todo o tráfego e distribui. (conceito)",
+  "A API atende 4 mil requisições por segundo. (um número só)"
+ ],
+ "temas": [
+  "arquitetura de software",
+  "desempenho",
+  "gargalo",
+  "integração com ERP"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "de três a cinco etapas da requisição com a parte do tempo em porcentagem; a soma deve fechar 100",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 6,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "ERP externo",
+     "valor": "60"
+    },
+    {
+     "rotulo": "Banco de dados",
+     "valor": "20"
+    },
+    {
+     "rotulo": "Serviço de pedidos",
+     "valor": "12"
+    },
+    {
+     "rotulo": "Gateway",
+     "valor": "8"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "tempo total que fica no furo",
+   "obrigatorio": false,
+   "max_car": 12,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "800 ms"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "de que requisição se trata",
+   "obrigatorio": false,
+   "max_car": 45,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Para onde vai o tempo do checkout"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "tick"
+ },
+ "notas": ""
+}

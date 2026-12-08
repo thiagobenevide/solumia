@@ -1,0 +1,114 @@
+{
+ "id": "numero_temperatura_nucleo",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "O número herói conta lentamente enquanto um traço dourado mede o calor, culminando em um brilho final dramático.",
+ "intencoes": [
+  "numero",
+  "destaque"
+ ],
+ "exemplos_sim": [
+  "No centro do Sol, a temperatura chega a 15 milhões de graus Celsius.",
+  "O núcleo de uma estrela como o Sol passa dos 15 milhões de graus.",
+  "Numa supernova, o interior do astro passa de 10 bilhões de graus.",
+  "A superfície de Vênus fica a 464 graus, quente o bastante para derreter chumbo.",
+  "Nos primeiros instantes do universo, a temperatura passava de um trilhão de graus."
+ ],
+ "exemplos_nao": [
+  "O Sol é uma estrela de tamanho médio.",
+  "Quanto mais quente a estrela, mais azul ela parece.",
+  "A temperatura média da Terra subiu pouco mais de 1 grau desde 1900."
+ ],
+ "temas": [
+  "astronomia",
+  "ciencia",
+  "sol"
+ ],
+ "neutra": true,
+ "tom": [
+  "calma",
+  "dramatica"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "temperatura com a unidade de grandeza (15 milhões, 464)",
+   "obrigatorio": true,
+   "max_car": 16,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "15 milhões"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "o que o número mede, com a unidade",
+   "obrigatorio": false,
+   "max_car": 44,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "graus Celsius no núcleo do Sol"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "uma linha de comparação ou contexto",
+   "obrigatorio": false,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "A superfície do Sol tem só 5.500 °C: quase três mil vezes menos."
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada curta em caixa alta no alto",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Dentro do Sol"
+  }
+ ],
+ "botoes": [
+  {
+   "nome": "contagem",
+   "valores": [
+    "lenta",
+    "normal"
+   ],
+   "padrao": "lenta",
+   "descricao": "lenta: contagem de cerca de 4 s; normal: cerca de 2,5 s"
+  }
+ ],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {},
+ "notas": "Pedido era 2.5D; o executor só desenha 2D, então o traço de medida substitui a profundidade. Fundo escuro com acento dourado vem da pele do canal."
+}

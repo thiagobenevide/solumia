@@ -1,0 +1,116 @@
+{
+ "id": "numero_mente_divagando",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra que a mente fica fora do que a pessoa está fazendo em quase metade do tempo acordado, num número grande que conta.",
+ "intencoes": [
+  "numero",
+  "destaque",
+  "alerta",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Em 47% do tempo acordado, a mente está pensando em outra coisa.",
+  "Quase metade do dia você não está onde o seu corpo está.",
+  "Cerca de 47% dos momentos mostraram a mente divagando.",
+  "Um estudo com 2.250 pessoas, avisadas por aplicativo, mostrou que a atenção foge quase metade do tempo.",
+  "E, quando a mente divaga, as pessoas relataram sentir-se menos felizes."
+ ],
+ "exemplos_nao": [
+  "Você já notou que lê a mesma linha duas vezes?",
+  "Meditação ajuda a manter o foco em cinco passos.",
+  "Em 2010, Killingsworth e Gilbert publicaram um artigo na Science."
+ ],
+ "temas": [
+  "psicologia",
+  "atenção",
+  "foco"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "O número que conta, com unidade.",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 10,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "47%"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "O que o número mede.",
+   "obrigatorio": true,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "do tempo acordado com a mente em outro lugar"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "Linha de contexto.",
+   "obrigatorio": false,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "2.250 pessoas avisadas por aplicativo ao longo do dia"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Chamada curta.",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Mente divagando"
+  }
+ ],
+ "botoes": [
+  {
+   "nome": "contagem",
+   "valores": [
+    "rapida",
+    "lenta"
+   ],
+   "padrao": "lenta",
+   "descricao": "Duração da contagem."
+  }
+ ],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {},
+ "notas": ""
+}

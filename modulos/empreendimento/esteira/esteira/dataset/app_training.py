@@ -53,20 +53,37 @@ def _stop_services() -> list[str]:
     return stopped
 
 
-def missing(app: str) -> dict[str, int]:
+def missing(app: str, silver: bool = False) -> dict[str, int]:
     s = index.status()
-    return {t: max(0, index.MINIMUM[t] - s.get(t, {}).get("sft", 0)) for t in TASKS_APP[app]}
+    out = {}
+    for t in TASKS_APP[app]:
+        have = s.get(t, {}).get("sft", 0)
+        if silver:
+            have += s.get(t, {}).get("prata", 0)
+        out[t] = max(0, index.MINIMUM[t] - have)
+    return out
 
 
-def train(app: str, base: str = BASE, epochs: float = 2.0, forcar: bool = False) -> dict:
+def _silver_files(exp: Path, task: str) -> list[Path]:
+    """Silver (gate-verified, no human verdict yet) and repair examples of the export, for `train(silver=True)`."""
+    files = []
+    for folder in ("prata", "reparo"):
+        file = exp / folder / f"{task}.jsonl"
+        if file.exists() and file.stat().st_size:
+            files.append(file)
+    return files
+
+
+def train(app: str, base: str = BASE, epochs: float = 2.0, forcar: bool = False, silver: bool = False) -> dict:
     from esteira.core import locks
     from esteira.studio import training
     from esteira.ai import local
     from esteira.project import ROOT
     if (b := billions(base)) is None or b > MAX_B:
         raise SystemExit(f"base {base}: só se treinam modelos de até {MAX_B}B")
-    if not forcar and any(missing(app).values()):
-        raise SystemExit(f"{app}: faltam casos para o mínimo de treino {missing(app)} (use forcar só no teste)")
+    if not forcar and any(missing(app, silver).values()):
+        raise SystemExit(f"{app}: faltam casos para o mínimo de treino {missing(app, silver)} (use forcar só no "
+                         "teste; --silver conta as versões verificadas pelo portão)")
     py = training.environment()
     if not py.exists():
         raise SystemExit("ambiente de treino ausente: ~/.local/bin/uv venv .venv-treino --python 3.12 && "
@@ -83,6 +100,13 @@ def train(app: str, base: str = BASE, epochs: float = 2.0, forcar: bool = False)
             if file.exists() and file.stat().st_size:
                 shutil.copy(file, data / file.name)
                 n += side == "train" and sum(1 for _ in file.open())
+        if silver:  # into the train split only: validation stays human-approved
+            train_file = data / f"{t}.train.jsonl"
+            for file in _silver_files(exp, t):
+                with open(train_file, "a", encoding="utf-8") as out, open(file, encoding="utf-8") as src:
+                    for line in src:
+                        out.write(line)
+                        n += 1
     if not n:
         raise SystemExit(f"{app}: a exportação {exp.name} não tem casos de treino")
     if "machine" not in locks._held:  # o `./dark` já ocupa a vaga ao iniciar; segunda trava no mesmo processo trava
@@ -105,7 +129,8 @@ def train(app: str, base: str = BASE, epochs: float = 2.0, forcar: bool = False)
                  "exportacao": exp.name, "hash_exportacao": X.hash_export(exp), "casos_treino": n,
                  "n1": {"filmcraft": filmcraft.VERSION, "photocraft": photocraft.VERSION,
                         "effectcraft": effectcraft.VERSION}[app],
-                 "perda": info.get("loss"), "perda_val": info.get("val_loss"), "forcado": forcar, "promovido": False}
+                 "perda": info.get("loss"), "perda_val": info.get("val_loss"), "forcado": forcar, "prata": silver,
+                 "promovido": False}
     destination.with_suffix(".json").write_text(json.dumps(manifest, ensure_ascii=False, indent=1))
     return manifest
 

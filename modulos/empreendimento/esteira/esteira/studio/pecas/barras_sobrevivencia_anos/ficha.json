@@ -1,0 +1,106 @@
+{
+ "id": "barras_sobrevivencia_anos",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra a queda na sobrevivência empresarial através de barras finas que diminuem, destacando a última com cor e maior largura.",
+ "intencoes": [
+  "comparacao",
+  "dado_temporal",
+  "numero",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "Das empresas abertas no Brasil, 80% passam do primeiro ano, 71% do segundo e 61% do terceiro.",
+  "Só 38% das startups chegam ao quinto ano.",
+  "Depois de dez anos, restam 22% das lojas que abriram.",
+  "A taxa de mortalidade sobe a cada ano: 20, 29, 39 e 50 por cento.",
+  "No primeiro ano sobrevivem 8 em 10 microempresas; no quinto, 4 em 10."
+ ],
+ "exemplos_nao": [
+  "A empresa foi fundada em 1990 e fechou em 2012.",
+  "O setor de varejo cresceu 8% no último trimestre.",
+  "Quais os motivos que levam um negócio a quebrar?"
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Ano de vida e percentual de empresas vivas, em ordem cronológica",
+   "obrigatorio": true,
+   "max_car": 14,
+   "max_valor": 6,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Ano 1",
+     "valor": "80"
+    },
+    {
+     "rotulo": "Ano 2",
+     "valor": "71"
+    },
+    {
+     "rotulo": "Ano 3",
+     "valor": "61"
+    },
+    {
+     "rotulo": "Ano 5",
+     "valor": "38"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título pequeno no alto",
+   "obrigatorio": false,
+   "max_car": 36,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quantas empresas sobrevivem"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Fonte do dado",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: Sebrae"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": ""
+}

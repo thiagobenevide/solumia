@@ -1,0 +1,111 @@
+{
+ "id": "rosca_cada_100_do_governo",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra para onde vai cada R$ 100 gastos pelo governo federal, em fatias de rosca com o total de R$ 100 no furo.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "De cada 100 reais que o governo federal gasta, 40 vão para a Previdência.",
+  "Quase metade do orçamento federal já nasce comprometida com aposentadorias e pensões.",
+  "Dos 100 reais gastos, 12 pagam os juros da dívida.",
+  "Saúde e educação ficam com uma fatia menor do que a dos juros.",
+  "Veja como o governo divide cada 100 reais entre os gastos."
+ ],
+ "exemplos_nao": [
+  "A dívida pública chegou a 78% do PIB.",
+  "O governo arrecada 2 trilhões por ano.",
+  "A Previdência tem déficit todos os anos."
+ ],
+ "temas": [
+  "orçamento",
+  "gasto público"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "destino e quanto de cada 100, somando 100",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 6,
+   "min_itens": 3,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Previdência",
+     "valor": "40"
+    },
+    {
+     "rotulo": "Pessoal",
+     "valor": "20"
+    },
+    {
+     "rotulo": "Juros da dívida",
+     "valor": "15"
+    },
+    {
+     "rotulo": "Saúde e educação",
+     "valor": "15"
+    },
+    {
+     "rotulo": "Outros",
+     "valor": "10"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "o total no furo",
+   "obrigatorio": true,
+   "max_car": 10,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "R$ 100"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 44,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Para onde vai o dinheiro federal"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": "Template rosca."
+}

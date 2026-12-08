@@ -1,0 +1,99 @@
+{
+ "id": "lista_calor_antes_competencia",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra em ordem as duas perguntas que o cérebro faz sobre uma pessoa e revela no fim que o calor vem primeiro e pesa mais que a competência.",
+ "intencoes": [
+  "lista",
+  "conceito",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Qual pergunta o cérebro responde primeiro sobre alguém? Se a pessoa quer o seu bem ou o seu mal.",
+  "Primeiro avaliamos a intenção, depois a capacidade de agir sobre ela.",
+  "Calor e competência: as duas dimensões com que julgamos pessoas e grupos.",
+  "Fiske e Cuddy mostraram que o calor vem primeiro e pesa mais na impressão geral.",
+  "Antes de saber se alguém é bom no que faz, você já decidiu se ele é amigo ou ameaça.",
+  "Por isso um chefe competente e frio costuma ser menos admirado do que um chefe caloroso."
+ ],
+ "exemplos_nao": [
+  "Seja simpático na entrevista de emprego.",
+  "Tenho que estudar três matérias para a prova.",
+  "Os passos para chegar ao banco são esses."
+ ],
+ "temas": [
+  "psicologia",
+  "percepção social",
+  "estereótipos"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 7.0,
+ "duracao_max": 14.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "Itens curtos; o último é a revelação.",
+   "obrigatorio": true,
+   "max_car": 64,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 4,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "1º: ela quer o meu bem ou o meu mal? (calor)",
+    "2º: ela tem capacidade de agir sobre isso? (competência)",
+    "O calor é julgado primeiro e pesa mais na impressão"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "A pergunta.",
+   "obrigatorio": true,
+   "max_car": 70,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Qual pergunta o cérebro faz primeiro sobre uma pessoa?"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Fonte.",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fiske, Cuddy e Glick, 2007"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "itens"
+ ],
+ "sfx": {
+  "itens": "click"
+ },
+ "notas": "Modelo do conteúdo de estereótipos (calor e competência)."
+}

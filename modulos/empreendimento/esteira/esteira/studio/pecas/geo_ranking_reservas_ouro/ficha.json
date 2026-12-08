@@ -1,0 +1,111 @@
+{
+ "id": "geo_ranking_reservas_ouro",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Ordena países pelas toneladas de ouro guardadas nos bancos centrais, do maior para o menor, com só o líder em cor.",
+ "intencoes": [
+  "comparacao",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "Os Estados Unidos guardam mais de oito mil toneladas de ouro, mais que o dobro da Alemanha.",
+  "Quem mais tem ouro no cofre do banco central? EUA, Alemanha, Itália, França e Rússia.",
+  "Depois da guerra na Ucrânia, vários bancos centrais passaram a comprar ouro para fugir do dólar.",
+  "O Brasil tem só cerca de 130 toneladas, bem pouco perto das potências.",
+  "A Itália tem quase o mesmo ouro que a França, e as duas passam de duas mil e quatrocentas toneladas."
+ ],
+ "exemplos_nao": [
+  "O preço do ouro dobrou em cinco anos.",
+  "A mineração de ouro em Serra Pelada começou nos anos 1980.",
+  "Comprar ouro físico vale a pena para o pequeno investidor?"
+ ],
+ "temas": [
+  "geopolitica",
+  "economia"
+ ],
+ "neutra": true,
+ "tom": [
+  "calma",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 1.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "país e toneladas de ouro, do maior para o menor",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 12,
+   "min_itens": 3,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "EUA",
+     "valor": "8.133 t"
+    },
+    {
+     "rotulo": "Alemanha",
+     "valor": "3.352 t"
+    },
+    {
+     "rotulo": "Itália",
+     "valor": "2.452 t"
+    },
+    {
+     "rotulo": "França",
+     "valor": "2.437 t"
+    },
+    {
+     "rotulo": "Rússia",
+     "valor": "2.330 t"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Ouro nos bancos centrais"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: Conselho Mundial do Ouro"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": ""
+}

@@ -1,0 +1,97 @@
+{
+ "id": "etapas_revisao_pares",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Um processo em três a quatro etapas em cartões sem moldura, um depois do outro, como o caminho de uma descoberta até virar consenso.",
+ "intencoes": [
+  "processo",
+  "lista",
+  "conceito",
+  "narrativa_passado"
+ ],
+ "exemplos_sim": [
+  "Um estudo é submetido, revisado por pares, replicado por outros laboratórios e só então vira consenso.",
+  "A vacina passa por teste em laboratório, fase 1, fase 2, fase 3 e aprovação.",
+  "Uma estrela nasce numa nuvem de gás, se contrai, acende a fusão e vive bilhões de anos.",
+  "O peer review começa com o envio do artigo, seguido de pareceres e correções.",
+  "A descoberta de um exoplaneta: observar a luz, detectar a queda, confirmar com outro telescópio."
+ ],
+ "exemplos_nao": [
+  "O universo tem 13,8 bilhões de anos.",
+  "Pare de acreditar em qualquer manchete.",
+  "O dólar subiu 5% em um dia."
+ ],
+ "temas": [
+  "ciência",
+  "método científico"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 12.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "itens",
+   "tipo": "itens",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 3,
+   "max_itens": 4,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    "Submissão do artigo",
+    "Revisão por pares",
+    "Replicação independente",
+    "Consenso científico"
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Como uma ideia vira ciência"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: Nature"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "itens": "click"
+ },
+ "notas": ""
+}

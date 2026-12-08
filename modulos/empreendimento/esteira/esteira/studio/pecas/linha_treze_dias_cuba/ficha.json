@@ -1,0 +1,105 @@
+{
+ "id": "linha_treze_dias_cuba",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Conta uma crise curta em marcos de data e evento, em sequência, dia a dia, com o desfecho em destaque.",
+ "intencoes": [
+  "narrativa_passado",
+  "dado_temporal",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Em 16 de outubro de 1962, Kennedy viu as fotos dos mísseis soviéticos em Cuba; em 22, anunciou o bloqueio naval.",
+  "No sábado, 27 de outubro, um avião espião americano foi abatido sobre Cuba, e a guerra nunca esteve tão perto.",
+  "Em 28 de outubro, Moscou aceitou retirar os mísseis, e a crise terminou.",
+  "A crise dos mísseis durou treze dias, do primeiro susto ao acordo.",
+  "Em dez dias, o mundo foi da descoberta dos mísseis à beira da guerra nuclear."
+ ],
+ "exemplos_nao": [
+  "Fidel Castro tomou o poder em Cuba em 1º de janeiro de 1959.",
+  "O Muro de Berlim foi erguido em agosto de 1961.",
+  "Kennedy foi assassinado em Dallas em novembro de 1963."
+ ],
+ "temas": [],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "urgente"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 6.0,
+ "duracao_max": 12.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Data como rótulo e o evento como valor, em ordem cronológica.",
+   "obrigatorio": true,
+   "max_car": 14,
+   "max_valor": 50,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "16 out",
+     "valor": "Kennedy vê as fotos dos mísseis"
+    },
+    {
+     "rotulo": "22 out",
+     "valor": "EUA anunciam o bloqueio naval"
+    },
+    {
+     "rotulo": "27 out",
+     "valor": "Avião espião é abatido"
+    },
+    {
+     "rotulo": "28 out",
+     "valor": "Moscou aceita retirar os mísseis"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 48,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Cuba, 1962: 13 dias"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 48,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Arquivos da Casa Branca"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "pares": "tick"
+ },
+ "notas": "Base: linha_do_tempo."
+}

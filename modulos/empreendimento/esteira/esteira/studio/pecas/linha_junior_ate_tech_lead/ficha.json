@@ -1,0 +1,109 @@
+{
+ "id": "linha_junior_ate_tech_lead",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Os quatro degraus da carreira de desenvolvimento, de júnior a tech lead, com a faixa de anos em destaque e o que muda em cada um.",
+ "intencoes": [
+  "narrativa_passado",
+  "dado_temporal",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Em geral, o júnior passa os dois primeiros anos entregando tarefas com alguém revisando tudo.",
+  "Entre dois e cinco anos você vira pleno: a funcionalidade passa a ser sua do começo ao fim.",
+  "O sênior não é quem programa mais rápido, é quem decide a arquitetura e evita o erro caro.",
+  "Depois de uns oito anos, muita gente chega a tech lead e passa a responder pelo time inteiro.",
+  "A trilha típica de dev: júnior, pleno, sênior e tech lead, cada um com uma responsabilidade nova."
+ ],
+ "exemplos_nao": [
+  "O salário de um dev sênior em São Paulo é de 14 mil reais por mês.",
+  "Quais linguagens você deve aprender primeiro para entrar na área?",
+  "Em 2015 eu comecei como estagiário e hoje trabalho remoto para os Estados Unidos."
+ ],
+ "temas": [
+  "carreira",
+  "tecnologia",
+  "programação"
+ ],
+ "neutra": true,
+ "tom": [
+  "calma",
+  "didatica"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 8.0,
+ "duracao_max": 16.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "rotulo = faixa de tempo em destaque (ex.: 0–2 anos); valor = o que caracteriza o nível, em uma linha",
+   "obrigatorio": true,
+   "max_car": 14,
+   "max_valor": 44,
+   "min_itens": 3,
+   "max_itens": 4,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "0–2 anos",
+     "valor": "Júnior: entrega com revisão de perto"
+    },
+    {
+     "rotulo": "2–5 anos",
+     "valor": "Pleno: dono de uma funcionalidade"
+    },
+    {
+     "rotulo": "5–8 anos",
+     "valor": "Sênior: decide a arquitetura"
+    },
+    {
+     "rotulo": "8+ anos",
+     "valor": "Tech lead: responde pelo time"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "título curto da trilha",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "A trilha de quem programa"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "observação de que as faixas de anos são típicas, não regra",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Faixas típicas do mercado, variam por empresa"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": "Template linha_do_tempo. Faixas de anos são típicas; a ficha de fonte evita passar como regra."
+}

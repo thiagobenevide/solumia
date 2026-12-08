@@ -1,0 +1,111 @@
+{
+ "id": "linha_atraso_cartao",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Conta o que acontece dia a dia quando a fatura do cartão não é paga: marcos com data em destaque, trilho que se desenha e o último marco, o mais grave, em maior evidência.",
+ "intencoes": [
+  "narrativa_passado",
+  "dado_temporal",
+  "processo",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "No dia do vencimento você não paga: no dia seguinte entram multa e juros de mora.",
+  "Depois de 30 dias o nome pode ir para o cadastro de inadimplentes.",
+  "Em 90 dias o banco pode negociar a dívida com um desconto bem menor.",
+  "No primeiro mês a dívida cresce 15%, no terceiro mês ela já dobrou.",
+  "Passo a passo do atraso: vencimento, multa, negativação, cobrança.",
+  "Em seis meses, a fatura de 1.000 reais virou quase 2.500."
+ ],
+ "exemplos_nao": [
+  "Em 2008 houve uma grande crise financeira mundial.",
+  "Cartão de crédito pode ter anuidade ou não.",
+  "Sempre pague a fatura inteira até o vencimento."
+ ],
+ "temas": [
+  "cartao",
+  "divida",
+  "inadimplencia"
+ ],
+ "neutra": true,
+ "tom": [
+  "urgente",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 12.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Data ou prazo e o evento, em ordem cronológica.",
+   "obrigatorio": true,
+   "max_car": 14,
+   "max_valor": 50,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Dia 0",
+     "valor": "A fatura vence sem pagar"
+    },
+    {
+     "rotulo": "Dia 1",
+     "valor": "Entram multa e juros de mora"
+    },
+    {
+     "rotulo": "Dia 30",
+     "valor": "Nome pode ser negativado"
+    },
+    {
+     "rotulo": "Dia 90",
+     "valor": "Dívida vai para cobrança"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fatura atrasada"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Regras do Banco Central"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "pares": "tick"
+ },
+ "notas": "Base: template linha_do_tempo."
+}

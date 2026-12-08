@@ -1,0 +1,113 @@
+{
+ "id": "linha_corrida_bancaria",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Conta em marcos de horas como uma empresa ou banco quebra em poucos dias, com o último marco, o prazo total, em destaque.",
+ "intencoes": [
+  "narrativa_passado",
+  "dado_temporal",
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Em quanto tempo um banco bilionário quebra? O Silicon Valley Bank caiu em dois dias.",
+  "Como a Americanas passou de gigante a recuperação judicial em poucos dias? Primeiro rombo, depois queda das ações.",
+  "Quinta, 8h: anúncio de prejuízo; Quinta, 15h: clientes sacam; Sexta, 9h: intervenção.",
+  "Como uma corrida bancária acontece? Boato, saques, falta de caixa e intervenção.",
+  "A queda da FTX: da notícia no blog ao pedido de falência em uma semana."
+ ],
+ "exemplos_nao": [
+  "Fundação, expansão e fim do império romano.",
+  "Quem tem mais valor de mercado hoje?",
+  "As cinco etapas para abrir uma empresa.",
+  "Quanto uma empresa fatura por segundo?"
+ ],
+ "temas": [
+  "negocios",
+  "falencia",
+  "crise"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "urgente"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 6.0,
+ "duracao_max": 12.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Pergunta sobre a velocidade da queda.",
+   "obrigatorio": true,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Em quanto tempo um banco bilionário quebra?"
+  },
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Hora ou dia como rótulo e o que aconteceu como valor; o último marco é o prazo final.",
+   "obrigatorio": true,
+   "max_car": 12,
+   "max_valor": 50,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Qui 8h",
+     "valor": "Banco anuncia prejuízo"
+    },
+    {
+     "rotulo": "Qui 15h",
+     "valor": "Clientes correm para sacar"
+    },
+    {
+     "rotulo": "Qui 22h",
+     "valor": "Faltou caixa para pagar"
+    },
+    {
+     "rotulo": "Sex 9h",
+     "valor": "Governo assume o banco"
+    }
+   ]
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Fonte da cronologia.",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: reguladores e imprensa"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "marco": "tick",
+  "final": "boom"
+ },
+ "notas": "Template linha_do_tempo."
+}

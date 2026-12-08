@@ -1,0 +1,103 @@
+{
+ "id": "rosca_rotina_43",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra que cerca de 43% do que fazemos num dia é hábito repetido no mesmo contexto, e só o resto é decisão consciente, numa rosca com o total de um dia.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "Quanto do seu dia você realmente decide? Cerca de 43% é hábito.",
+  "Num estudo com diários, 43% do que as pessoas faziam era repetido quase todo dia no mesmo lugar.",
+  "A maior parte da rotina corre no piloto automático: quase metade do dia.",
+  "Wood e colegas pediram que voluntários anotassem o que faziam e viram que 43% eram hábitos.",
+  "Metade do que parece escolha é costume repetido.",
+  "Fatias do seu dia: decisão consciente e hábito."
+ ],
+ "exemplos_nao": [
+  "Hábito se forma em 66 dias.",
+  "Eu acordo às seis todos os dias.",
+  "Pare de fumar para melhorar a saúde."
+ ],
+ "temas": [
+  "psicologia",
+  "hábitos",
+  "vida cotidiana"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 6.0,
+ "duracao_max": 12.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Fatias que somam 100; a do dado-chave vai por último.",
+   "obrigatorio": true,
+   "max_car": 34,
+   "max_valor": 3,
+   "min_itens": 2,
+   "max_itens": 3,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Decisão consciente",
+     "valor": "57"
+    },
+    {
+     "rotulo": "Hábito, no piloto automático",
+     "valor": "43"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "O todo, mostrado no furo.",
+   "obrigatorio": true,
+   "max_car": 12,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "1 dia"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "A pergunta.",
+   "obrigatorio": true,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quanto do seu dia você decide de verdade?"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "pares": "swoosh"
+ },
+ "notas": "Wood, Quinn e Kashy (2002): cerca de 43% dos comportamentos eram hábitos. Aproximação de um estudo com diário em estudantes."
+}

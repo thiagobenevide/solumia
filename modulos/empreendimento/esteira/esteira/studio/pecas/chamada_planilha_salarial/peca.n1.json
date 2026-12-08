@@ -1,0 +1,119 @@
+{
+ "fundo_tela_cheia": "tela",
+ "elementos": [
+  {
+   "tipo": "caixa",
+   "nome": "Centro",
+   "regiao": "centro",
+   "disposicao": "linha",
+   "pesos": [
+    0.04,
+    1
+   ],
+   "espaco": 0.03,
+   "alinhar": "inicio",
+   "filhos": [
+    {
+     "tipo": "retangulo",
+     "nome": "Barra",
+     "w": 0.012,
+     "cor": "destaque",
+     "raio": 0.004
+    },
+    {
+     "tipo": "texto",
+     "nome": "Frase",
+     "conteudo": "{{frase}}",
+     "nivel": "titulo",
+     "fonte": "fD",
+     "peso": 700,
+     "tam": 0.08
+    }
+   ]
+  },
+  {
+   "tipo": "caixa",
+   "nome": "Base",
+   "regiao": "base",
+   "alinhar": "inicio",
+   "filhos": [
+    {
+     "tipo": "texto",
+     "nome": "Autor",
+     "conteudo": "{{acao}}",
+     "nivel": "destaque",
+     "cor": "texto",
+     "tam": 0.05
+    },
+    {
+     "nome": "Botao",
+     "tipo": "retangulo",
+     "cor": "destaque",
+     "raio": 0.05,
+     "h": 0.006,
+     "w": 0.3
+    },
+    {
+     "nome": "TextoBotao",
+     "tipo": "elipse",
+     "contorno": 0.01,
+     "d": 0.04
+    },
+    {
+     "nome": "Anel",
+     "tipo": "elipse",
+     "contorno": 0.005,
+     "d": 0.04
+    }
+   ],
+   "pesos": [
+    1.0,
+    0.25,
+    0.25,
+    0.25
+   ]
+  }
+ ],
+ "animacoes": [
+  {
+   "anim": "tracar",
+   "alvo": "Barra",
+   "t": 0.1,
+   "dur": "0.6v",
+   "vertical": true
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Frase",
+   "de": "escala",
+   "t": 0.0,
+   "dur": 0.7
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Autor",
+   "de": "escala",
+   "t": "@acao",
+   "dur": 0.1
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Botao",
+   "de": "aparecer",
+   "t": 0.9
+  },
+  {
+   "anim": "entrar",
+   "alvo": "TextoBotao",
+   "de": "aparecer",
+   "t": 0.9
+  },
+  {
+   "anim": "entrar",
+   "alvo": "Anel",
+   "de": "escala",
+   "t": 1.3,
+   "dur": 0.8
+  }
+ ]
+}

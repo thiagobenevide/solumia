@@ -1,0 +1,119 @@
+{
+ "id": "dois_numeros_zap_para_marte",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Compara o tempo que uma mensagem de celular leva na Terra com o tempo que levaria até Marte, para sentir a distância em algo do dia a dia.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "Seu zap chega em uma fração de segundo, mas para Marte ele levaria uns vinte minutos.",
+  "Na videochamada com a vovó o atraso é de 0,2 segundo; com um astronauta em Marte seriam 20 minutos.",
+  "Uma pergunta e a resposta daqui até Marte demorariam 40 minutos de espera.",
+  "Você manda um áudio e ele chega na hora, mas a luz do Sol leva oito minutos só para chegar até nós.",
+  "Mandar um e-mail para um robô em Marte exige paciência: o sinal viaja a velocidade da luz e mesmo assim demora.",
+  "Quando Marte está do outro lado do Sol, a mensagem leva mais de 20 minutos só para ir."
+ ],
+ "exemplos_nao": [
+  "A velocidade da luz é de 299.792 quilômetros por segundo.",
+  "A Terra tem 4,5 bilhões de anos.",
+  "Marte tem duas luas, Fobos e Deimos."
+ ],
+ "temas": [
+  "astronomia",
+  "comunicação",
+  "distancia"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "leve"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero_a",
+   "tipo": "numero",
+   "descricao": "tempo cotidiano, com unidade",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 10,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "0,2 s"
+  },
+  {
+   "nome": "numero_b",
+   "tipo": "numero",
+   "descricao": "tempo até o destino cósmico, com unidade",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 10,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "20 min"
+  },
+  {
+   "nome": "rotulo_a",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Zap daqui até a casa da vovó"
+  },
+  {
+   "nome": "rotulo_b",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Zap daqui até Marte"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quanto demora uma mensagem?"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero_b"
+ ],
+ "sfx": {},
+ "notas": ""
+}

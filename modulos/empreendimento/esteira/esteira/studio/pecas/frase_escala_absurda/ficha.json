@@ -1,0 +1,96 @@
+{
+ "id": "frase_escala_absurda",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Uma comparação de escala surpreendente dita como frase forte, com uma barra que destaca a palavra principal e a chamada curta no alto.",
+ "intencoes": [
+  "destaque",
+  "conceito",
+  "citacao",
+  "alerta"
+ ],
+ "exemplos_sim": [
+  "Se o Sol fosse uma bola de basquete, a Terra seria um grão de areia.",
+  "Há mais estrelas no universo do que grãos de areia em todas as praias.",
+  "Se o corpo humano fosse esticado, o DNA de uma pessoa daria ida e volta ao Sol.",
+  "Uma folha de papel dobrada 42 vezes chegaria à Lua.",
+  "O Brasil cabe dentro da Rússia duas vezes.",
+  "A Terra inteira cabe dentro do Sol mais de um milhão de vezes."
+ ],
+ "exemplos_nao": [
+  "Em 2018 foi o ano mais quente.",
+  "Inscreva-se para ver mais.",
+  "O Sol tem 5 bilhões de anos e a Terra 4,5."
+ ],
+ "temas": [
+  "espaco",
+  "proporcoes"
+ ],
+ "neutra": true,
+ "tom": [
+  "dramatica",
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "9:16",
+  "16:9"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 120,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Se o Sol fosse uma bola de basquete, a Terra seria um grão de areia."
+  },
+  {
+   "nome": "autor",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Em escala real"
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "PROPORÇÃO"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {
+  "frase": "stamp",
+  "fim": "shimmer"
+ },
+ "notas": "A palavra-chave vai marcada com *asteriscos* no texto."
+}

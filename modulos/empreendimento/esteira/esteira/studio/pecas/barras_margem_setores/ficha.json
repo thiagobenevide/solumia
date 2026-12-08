@@ -1,0 +1,112 @@
+{
+ "id": "barras_margem_setores",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Compara quanto cada setor lucra de cada venda, em barras em pé, deixando a maior margem para revelar por último.",
+ "intencoes": [
+  "comparacao",
+  "numero",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "Qual setor fica com mais lucro de cada venda? Supermercado 2%, restaurante 6%, software 25%.",
+  "Quanto sobra de cada real vendido? Varejo 3%, indústria 9%, banco 20%.",
+  "Por que startup de software atrai tanto investidor? A margem chega a 80%.",
+  "Posto de gasolina vende muito e lucra pouco: menos de 3% de margem.",
+  "Quanto cada tipo de negócio lucra? Padaria 8%, clínica 15%, consultoria 30%."
+ ],
+ "exemplos_nao": [
+  "A receita da empresa cresceu 40% entre 2019 e 2023.",
+  "Cinco etapas para abrir uma empresa.",
+  "Uma rosca com a divisão do faturamento.",
+  "A empresa lucrou 3 milhões no último trimestre."
+ ],
+ "temas": [
+  "negocios",
+  "margem",
+  "setores"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Pergunta sobre margem entre setores.",
+   "obrigatorio": true,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Qual setor fica com mais lucro de cada venda?"
+  },
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Setor e margem em %. Ordene do menor para o maior para o final ter a maior barra.",
+   "obrigatorio": true,
+   "max_car": 16,
+   "max_valor": 8,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Mercado",
+     "valor": "2%"
+    },
+    {
+     "rotulo": "Restaurante",
+     "valor": "6%"
+    },
+    {
+     "rotulo": "Banco",
+     "valor": "20%"
+    },
+    {
+     "rotulo": "Software",
+     "valor": "80%"
+    }
+   ]
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Fonte do dado.",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: margens médias, estudo setorial"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "barra": "pop",
+  "ultimo": "ding"
+ },
+ "notas": "Template barras."
+}

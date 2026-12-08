@@ -1,0 +1,121 @@
+{
+ "id": "dois_numeros_quitar_ou_investir",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Guia de decisão: a taxa que a dívida cobra ao lado da taxa que o investimento rende, para mostrar por que quitar vem antes.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "O CDB rende 0,9% ao mês, mas o rotativo cobra 14% ao mês.",
+  "Seu investimento paga 1% e a dívida do cartão cobra 12%: quite primeiro.",
+  "A poupança rende 0,6% ao mês e o cheque especial cobra 8%.",
+  "Antes de investir, compare: a dívida cobra muito mais do que o investimento paga.",
+  "O dinheiro parado no investimento rende 11% ao ano; o empréstimo custa 48%."
+ ],
+ "exemplos_nao": [
+  "Em 2008 a bolsa caiu mais de 40% em poucos meses.",
+  "A Selic estava em 10,5% ao ano no começo do período.",
+  "Quem guarda 10% do salário forma uma reserva em dois anos."
+ ],
+ "temas": [
+  "divida",
+  "investimento",
+  "decisao"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "urgente"
+ ],
+ "energia": "alta",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 5.0,
+ "duracao_max": 12.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero_a",
+   "tipo": "numero",
+   "descricao": "Taxa que o investimento rende.",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 10,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "0,9%"
+  },
+  {
+   "nome": "numero_b",
+   "tipo": "numero",
+   "descricao": "Taxa que a dívida cobra, maior que a primeira.",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 10,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "14%"
+  },
+  {
+   "nome": "rotulo_a",
+   "tipo": "texto",
+   "descricao": "O que o primeiro número mede.",
+   "obrigatorio": true,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "rende ao mês no CDB"
+  },
+  {
+   "nome": "rotulo_b",
+   "tipo": "texto",
+   "descricao": "O que o segundo número mede.",
+   "obrigatorio": true,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "cobra ao mês o rotativo"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Pergunta ou chamada da decisão.",
+   "obrigatorio": false,
+   "max_car": 30,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Quitar ou investir?"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero_a",
+  "numero_b"
+ ],
+ "sfx": {
+  "segundo": "boom",
+  "contagem": "tick"
+ },
+ "notas": "Template dois_numeros. Não é antes/depois nem juro vs CET: é taxa que rende contra taxa que cobra, como regra de decisão."
+}

@@ -1,0 +1,110 @@
+{
+ "id": "rosca_conta_de_luz_destino",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Mostra para onde vai cada 100 reais pagos na conta de luz: energia em si, impostos, rede de distribuição e encargos.",
+ "intencoes": [
+  "comparacao",
+  "numero"
+ ],
+ "exemplos_sim": [
+  "De cada 100 reais da conta de luz, só uns 35 pagam a energia em si.",
+  "Boa parte da sua conta de luz é imposto e custo da rede, não a energia.",
+  "Impostos levam cerca de um quarto do que você paga de luz.",
+  "Na conta de luz você paga energia, fio, encargos e imposto, nessa mistura.",
+  "Olhando uma conta de 100 reais, a energia gerada é a maior fatia, mas está longe de ser tudo."
+ ],
+ "exemplos_nao": [
+  "A bandeira vermelha encarece a tarifa em 2024.",
+  "O chuveiro elétrico é o aparelho que mais gasta em casa.",
+  "A tarifa de luz subiu 9% no ano."
+ ],
+ "temas": [
+  "conta de luz",
+  "tarifa",
+  "consumo"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "9:16",
+  "16:9"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "parte da conta e percentual (soma 100)",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 6,
+   "min_itens": 3,
+   "max_itens": 5,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Energia gerada",
+     "valor": "35"
+    },
+    {
+     "rotulo": "Impostos",
+     "valor": "25"
+    },
+    {
+     "rotulo": "Rede de distribuição",
+     "valor": "20"
+    },
+    {
+     "rotulo": "Transmissão e encargos",
+     "valor": "20"
+    }
+   ]
+  },
+  {
+   "nome": "total",
+   "tipo": "texto",
+   "descricao": "total no furo",
+   "obrigatorio": false,
+   "max_car": 12,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "R$ 100"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "pergunta ou chamada",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Para onde vai a sua conta de luz"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {
+  "fatia": "click"
+ },
+ "notas": ""
+}

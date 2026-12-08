@@ -1,0 +1,91 @@
+{
+ "id": "termo_verbete_cientifico",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Um termo técnico científico em verbete: o termo grande, um traço que o sublinha e a definição simples logo abaixo.",
+ "intencoes": [
+  "conceito"
+ ],
+ "exemplos_sim": [
+  "Falseabilidade é a propriedade de uma hipótese poder ser provada errada por um experimento.",
+  "Entropia é a medida da desordem de um sistema.",
+  "Replicação é repetir um estudo para ver se o resultado se mantém.",
+  "Grupo controle é o grupo que não recebe o tratamento testado.",
+  "Redshift é o desvio para o vermelho da luz de objetos que se afastam."
+ ],
+ "exemplos_nao": [
+  "Em 1953 saiu o artigo sobre o DNA.",
+  "Veja os 4 números a seguir.",
+  "Aperte o botão de inscrever-se."
+ ],
+ "temas": [
+  "ciência",
+  "conceitos"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "baixa",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "termo",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 24,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Falseabilidade"
+  },
+  {
+   "nome": "definicao",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": true,
+   "max_car": 140,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Propriedade de uma hipótese que pode ser provada errada por um experimento."
+  },
+  {
+   "nome": "kicker",
+   "tipo": "texto",
+   "descricao": "",
+   "obrigatorio": false,
+   "max_car": 28,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Filosofia da ciência"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "termo"
+ ],
+ "sfx": {
+  "termo": "type"
+ },
+ "notas": ""
+}

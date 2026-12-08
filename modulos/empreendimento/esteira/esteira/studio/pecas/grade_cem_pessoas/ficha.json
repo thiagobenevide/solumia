@@ -1,0 +1,111 @@
+{
+ "id": "grade_cem_pessoas",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Uma porcentagem vira uma grade de 100 pontos em que os N primeiros acendem, ao lado do número, para se enxergar quantos de cada 100 são afetados.",
+ "intencoes": [
+  "numero",
+  "comparacao",
+  "dado_temporal"
+ ],
+ "exemplos_sim": [
+  "De cada 100 brasileiros, 38 não têm coleta de esgoto.",
+  "A cada 100 reais ganhos, 33 vão embora em impostos.",
+  "Só 3% da água do planeta é doce.",
+  "Em 1900, 84 em cada 100 pessoas no mundo eram analfabetas. Hoje são 14.",
+  "Cerca de 90% dos novos investidores perdem dinheiro no day trade.",
+  "Noventa e cinco por cento do universo é feito de matéria e energia que nunca vimos.",
+  "Apenas 12% dos brasileiros investem na bolsa ou em fundos."
+ ],
+ "exemplos_nao": [
+  "A inflação foi de 4,5% ao ano em 2023. (taxa ao ano, use anel ou número)",
+  "A população cresceu 250% em um século. (valor acima de 100%)",
+  "Os 38% da renda se dividem entre três categorias. (use rosca)",
+  "O PIB foi de 10 trilhões de reais. (valor absoluto, não proporção)"
+ ],
+ "temas": [
+  "financas",
+  "historia",
+  "ciencia"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 8.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "porcentagem de 0 a 100 que define quantos pontos acendem",
+   "obrigatorio": true,
+   "max_car": 8,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": true,
+   "opcoes": [],
+   "exemplo": "38%"
+  },
+  {
+   "nome": "rotulo",
+   "tipo": "texto",
+   "descricao": "o que o número mede, em uma frase curta",
+   "obrigatorio": false,
+   "max_car": 50,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "sem coleta de esgoto"
+  },
+  {
+   "nome": "contexto",
+   "tipo": "texto",
+   "descricao": "linha de apoio com recorte, local ou ano",
+   "obrigatorio": false,
+   "max_car": 90,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Brasil, dados de 2022"
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "chamada curta acima da grade",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "De cada 100 brasileiros"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "numero"
+ ],
+ "sfx": {
+  "numero": "tick"
+ },
+ "notas": "template percentual_grade; foco em 'de cada 100' com acendimento em ordem escolhida"
+}

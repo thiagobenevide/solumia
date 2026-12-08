@@ -1,0 +1,77 @@
+{
+ "id": "passo_pergunta_que_se_mede",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Passo 1 do método científico: transformar a curiosidade numa pergunta que dá para responder com uma medida.",
+ "intencoes": [
+  "processo"
+ ],
+ "exemplos_sim": [
+  "Passo 1: transforme a curiosidade numa pergunta que dá para medir.",
+  "Primeiro, troque 'por que isso acontece?' por 'quanto muda quando eu mexo nisso?'.",
+  "Comece com uma pergunta que um número consiga responder.",
+  "Antes de testar, escreva a pergunta de um jeito que tenha resposta medida.",
+  "O primeiro passo é afinar a pergunta até ela caber numa medição."
+ ],
+ "exemplos_nao": [
+  "Em 1620, Francis Bacon descreveu o método indutivo.",
+  "Use luvas e óculos de proteção no laboratório.",
+  "Segundo a pesquisa, 70% das pessoas confiam em cientistas."
+ ],
+ "temas": [
+  "método científico",
+  "educação"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica"
+ ],
+ "energia": "media",
+ "peso": "texto",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 3.0,
+ "duracao_max": 9.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "numero",
+   "tipo": "numero",
+   "descricao": "Número do passo.",
+   "obrigatorio": true,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "1"
+  },
+  {
+   "nome": "frase",
+   "tipo": "texto",
+   "descricao": "A instrução do passo.",
+   "obrigatorio": true,
+   "max_car": 100,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Transforme a curiosidade numa pergunta que dá para medir."
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "frase"
+ ],
+ "sfx": {
+  "numero": "pop"
+ },
+ "notas": "Diferente de passo_uma_variavel (que é o passo 3)."
+}

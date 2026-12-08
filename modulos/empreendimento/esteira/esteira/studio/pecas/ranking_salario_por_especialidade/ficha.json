@@ -1,0 +1,120 @@
+{
+ "id": "ranking_salario_por_especialidade",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Ordena as especialidades de tecnologia pelo salário mediano de um profissional pleno, do que mais paga ao que menos paga.",
+ "intencoes": [
+  "comparacao",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "Engenharia de IA lidera: R$ 18 mil de mediana para um pleno.",
+  "Arquitetura de software paga R$ 17 mil, logo abaixo da IA.",
+  "DevOps e SRE aparecem em terceiro, com R$ 15 mil.",
+  "QA é a especialidade com a mediana mais baixa da lista, R$ 8 mil.",
+  "A especialidade que você escolhe muda o salário tanto quanto o nível."
+ ],
+ "exemplos_nao": [
+  "Um sênior ganha em média três vezes mais que um júnior.",
+  "Em São Paulo o salário é 20% maior do que em Recife.",
+  "Dados e backend são caminhos parecidos, com habilidades em comum."
+ ],
+ "temas": [
+  "salário",
+  "especialidades",
+  "carreira"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "calma"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 6.0,
+ "duracao_max": 12.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Especialidades e o salário mediano mensal, do maior para o menor",
+   "obrigatorio": true,
+   "max_car": 22,
+   "max_valor": 10,
+   "min_itens": 3,
+   "max_itens": 7,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "Engenharia de IA",
+     "valor": "R$ 18 mil"
+    },
+    {
+     "rotulo": "Arquitetura",
+     "valor": "R$ 17 mil"
+    },
+    {
+     "rotulo": "DevOps e SRE",
+     "valor": "R$ 15 mil"
+    },
+    {
+     "rotulo": "Dados",
+     "valor": "R$ 13 mil"
+    },
+    {
+     "rotulo": "Backend",
+     "valor": "R$ 12 mil"
+    },
+    {
+     "rotulo": "Frontend",
+     "valor": "R$ 10 mil"
+    },
+    {
+     "rotulo": "QA",
+     "valor": "R$ 8 mil"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "Título curto com o recorte",
+   "obrigatorio": false,
+   "max_car": 55,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Salário mediano de pleno por especialidade"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "De onde vêm os dados",
+   "obrigatorio": false,
+   "max_car": 60,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: pesquisa salarial do setor, 2026"
+  }
+ ],
+ "botoes": [],
+ "batidas": [
+  "pares"
+ ],
+ "sfx": {},
+ "notas": "Dados de exemplo."
+}

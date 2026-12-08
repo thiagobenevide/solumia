@@ -1,0 +1,113 @@
+{
+ "id": "barras_series_historicas",
+ "versao": 1,
+ "origem": "fabrica_local",
+ "motor": "effectcraft",
+ "estado": "revisao",
+ "comunica": "Compara valores ao longo de períodos ou épocas em barras em pé: cada período com o valor em cima, mostrando o crescimento ou a queda.",
+ "intencoes": [
+  "dado_temporal",
+  "comparacao",
+  "numero",
+  "lista"
+ ],
+ "exemplos_sim": [
+  "A população mundial: 1 bilhão em 1800, 2 bilhões em 1927, 4 bilhões em 1974 e 8 bilhões em 2022.",
+  "O salário mínimo foi de R$ 510 em 2010, R$ 788 em 2015 e R$ 1.412 em 2024.",
+  "A temperatura média global subiu 0,2 grau por década desde 1980.",
+  "Em 1950 o Brasil tinha 52 milhões de habitantes; em 1980, 121 milhões; em 2020, 212 milhões.",
+  "O preço do barril: US$ 20 em 2000, US$ 100 em 2012 e US$ 80 hoje.",
+  "A expectativa de vida foi de 46 anos em 1950, 62 em 1980 e 76 em 2020."
+ ],
+ "exemplos_nao": [
+  "O mundo está cada vez mais populoso.",
+  "A Revolução Industrial começou na Inglaterra.",
+  "Compare os fundos antes de escolher o seu.",
+  "Em 2008 a bolsa caiu 40% e em 2009 voltou a subir."
+ ],
+ "temas": [
+  "história",
+  "ciência",
+  "economia",
+  "finanças"
+ ],
+ "neutra": true,
+ "tom": [
+  "didatica",
+  "dramatica"
+ ],
+ "energia": "media",
+ "peso": "2d",
+ "formatos": [
+  "16:9",
+  "9:16"
+ ],
+ "duracao_min": 4.0,
+ "duracao_max": 10.0,
+ "tela_cheia": true,
+ "rosto": "nao_usa",
+ "encaixes": [
+  {
+   "nome": "pares",
+   "tipo": "pares",
+   "descricao": "Períodos em ordem cronológica: rótulo é o ano ou época, valor é o número medido",
+   "obrigatorio": true,
+   "max_car": 12,
+   "max_valor": 10,
+   "min_itens": 3,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": [
+    {
+     "rotulo": "1800",
+     "valor": "1"
+    },
+    {
+     "rotulo": "1927",
+     "valor": "2"
+    },
+    {
+     "rotulo": "1974",
+     "valor": "4"
+    },
+    {
+     "rotulo": "2022",
+     "valor": "8"
+    }
+   ]
+  },
+  {
+   "nome": "titulo",
+   "tipo": "texto",
+   "descricao": "O que está sendo medido e a unidade",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "População mundial (bilhões)"
+  },
+  {
+   "nome": "fonte",
+   "tipo": "texto",
+   "descricao": "Fonte discreta",
+   "obrigatorio": false,
+   "max_car": 40,
+   "max_valor": 16,
+   "min_itens": 1,
+   "max_itens": 6,
+   "unidade": false,
+   "opcoes": [],
+   "exemplo": "Fonte: ONU"
+  }
+ ],
+ "botoes": [],
+ "batidas": [],
+ "sfx": {
+  "pares": "tick"
+ },
+ "notas": "Template barras. Não confundir com barras_comparacao: aqui a ordem é cronológica e a ênfase é a evolução."
+}
