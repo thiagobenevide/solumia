@@ -7,6 +7,7 @@ import 'package:flutter/rendering.dart';
 import 'atualizacao.dart';
 import 'desligar_pc.dart';
 import 'llm_tela.dart';
+import 'modulos.dart';
 
 /// Moldura do app: navegação entre os módulos. No celular e no tablet em pé (até 1199 dp), barra
 /// inferior com botão central e a aba "Mais" com o menu completo; a partir daí, menu lateral fixo com
@@ -61,7 +62,7 @@ class _Painel {
 }
 
 class _ShellState extends State<Shell> {
-  late final List<_Painel> _paineis = [_Painel(_Aba(0))];
+  late final List<_Painel> _paineis = [_Painel(_Aba(_primeiroDisponivel))];
   int _foco = 0;
   _ModoMenu _modoMenu = _ModoMenu.completo;
 
@@ -84,15 +85,36 @@ class _ShellState extends State<Shell> {
     }
   }
 
-  /// Menu lateral: ativa a aba do módulo no painel em foco ou abre uma nova.
-  void _irPara(int modulo) => setState(() {
-    final i = _painel.abas.indexWhere((a) => a.modulo == modulo && a.tela == null);
-    if (i >= 0) {
-      _painel.ativa = i;
-    } else {
-      _abrir(_foco, modulo);
+  /// Menu lateral: ativa a aba do módulo no painel em foco ou abre uma nova. Um módulo desligado não
+  /// abre aba: mostra o aviso com o motivo.
+  void _irPara(int modulo) {
+    final m = widget.modulos[modulo];
+    if (m is ModuloDesligado) {
+      avisarDesligado(context, m, abrirPlugins: _abrirPlugins());
+      return;
     }
-  });
+    setState(() {
+      final i = _painel.abas.indexWhere((a) => a.modulo == modulo && a.tela == null);
+      if (i >= 0) {
+        _painel.ativa = i;
+      } else {
+        _abrir(_foco, modulo);
+      }
+    });
+  }
+
+  /// "Abrir Plugins" do aviso; null se a tela Plugins não está na navegação.
+  VoidCallback? _abrirPlugins() {
+    final i = widget.modulos.indexWhere((m) => m.id == 'plugins');
+    if (i < 0) return null;
+    return () => _irPara(i);
+  }
+
+  /// First tab: the first module that can be used (a switched-off one would only show its notice).
+  int get _primeiroDisponivel {
+    final i = widget.modulos.indexWhere((m) => m is! ModuloDesligado);
+    return i < 0 ? 0 : i;
+  }
 
   /// Submenu: abre o módulo e troca a tela dele para a seção pedida.
   void _irParaSecao(int modulo, int secao) {
@@ -490,7 +512,10 @@ class _ShellState extends State<Shell> {
         const SizedBox(height: 8),
         for (final (i, j) in _itensMenu)
           if (j == null)
-            NavigationDrawerDestination(icon: Icon(widget.modulos[i].icone), label: _rotuloModulo(i))
+            NavigationDrawerDestination(
+              icon: Opacity(opacity: widget.modulos[i].disponivel ? 1 : 0.55, child: Icon(widget.modulos[i].icone)),
+              label: _rotuloModulo(i),
+            )
           else
             NavigationDrawerDestination(
               icon: Padding(
@@ -693,7 +718,7 @@ class _ShellState extends State<Shell> {
     Widget? fim;
     if (m.secoes.isNotEmpty) fim = Icon(_expandidos.contains(i) ? Icons.expand_less : Icons.expand_more);
     return ListTile(
-      leading: Icon(m.icone),
+      leading: Opacity(opacity: m.disponivel ? 1 : 0.55, child: Icon(m.icone)),
       title: Opacity(opacity: m.disponivel ? 1 : 0.55, child: Text(m.nome)),
       trailing: fim,
       selected: selecionado,
@@ -713,6 +738,7 @@ class _ShellState extends State<Shell> {
   NavigationRailDestination _destino(Modulo m, int? secao) {
     final nome = secao == null ? m.nome : m.secoes[secao].nome;
     Widget icone = secao == null ? Icon(m.icone) : Icon(m.secoes[secao].icone, size: 18);
+    if (!m.disponivel) icone = Opacity(opacity: 0.55, child: icone);
     // Só ícones: o nome aparece ao passar o mouse.
     if (_modoMenu == _ModoMenu.icones) icone = Tooltip(message: nome, child: icone);
     return NavigationRailDestination(

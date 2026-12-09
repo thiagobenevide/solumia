@@ -26,35 +26,46 @@ void main() => runApp(const AgentApp());
 /// (`plugins.g.dart`, gerado por `infra/scripts/plugins_app`) que estão ligados na tela Plugins,
 /// os da comunidade (UI declarativa) e a própria tela Plugins. [ligados] `null` (backend sem a
 /// lista): todos os compilados.
+/// Plugins that are off stay in the navigation as [ModuloDesligado] (dimmed; touching explains why):
+/// [conhecidos] are the official ids the server lists; a compiled plugin outside it is "not installed".
 List<Modulo> modulosDaSessao(
   String token, {
   Set<String>? ligados,
+  Set<String>? conhecidos,
   List<Map<String, dynamic>> comunidade = const [],
   VoidCallback? aoMudar,
 }) {
   final contexto = ContextoPlugin(url: urlApi, token: token, urlEsteira: urlEsteira);
   final api = ApiCliente(urlApi, cabecalhos: {'Authorization': 'Bearer $token'});
-  final compilados = <PluginApp>[];
-  for (final plugin in pluginsApp) {
-    if (ligados == null || ligados.contains(plugin.id)) compilados.add(plugin);
+  final ordenados = [...pluginsApp]..sort((a, b) => a.ordem.compareTo(b.ordem));
+  final compilados = <Modulo>[];
+  for (final plugin in ordenados) {
+    compilados.add(_moduloDoPlugin(plugin, contexto, ligados, conhecidos));
   }
   final declarativos = <Modulo>[];
   for (final plugin in comunidade) {
-    declarativos.add(
-      ModuloDeclarativo(
-        api: api,
-        id: '${plugin['id']}',
-        nome: '${plugin['nome']}',
-        descricao: '${plugin['descricao'] ?? ''}',
-      ),
+    final modulo = ModuloDeclarativo(
+      api: api,
+      id: '${plugin['id']}',
+      nome: '${plugin['nome']}',
+      descricao: '${plugin['descricao'] ?? ''}',
     );
+    declarativos.add(plugin['ligado'] == true ? modulo : ModuloDesligado(modulo, MotivoDesligado.desligado));
   }
   return [
-    ...montarPlugins(compilados, contexto),
+    ...compilados,
     ...declarativos,
     ModuloPlugins(api: api, aoMudar: aoMudar ?? () {}),
     ...modulosEmBreve,
   ];
+}
+
+/// [ligados] null (server without the list): every compiled plugin is usable.
+Modulo _moduloDoPlugin(PluginApp plugin, ContextoPlugin contexto, Set<String>? ligados, Set<String>? conhecidos) {
+  final modulo = plugin.criar(contexto);
+  if (ligados == null || ligados.contains(plugin.id)) return modulo;
+  final instalado = conhecidos == null || conhecidos.contains(plugin.id);
+  return ModuloDesligado(modulo, instalado ? MotivoDesligado.desligado : MotivoDesligado.naoInstalado);
 }
 
 class AgentApp extends StatefulWidget {
@@ -196,15 +207,18 @@ class _SessaoAbertaState extends State<_SessaoAberta> {
 
   Future<void> _carregar() async {
     Set<String>? ligados;
+    Set<String>? conhecidos;
     final comunidade = <Map<String, dynamic>>[];
     try {
       final lista = await _api.get('/api/plugins') as Map;
       ligados = {};
+      conhecidos = {};
       for (final p in lista['oficiais'] as List) {
+        conhecidos.add('${p['id']}');
         if (p['ligado'] == true) ligados.add('${p['id']}');
       }
       for (final p in lista['comunidade'] as List) {
-        if (p['ligado'] == true && p['ui'] == 'declarative') comunidade.add(Map<String, dynamic>.from(p as Map));
+        if (p['ui'] == 'declarative') comunidade.add(Map<String, dynamic>.from(p as Map));
       }
     } on Object {
       ligados = null; // backend antigo ou fora do ar: todos os módulos compilados
@@ -212,7 +226,13 @@ class _SessaoAbertaState extends State<_SessaoAberta> {
     if (!mounted) return;
     setState(() {
       _versao++;
-      _modulos = modulosDaSessao(widget.sessao.token, ligados: ligados, comunidade: comunidade, aoMudar: _carregar);
+      _modulos = modulosDaSessao(
+        widget.sessao.token,
+        ligados: ligados,
+        conhecidos: conhecidos,
+        comunidade: comunidade,
+        aoMudar: _carregar,
+      );
     });
   }
 

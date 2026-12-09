@@ -112,3 +112,13 @@ def test_tunnel_authorized_keys_restricted() -> None:
     assert line.startswith('restrict,port-forwarding,permitlisten="0.0.0.0:8765" ssh-ed25519 ')
     with pytest.raises(ValueError):
         generate.authorized_keys_tunnel('ssh-ed25519 AAAA\ncommand="sh" ssh-rsa X')
+
+
+def test_tunnel_authorized_keys_keeps_the_pc_key() -> None:
+    _, vault_key = secret_store.generate_ssh_key()
+    _, pc_key = secret_store.generate_ssh_key()
+    lines = generate.authorized_keys_tunnel(vault_key, pc_key).splitlines()
+    assert len(lines) == 2
+    assert lines[1].endswith(pc_key.strip())
+    for line in lines:
+        assert line.startswith('restrict,port-forwarding,permitlisten="0.0.0.0:8765" ssh-ed25519 ')
