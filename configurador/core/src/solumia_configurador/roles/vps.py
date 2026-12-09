@@ -19,7 +19,7 @@ import time
 from collections.abc import Callable
 from dataclasses import dataclass
 
-from .. import generate, names, secret_store
+from .. import generate, names, platform_setup, secret_store
 from ..engine import Context, Plan, Step
 from ..manifest import Manifest, Node
 from ..ssh import Credentials, Session, SSHError
@@ -238,8 +238,13 @@ def plan(m: Manifest, vault: Vault, options: VPSOptions) -> Plan:
             vault.definir(secret_store.TUNNEL_PRIVATE_KEY, private_tunnel)
         s.send(generate.compose(mode == "docker").encode(), f"{D}/compose.yml", 0o640)
         s.send(generate.env_gateway(m, vault).encode(), f"{D}/gateway.env", 0o600)
-        s.send(generate.authorized_keys_tunnel(secret_store.public_key_of(private_tunnel)).encode(),
-                 f"{D}/tunel/authorized_keys", 0o644)
+        publics = [secret_store.public_key_of(private_tunnel)]
+        # The PC's tunnel service (solumia-tunel) connects with its own key: rewriting the file with only
+        # the vault key would lock it out and the app would get 502 from the pipeline.
+        pc_key = platform_setup.dir_config() / "tunel_chave.pub"
+        if pc_key.is_file():
+            publics.append(pc_key.read_text().strip())
+        s.send(generate.authorized_keys_tunnel(*publics).encode(), f"{D}/tunel/authorized_keys", 0o644)
         s.send(generate.nginx_security().encode(), f"{D}/nginx/seguranca-http.conf", 0o644)
         ctx.log("compose.yml, gateway.env (0600), chave do túnel e nginx enviados")
 

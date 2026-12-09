@@ -234,11 +234,14 @@ def nginx_security(root: Path | None = None, skip: tuple[str, ...] | list[str] =
     return "".join(kept)
 
 
-def authorized_keys_tunnel(public: str) -> str:
-    # restrict: the key only opens the pipeline's reverse forwarding, nothing else.
-    if not re.fullmatch(r"ssh-ed25519 [A-Za-z0-9+/=]+( [\w.@-]+)?", public.strip()):
-        raise ValueError("chave pública do túnel inválida")
-    return f'restrict,port-forwarding,permitlisten="0.0.0.0:8765" {public.strip()}\n'
+def authorized_keys_tunnel(*publics: str) -> str:
+    # restrict: each key only opens the pipeline's reverse forwarding, nothing else.
+    lines = []
+    for public in publics:
+        if not re.fullmatch(r"ssh-ed25519 [A-Za-z0-9+/=]+( [\w.@-]+)?", public.strip()):
+            raise ValueError("chave pública do túnel inválida")
+        lines.append(f'restrict,port-forwarding,permitlisten="0.0.0.0:8765" {public.strip()}\n')
+    return "".join(lines)
 
 
 # --- host services (Linux, systemd --user) ---------------------------------------------------------
